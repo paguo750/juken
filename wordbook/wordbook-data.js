@@ -1,0 +1,19878 @@
+/* ぱぐおと受験 自作単語帳データ
+   英単語v4組み込み（2026-12-08）: 本体2,000語=優先度順 S398/A711/B594/C297、
+   表=英単語+発音記号、裏=最重要訳、解説は別タブで該当見出しへ着地。
+   補助106語・テーマ38枚は別セット。熟語文法60・他科目各120・漫画124語は維持。6科目合計2,804枚。 */
+window.JUKEN_WORDBOOK_DATA = {
+  "sets": [
+    {
+      "id": "kyotsu-eigo-s",
+      "title": "共通テスト英単語2,000 Sランク（最優先）",
+      "subject": "共通テスト 英語",
+      "cards": [
+        {
+          "n": 1,
+          "front": "take",
+          "ipa": "/teɪk/",
+          "back": "取る；時間がかかる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0001"
+        },
+        {
+          "n": 2,
+          "front": "make",
+          "ipa": "/meɪk/",
+          "back": "作る；〜させる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0002"
+        },
+        {
+          "n": 3,
+          "front": "cause",
+          "ipa": "/kɔːz/",
+          "back": "原因；引き起こす（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0003"
+        },
+        {
+          "n": 4,
+          "front": "influence",
+          "ipa": "/ˈɪnfluəns/",
+          "back": "影響；影響を与える（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0004"
+        },
+        {
+          "n": 5,
+          "front": "meanwhile",
+          "ipa": "/ˈmiːnwaɪl/",
+          "back": "その間に；一方で（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0005"
+        },
+        {
+          "n": 6,
+          "front": "object",
+          "ipa": "/ˈɑːbdʒekt/（名詞）; /əbˈdʒekt/（動詞）",
+          "back": "物；反対する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0006"
+        },
+        {
+          "n": 7,
+          "front": "result",
+          "ipa": "/rɪˈzʌlt/",
+          "back": "結果（名詞）。生じる・結果として起こる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0007"
+        },
+        {
+          "n": 8,
+          "front": "accordingly",
+          "ipa": "/əˈkɔːrdɪŋli/",
+          "back": "それに応じて・したがって（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0008"
+        },
+        {
+          "n": 9,
+          "front": "conclude",
+          "ipa": "/kənˈkluːd/",
+          "back": "結論づける、終える（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0009"
+        },
+        {
+          "n": 10,
+          "front": "consequence",
+          "ipa": "/ˈkɑːnsəkwens/",
+          "back": "結果、帰結（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0010"
+        },
+        {
+          "n": 11,
+          "front": "consequently",
+          "ipa": "/ˈkɑːnsəkwentli/",
+          "back": "その結果・したがって（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0011"
+        },
+        {
+          "n": 12,
+          "front": "contrast",
+          "ipa": "/ˈkɑːntræst/（名詞）; /kənˈtræst/（動詞）",
+          "back": "対照、対比；対比する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0012"
+        },
+        {
+          "n": 13,
+          "front": "however",
+          "ipa": "/haʊˈevər/",
+          "back": "しかしながら（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0013"
+        },
+        {
+          "n": 14,
+          "front": "impact",
+          "ipa": "/ˈɪmpækt/",
+          "back": "影響、衝撃；影響を与える（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0014"
+        },
+        {
+          "n": 15,
+          "front": "outcome",
+          "ipa": "/ˈaʊtkʌm/",
+          "back": "結果、成果（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0015"
+        },
+        {
+          "n": 16,
+          "front": "similarly",
+          "ipa": "/ˈsɪmələrli/",
+          "back": "同様に（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0016"
+        },
+        {
+          "n": 17,
+          "front": "therefore",
+          "ipa": "/ˈðerfɔːr/",
+          "back": "それゆえに、したがって（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0017"
+        },
+        {
+          "n": 18,
+          "front": "whereas",
+          "ipa": "/werˈæz/",
+          "back": "一方で、～であるのに対して（接続詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0018"
+        },
+        {
+          "n": 19,
+          "front": "charge",
+          "ipa": "/tʃɑːrdʒ/",
+          "back": "料金；請求する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0019"
+        },
+        {
+          "n": 20,
+          "front": "cost",
+          "ipa": "/kɔːst/",
+          "back": "費用；費用がかかる（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0020"
+        },
+        {
+          "n": 21,
+          "front": "fee",
+          "ipa": "/fiː/",
+          "back": "料金（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0021"
+        },
+        {
+          "n": 22,
+          "front": "form",
+          "ipa": "/fɔːrm/",
+          "back": "用紙、申込書；形；形成する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0022"
+        },
+        {
+          "n": 23,
+          "front": "member",
+          "ipa": "/ˈmembər/",
+          "back": "会員、一員（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0023"
+        },
+        {
+          "n": 24,
+          "front": "price",
+          "ipa": "/praɪs/",
+          "back": "価格、値段（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0024"
+        },
+        {
+          "n": 25,
+          "front": "rate",
+          "ipa": "/reɪt/",
+          "back": "率、料金、速度；評価する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0025"
+        },
+        {
+          "n": 26,
+          "front": "reserve",
+          "ipa": "/rɪˈzɜːrv/",
+          "back": "予約する；取っておく；予備、蓄え（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0026"
+        },
+        {
+          "n": 27,
+          "front": "ticket",
+          "ipa": "/ˈtɪkɪt/",
+          "back": "切符、入場券（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0027"
+        },
+        {
+          "n": 28,
+          "front": "admit",
+          "ipa": "/ədˈmɪt/",
+          "back": "認める；入場を許す（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0028"
+        },
+        {
+          "n": 29,
+          "front": "advertisement",
+          "ipa": "/ˌædvərˈtaɪzmənt/",
+          "back": "広告（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0029"
+        },
+        {
+          "n": 30,
+          "front": "applicant",
+          "ipa": "/ˈæplɪkənt/",
+          "back": "申込者、応募者（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0030"
+        },
+        {
+          "n": 31,
+          "front": "coupon",
+          "ipa": "/ˈkuːpɑːn/",
+          "back": "クーポン、割引券（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0031"
+        },
+        {
+          "n": 32,
+          "front": "participant",
+          "ipa": "/pɑːrˈtɪsɪpənt/",
+          "back": "参加者（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0032"
+        },
+        {
+          "n": 33,
+          "front": "refund",
+          "ipa": "/ˈriːfʌnd/（名詞）; /rɪˈfʌnd/（動詞）",
+          "back": "返金；返金する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0033"
+        },
+        {
+          "n": 34,
+          "front": "registration",
+          "ipa": "/ˌredʒɪˈstreɪʃn/",
+          "back": "登録、申込（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0034"
+        },
+        {
+          "n": 35,
+          "front": "class",
+          "ipa": "/klæs/",
+          "back": "授業；クラス、学級（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0035"
+        },
+        {
+          "n": 36,
+          "front": "exam",
+          "ipa": "/ɪɡˈzæm/",
+          "back": "試験（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0036"
+        },
+        {
+          "n": 37,
+          "front": "research",
+          "ipa": "/rɪˈsɜːrtʃ/（名詞は /ˈriːsɜːrtʃ/ とも）",
+          "back": "研究；研究する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0037"
+        },
+        {
+          "n": 38,
+          "front": "school",
+          "ipa": "/skuːl/",
+          "back": "学校（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0038"
+        },
+        {
+          "n": 39,
+          "front": "student",
+          "ipa": "/ˈstuːdnt/",
+          "back": "生徒、学生（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0039"
+        },
+        {
+          "n": 40,
+          "front": "test",
+          "ipa": "/test/",
+          "back": "テスト、試験；試す（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0040"
+        },
+        {
+          "n": 41,
+          "front": "account",
+          "ipa": "/əˈkaʊnt/",
+          "back": "口座；説明・記述（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0041"
+        },
+        {
+          "n": 42,
+          "front": "chart",
+          "ipa": "/tʃɑːrt/",
+          "back": "図表、グラフ（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0042"
+        },
+        {
+          "n": 43,
+          "front": "graph",
+          "ipa": "/ɡræf/",
+          "back": "グラフ（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0043"
+        },
+        {
+          "n": 44,
+          "front": "present",
+          "ipa": "/ˈpreznt/（名詞・形容詞） /prɪˈzent/（動詞）",
+          "back": "贈り物；現在（名詞）。現在の；出席している（形容詞）。提示する；発表する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0044"
+        },
+        {
+          "n": 45,
+          "front": "represent",
+          "ipa": "/ˌreprɪˈzent/",
+          "back": "表す、代表する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0045"
+        },
+        {
+          "n": 46,
+          "front": "surface",
+          "ipa": "/ˈsɜːrfɪs/",
+          "back": "表面；現れる、浮上する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0046"
+        },
+        {
+          "n": 47,
+          "front": "table",
+          "ipa": "/ˈteɪbl/",
+          "back": "表；テーブル（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0047"
+        },
+        {
+          "n": 48,
+          "front": "tend",
+          "ipa": "/tend/",
+          "back": "～する傾向がある（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0048"
+        },
+        {
+          "n": 49,
+          "front": "trend",
+          "ipa": "/trend/",
+          "back": "傾向、動向（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0049"
+        },
+        {
+          "n": 50,
+          "front": "decline",
+          "ipa": "/dɪˈklaɪn/",
+          "back": "減少する、衰える；減少（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0050"
+        },
+        {
+          "n": 51,
+          "front": "investigate",
+          "ipa": "/ɪnˈvestɪɡeɪt/",
+          "back": "調査する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0051"
+        },
+        {
+          "n": 52,
+          "front": "percentage",
+          "ipa": "/pərˈsentɪdʒ/",
+          "back": "割合、パーセンテージ（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0052"
+        },
+        {
+          "n": 53,
+          "front": "presentation",
+          "ipa": "/ˌprezənˈteɪʃn/",
+          "back": "発表、プレゼンテーション（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0053"
+        },
+        {
+          "n": 54,
+          "front": "proportion",
+          "ipa": "/prəˈpɔːrʃn/",
+          "back": "割合、比率（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0054"
+        },
+        {
+          "n": 55,
+          "front": "ratio",
+          "ipa": "/ˈreɪʃioʊ/",
+          "back": "比率（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0055"
+        },
+        {
+          "n": 56,
+          "front": "statistics",
+          "ipa": "/stəˈtɪstɪks/",
+          "back": "統計、統計学（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0056"
+        },
+        {
+          "n": 57,
+          "front": "survey",
+          "ipa": "/ˈsɜːrveɪ/（名詞）; /sərˈveɪ/（動詞）",
+          "back": "調査；調査する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0057"
+        },
+        {
+          "n": 58,
+          "front": "tendency",
+          "ipa": "/ˈtendənsi/",
+          "back": "傾向（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0058"
+        },
+        {
+          "n": 59,
+          "front": "environment",
+          "ipa": "/ɪnˈvaɪrənmənt/",
+          "back": "環境（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0059"
+        },
+        {
+          "n": 60,
+          "front": "observe",
+          "ipa": "/əbˈzɜːrv/",
+          "back": "観察する、気づく（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0060"
+        },
+        {
+          "n": 61,
+          "front": "resource",
+          "ipa": "/ˈriːsɔːrs/",
+          "back": "資源（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0061"
+        },
+        {
+          "n": 62,
+          "front": "scientific",
+          "ipa": "/ˌsaɪənˈtɪfɪk/",
+          "back": "科学的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0062"
+        },
+        {
+          "n": 63,
+          "front": "culture",
+          "ipa": "/ˈkʌltʃər/",
+          "back": "文化（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0063"
+        },
+        {
+          "n": 64,
+          "front": "public",
+          "ipa": "/ˈpʌblɪk/",
+          "back": "公共の；公の；一般の人々（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0064"
+        },
+        {
+          "n": 65,
+          "front": "region",
+          "ipa": "/ˈriːdʒən/",
+          "back": "地域、地方（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0065"
+        },
+        {
+          "n": 66,
+          "front": "economy",
+          "ipa": "/ɪˈkɑːnəmi/",
+          "back": "経済（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0066"
+        },
+        {
+          "n": 67,
+          "front": "legislation",
+          "ipa": "/ˌledʒɪˈsleɪʃn/",
+          "back": "法律、立法（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0067"
+        },
+        {
+          "n": 68,
+          "front": "specific",
+          "ipa": "/spəˈsɪfɪk/",
+          "back": "具体的な、特定の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0068"
+        },
+        {
+          "n": 69,
+          "front": "overall",
+          "ipa": "/ˌoʊvərˈɔːl/",
+          "back": "全体的な；全体として（形容詞・副詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0069"
+        },
+        {
+          "n": 70,
+          "front": "solid",
+          "ipa": "/ˈsɑːlɪd/",
+          "back": "固体の、堅固な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0070"
+        },
+        {
+          "n": 71,
+          "front": "throughout",
+          "ipa": "/θruːˈaʊt/",
+          "back": "～の間ずっと、全体に（前置詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0071"
+        },
+        {
+          "n": 72,
+          "front": "flight",
+          "ipa": "/flaɪt/",
+          "back": "飛行、便（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0072"
+        },
+        {
+          "n": 73,
+          "front": "hotel",
+          "ipa": "/hoʊˈtel/",
+          "back": "ホテル（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0073"
+        },
+        {
+          "n": 74,
+          "front": "location",
+          "ipa": "/loʊˈkeɪʃn/",
+          "back": "場所、位置（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0074"
+        },
+        {
+          "n": 75,
+          "front": "station",
+          "ipa": "/ˈsteɪʃn/",
+          "back": "駅（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0075"
+        },
+        {
+          "n": 76,
+          "front": "travel",
+          "ipa": "/ˈtrævl/",
+          "back": "旅行する；旅行（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0076"
+        },
+        {
+          "n": 77,
+          "front": "trip",
+          "ipa": "/trɪp/",
+          "back": "旅行、小旅行；つまずく（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0077"
+        },
+        {
+          "n": 78,
+          "front": "add",
+          "ipa": "/æd/",
+          "back": "加える（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0078"
+        },
+        {
+          "n": 79,
+          "front": "address",
+          "ipa": "/ˈædres, əˈdres/（名詞）; /əˈdres/（動詞）",
+          "back": "住所；宛名；演説；〜に取り組む、話しかける（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0079"
+        },
+        {
+          "n": 80,
+          "front": "age",
+          "ipa": "/eɪdʒ/",
+          "back": "年齢；時代；老いる（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0080"
+        },
+        {
+          "n": 81,
+          "front": "aim",
+          "ipa": "/eɪm/",
+          "back": "目標；目指す（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0081"
+        },
+        {
+          "n": 82,
+          "front": "answer",
+          "ipa": "/ˈænsər/",
+          "back": "答え；答える（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0082"
+        },
+        {
+          "n": 83,
+          "front": "apply",
+          "ipa": "/əˈplaɪ/",
+          "back": "申し込む；当てはまる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0083"
+        },
+        {
+          "n": 84,
+          "front": "argue",
+          "ipa": "/ˈɑːrɡjuː/",
+          "back": "主張する、論じる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0084"
+        },
+        {
+          "n": 85,
+          "front": "article",
+          "ipa": "/ˈɑːrtɪkl/",
+          "back": "記事；品物（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0085"
+        },
+        {
+          "n": 86,
+          "front": "benefit",
+          "ipa": "/ˈbenɪfɪt/",
+          "back": "利益；恩恵を受ける（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0086"
+        },
+        {
+          "n": 87,
+          "front": "besides",
+          "ipa": "/bɪˈsaɪdz/",
+          "back": "〜のほかに；そのうえ（前置詞・副詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0087"
+        },
+        {
+          "n": 88,
+          "front": "cash",
+          "ipa": "/kæʃ/",
+          "back": "現金（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0088"
+        },
+        {
+          "n": 89,
+          "front": "certain",
+          "ipa": "/ˈsɜːrtn/",
+          "back": "確かな、ある（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0089"
+        },
+        {
+          "n": 90,
+          "front": "character",
+          "ipa": "/ˈkærəktər/",
+          "back": "性格；登場人物（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0090"
+        },
+        {
+          "n": 91,
+          "front": "claim",
+          "ipa": "/kleɪm/",
+          "back": "主張する；主張（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0091"
+        },
+        {
+          "n": 92,
+          "front": "condition",
+          "ipa": "/kənˈdɪʃn/",
+          "back": "状態、条件（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0092"
+        },
+        {
+          "n": 93,
+          "front": "consider",
+          "ipa": "/kənˈsɪdər/",
+          "back": "検討する、～とみなす（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0093"
+        },
+        {
+          "n": 94,
+          "front": "consist",
+          "ipa": "/kənˈsɪst/",
+          "back": "～から成る（動詞、consist of）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0094"
+        },
+        {
+          "n": 95,
+          "front": "contract",
+          "ipa": "/ˈkɑːntrækt/（名詞）; /kənˈtrækt/（動詞）",
+          "back": "契約；契約する、縮む（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0095"
+        },
+        {
+          "n": 96,
+          "front": "course",
+          "ipa": "/kɔːrs/",
+          "back": "講座、課程；進路；料理のコース（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0096"
+        },
+        {
+          "n": 97,
+          "front": "credit",
+          "ipa": "/ˈkredɪt/",
+          "back": "信用、単位；評価する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0097"
+        },
+        {
+          "n": 98,
+          "front": "deal",
+          "ipa": "/diːl/",
+          "back": "扱う・対処する（deal with）；取引（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0098"
+        },
+        {
+          "n": 99,
+          "front": "define",
+          "ipa": "/dɪˈfaɪn/",
+          "back": "定義する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0099"
+        },
+        {
+          "n": 100,
+          "front": "demand",
+          "ipa": "/dɪˈmænd/",
+          "back": "要求する；需要（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-01.html#e0100"
+        },
+        {
+          "n": 101,
+          "front": "dry",
+          "ipa": "/draɪ/",
+          "back": "乾いた；乾かす（形容詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0101"
+        },
+        {
+          "n": 102,
+          "front": "email",
+          "ipa": "/ˈiːmeɪl/",
+          "back": "電子メール；メールを送る（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0102"
+        },
+        {
+          "n": 103,
+          "front": "enable",
+          "ipa": "/ɪˈneɪbəl/",
+          "back": "可能にする（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0103"
+        },
+        {
+          "n": 104,
+          "front": "event",
+          "ipa": "/ɪˈvent/",
+          "back": "行事、イベント（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0104"
+        },
+        {
+          "n": 105,
+          "front": "examine",
+          "ipa": "/ɪɡˈzæmɪn/",
+          "back": "調べる、検討する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0105"
+        },
+        {
+          "n": 106,
+          "front": "exit",
+          "ipa": "/ˈeɡzɪt/",
+          "back": "出口；出る（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0106"
+        },
+        {
+          "n": 107,
+          "front": "figure",
+          "ipa": "/ˈfɪɡjər/",
+          "back": "数字；図・図表；人物（名詞）。〜と考える（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0107"
+        },
+        {
+          "n": 108,
+          "front": "following",
+          "ipa": "/ˈfɑːloʊɪŋ/",
+          "back": "次の、以下の；〜の後に続いて（形容詞・前置詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0108"
+        },
+        {
+          "n": 109,
+          "front": "former",
+          "ipa": "/ˈfɔːrmər/",
+          "back": "以前の、前者（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0109"
+        },
+        {
+          "n": 110,
+          "front": "gap",
+          "ipa": "/ɡæp/",
+          "back": "隔たり、隙間（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0110"
+        },
+        {
+          "n": 111,
+          "front": "guest",
+          "ipa": "/ɡest/",
+          "back": "客、招待客（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0111"
+        },
+        {
+          "n": 112,
+          "front": "hall",
+          "ipa": "/hɔːl/",
+          "back": "ホール、会館；廊下（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0112"
+        },
+        {
+          "n": 113,
+          "front": "identify",
+          "ipa": "/aɪˈdentɪfaɪ/",
+          "back": "特定する、見分ける（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0113"
+        },
+        {
+          "n": 114,
+          "front": "indicate",
+          "ipa": "/ˈɪndɪkeɪt/",
+          "back": "示す、指し示す（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0114"
+        },
+        {
+          "n": 115,
+          "front": "information",
+          "ipa": "/ˌɪnfərˈmeɪʃn/",
+          "back": "情報（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0115"
+        },
+        {
+          "n": 116,
+          "front": "instead",
+          "ipa": "/ɪnˈsted/",
+          "back": "代わりに（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0116"
+        },
+        {
+          "n": 117,
+          "front": "involve",
+          "ipa": "/ɪnˈvɑːlv/",
+          "back": "伴う、関与させる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0117"
+        },
+        {
+          "n": 118,
+          "front": "issue",
+          "ipa": "/ˈɪʃuː/",
+          "back": "問題、発行；発行する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0118"
+        },
+        {
+          "n": 119,
+          "front": "jam",
+          "ipa": "/dʒæm/",
+          "back": "ジャム、渋滞（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0119"
+        },
+        {
+          "n": 120,
+          "front": "jar",
+          "ipa": "/dʒɑːr/",
+          "back": "瓶（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0120"
+        },
+        {
+          "n": 121,
+          "front": "jet",
+          "ipa": "/dʒet/",
+          "back": "ジェット機（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0121"
+        },
+        {
+          "n": 122,
+          "front": "joy",
+          "ipa": "/dʒɔɪ/",
+          "back": "喜び（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0122"
+        },
+        {
+          "n": 123,
+          "front": "local",
+          "ipa": "/ˈloʊkəl/",
+          "back": "地元の、現地の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0123"
+        },
+        {
+          "n": 124,
+          "front": "manager",
+          "ipa": "/ˈmænɪdʒər/",
+          "back": "管理者、店長、監督（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0124"
+        },
+        {
+          "n": 125,
+          "front": "mean",
+          "ipa": "/miːn/",
+          "back": "意味する；意図する（動詞）。平均（名詞）。意地悪な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0125"
+        },
+        {
+          "n": 126,
+          "front": "meeting",
+          "ipa": "/ˈmiːtɪŋ/",
+          "back": "会議、集まり（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0126"
+        },
+        {
+          "n": 127,
+          "front": "message",
+          "ipa": "/ˈmesɪdʒ/",
+          "back": "伝言、メッセージ（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0127"
+        },
+        {
+          "n": 128,
+          "front": "online",
+          "ipa": "/ˈɑːnlaɪn/",
+          "back": "オンラインの；オンラインで（形容詞・副詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0128"
+        },
+        {
+          "n": 129,
+          "front": "percent",
+          "ipa": "/pərˈsent/",
+          "back": "パーセント（％）（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0129"
+        },
+        {
+          "n": 130,
+          "front": "permit",
+          "ipa": "/pərˈmɪt/（名詞は /ˈpɜːrmɪt/）",
+          "back": "許可する；許可証（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0130"
+        },
+        {
+          "n": 131,
+          "front": "policy",
+          "ipa": "/ˈpɑːləsi/",
+          "back": "方針、政策（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0131"
+        },
+        {
+          "n": 132,
+          "front": "poster",
+          "ipa": "/ˈpoʊstər/",
+          "back": "ポスター（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0132"
+        },
+        {
+          "n": 133,
+          "front": "potential",
+          "ipa": "/pəˈtenʃəl/",
+          "back": "可能性のある、潜在的な；潜在能力、可能性（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0133"
+        },
+        {
+          "n": 134,
+          "front": "predict",
+          "ipa": "/prɪˈdɪkt/",
+          "back": "予測する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0134"
+        },
+        {
+          "n": 135,
+          "front": "prevent",
+          "ipa": "/prɪˈvent/",
+          "back": "防ぐ、妨げる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0135"
+        },
+        {
+          "n": 136,
+          "front": "previous",
+          "ipa": "/ˈpriːviəs/",
+          "back": "前の、以前の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0136"
+        },
+        {
+          "n": 137,
+          "front": "principle",
+          "ipa": "/ˈprɪnsəpəl/",
+          "back": "原理、原則（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0137"
+        },
+        {
+          "n": 138,
+          "front": "process",
+          "ipa": "/ˈprɑːses/",
+          "back": "過程；処理する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0138"
+        },
+        {
+          "n": 139,
+          "front": "produce",
+          "ipa": "/prəˈduːs/（名詞は /ˈproʊduːs/）",
+          "back": "生み出す、生産する；農産物（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0139"
+        },
+        {
+          "n": 140,
+          "front": "provide",
+          "ipa": "/prəˈvaɪd/",
+          "back": "提供する、供給する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0140"
+        },
+        {
+          "n": 141,
+          "front": "purpose",
+          "ipa": "/ˈpɜːrpəs/",
+          "back": "目的（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0141"
+        },
+        {
+          "n": 142,
+          "front": "quality",
+          "ipa": "/ˈkwɑːləti/",
+          "back": "質、性質；良質な（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0142"
+        },
+        {
+          "n": 143,
+          "front": "quantity",
+          "ipa": "/ˈkwɑːntəti/",
+          "back": "量（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0143"
+        },
+        {
+          "n": 144,
+          "front": "question",
+          "ipa": "/ˈkwestʃən/",
+          "back": "質問、問題；疑問に思う（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0144"
+        },
+        {
+          "n": 145,
+          "front": "range",
+          "ipa": "/reɪndʒ/",
+          "back": "範囲；及ぶ（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0145"
+        },
+        {
+          "n": 146,
+          "front": "rather",
+          "ipa": "/ˈræðər/",
+          "back": "むしろ、かなり（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0146"
+        },
+        {
+          "n": 147,
+          "front": "recognize",
+          "ipa": "/ˈrekəɡnaɪz/",
+          "back": "認める、識別する、見分ける（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0147"
+        },
+        {
+          "n": 148,
+          "front": "recommend",
+          "ipa": "/ˌrekəˈmend/",
+          "back": "勧める、推薦する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0148"
+        },
+        {
+          "n": 149,
+          "front": "reduce",
+          "ipa": "/rɪˈduːs/",
+          "back": "減らす（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0149"
+        },
+        {
+          "n": 150,
+          "front": "refer",
+          "ipa": "/rɪˈfɜːr/",
+          "back": "言及する、参照する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0150"
+        },
+        {
+          "n": 151,
+          "front": "reflect",
+          "ipa": "/rɪˈflekt/",
+          "back": "反射する、反映する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0151"
+        },
+        {
+          "n": 152,
+          "front": "refuse",
+          "ipa": "/rɪˈfjuːz/（名詞は /ˈrefjuːs/）",
+          "back": "断る、拒む（動詞）；ごみ（名詞、発音が異なる）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0152"
+        },
+        {
+          "n": 153,
+          "front": "remain",
+          "ipa": "/rɪˈmeɪn/",
+          "back": "残る、～のままでいる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0153"
+        },
+        {
+          "n": 154,
+          "front": "report",
+          "ipa": "/rɪˈpɔːrt/",
+          "back": "報告書；報告する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0154"
+        },
+        {
+          "n": 155,
+          "front": "require",
+          "ipa": "/rɪˈkwaɪər/",
+          "back": "必要とする、要求する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0155"
+        },
+        {
+          "n": 156,
+          "front": "role",
+          "ipa": "/roʊl/",
+          "back": "役割（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0156"
+        },
+        {
+          "n": 157,
+          "front": "rule",
+          "ipa": "/ruːl/",
+          "back": "規則、ルール；支配；支配する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0157"
+        },
+        {
+          "n": 158,
+          "front": "safety",
+          "ipa": "/ˈseɪfti/",
+          "back": "安全（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0158"
+        },
+        {
+          "n": 159,
+          "front": "sale",
+          "ipa": "/seɪl/",
+          "back": "販売；セール、特売（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0159"
+        },
+        {
+          "n": 160,
+          "front": "score",
+          "ipa": "/skɔːr/",
+          "back": "点数；得点する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0160"
+        },
+        {
+          "n": 161,
+          "front": "seat",
+          "ipa": "/siːt/",
+          "back": "席、座席；座らせる（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0161"
+        },
+        {
+          "n": 162,
+          "front": "select",
+          "ipa": "/sɪˈlekt/",
+          "back": "選ぶ（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0162"
+        },
+        {
+          "n": 163,
+          "front": "several",
+          "ipa": "/ˈsevrəl/",
+          "back": "いくつかの（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0163"
+        },
+        {
+          "n": 164,
+          "front": "sign",
+          "ipa": "/saɪn/",
+          "back": "標識、看板；署名する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0164"
+        },
+        {
+          "n": 165,
+          "front": "species",
+          "ipa": "/ˈspiːʃiːz/",
+          "back": "種（単複同形）（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0165"
+        },
+        {
+          "n": 166,
+          "front": "stable",
+          "ipa": "/ˈsteɪbəl/",
+          "back": "安定した；馬小屋（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0166"
+        },
+        {
+          "n": 167,
+          "front": "staff",
+          "ipa": "/stæf/",
+          "back": "職員、スタッフ；職員を配置する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0167"
+        },
+        {
+          "n": 168,
+          "front": "structure",
+          "ipa": "/ˈstrʌktʃər/",
+          "back": "構造；組み立てる（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0168"
+        },
+        {
+          "n": 169,
+          "front": "subject",
+          "ipa": "/ˈsʌbdʒɪkt/（名詞・形容詞）; /səbˈdʒekt/（動詞）",
+          "back": "科目、主題；〜を受けやすい；〜にさらす（名詞・形容詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0169"
+        },
+        {
+          "n": 170,
+          "front": "suggest",
+          "ipa": "/səɡˈdʒest/",
+          "back": "示唆する、提案する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0170"
+        },
+        {
+          "n": 171,
+          "front": "supply",
+          "ipa": "/səˈplaɪ/",
+          "back": "供給する；供給、在庫（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0171"
+        },
+        {
+          "n": 172,
+          "front": "support",
+          "ipa": "/səˈpɔːrt/",
+          "back": "支える、支持する；支援（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0172"
+        },
+        {
+          "n": 173,
+          "front": "system",
+          "ipa": "/ˈsɪstəm/",
+          "back": "制度、仕組み（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0173"
+        },
+        {
+          "n": 174,
+          "front": "technology",
+          "ipa": "/tekˈnɑːlədʒi/",
+          "back": "技術（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0174"
+        },
+        {
+          "n": 175,
+          "front": "theory",
+          "ipa": "/ˈθɪəri/",
+          "back": "理論（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0175"
+        },
+        {
+          "n": 176,
+          "front": "topic",
+          "ipa": "/ˈtɑːpɪk/",
+          "back": "話題、主題（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0176"
+        },
+        {
+          "n": 177,
+          "front": "tradition",
+          "ipa": "/trəˈdɪʃən/",
+          "back": "伝統（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0177"
+        },
+        {
+          "n": 178,
+          "front": "unique",
+          "ipa": "/juˈniːk/",
+          "back": "独特な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0178"
+        },
+        {
+          "n": 179,
+          "front": "unless",
+          "ipa": "/ənˈles/",
+          "back": "～でない限り（接続詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0179"
+        },
+        {
+          "n": 180,
+          "front": "value",
+          "ipa": "/ˈvæljuː/",
+          "back": "価値；重視する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0180"
+        },
+        {
+          "n": 181,
+          "front": "various",
+          "ipa": "/ˈveriəs/",
+          "back": "さまざまな（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0181"
+        },
+        {
+          "n": 182,
+          "front": "vast",
+          "ipa": "/væst/",
+          "back": "広大な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0182"
+        },
+        {
+          "n": 183,
+          "front": "visible",
+          "ipa": "/ˈvɪzəbəl/",
+          "back": "目に見える（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0183"
+        },
+        {
+          "n": 184,
+          "front": "visitor",
+          "ipa": "/ˈvɪzɪtər/",
+          "back": "訪問者、来場者（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0184"
+        },
+        {
+          "n": 185,
+          "front": "website",
+          "ipa": "/ˈwebsaɪt/",
+          "back": "ウェブサイト（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0185"
+        },
+        {
+          "n": 186,
+          "front": "welfare",
+          "ipa": "/ˈwelfer/",
+          "back": "福祉（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0186"
+        },
+        {
+          "n": 187,
+          "front": "whether",
+          "ipa": "/ˈweðər/",
+          "back": "～かどうか（接続詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0187"
+        },
+        {
+          "n": 188,
+          "front": "witness",
+          "ipa": "/ˈwɪtnəs/",
+          "back": "目撃者、証人；目撃する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0188"
+        },
+        {
+          "n": 189,
+          "front": "abstract",
+          "ipa": "/ˈæbstrækt/",
+          "back": "抽象的な；要約、抽象画（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0189"
+        },
+        {
+          "n": 190,
+          "front": "according",
+          "ipa": "/əˈkɔːrdɪŋ/",
+          "back": "〜によると、〜どおりに（according to）（前置詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0190"
+        },
+        {
+          "n": 191,
+          "front": "acquire",
+          "ipa": "/əˈkwaɪər/",
+          "back": "獲得する；身につける（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0191"
+        },
+        {
+          "n": 192,
+          "front": "adopt",
+          "ipa": "/əˈdɑːpt/",
+          "back": "採用する；養子にする（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0192"
+        },
+        {
+          "n": 193,
+          "front": "advance",
+          "ipa": "/ədˈvæns/",
+          "back": "進歩；前進する；事前の（名詞・動詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0193"
+        },
+        {
+          "n": 194,
+          "front": "adverse",
+          "ipa": "/ædˈvɜːrs/",
+          "back": "不利な、逆の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0194"
+        },
+        {
+          "n": 195,
+          "front": "alternative",
+          "ipa": "/ɔːlˈtɜːrnətɪv/",
+          "back": "代わりのもの・選択肢；代わりの（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0195"
+        },
+        {
+          "n": 196,
+          "front": "although",
+          "ipa": "/ɔːlˈðoʊ/",
+          "back": "〜だけれども（接続詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0196"
+        },
+        {
+          "n": 197,
+          "front": "analyze",
+          "ipa": "/ˈænəlaɪz/",
+          "back": "分析する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0197"
+        },
+        {
+          "n": 198,
+          "front": "appeal",
+          "ipa": "/əˈpiːl/",
+          "back": "訴える；魅力（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0198"
+        },
+        {
+          "n": 199,
+          "front": "approach",
+          "ipa": "/əˈproʊtʃ/",
+          "back": "取り組み方、方法；近づく（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0199"
+        },
+        {
+          "n": 200,
+          "front": "appropriate",
+          "ipa": "/əˈproʊpriət/",
+          "back": "適切な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-02.html#e0200"
+        },
+        {
+          "n": 201,
+          "front": "aspect",
+          "ipa": "/ˈæspekt/",
+          "back": "側面（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0201"
+        },
+        {
+          "n": 202,
+          "front": "assess",
+          "ipa": "/əˈses/",
+          "back": "評価する、査定する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0202"
+        },
+        {
+          "n": 203,
+          "front": "assume",
+          "ipa": "/əˈsuːm/",
+          "back": "想定する；引き受ける（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0203"
+        },
+        {
+          "n": 204,
+          "front": "authority",
+          "ipa": "/əˈθɔːrəti/",
+          "back": "権限；当局；権威（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0204"
+        },
+        {
+          "n": 205,
+          "front": "barely",
+          "ipa": "/ˈberli/",
+          "back": "かろうじて；ほとんど〜ない（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0205"
+        },
+        {
+          "n": 206,
+          "front": "biased",
+          "ipa": "/ˈbaɪəst/",
+          "back": "偏った（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0206"
+        },
+        {
+          "n": 207,
+          "front": "cancellation",
+          "ipa": "/ˌkænsəˈleɪʃən/",
+          "back": "取消、キャンセル（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0207"
+        },
+        {
+          "n": 208,
+          "front": "capacity",
+          "ipa": "/kəˈpæsəti/",
+          "back": "能力、収容力（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0208"
+        },
+        {
+          "n": 209,
+          "front": "circumstance",
+          "ipa": "/ˈsɜːrkəmstæns/",
+          "back": "状況、事情（通常circumstances）（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0209"
+        },
+        {
+          "n": 210,
+          "front": "complex",
+          "ipa": "/kəmˈpleks/",
+          "back": "複雑な；複合体（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0210"
+        },
+        {
+          "n": 211,
+          "front": "compose",
+          "ipa": "/kəmˈpoʊz/",
+          "back": "構成する、作曲する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0211"
+        },
+        {
+          "n": 212,
+          "front": "concept",
+          "ipa": "/ˈkɑːnsept/",
+          "back": "概念、考え（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0212"
+        },
+        {
+          "n": 213,
+          "front": "concern",
+          "ipa": "/kənˈsɜːrn/",
+          "back": "心配；関わる（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0213"
+        },
+        {
+          "n": 214,
+          "front": "conduct",
+          "ipa": "/kənˈdʌkt/（動詞）；/ˈkɑːndʌkt/（名詞）",
+          "back": "行う；行動（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0214"
+        },
+        {
+          "n": 215,
+          "front": "conflict",
+          "ipa": "/ˈkɑːnflɪkt/（名詞）; /kənˈflɪkt/（動詞）",
+          "back": "対立、紛争；対立する、矛盾する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0215"
+        },
+        {
+          "n": 216,
+          "front": "content",
+          "ipa": "/ˈkɑːntent/（名詞）；/kənˈtent/（形容詞）",
+          "back": "内容；満足した（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0216"
+        },
+        {
+          "n": 217,
+          "front": "context",
+          "ipa": "/ˈkɑːntekst/",
+          "back": "文脈、背景（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0217"
+        },
+        {
+          "n": 218,
+          "front": "contribute",
+          "ipa": "/kənˈtrɪbjuːt/",
+          "back": "貢献する、寄与する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0218"
+        },
+        {
+          "n": 219,
+          "front": "criteria",
+          "ipa": "/kraɪˈtɪriə/",
+          "back": "基準（criterionの複数形）（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0219"
+        },
+        {
+          "n": 220,
+          "front": "critical",
+          "ipa": "/ˈkrɪtɪkəl/",
+          "back": "批判的な、重大な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0220"
+        },
+        {
+          "n": 221,
+          "front": "crucial",
+          "ipa": "/ˈkruːʃəl/",
+          "back": "決定的に重要な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0221"
+        },
+        {
+          "n": 222,
+          "front": "demonstrate",
+          "ipa": "/ˈdemənstreɪt/",
+          "back": "明らかに示す、実証する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0222"
+        },
+        {
+          "n": 223,
+          "front": "derive",
+          "ipa": "/dɪˈraɪv/",
+          "back": "引き出す、由来する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0223"
+        },
+        {
+          "n": 224,
+          "front": "despite",
+          "ipa": "/dɪˈspaɪt/",
+          "back": "〜にもかかわらず（前置詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0224"
+        },
+        {
+          "n": 225,
+          "front": "determine",
+          "ipa": "/dɪˈtɜːrmɪn/",
+          "back": "決定する、突き止める（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0225"
+        },
+        {
+          "n": 226,
+          "front": "development",
+          "ipa": "/dɪˈveləpmənt/",
+          "back": "発展・発達・開発（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0226"
+        },
+        {
+          "n": 227,
+          "front": "differ",
+          "ipa": "/ˈdɪfər/",
+          "back": "異なる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0227"
+        },
+        {
+          "n": 228,
+          "front": "distinguish",
+          "ipa": "/dɪˈstɪŋɡwɪʃ/",
+          "back": "区別する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0228"
+        },
+        {
+          "n": 229,
+          "front": "diverse",
+          "ipa": "/daɪˈvɜːrs/",
+          "back": "多様な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0229"
+        },
+        {
+          "n": 230,
+          "front": "diversity",
+          "ipa": "/daɪˈvɜːrsəti/",
+          "back": "多様性（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0230"
+        },
+        {
+          "n": 231,
+          "front": "dominant",
+          "ipa": "/ˈdɑːmɪnənt/",
+          "back": "支配的な、優勢な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0231"
+        },
+        {
+          "n": 232,
+          "front": "emerge",
+          "ipa": "/ɪˈmɜːrdʒ/",
+          "back": "現れる、明らかになる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0232"
+        },
+        {
+          "n": 233,
+          "front": "emphasis",
+          "ipa": "/ˈemfəsɪs/",
+          "back": "強調、重点（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0233"
+        },
+        {
+          "n": 234,
+          "front": "emphasize",
+          "ipa": "/ˈemfəsaɪz/",
+          "back": "強調する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0234"
+        },
+        {
+          "n": 235,
+          "front": "employee",
+          "ipa": "/ɪmˈplɔɪiː/",
+          "back": "従業員（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0235"
+        },
+        {
+          "n": 236,
+          "front": "essential",
+          "ipa": "/ɪˈsenʃəl/",
+          "back": "必須の、本質的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0236"
+        },
+        {
+          "n": 237,
+          "front": "essentially",
+          "ipa": "/ɪˈsenʃəli/",
+          "back": "本質的に・基本的には（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0237"
+        },
+        {
+          "n": 238,
+          "front": "estimate",
+          "ipa": "/ˈestɪmeɪt/（動詞）；/ˈestɪmət/（名詞）",
+          "back": "推定する；見積もり（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0238"
+        },
+        {
+          "n": 239,
+          "front": "evaluate",
+          "ipa": "/ɪˈvæljuːeɪt/",
+          "back": "評価する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0239"
+        },
+        {
+          "n": 240,
+          "front": "eventually",
+          "ipa": "/ɪˈventʃuəli/",
+          "back": "結局、最終的に（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0240"
+        },
+        {
+          "n": 241,
+          "front": "evidently",
+          "ipa": "/ˈevɪdəntli/",
+          "back": "明らかに、どうやら（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0241"
+        },
+        {
+          "n": 242,
+          "front": "evolution",
+          "ipa": "/ˌevəˈluːʃən/",
+          "back": "進化（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0242"
+        },
+        {
+          "n": 243,
+          "front": "exceed",
+          "ipa": "/ɪkˈsiːd/",
+          "back": "超える（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0243"
+        },
+        {
+          "n": 244,
+          "front": "exclude",
+          "ipa": "/ɪkˈskluːd/",
+          "back": "除外する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0244"
+        },
+        {
+          "n": 245,
+          "front": "factor",
+          "ipa": "/ˈfæktər/",
+          "back": "要素、要因（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0245"
+        },
+        {
+          "n": 246,
+          "front": "foundation",
+          "ipa": "/faʊnˈdeɪʃən/",
+          "back": "基礎、財団（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0246"
+        },
+        {
+          "n": 247,
+          "front": "fundamental",
+          "ipa": "/ˌfʌndəˈmentəl/",
+          "back": "基本的な、根本的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0247"
+        },
+        {
+          "n": 248,
+          "front": "furthermore",
+          "ipa": "/ˌfɜːrðərˈmɔːr/",
+          "back": "さらに、その上（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0248"
+        },
+        {
+          "n": 249,
+          "front": "govern",
+          "ipa": "/ˈɡʌvərn/",
+          "back": "統治する、支配する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0249"
+        },
+        {
+          "n": 250,
+          "front": "hypothesis",
+          "ipa": "/haɪˈpɑːθəsɪs/",
+          "back": "仮説（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0250"
+        },
+        {
+          "n": 251,
+          "front": "identity",
+          "ipa": "/aɪˈdentəti/",
+          "back": "アイデンティティ・自己認識（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0251"
+        },
+        {
+          "n": 252,
+          "front": "illustrate",
+          "ipa": "/ˈɪləstreɪt/",
+          "back": "例示する、図解する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0252"
+        },
+        {
+          "n": 253,
+          "front": "imply",
+          "ipa": "/ɪmˈplaɪ/",
+          "back": "暗示する、意味する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0253"
+        },
+        {
+          "n": 254,
+          "front": "increasingly",
+          "ipa": "/ɪnˈkriːsɪŋli/",
+          "back": "ますます（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0254"
+        },
+        {
+          "n": 255,
+          "front": "indeed",
+          "ipa": "/ɪnˈdiːd/",
+          "back": "本当に、実際（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0255"
+        },
+        {
+          "n": 256,
+          "front": "independent",
+          "ipa": "/ˌɪndɪˈpendənt/",
+          "back": "独立した（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0256"
+        },
+        {
+          "n": 257,
+          "front": "individual",
+          "ipa": "/ˌɪndɪˈvɪdʒuəl/",
+          "back": "個人、個々の（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0257"
+        },
+        {
+          "n": 258,
+          "front": "inevitable",
+          "ipa": "/ɪnˈevɪtəbəl/",
+          "back": "避けられない（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0258"
+        },
+        {
+          "n": 259,
+          "front": "initial",
+          "ipa": "/ɪˈnɪʃəl/",
+          "back": "最初の、初期の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0259"
+        },
+        {
+          "n": 260,
+          "front": "institution",
+          "ipa": "/ˌɪnstɪˈtuːʃən/",
+          "back": "制度、機関（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0260"
+        },
+        {
+          "n": 261,
+          "front": "intelligence",
+          "ipa": "/ɪnˈtelɪdʒəns/",
+          "back": "知能（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0261"
+        },
+        {
+          "n": 262,
+          "front": "interpret",
+          "ipa": "/ɪnˈtɜːrprət/",
+          "back": "解釈する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0262"
+        },
+        {
+          "n": 263,
+          "front": "largely",
+          "ipa": "/ˈlɑːrdʒli/",
+          "back": "主に、大部分（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0263"
+        },
+        {
+          "n": 264,
+          "front": "logical",
+          "ipa": "/ˈlɑːdʒɪkəl/",
+          "back": "論理的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0264"
+        },
+        {
+          "n": 265,
+          "front": "maintain",
+          "ipa": "/meɪnˈteɪn/",
+          "back": "維持する、主張する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0265"
+        },
+        {
+          "n": 266,
+          "front": "merely",
+          "ipa": "/ˈmɪrli/",
+          "back": "単に（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0266"
+        },
+        {
+          "n": 267,
+          "front": "moreover",
+          "ipa": "/mɔːrˈoʊvər/",
+          "back": "さらに（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0267"
+        },
+        {
+          "n": 268,
+          "front": "motive",
+          "ipa": "/ˈmoʊtɪv/",
+          "back": "動機（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0268"
+        },
+        {
+          "n": 269,
+          "front": "necessarily",
+          "ipa": "/ˌnesəˈserəli/",
+          "back": "必然的に、必ず（副詞。not necessarilyで「必ずしも〜ない」）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0269"
+        },
+        {
+          "n": 270,
+          "front": "negotiate",
+          "ipa": "/nɪˈɡoʊʃieɪt/",
+          "back": "交渉する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0270"
+        },
+        {
+          "n": 271,
+          "front": "nevertheless",
+          "ipa": "/ˌnevərðəˈles/",
+          "back": "それにもかかわらず（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0271"
+        },
+        {
+          "n": 272,
+          "front": "nonetheless",
+          "ipa": "/ˌnʌnðəˈles/",
+          "back": "それでもなお（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0272"
+        },
+        {
+          "n": 273,
+          "front": "novel",
+          "ipa": "/ˈnɑːvəl/",
+          "back": "小説；新しい（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0273"
+        },
+        {
+          "n": 274,
+          "front": "objective",
+          "ipa": "/əbˈdʒektɪv/",
+          "back": "目的；客観的な（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0274"
+        },
+        {
+          "n": 275,
+          "front": "obligation",
+          "ipa": "/ˌɑːblɪˈɡeɪʃən/",
+          "back": "義務（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0275"
+        },
+        {
+          "n": 276,
+          "front": "obstacle",
+          "ipa": "/ˈɑːbstəkəl/",
+          "back": "障害（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0276"
+        },
+        {
+          "n": 277,
+          "front": "obtain",
+          "ipa": "/əbˈteɪn/",
+          "back": "得る、入手する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0277"
+        },
+        {
+          "n": 278,
+          "front": "obviously",
+          "ipa": "/ˈɑːbviəsli/",
+          "back": "明らかに（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0278"
+        },
+        {
+          "n": 279,
+          "front": "otherwise",
+          "ipa": "/ˈʌðərwaɪz/",
+          "back": "さもなければ；別の方法で（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0279"
+        },
+        {
+          "n": 280,
+          "front": "particularly",
+          "ipa": "/pərˈtɪkjələrli/",
+          "back": "特に・とりわけ（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0280"
+        },
+        {
+          "n": 281,
+          "front": "passage",
+          "ipa": "/ˈpæsɪdʒ/",
+          "back": "通路、一節（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0281"
+        },
+        {
+          "n": 282,
+          "front": "perceive",
+          "ipa": "/pərˈsiːv/",
+          "back": "知覚する、気づく（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0282"
+        },
+        {
+          "n": 283,
+          "front": "perspective",
+          "ipa": "/pərˈspektɪv/",
+          "back": "視点、見方（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0283"
+        },
+        {
+          "n": 284,
+          "front": "phenomenon",
+          "ipa": "/fɪˈnɑːmɪnən/",
+          "back": "現象（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0284"
+        },
+        {
+          "n": 285,
+          "front": "prevention",
+          "ipa": "/prɪˈvenʃən/",
+          "back": "予防（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0285"
+        },
+        {
+          "n": 286,
+          "front": "principal",
+          "ipa": "/ˈprɪnsəpəl/",
+          "back": "主要な；校長（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0286"
+        },
+        {
+          "n": 287,
+          "front": "prior",
+          "ipa": "/ˈpraɪər/",
+          "back": "事前の、前の（形容詞。prior to 〜で「〜の前に」）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0287"
+        },
+        {
+          "n": 288,
+          "front": "prohibit",
+          "ipa": "/proʊˈhɪbɪt/",
+          "back": "禁止する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0288"
+        },
+        {
+          "n": 289,
+          "front": "promote",
+          "ipa": "/prəˈmoʊt/",
+          "back": "促進する、昇進させる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0289"
+        },
+        {
+          "n": 290,
+          "front": "propose",
+          "ipa": "/prəˈpoʊz/",
+          "back": "提案する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0290"
+        },
+        {
+          "n": 291,
+          "front": "pursue",
+          "ipa": "/pərˈsuː/",
+          "back": "追い求める、追求する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0291"
+        },
+        {
+          "n": 292,
+          "front": "random",
+          "ipa": "/ˈrændəm/",
+          "back": "無作為の、でたらめな（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0292"
+        },
+        {
+          "n": 293,
+          "front": "reaction",
+          "ipa": "/riˈækʃən/",
+          "back": "反応（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0293"
+        },
+        {
+          "n": 294,
+          "front": "reasonable",
+          "ipa": "/ˈriːzənəbəl/",
+          "back": "合理的な、妥当な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0294"
+        },
+        {
+          "n": 295,
+          "front": "recall",
+          "ipa": "/rɪˈkɔːl/",
+          "back": "思い出す、回収する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0295"
+        },
+        {
+          "n": 296,
+          "front": "recognition",
+          "ipa": "/ˌrekəɡˈnɪʃən/",
+          "back": "認識、承認（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0296"
+        },
+        {
+          "n": 297,
+          "front": "reform",
+          "ipa": "/rɪˈfɔːrm/",
+          "back": "改革する；改革（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0297"
+        },
+        {
+          "n": 298,
+          "front": "regard",
+          "ipa": "/rɪˈɡɑːrd/",
+          "back": "みなす；点（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0298"
+        },
+        {
+          "n": 299,
+          "front": "regardless",
+          "ipa": "/rɪˈɡɑːrdləs/",
+          "back": "それでも、かまわず（副詞。regardless of 〜で「〜にかかわらず」）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0299"
+        },
+        {
+          "n": 300,
+          "front": "regulate",
+          "ipa": "/ˈreɡjəleɪt/",
+          "back": "規制する、調整する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-03.html#e0300"
+        },
+        {
+          "n": 301,
+          "front": "reject",
+          "ipa": "/rɪˈdʒekt/",
+          "back": "拒否する、却下する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0301"
+        },
+        {
+          "n": 302,
+          "front": "relative",
+          "ipa": "/ˈrelətɪv/",
+          "back": "相対的な；親戚（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0302"
+        },
+        {
+          "n": 303,
+          "front": "relevant",
+          "ipa": "/ˈrɛləvənt/",
+          "back": "関連のある、的を射た（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0303"
+        },
+        {
+          "n": 304,
+          "front": "relief",
+          "ipa": "/rɪˈlif/",
+          "back": "安心、救済（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0304"
+        },
+        {
+          "n": 305,
+          "front": "rely",
+          "ipa": "/rɪˈlaɪ/",
+          "back": "頼る（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0305"
+        },
+        {
+          "n": 306,
+          "front": "remote",
+          "ipa": "/rɪˈmoʊt/",
+          "back": "遠く離れた、遠隔の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0306"
+        },
+        {
+          "n": 307,
+          "front": "reputation",
+          "ipa": "/ˌrɛpjəˈteɪʃən/",
+          "back": "評判（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0307"
+        },
+        {
+          "n": 308,
+          "front": "resist",
+          "ipa": "/rɪˈzɪst/",
+          "back": "抵抗する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0308"
+        },
+        {
+          "n": 309,
+          "front": "resolve",
+          "ipa": "/rɪˈzɑlv/",
+          "back": "解決する、決心する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0309"
+        },
+        {
+          "n": 310,
+          "front": "respond",
+          "ipa": "/rɪˈspɑnd/",
+          "back": "反応する、答える（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0310"
+        },
+        {
+          "n": 311,
+          "front": "responsibility",
+          "ipa": "/rɪˌspɑnsəˈbɪləti/",
+          "back": "責任（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0311"
+        },
+        {
+          "n": 312,
+          "front": "restrict",
+          "ipa": "/rɪˈstrɪkt/",
+          "back": "制限する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0312"
+        },
+        {
+          "n": 313,
+          "front": "retain",
+          "ipa": "/rɪˈteɪn/",
+          "back": "保持する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0313"
+        },
+        {
+          "n": 314,
+          "front": "reveal",
+          "ipa": "/rɪˈvil/",
+          "back": "明らかにする（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0314"
+        },
+        {
+          "n": 315,
+          "front": "revolution",
+          "ipa": "/ˌrɛvəˈluʃən/",
+          "back": "革命（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0315"
+        },
+        {
+          "n": 316,
+          "front": "risk",
+          "ipa": "/rɪsk/",
+          "back": "危険；危険にさらす（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0316"
+        },
+        {
+          "n": 317,
+          "front": "scheme",
+          "ipa": "/skim/",
+          "back": "計画、仕組み（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0317"
+        },
+        {
+          "n": 318,
+          "front": "sector",
+          "ipa": "/ˈsɛktər/",
+          "back": "部門、分野（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0318"
+        },
+        {
+          "n": 319,
+          "front": "secure",
+          "ipa": "/sɪˈkjʊr/",
+          "back": "安全な、確保する（形容詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0319"
+        },
+        {
+          "n": 320,
+          "front": "security",
+          "ipa": "/sɪˈkjʊrəti/",
+          "back": "安全・セキュリティ（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0320"
+        },
+        {
+          "n": 321,
+          "front": "seek",
+          "ipa": "/sik/",
+          "back": "探し求める（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0321"
+        },
+        {
+          "n": 322,
+          "front": "seminar",
+          "ipa": "/ˈsɛməˌnɑr/",
+          "back": "セミナー、研修会（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0322"
+        },
+        {
+          "n": 323,
+          "front": "sensitive",
+          "ipa": "/ˈsɛnsətɪv/",
+          "back": "敏感な、繊細な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0323"
+        },
+        {
+          "n": 324,
+          "front": "sequence",
+          "ipa": "/ˈsikwəns/",
+          "back": "連続、順序（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0324"
+        },
+        {
+          "n": 325,
+          "front": "series",
+          "ipa": "/ˈsɪriz/",
+          "back": "一連、シリーズ（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0325"
+        },
+        {
+          "n": 326,
+          "front": "severe",
+          "ipa": "/səˈvɪr/",
+          "back": "厳しい、深刻な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0326"
+        },
+        {
+          "n": 327,
+          "front": "shift",
+          "ipa": "/ʃɪft/",
+          "back": "移る、変化（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0327"
+        },
+        {
+          "n": 328,
+          "front": "shortage",
+          "ipa": "/ˈʃɔrtɪdʒ/",
+          "back": "不足（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0328"
+        },
+        {
+          "n": 329,
+          "front": "significant",
+          "ipa": "/sɪɡˈnɪfɪkənt/",
+          "back": "重要な、かなりの（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0329"
+        },
+        {
+          "n": 330,
+          "front": "slight",
+          "ipa": "/slaɪt/",
+          "back": "わずかな（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0330"
+        },
+        {
+          "n": 331,
+          "front": "solution",
+          "ipa": "/səˈluʃən/",
+          "back": "解決策（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0331"
+        },
+        {
+          "n": 332,
+          "front": "source",
+          "ipa": "/sɔrs/",
+          "back": "情報源、源（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0332"
+        },
+        {
+          "n": 333,
+          "front": "specify",
+          "ipa": "/ˈspɛsəˌfaɪ/",
+          "back": "明記する、特定する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0333"
+        },
+        {
+          "n": 334,
+          "front": "spread",
+          "ipa": "/sprɛd/",
+          "back": "広がる、広める（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0334"
+        },
+        {
+          "n": 335,
+          "front": "strategy",
+          "ipa": "/ˈstrætədʒi/",
+          "back": "戦略（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0335"
+        },
+        {
+          "n": 336,
+          "front": "strength",
+          "ipa": "/strɛŋθ/",
+          "back": "強さ、長所（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0336"
+        },
+        {
+          "n": 337,
+          "front": "stress",
+          "ipa": "/strɛs/",
+          "back": "ストレス、強調する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0337"
+        },
+        {
+          "n": 338,
+          "front": "struggle",
+          "ipa": "/ˈstrʌɡəl/",
+          "back": "苦労する、奮闘（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0338"
+        },
+        {
+          "n": 339,
+          "front": "submit",
+          "ipa": "/səbˈmɪt/",
+          "back": "提出する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0339"
+        },
+        {
+          "n": 340,
+          "front": "substitute",
+          "ipa": "/ˈsʌbstəˌtut/",
+          "back": "代用品、代わりに使う（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0340"
+        },
+        {
+          "n": 341,
+          "front": "sufficient",
+          "ipa": "/səˈfɪʃənt/",
+          "back": "十分な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0341"
+        },
+        {
+          "n": 342,
+          "front": "summarize",
+          "ipa": "/ˈsʌməˌraɪz/",
+          "back": "要約する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0342"
+        },
+        {
+          "n": 343,
+          "front": "suppose",
+          "ipa": "/səˈpoʊz/",
+          "back": "思う、仮定する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0343"
+        },
+        {
+          "n": 344,
+          "front": "survive",
+          "ipa": "/sərˈvaɪv/",
+          "back": "生き残る（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0344"
+        },
+        {
+          "n": 345,
+          "front": "suspect",
+          "ipa": "/səˈspɛkt/",
+          "back": "疑う、容疑者（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0345"
+        },
+        {
+          "n": 346,
+          "front": "symptom",
+          "ipa": "/ˈsɪmptəm/",
+          "back": "症状（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0346"
+        },
+        {
+          "n": 347,
+          "front": "technique",
+          "ipa": "/tɛkˈnik/",
+          "back": "技法、手法（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0347"
+        },
+        {
+          "n": 348,
+          "front": "tension",
+          "ipa": "/ˈtɛnʃən/",
+          "back": "緊張（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0348"
+        },
+        {
+          "n": 349,
+          "front": "term",
+          "ipa": "/tɜrm/",
+          "back": "用語、期間（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0349"
+        },
+        {
+          "n": 350,
+          "front": "theme",
+          "ipa": "/θim/",
+          "back": "主題、テーマ（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0350"
+        },
+        {
+          "n": 351,
+          "front": "thorough",
+          "ipa": "/ˈθɜroʊ/",
+          "back": "徹底的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0351"
+        },
+        {
+          "n": 352,
+          "front": "threat",
+          "ipa": "/θrɛt/",
+          "back": "脅威（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0352"
+        },
+        {
+          "n": 353,
+          "front": "thus",
+          "ipa": "/ðʌs/",
+          "back": "このようにして（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0353"
+        },
+        {
+          "n": 354,
+          "front": "trace",
+          "ipa": "/treɪs/",
+          "back": "跡、たどる（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0354"
+        },
+        {
+          "n": 355,
+          "front": "transfer",
+          "ipa": "/trænsˈfɜr/（動詞）; /ˈtrænsfər/（名詞）",
+          "back": "移す、乗り換える（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0355"
+        },
+        {
+          "n": 356,
+          "front": "transform",
+          "ipa": "/trænsˈfɔrm/",
+          "back": "変える、変形する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0356"
+        },
+        {
+          "n": 357,
+          "front": "treat",
+          "ipa": "/trit/",
+          "back": "扱う、治療する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0357"
+        },
+        {
+          "n": 358,
+          "front": "trial",
+          "ipa": "/ˈtraɪəl/",
+          "back": "裁判、試み（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0358"
+        },
+        {
+          "n": 359,
+          "front": "trigger",
+          "ipa": "/ˈtrɪɡər/",
+          "back": "引き起こす、引き金（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0359"
+        },
+        {
+          "n": 360,
+          "front": "typical",
+          "ipa": "/ˈtɪpɪkəl/",
+          "back": "典型的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0360"
+        },
+        {
+          "n": 361,
+          "front": "ultimately",
+          "ipa": "/ˈʌltəmətli/",
+          "back": "最終的に（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0361"
+        },
+        {
+          "n": 362,
+          "front": "uncertain",
+          "ipa": "/ʌnˈsɜrtən/",
+          "back": "不確かな（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0362"
+        },
+        {
+          "n": 363,
+          "front": "undergo",
+          "ipa": "/ˌʌndərˈɡoʊ/",
+          "back": "経験する・受ける（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0363"
+        },
+        {
+          "n": 364,
+          "front": "undermine",
+          "ipa": "/ˌʌndərˈmaɪn/",
+          "back": "徐々に損なう（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0364"
+        },
+        {
+          "n": 365,
+          "front": "undertake",
+          "ipa": "/ˌʌndərˈteɪk/",
+          "back": "引き受ける・着手する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0365"
+        },
+        {
+          "n": 366,
+          "front": "universal",
+          "ipa": "/ˌjunəˈvɜrsəl/",
+          "back": "普遍的な・万人の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0366"
+        },
+        {
+          "n": 367,
+          "front": "urge",
+          "ipa": "/ɜrdʒ/",
+          "back": "促す・強い衝動（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0367"
+        },
+        {
+          "n": 368,
+          "front": "utilize",
+          "ipa": "/ˈjutəˌlaɪz/",
+          "back": "利用する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0368"
+        },
+        {
+          "n": 369,
+          "front": "vague",
+          "ipa": "/veɪɡ/",
+          "back": "漠然とした（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0369"
+        },
+        {
+          "n": 370,
+          "front": "valid",
+          "ipa": "/ˈvælɪd/",
+          "back": "有効な・妥当な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0370"
+        },
+        {
+          "n": 371,
+          "front": "variable",
+          "ipa": "/ˈvɛriəbəl/",
+          "back": "変数；変わりやすい（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0371"
+        },
+        {
+          "n": 372,
+          "front": "vary",
+          "ipa": "/ˈvɛri/",
+          "back": "変わる、異なる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0372"
+        },
+        {
+          "n": 373,
+          "front": "venue",
+          "ipa": "/ˈvɛnju/",
+          "back": "会場（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0373"
+        },
+        {
+          "n": 374,
+          "front": "viewpoint",
+          "ipa": "/ˈvjuˌpɔɪnt/",
+          "back": "視点・見方（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0374"
+        },
+        {
+          "n": 375,
+          "front": "violate",
+          "ipa": "/ˈvaɪəˌleɪt/",
+          "back": "違反する・侵害する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0375"
+        },
+        {
+          "n": 376,
+          "front": "virtue",
+          "ipa": "/ˈvɜrtʃu/",
+          "back": "美徳・長所（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0376"
+        },
+        {
+          "n": 377,
+          "front": "vital",
+          "ipa": "/ˈvaɪtəl/",
+          "back": "極めて重要な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0377"
+        },
+        {
+          "n": 378,
+          "front": "voluntary",
+          "ipa": "/ˈvɑlənˌtɛri/",
+          "back": "自発的な、任意の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0378"
+        },
+        {
+          "n": 379,
+          "front": "vulnerable",
+          "ipa": "/ˈvʌlnərəbəl/",
+          "back": "脆弱な・傷つきやすい（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0379"
+        },
+        {
+          "n": 380,
+          "front": "withdraw",
+          "ipa": "/wɪðˈdrɔ/",
+          "back": "引き出す・撤退する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0380"
+        },
+        {
+          "n": 381,
+          "front": "withstand",
+          "ipa": "/wɪðˈstænd/",
+          "back": "耐える（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0381"
+        },
+        {
+          "n": 382,
+          "front": "yield",
+          "ipa": "/jild/",
+          "back": "生み出す・譲る（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0382"
+        },
+        {
+          "n": 383,
+          "front": "assert",
+          "ipa": "/əˈsɜrt/",
+          "back": "断言する、主張する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0384"
+        },
+        {
+          "n": 384,
+          "front": "attribute",
+          "ipa": "/əˈtrɪbjut/（動詞）; /ˈætrəˌbjut/（名詞）",
+          "back": "〜に帰する（原因・理由とする）；特性（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0385"
+        },
+        {
+          "n": 385,
+          "front": "comprise",
+          "ipa": "/kəmˈpraɪz/",
+          "back": "～から成る、含む（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0386"
+        },
+        {
+          "n": 386,
+          "front": "constitute",
+          "ipa": "/ˈkɑnstəˌtut/",
+          "back": "構成する、～に当たる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0387"
+        },
+        {
+          "n": 387,
+          "front": "conversely",
+          "ipa": "/ˈkɑnvɜrsli/",
+          "back": "逆に（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0388"
+        },
+        {
+          "n": 388,
+          "front": "hence",
+          "ipa": "/hɛns/",
+          "back": "それゆえに、このため（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0389"
+        },
+        {
+          "n": 389,
+          "front": "infer",
+          "ipa": "/ɪnˈfɜr/",
+          "back": "推測する、推論する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0390"
+        },
+        {
+          "n": 390,
+          "front": "presumably",
+          "ipa": "/prɪˈzuməbli/",
+          "back": "おそらく・推定では（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0393"
+        },
+        {
+          "n": 391,
+          "front": "rational",
+          "ipa": "/ˈræʃənəl/",
+          "back": "合理的な、理性的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0395"
+        },
+        {
+          "n": 392,
+          "front": "subtle",
+          "ipa": "/ˈsʌtəl/",
+          "back": "微妙な、かすかな（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0397"
+        },
+        {
+          "n": 393,
+          "front": "sustain",
+          "ipa": "/səˈsteɪn/",
+          "back": "維持する、支える（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0398"
+        },
+        {
+          "n": 394,
+          "front": "sustainable",
+          "ipa": "/səˈsteɪnəbəl/",
+          "back": "持続可能な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0399"
+        },
+        {
+          "n": 395,
+          "front": "experience",
+          "ipa": "/ɪkˈspɪriəns/",
+          "back": "経験・体験；経験する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0400"
+        },
+        {
+          "n": 396,
+          "front": "mention",
+          "ipa": "/ˈmenʃn/",
+          "back": "言及する；言及（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0717"
+        },
+        {
+          "n": 397,
+          "front": "option",
+          "ipa": "/ˈɑːpʃn/",
+          "back": "選択肢（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0748"
+        },
+        {
+          "n": 398,
+          "front": "available",
+          "ipa": "/əˈveɪləbl/",
+          "back": "利用できる；入手できる；都合がつく（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e1099"
+        }
+      ]
+    },
+    {
+      "id": "kyotsu-eigo-a",
+      "title": "共通テスト英単語2,000 Aランク",
+      "subject": "共通テスト 英語",
+      "cards": [
+        {
+          "n": 1,
+          "front": "arguably",
+          "ipa": "/ˈɑrɡjuəbli/",
+          "back": "おそらく・議論の余地はあるが（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0383"
+        },
+        {
+          "n": 2,
+          "front": "inherent",
+          "ipa": "/ɪnˈhɪrənt/",
+          "back": "本来備わっている、固有の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-04.html#e0391"
+        },
+        {
+          "n": 3,
+          "front": "premise",
+          "ipa": "/ˈprɛmɪs/",
+          "back": "前提（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0392"
+        },
+        {
+          "n": 4,
+          "front": "radical",
+          "ipa": "/ˈrædɪkəl/",
+          "back": "根本的な、急進的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0394"
+        },
+        {
+          "n": 5,
+          "front": "substance",
+          "ipa": "/ˈsʌbstəns/",
+          "back": "物質（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0396"
+        },
+        {
+          "n": 6,
+          "front": "work",
+          "ipa": "/wɜːrk/",
+          "back": "働く；機能する、うまくいく；仕事（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0401"
+        },
+        {
+          "n": 7,
+          "front": "get",
+          "ipa": "/ɡet/",
+          "back": "得る；〜になる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0402"
+        },
+        {
+          "n": 8,
+          "front": "state",
+          "ipa": "/steɪt/",
+          "back": "状態；州・国家；述べる（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0403"
+        },
+        {
+          "n": 9,
+          "front": "lead",
+          "ipa": "/liːd/",
+          "back": "導く；〜につながる；先頭（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0404"
+        },
+        {
+          "n": 10,
+          "front": "run",
+          "ipa": "/rʌn/",
+          "back": "走る；運営する；作動する（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0405"
+        },
+        {
+          "n": 11,
+          "front": "threshold",
+          "ipa": "/ˈθrɛʃˌhoʊld/",
+          "back": "閾値、境界（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0406"
+        },
+        {
+          "n": 12,
+          "front": "trait",
+          "ipa": "/treɪt/",
+          "back": "特徴、特性（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0407"
+        },
+        {
+          "n": 13,
+          "front": "transparent",
+          "ipa": "/trænsˈpɛrənt/",
+          "back": "透明な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0408"
+        },
+        {
+          "n": 14,
+          "front": "affect",
+          "ipa": "/əˈfekt/",
+          "back": "影響を与える（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0409"
+        },
+        {
+          "n": 15,
+          "front": "compare",
+          "ipa": "/kəmˈper/",
+          "back": "比較する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0410"
+        },
+        {
+          "n": 16,
+          "front": "effect",
+          "ipa": "/ɪˈfekt/",
+          "back": "影響、効果（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0411"
+        },
+        {
+          "n": 17,
+          "front": "reason",
+          "ipa": "/ˈriːzn/",
+          "back": "理由（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0412"
+        },
+        {
+          "n": 18,
+          "front": "relate",
+          "ipa": "/rɪˈleɪt/",
+          "back": "関係がある、関係づける（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0413"
+        },
+        {
+          "n": 19,
+          "front": "enter",
+          "ipa": "/ˈentər/",
+          "back": "入る、参加する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0414"
+        },
+        {
+          "n": 20,
+          "front": "expense",
+          "ipa": "/ɪkˈspens/",
+          "back": "費用、出費（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0415"
+        },
+        {
+          "n": 21,
+          "front": "guide",
+          "ipa": "/ɡaɪd/",
+          "back": "案内、ガイド；案内する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0416"
+        },
+        {
+          "n": 22,
+          "front": "join",
+          "ipa": "/dʒɔɪn/",
+          "back": "参加する、つなぐ（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0417"
+        },
+        {
+          "n": 23,
+          "front": "lesson",
+          "ipa": "/ˈlesn/",
+          "back": "教訓、授業（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0418"
+        },
+        {
+          "n": 24,
+          "front": "skill",
+          "ipa": "/skɪl/",
+          "back": "技能、技術（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0419"
+        },
+        {
+          "n": 25,
+          "front": "task",
+          "ipa": "/tæsk/",
+          "back": "仕事、課題（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0420"
+        },
+        {
+          "n": 26,
+          "front": "average",
+          "ipa": "/ˈævərɪdʒ/",
+          "back": "平均の；平均（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0421"
+        },
+        {
+          "n": 27,
+          "front": "data",
+          "ipa": "/ˈdeɪtə/",
+          "back": "データ、資料（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0422"
+        },
+        {
+          "n": 28,
+          "front": "display",
+          "ipa": "/dɪˈspleɪ/",
+          "back": "展示する；表示（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0423"
+        },
+        {
+          "n": 29,
+          "front": "explore",
+          "ipa": "/ɪkˈsplɔːr/",
+          "back": "探検する、調査する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0424"
+        },
+        {
+          "n": 30,
+          "front": "growth",
+          "ipa": "/ɡroʊθ/",
+          "back": "成長、増加（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0425"
+        },
+        {
+          "n": 31,
+          "front": "pattern",
+          "ipa": "/ˈpætərn/",
+          "back": "型、繰り返しの傾向（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0426"
+        },
+        {
+          "n": 32,
+          "front": "release",
+          "ipa": "/rɪˈliːs/",
+          "back": "解放する、発表する、公開する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0427"
+        },
+        {
+          "n": 33,
+          "front": "total",
+          "ipa": "/ˈtoʊtl/",
+          "back": "合計の、全体の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0428"
+        },
+        {
+          "n": 34,
+          "front": "biology",
+          "ipa": "/baɪˈɑːlədʒi/",
+          "back": "生物学（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0429"
+        },
+        {
+          "n": 35,
+          "front": "climate",
+          "ipa": "/ˈklaɪmət/",
+          "back": "気候（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0430"
+        },
+        {
+          "n": 36,
+          "front": "energy",
+          "ipa": "/ˈenərdʒi/",
+          "back": "エネルギー、活力（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0431"
+        },
+        {
+          "n": 37,
+          "front": "global",
+          "ipa": "/ˈɡloʊbl/",
+          "back": "世界的な、地球規模の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0432"
+        },
+        {
+          "n": 38,
+          "front": "natural",
+          "ipa": "/ˈnætʃrəl/",
+          "back": "自然な；当然の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0433"
+        },
+        {
+          "n": 39,
+          "front": "nature",
+          "ipa": "/ˈneɪtʃər/",
+          "back": "自然；性質（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0434"
+        },
+        {
+          "n": 40,
+          "front": "law",
+          "ipa": "/lɔː/",
+          "back": "法律（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0435"
+        },
+        {
+          "n": 41,
+          "front": "market",
+          "ipa": "/ˈmɑːrkɪt/",
+          "back": "市場（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0436"
+        },
+        {
+          "n": 42,
+          "front": "society",
+          "ipa": "/səˈsaɪəti/",
+          "back": "社会（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0437"
+        },
+        {
+          "n": 43,
+          "front": "zone",
+          "ipa": "/zoʊn/",
+          "back": "地域・地帯（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0438"
+        },
+        {
+          "n": 44,
+          "front": "daily",
+          "ipa": "/ˈdeɪli/",
+          "back": "毎日の、日常の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0439"
+        },
+        {
+          "n": 45,
+          "front": "diet",
+          "ipa": "/ˈdaɪət/",
+          "back": "食事・食事療法（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0440"
+        },
+        {
+          "n": 46,
+          "front": "disease",
+          "ipa": "/dɪˈziːz/",
+          "back": "病気・疾患（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0441"
+        },
+        {
+          "n": 47,
+          "front": "emotion",
+          "ipa": "/ɪˈmoʊʃn/",
+          "back": "感情（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0442"
+        },
+        {
+          "n": 48,
+          "front": "entire",
+          "ipa": "/ɪnˈtaɪər/",
+          "back": "全体の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0443"
+        },
+        {
+          "n": 49,
+          "front": "fitness",
+          "ipa": "/ˈfɪtnəs/",
+          "back": "健康、適性（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0444"
+        },
+        {
+          "n": 50,
+          "front": "health",
+          "ipa": "/helθ/",
+          "back": "健康（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0445"
+        },
+        {
+          "n": 51,
+          "front": "liquid",
+          "ipa": "/ˈlɪkwɪd/",
+          "back": "液体（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0446"
+        },
+        {
+          "n": 52,
+          "front": "media",
+          "ipa": "/ˈmiːdiə/",
+          "back": "メディア；媒体（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0447"
+        },
+        {
+          "n": 53,
+          "front": "routine",
+          "ipa": "/ruːˈtiːn/",
+          "back": "日課、日常の手順；決まりきった（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0448"
+        },
+        {
+          "n": 54,
+          "front": "locate",
+          "ipa": "/ˈloʊkeɪt/",
+          "back": "位置を突き止める、置く（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0449"
+        },
+        {
+          "n": 55,
+          "front": "mobile",
+          "ipa": "/ˈmoʊbl/",
+          "back": "移動可能な；携帯電話（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0450"
+        },
+        {
+          "n": 56,
+          "front": "site",
+          "ipa": "/saɪt/",
+          "back": "場所、敷地（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0451"
+        },
+        {
+          "n": 57,
+          "front": "tour",
+          "ipa": "/tʊr/",
+          "back": "旅行、見学（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0452"
+        },
+        {
+          "n": 58,
+          "front": "tourist",
+          "ipa": "/ˈtʊrɪst/",
+          "back": "観光客（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0453"
+        },
+        {
+          "n": 59,
+          "front": "traffic",
+          "ipa": "/ˈtræfɪk/",
+          "back": "交通（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0454"
+        },
+        {
+          "n": 60,
+          "front": "abandon",
+          "ipa": "/əˈbændən/",
+          "back": "見捨てる、断念する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0455"
+        },
+        {
+          "n": 61,
+          "front": "above",
+          "ipa": "/əˈbʌv/",
+          "back": "〜の上に；上記の（前置詞・副詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0456"
+        },
+        {
+          "n": 62,
+          "front": "abroad",
+          "ipa": "/əˈbrɔːd/",
+          "back": "海外へ・海外で（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0457"
+        },
+        {
+          "n": 63,
+          "front": "absent",
+          "ipa": "/ˈæbsənt/",
+          "back": "欠席している、不在の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0458"
+        },
+        {
+          "n": 64,
+          "front": "accept",
+          "ipa": "/əkˈsept/",
+          "back": "受け入れる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0459"
+        },
+        {
+          "n": 65,
+          "front": "access",
+          "ipa": "/ˈækses/",
+          "back": "利用・接近；利用する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0460"
+        },
+        {
+          "n": 66,
+          "front": "achieve",
+          "ipa": "/əˈtʃiːv/",
+          "back": "達成する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0461"
+        },
+        {
+          "n": 67,
+          "front": "action",
+          "ipa": "/ˈækʃn/",
+          "back": "行動（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0462"
+        },
+        {
+          "n": 68,
+          "front": "adult",
+          "ipa": "/əˈdʌlt/",
+          "back": "大人；大人の（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0463"
+        },
+        {
+          "n": 69,
+          "front": "advice",
+          "ipa": "/ədˈvaɪs/",
+          "back": "助言（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0464"
+        },
+        {
+          "n": 70,
+          "front": "afford",
+          "ipa": "/əˈfɔːrd/",
+          "back": "〜する金銭的・時間的余裕がある（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0465"
+        },
+        {
+          "n": 71,
+          "front": "agree",
+          "ipa": "/əˈɡriː/",
+          "back": "同意する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0466"
+        },
+        {
+          "n": 72,
+          "front": "alarm",
+          "ipa": "/əˈlɑːrm/",
+          "back": "警報；不安（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0467"
+        },
+        {
+          "n": 73,
+          "front": "allow",
+          "ipa": "/əˈlaʊ/",
+          "back": "許可する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0468"
+        },
+        {
+          "n": 74,
+          "front": "alter",
+          "ipa": "/ˈɔːltər/",
+          "back": "変える、変わる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0469"
+        },
+        {
+          "n": 75,
+          "front": "amount",
+          "ipa": "/əˈmaʊnt/",
+          "back": "量（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0470"
+        },
+        {
+          "n": 76,
+          "front": "amuse",
+          "ipa": "/əˈmjuːz/",
+          "back": "楽しませる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0471"
+        },
+        {
+          "n": 77,
+          "front": "ancient",
+          "ipa": "/ˈeɪnʃənt/",
+          "back": "古代の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0472"
+        },
+        {
+          "n": 78,
+          "front": "annual",
+          "ipa": "/ˈænjuəl/",
+          "back": "年1回の；年間の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0473"
+        },
+        {
+          "n": 79,
+          "front": "anxious",
+          "ipa": "/ˈæŋkʃəs/",
+          "back": "心配している、切望する（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0474"
+        },
+        {
+          "n": 80,
+          "front": "apology",
+          "ipa": "/əˈpɑːlədʒi/",
+          "back": "謝罪（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0475"
+        },
+        {
+          "n": 81,
+          "front": "appear",
+          "ipa": "/əˈpɪr/",
+          "back": "現れる；〜のようである（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0476"
+        },
+        {
+          "n": 82,
+          "front": "arrange",
+          "ipa": "/əˈreɪndʒ/",
+          "back": "手配する；並べる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0477"
+        },
+        {
+          "n": 83,
+          "front": "assist",
+          "ipa": "/əˈsɪst/",
+          "back": "手伝う；援助する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0478"
+        },
+        {
+          "n": 84,
+          "front": "attach",
+          "ipa": "/əˈtætʃ/",
+          "back": "取り付ける、添付する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0479"
+        },
+        {
+          "n": 85,
+          "front": "attempt",
+          "ipa": "/əˈtempt/",
+          "back": "試み；試みる（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0480"
+        },
+        {
+          "n": 86,
+          "front": "attend",
+          "ipa": "/əˈtend/",
+          "back": "出席する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0481"
+        },
+        {
+          "n": 87,
+          "front": "attract",
+          "ipa": "/əˈtrækt/",
+          "back": "引きつける（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0482"
+        },
+        {
+          "n": 88,
+          "front": "avoid",
+          "ipa": "/əˈvɔɪd/",
+          "back": "避ける（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0483"
+        },
+        {
+          "n": 89,
+          "front": "award",
+          "ipa": "/əˈwɔːrd/",
+          "back": "賞；賞を与える（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0484"
+        },
+        {
+          "n": 90,
+          "front": "aware",
+          "ipa": "/əˈwer/",
+          "back": "気づいている（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0485"
+        },
+        {
+          "n": 91,
+          "front": "baggage",
+          "ipa": "/ˈbæɡɪdʒ/",
+          "back": "手荷物（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0486"
+        },
+        {
+          "n": 92,
+          "front": "balance",
+          "ipa": "/ˈbæləns/",
+          "back": "バランス；残高；つり合う（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0487"
+        },
+        {
+          "n": 93,
+          "front": "bargain",
+          "ipa": "/ˈbɑːrɡən/",
+          "back": "掘り出し物；交渉する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0488"
+        },
+        {
+          "n": 94,
+          "front": "basic",
+          "ipa": "/ˈbeɪsɪk/",
+          "back": "基本的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0489"
+        },
+        {
+          "n": 95,
+          "front": "battery",
+          "ipa": "/ˈbætəri/",
+          "back": "電池（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0490"
+        },
+        {
+          "n": 96,
+          "front": "battle",
+          "ipa": "/ˈbætl/",
+          "back": "戦い；戦う（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0491"
+        },
+        {
+          "n": 97,
+          "front": "behave",
+          "ipa": "/bɪˈheɪv/",
+          "back": "振る舞う（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0492"
+        },
+        {
+          "n": 98,
+          "front": "belief",
+          "ipa": "/bɪˈliːf/",
+          "back": "信念；信仰（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0493"
+        },
+        {
+          "n": 99,
+          "front": "belong",
+          "ipa": "/bɪˈlɔːŋ/",
+          "back": "属する；〜のものである（belong to）（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0494"
+        },
+        {
+          "n": 100,
+          "front": "below",
+          "ipa": "/bɪˈloʊ/",
+          "back": "〜の下に；下記の（前置詞・副詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0495"
+        },
+        {
+          "n": 101,
+          "front": "beyond",
+          "ipa": "/bɪˈjɑːnd/",
+          "back": "〜を越えて；〜の向こうに（前置詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0496"
+        },
+        {
+          "n": 102,
+          "front": "bill",
+          "ipa": "/bɪl/",
+          "back": "請求書；法案；紙幣（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-05.html#e0497"
+        },
+        {
+          "n": 103,
+          "front": "billion",
+          "ipa": "/ˈbɪljən/",
+          "back": "10億（数詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0498"
+        },
+        {
+          "n": 104,
+          "front": "birth",
+          "ipa": "/bɜːrθ/",
+          "back": "誕生；出生（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0499"
+        },
+        {
+          "n": 105,
+          "front": "blame",
+          "ipa": "/bleɪm/",
+          "back": "非難する；責任（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0500"
+        },
+        {
+          "n": 106,
+          "front": "blank",
+          "ipa": "/blæŋk/",
+          "back": "空白の；空白（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0501"
+        },
+        {
+          "n": 107,
+          "front": "block",
+          "ipa": "/blɑːk/",
+          "back": "妨げる；区画；塊（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0502"
+        },
+        {
+          "n": 108,
+          "front": "blood",
+          "ipa": "/blʌd/",
+          "back": "血液（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0503"
+        },
+        {
+          "n": 109,
+          "front": "board",
+          "ipa": "/bɔːrd/",
+          "back": "板；委員会；搭乗する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0504"
+        },
+        {
+          "n": 110,
+          "front": "bold",
+          "ipa": "/boʊld/",
+          "back": "大胆な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0505"
+        },
+        {
+          "n": 111,
+          "front": "border",
+          "ipa": "/ˈbɔːrdər/",
+          "back": "国境；境界（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0506"
+        },
+        {
+          "n": 112,
+          "front": "borrow",
+          "ipa": "/ˈbɑːroʊ/",
+          "back": "借りる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0507"
+        },
+        {
+          "n": 113,
+          "front": "both",
+          "ipa": "/boʊθ/",
+          "back": "両方の；両方とも（形容詞・代名詞・接続詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0508"
+        },
+        {
+          "n": 114,
+          "front": "bother",
+          "ipa": "/ˈbɑðɚ/",
+          "back": "悩ませる；わざわざする（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0509"
+        },
+        {
+          "n": 115,
+          "front": "bottom",
+          "ipa": "/ˈbɑtəm/",
+          "back": "底；最下部（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0510"
+        },
+        {
+          "n": 116,
+          "front": "brain",
+          "ipa": "/breɪn/",
+          "back": "脳；頭脳（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0511"
+        },
+        {
+          "n": 117,
+          "front": "branch",
+          "ipa": "/bræntʃ/",
+          "back": "枝、支店、部門；分岐する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0512"
+        },
+        {
+          "n": 118,
+          "front": "brave",
+          "ipa": "/breɪv/",
+          "back": "勇敢な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0513"
+        },
+        {
+          "n": 119,
+          "front": "breath",
+          "ipa": "/brɛθ/",
+          "back": "息；呼吸（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0514"
+        },
+        {
+          "n": 120,
+          "front": "brief",
+          "ipa": "/brif/",
+          "back": "短い；簡潔な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0515"
+        },
+        {
+          "n": 121,
+          "front": "browse",
+          "ipa": "/braʊz/",
+          "back": "ざっと見る；閲覧する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0516"
+        },
+        {
+          "n": 122,
+          "front": "bubble",
+          "ipa": "/ˈbʌbəl/",
+          "back": "泡；泡立つ（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0517"
+        },
+        {
+          "n": 123,
+          "front": "budget",
+          "ipa": "/ˈbʌdʒɪt/",
+          "back": "予算；予算を立てる（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0518"
+        },
+        {
+          "n": 124,
+          "front": "bury",
+          "ipa": "/ˈbɛri/",
+          "back": "埋める（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0519"
+        },
+        {
+          "n": 125,
+          "front": "calm",
+          "ipa": "/kɑm/",
+          "back": "落ち着いた；落ち着かせる（形容詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0520"
+        },
+        {
+          "n": 126,
+          "front": "cancel",
+          "ipa": "/ˈkænsəl/",
+          "back": "取り消す、中止する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0521"
+        },
+        {
+          "n": 127,
+          "front": "capable",
+          "ipa": "/ˈkeɪpəbəl/",
+          "back": "〜できる、有能な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0522"
+        },
+        {
+          "n": 128,
+          "front": "career",
+          "ipa": "/kəˈrɪr/",
+          "back": "職業、経歴（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0523"
+        },
+        {
+          "n": 129,
+          "front": "caution",
+          "ipa": "/ˈkɔʃən/",
+          "back": "注意、用心；警告する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0524"
+        },
+        {
+          "n": 130,
+          "front": "century",
+          "ipa": "/ˈsɛntʃəri/",
+          "back": "世紀、100年（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0525"
+        },
+        {
+          "n": 131,
+          "front": "chance",
+          "ipa": "/tʃæns/",
+          "back": "機会、可能性（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0526"
+        },
+        {
+          "n": 132,
+          "front": "change",
+          "ipa": "/tʃeɪndʒ/",
+          "back": "変わる、変える；変化；おつり（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0527"
+        },
+        {
+          "n": 133,
+          "front": "check",
+          "ipa": "/tʃɛk/",
+          "back": "確認する、調べる；小切手（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0528"
+        },
+        {
+          "n": 134,
+          "front": "choice",
+          "ipa": "/tʃɔɪs/",
+          "back": "選択（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0529"
+        },
+        {
+          "n": 135,
+          "front": "choose",
+          "ipa": "/tʃuz/",
+          "back": "選ぶ（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0530"
+        },
+        {
+          "n": 136,
+          "front": "citizen",
+          "ipa": "/ˈsɪtɪzən/",
+          "back": "市民、国民（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0531"
+        },
+        {
+          "n": 137,
+          "front": "clearly",
+          "ipa": "/ˈklɪrli/",
+          "back": "はっきりと・明らかに（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0532"
+        },
+        {
+          "n": 138,
+          "front": "collect",
+          "ipa": "/kəˈlɛkt/",
+          "back": "集める（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0533"
+        },
+        {
+          "n": 139,
+          "front": "comment",
+          "ipa": "/ˈkɑmɛnt/",
+          "back": "意見、論評；述べる（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0534"
+        },
+        {
+          "n": 140,
+          "front": "common",
+          "ipa": "/ˈkɑmən/",
+          "back": "よくある、共通の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0535"
+        },
+        {
+          "n": 141,
+          "front": "connect",
+          "ipa": "/kəˈnɛkt/",
+          "back": "つなぐ、接続する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0536"
+        },
+        {
+          "n": 142,
+          "front": "consult",
+          "ipa": "/kənˈsʌlt/",
+          "back": "相談する、参照する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0537"
+        },
+        {
+          "n": 143,
+          "front": "contact",
+          "ipa": "/ˈkɑntækt/",
+          "back": "連絡する；接触（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0538"
+        },
+        {
+          "n": 144,
+          "front": "contain",
+          "ipa": "/kənˈteɪn/",
+          "back": "含む、入っている（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0539"
+        },
+        {
+          "n": 145,
+          "front": "control",
+          "ipa": "/kənˈtroʊl/",
+          "back": "制御する、抑える；支配、管理（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0540"
+        },
+        {
+          "n": 146,
+          "front": "convert",
+          "ipa": "/kənˈvɜrt/",
+          "back": "転換する、変える（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0541"
+        },
+        {
+          "n": 147,
+          "front": "correct",
+          "ipa": "/kəˈrɛkt/",
+          "back": "正しい；直す（形容詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0542"
+        },
+        {
+          "n": 148,
+          "front": "costume",
+          "ipa": "/ˈkɑstum/",
+          "back": "衣装（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0543"
+        },
+        {
+          "n": 149,
+          "front": "create",
+          "ipa": "/kriˈeɪt/",
+          "back": "創造する、生み出す（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0544"
+        },
+        {
+          "n": 150,
+          "front": "custom",
+          "ipa": "/ˈkʌstəm/",
+          "back": "慣習（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0545"
+        },
+        {
+          "n": 151,
+          "front": "cycle",
+          "ipa": "/ˈsaɪkəl/",
+          "back": "周期、循環；自転車に乗る（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0546"
+        },
+        {
+          "n": 152,
+          "front": "damage",
+          "ipa": "/ˈdæmɪdʒ/",
+          "back": "損害、被害；傷つける（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0547"
+        },
+        {
+          "n": 153,
+          "front": "death",
+          "ipa": "/dɛθ/",
+          "back": "死（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0548"
+        },
+        {
+          "n": 154,
+          "front": "decide",
+          "ipa": "/dɪˈsaɪd/",
+          "back": "決める（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0549"
+        },
+        {
+          "n": 155,
+          "front": "defend",
+          "ipa": "/dɪˈfɛnd/",
+          "back": "守る、弁護する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0550"
+        },
+        {
+          "n": 156,
+          "front": "degree",
+          "ipa": "/dɪˈɡri/",
+          "back": "程度、度合い（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0551"
+        },
+        {
+          "n": 157,
+          "front": "delay",
+          "ipa": "/dɪˈleɪ/",
+          "back": "遅らせる；遅れ（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0552"
+        },
+        {
+          "n": 158,
+          "front": "delight",
+          "ipa": "/dɪˈlaɪt/",
+          "back": "喜び；喜ばせる（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0553"
+        },
+        {
+          "n": 159,
+          "front": "deliver",
+          "ipa": "/dɪˈlɪvɚ/",
+          "back": "配達する、届ける（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0554"
+        },
+        {
+          "n": 160,
+          "front": "depart",
+          "ipa": "/dɪˈpɑrt/",
+          "back": "出発する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0555"
+        },
+        {
+          "n": 161,
+          "front": "depend",
+          "ipa": "/dɪˈpɛnd/",
+          "back": "頼る、次第である（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0556"
+        },
+        {
+          "n": 162,
+          "front": "design",
+          "ipa": "/dɪˈzaɪn/",
+          "back": "設計する；デザイン（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0557"
+        },
+        {
+          "n": 163,
+          "front": "detail",
+          "ipa": "/dɪˈteɪl/",
+          "back": "詳細；詳しく述べる（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0558"
+        },
+        {
+          "n": 164,
+          "front": "develop",
+          "ipa": "/dɪˈvɛləp/",
+          "back": "発展する、開発する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0559"
+        },
+        {
+          "n": 165,
+          "front": "device",
+          "ipa": "/dɪˈvaɪs/",
+          "back": "装置・機器（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0560"
+        },
+        {
+          "n": 166,
+          "front": "digital",
+          "ipa": "/ˈdɪdʒɪtəl/",
+          "back": "デジタルの（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0561"
+        },
+        {
+          "n": 167,
+          "front": "discuss",
+          "ipa": "/dɪˈskʌs/",
+          "back": "議論する、話し合う（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0562"
+        },
+        {
+          "n": 168,
+          "front": "distant",
+          "ipa": "/ˈdɪstənt/",
+          "back": "遠い、離れた（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0563"
+        },
+        {
+          "n": 169,
+          "front": "divide",
+          "ipa": "/dɪˈvaɪd/",
+          "back": "分ける、割る（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0564"
+        },
+        {
+          "n": 170,
+          "front": "doubt",
+          "ipa": "/daʊt/",
+          "back": "疑う；疑い（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0565"
+        },
+        {
+          "n": 171,
+          "front": "dream",
+          "ipa": "/drim/",
+          "back": "夢；夢を見る（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0566"
+        },
+        {
+          "n": 172,
+          "front": "drop",
+          "ipa": "/drɑp/",
+          "back": "落とす、低下する；滴（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0567"
+        },
+        {
+          "n": 173,
+          "front": "dust",
+          "ipa": "/dʌst/",
+          "back": "ほこり；ほこりを払う（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0568"
+        },
+        {
+          "n": 174,
+          "front": "duty",
+          "ipa": "/ˈduti/",
+          "back": "義務、職務（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0569"
+        },
+        {
+          "n": 175,
+          "front": "each",
+          "ipa": "/itʃ/",
+          "back": "それぞれの；各自（形容詞・代名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0570"
+        },
+        {
+          "n": 176,
+          "front": "eager",
+          "ipa": "/ˈiɡɚ/",
+          "back": "熱心な、切望している（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0571"
+        },
+        {
+          "n": 177,
+          "front": "easily",
+          "ipa": "/ˈizəli/",
+          "back": "容易に・簡単に（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0572"
+        },
+        {
+          "n": 178,
+          "front": "effort",
+          "ipa": "/ˈɛfɚt/",
+          "back": "努力（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0573"
+        },
+        {
+          "n": 179,
+          "front": "elderly",
+          "ipa": "/ˈɛldɚli/",
+          "back": "高齢の；高齢者（the elderly）（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0574"
+        },
+        {
+          "n": 180,
+          "front": "element",
+          "ipa": "/ˈɛləmənt/",
+          "back": "要素、元素（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0575"
+        },
+        {
+          "n": 181,
+          "front": "employ",
+          "ipa": "/ɪmˈplɔɪ/",
+          "back": "雇う、用いる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0576"
+        },
+        {
+          "n": 182,
+          "front": "empty",
+          "ipa": "/ˈɛmpti/",
+          "back": "空の；空にする（形容詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0577"
+        },
+        {
+          "n": 183,
+          "front": "engine",
+          "ipa": "/ˈɛndʒɪn/",
+          "back": "エンジン、機関（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0578"
+        },
+        {
+          "n": 184,
+          "front": "ensure",
+          "ipa": "/ɪnˈʃʊr/",
+          "back": "確実にする、保証する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0579"
+        },
+        {
+          "n": 185,
+          "front": "equal",
+          "ipa": "/ˈikwəl/",
+          "back": "等しい、平等な；匹敵する（形容詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0580"
+        },
+        {
+          "n": 186,
+          "front": "error",
+          "ipa": "/ˈɛrɚ/",
+          "back": "誤り（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0581"
+        },
+        {
+          "n": 187,
+          "front": "escape",
+          "ipa": "/ɪˈskeɪp/",
+          "back": "逃げる；脱出（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0582"
+        },
+        {
+          "n": 188,
+          "front": "evident",
+          "ipa": "/ˈɛvɪdənt/",
+          "back": "明らかな（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0583"
+        },
+        {
+          "n": 189,
+          "front": "exactly",
+          "ipa": "/ɪɡˈzæktli/",
+          "back": "正確に・ちょうど（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0584"
+        },
+        {
+          "n": 190,
+          "front": "expect",
+          "ipa": "/ɪkˈspɛkt/",
+          "back": "予期する、期待する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0585"
+        },
+        {
+          "n": 191,
+          "front": "expert",
+          "ipa": "/ˈɛkspɜrt/",
+          "back": "専門家；専門的な（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0586"
+        },
+        {
+          "n": 192,
+          "front": "export",
+          "ipa": "/ɪkˈspɔrt/（動詞）・/ˈɛkspɔrt/（名詞）",
+          "back": "輸出する、輸出品（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0587"
+        },
+        {
+          "n": 193,
+          "front": "fact",
+          "ipa": "/fækt/",
+          "back": "事実（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0588"
+        },
+        {
+          "n": 194,
+          "front": "fail",
+          "ipa": "/feɪl/",
+          "back": "失敗する、落ちる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0589"
+        },
+        {
+          "n": 195,
+          "front": "failure",
+          "ipa": "/ˈfeɪljɚ/",
+          "back": "失敗・故障（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0590"
+        },
+        {
+          "n": 196,
+          "front": "fair",
+          "ipa": "/fɛr/",
+          "back": "公正な、見本市（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0591"
+        },
+        {
+          "n": 197,
+          "front": "fall",
+          "ipa": "/fɔl/",
+          "back": "落ちる、下がる；秋（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0592"
+        },
+        {
+          "n": 198,
+          "front": "fare",
+          "ipa": "/fɛr/",
+          "back": "運賃（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0593"
+        },
+        {
+          "n": 199,
+          "front": "feature",
+          "ipa": "/ˈfitʃɚ/",
+          "back": "特徴、特集する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0594"
+        },
+        {
+          "n": 200,
+          "front": "female",
+          "ipa": "/ˈfimeɪl/",
+          "back": "女性の、雌の（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0595"
+        },
+        {
+          "n": 201,
+          "front": "fever",
+          "ipa": "/ˈfivɚ/",
+          "back": "熱・発熱（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0596"
+        },
+        {
+          "n": 202,
+          "front": "final",
+          "ipa": "/ˈfaɪnəl/",
+          "back": "最終の、最後の；決勝（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-06.html#e0597"
+        },
+        {
+          "n": 203,
+          "front": "finally",
+          "ipa": "/ˈfaɪnəli/",
+          "back": "ついに・最後に（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0598"
+        },
+        {
+          "n": 204,
+          "front": "firm",
+          "ipa": "/fɜrm/",
+          "back": "会社、堅い（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0599"
+        },
+        {
+          "n": 205,
+          "front": "flavor",
+          "ipa": "/ˈfleɪvɚ/",
+          "back": "味、風味（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0600"
+        },
+        {
+          "n": 206,
+          "front": "flood",
+          "ipa": "/flʌd/",
+          "back": "洪水、氾濫する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0601"
+        },
+        {
+          "n": 207,
+          "front": "focus",
+          "ipa": "/ˈfoʊkəs/",
+          "back": "焦点を合わせる、重点（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0602"
+        },
+        {
+          "n": 208,
+          "front": "folk",
+          "ipa": "/foʊk/",
+          "back": "人々、民俗の（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0603"
+        },
+        {
+          "n": 209,
+          "front": "forbid",
+          "ipa": "/fɚˈbɪd/",
+          "back": "禁止する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0604"
+        },
+        {
+          "n": 210,
+          "front": "foreign",
+          "ipa": "/ˈfɔrən/",
+          "back": "外国の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0605"
+        },
+        {
+          "n": 211,
+          "front": "forgive",
+          "ipa": "/fɚˈɡɪv/",
+          "back": "許す（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0606"
+        },
+        {
+          "n": 212,
+          "front": "fortune",
+          "ipa": "/ˈfɔrtʃən/",
+          "back": "幸運、財産（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0607"
+        },
+        {
+          "n": 213,
+          "front": "free",
+          "ipa": "/fri/",
+          "back": "無料の、自由な、空いている；解放する（形容詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0608"
+        },
+        {
+          "n": 214,
+          "front": "fuel",
+          "ipa": "/ˈfjuəl/",
+          "back": "燃料；燃料を補給する、あおる（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0609"
+        },
+        {
+          "n": 215,
+          "front": "fund",
+          "ipa": "/fʌnd/",
+          "back": "資金、資金を出す（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0610"
+        },
+        {
+          "n": 216,
+          "front": "gain",
+          "ipa": "/ɡeɪn/",
+          "back": "得る、利益（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0611"
+        },
+        {
+          "n": 217,
+          "front": "gather",
+          "ipa": "/ˈɡæðɚ/",
+          "back": "集める、集まる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0612"
+        },
+        {
+          "n": 218,
+          "front": "general",
+          "ipa": "/ˈdʒɛnərəl/",
+          "back": "一般的な、将軍（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0613"
+        },
+        {
+          "n": 219,
+          "front": "gentle",
+          "ipa": "/ˈdʒɛntəl/",
+          "back": "優しい、穏やかな（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0614"
+        },
+        {
+          "n": 220,
+          "front": "goal",
+          "ipa": "/ɡoʊl/",
+          "back": "目標、ゴール（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0615"
+        },
+        {
+          "n": 221,
+          "front": "grab",
+          "ipa": "/ɡræb/",
+          "back": "つかむ（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0616"
+        },
+        {
+          "n": 222,
+          "front": "grade",
+          "ipa": "/ɡreɪd/",
+          "back": "学年、成績、等級；採点する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0617"
+        },
+        {
+          "n": 223,
+          "front": "grain",
+          "ipa": "/ɡreɪn/",
+          "back": "穀物、粒（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0618"
+        },
+        {
+          "n": 224,
+          "front": "grammar",
+          "ipa": "/ˈɡræmɚ/",
+          "back": "文法（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0619"
+        },
+        {
+          "n": 225,
+          "front": "greet",
+          "ipa": "/ɡrit/",
+          "back": "挨拶する、迎える（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0620"
+        },
+        {
+          "n": 226,
+          "front": "grocery",
+          "ipa": "/ˈɡroʊsəri/",
+          "back": "食料品、食料品店（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0621"
+        },
+        {
+          "n": 227,
+          "front": "guilty",
+          "ipa": "/ˈɡɪlti/",
+          "back": "有罪の、罪悪感のある（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0622"
+        },
+        {
+          "n": 228,
+          "front": "habit",
+          "ipa": "/ˈhæbɪt/",
+          "back": "習慣（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0623"
+        },
+        {
+          "n": 229,
+          "front": "half",
+          "ipa": "/hæf/",
+          "back": "半分；半分の（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0624"
+        },
+        {
+          "n": 230,
+          "front": "handle",
+          "ipa": "/ˈhændəl/",
+          "back": "扱う、対処する；取っ手（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0625"
+        },
+        {
+          "n": 231,
+          "front": "harm",
+          "ipa": "/hɑrm/",
+          "back": "害、傷つける（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0626"
+        },
+        {
+          "n": 232,
+          "front": "harmful",
+          "ipa": "/ˈhɑrmfəl/",
+          "back": "有害な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0627"
+        },
+        {
+          "n": 233,
+          "front": "heal",
+          "ipa": "/hil/",
+          "back": "治る、癒す（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0628"
+        },
+        {
+          "n": 234,
+          "front": "height",
+          "ipa": "/haɪt/",
+          "back": "高さ、身長（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0629"
+        },
+        {
+          "n": 235,
+          "front": "hero",
+          "ipa": "/ˈhɪroʊ/",
+          "back": "英雄、主人公（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0630"
+        },
+        {
+          "n": 236,
+          "front": "hide",
+          "ipa": "/haɪd/",
+          "back": "隠す、隠れる；（動物の）皮（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0631"
+        },
+        {
+          "n": 237,
+          "front": "highway",
+          "ipa": "/ˈhaɪweɪ/",
+          "back": "高速道路、幹線道路（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0632"
+        },
+        {
+          "n": 238,
+          "front": "hint",
+          "ipa": "/hɪnt/",
+          "back": "ヒント、ほのめかす（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0633"
+        },
+        {
+          "n": 239,
+          "front": "hire",
+          "ipa": "/ˈhaɪər/",
+          "back": "雇う（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0634"
+        },
+        {
+          "n": 240,
+          "front": "hold",
+          "ipa": "/hoʊld/",
+          "back": "持つ；開催する；収容できる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0635"
+        },
+        {
+          "n": 241,
+          "front": "honest",
+          "ipa": "/ˈɑːnɪst/",
+          "back": "正直な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0636"
+        },
+        {
+          "n": 242,
+          "front": "host",
+          "ipa": "/hoʊst/",
+          "back": "主催者、司会者；主催する、開催地になる（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0637"
+        },
+        {
+          "n": 243,
+          "front": "huge",
+          "ipa": "/hjuːdʒ/",
+          "back": "巨大な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0638"
+        },
+        {
+          "n": 244,
+          "front": "humor",
+          "ipa": "/ˈhjuːmər/",
+          "back": "ユーモア（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0639"
+        },
+        {
+          "n": 245,
+          "front": "hunger",
+          "ipa": "/ˈhʌŋɡər/",
+          "back": "空腹、飢餓（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0640"
+        },
+        {
+          "n": 246,
+          "front": "hunt",
+          "ipa": "/hʌnt/",
+          "back": "狩る、探す；狩り（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0641"
+        },
+        {
+          "n": 247,
+          "front": "ignore",
+          "ipa": "/ɪɡˈnɔːr/",
+          "back": "無視する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0642"
+        },
+        {
+          "n": 248,
+          "front": "image",
+          "ipa": "/ˈɪmɪdʒ/",
+          "back": "イメージ、像（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0643"
+        },
+        {
+          "n": 249,
+          "front": "imagine",
+          "ipa": "/ɪˈmædʒɪn/",
+          "back": "想像する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0644"
+        },
+        {
+          "n": 250,
+          "front": "import",
+          "ipa": "/ɪmˈpɔːrt/（動詞）・/ˈɪmpɔːrt/（名詞）",
+          "back": "輸入する；輸入（品）（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0645"
+        },
+        {
+          "n": 251,
+          "front": "impress",
+          "ipa": "/ɪmˈpres/",
+          "back": "感動させる、印象づける（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0646"
+        },
+        {
+          "n": 252,
+          "front": "improve",
+          "ipa": "/ɪmˈpruːv/",
+          "back": "改善する、向上する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0647"
+        },
+        {
+          "n": 253,
+          "front": "include",
+          "ipa": "/ɪnˈkluːd/",
+          "back": "含む（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0648"
+        },
+        {
+          "n": 254,
+          "front": "income",
+          "ipa": "/ˈɪnkʌm/",
+          "back": "収入（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0649"
+        },
+        {
+          "n": 255,
+          "front": "inform",
+          "ipa": "/ɪnˈfɔːrm/",
+          "back": "知らせる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0650"
+        },
+        {
+          "n": 256,
+          "front": "injure",
+          "ipa": "/ˈɪndʒər/",
+          "back": "けがをさせる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0651"
+        },
+        {
+          "n": 257,
+          "front": "input",
+          "ipa": "/ˈɪnpʊt/",
+          "back": "入力、投入；入力する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0652"
+        },
+        {
+          "n": 258,
+          "front": "insect",
+          "ipa": "/ˈɪnsekt/",
+          "back": "昆虫（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0653"
+        },
+        {
+          "n": 259,
+          "front": "insert",
+          "ipa": "/ɪnˈsɜːrt/",
+          "back": "挿入する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0654"
+        },
+        {
+          "n": 260,
+          "front": "install",
+          "ipa": "/ɪnˈstɔːl/",
+          "back": "設置する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0655"
+        },
+        {
+          "n": 261,
+          "front": "instant",
+          "ipa": "/ˈɪnstənt/",
+          "back": "即座の、インスタントの；瞬間（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0656"
+        },
+        {
+          "n": 262,
+          "front": "invest",
+          "ipa": "/ɪnˈvest/",
+          "back": "投資する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0657"
+        },
+        {
+          "n": 263,
+          "front": "item",
+          "ipa": "/ˈaɪtəm/",
+          "back": "品目、項目（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0658"
+        },
+        {
+          "n": 264,
+          "front": "jail",
+          "ipa": "/dʒeɪl/",
+          "back": "刑務所；投獄する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0659"
+        },
+        {
+          "n": 265,
+          "front": "jazz",
+          "ipa": "/dʒæz/",
+          "back": "ジャズ（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0660"
+        },
+        {
+          "n": 266,
+          "front": "jewelry",
+          "ipa": "/ˈdʒuːəlri/",
+          "back": "宝石類（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0661"
+        },
+        {
+          "n": 267,
+          "front": "joke",
+          "ipa": "/dʒoʊk/",
+          "back": "冗談；冗談を言う（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0662"
+        },
+        {
+          "n": 268,
+          "front": "journal",
+          "ipa": "/ˈdʒɜːrnəl/",
+          "back": "日誌、学術誌（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0663"
+        },
+        {
+          "n": 269,
+          "front": "journey",
+          "ipa": "/ˈdʒɜːrni/",
+          "back": "旅（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0664"
+        },
+        {
+          "n": 270,
+          "front": "judge",
+          "ipa": "/dʒʌdʒ/",
+          "back": "判断する、裁判官（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0665"
+        },
+        {
+          "n": 271,
+          "front": "junior",
+          "ipa": "/ˈdʒuːnjər/",
+          "back": "年下の、下級の；後輩（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0666"
+        },
+        {
+          "n": 272,
+          "front": "kettle",
+          "ipa": "/ˈketl/",
+          "back": "やかん（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0667"
+        },
+        {
+          "n": 273,
+          "front": "key",
+          "ipa": "/kiː/",
+          "back": "鍵、重要な（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0668"
+        },
+        {
+          "n": 274,
+          "front": "kick",
+          "ipa": "/kɪk/",
+          "back": "蹴る；キック（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0669"
+        },
+        {
+          "n": 275,
+          "front": "kind",
+          "ipa": "/kaɪnd/",
+          "back": "親切な、種類（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0670"
+        },
+        {
+          "n": 276,
+          "front": "kit",
+          "ipa": "/kɪt/",
+          "back": "用具一式（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0671"
+        },
+        {
+          "n": 277,
+          "front": "knee",
+          "ipa": "/niː/",
+          "back": "膝（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0672"
+        },
+        {
+          "n": 278,
+          "front": "knife",
+          "ipa": "/naɪf/",
+          "back": "ナイフ（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0673"
+        },
+        {
+          "n": 279,
+          "front": "knock",
+          "ipa": "/nɑːk/",
+          "back": "ノックする、たたく（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0674"
+        },
+        {
+          "n": 280,
+          "front": "label",
+          "ipa": "/ˈleɪbl/",
+          "back": "ラベル、分類する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0675"
+        },
+        {
+          "n": 281,
+          "front": "ladder",
+          "ipa": "/ˈlædər/",
+          "back": "はしご（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0676"
+        },
+        {
+          "n": 282,
+          "front": "lane",
+          "ipa": "/leɪn/",
+          "back": "車線、小道（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0677"
+        },
+        {
+          "n": 283,
+          "front": "lately",
+          "ipa": "/ˈleɪtli/",
+          "back": "最近（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0678"
+        },
+        {
+          "n": 284,
+          "front": "laundry",
+          "ipa": "/ˈlɔːndri/",
+          "back": "洗濯物（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0679"
+        },
+        {
+          "n": 285,
+          "front": "lawn",
+          "ipa": "/lɔːn/",
+          "back": "芝生（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0680"
+        },
+        {
+          "n": 286,
+          "front": "leap",
+          "ipa": "/liːp/",
+          "back": "跳ぶ、飛躍（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0681"
+        },
+        {
+          "n": 287,
+          "front": "leather",
+          "ipa": "/ˈleðər/",
+          "back": "皮革（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0682"
+        },
+        {
+          "n": 288,
+          "front": "lecture",
+          "ipa": "/ˈlektʃər/",
+          "back": "講義（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0683"
+        },
+        {
+          "n": 289,
+          "front": "legend",
+          "ipa": "/ˈledʒənd/",
+          "back": "伝説（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0684"
+        },
+        {
+          "n": 290,
+          "front": "leisure",
+          "ipa": "/ˈliːʒər/",
+          "back": "余暇（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0685"
+        },
+        {
+          "n": 291,
+          "front": "lend",
+          "ipa": "/lend/",
+          "back": "貸す（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0686"
+        },
+        {
+          "n": 292,
+          "front": "level",
+          "ipa": "/ˈlevl/",
+          "back": "水準、レベル；水平な；平らにする（名詞・形容詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0687"
+        },
+        {
+          "n": 293,
+          "front": "library",
+          "ipa": "/ˈlaɪbreri/",
+          "back": "図書館（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0688"
+        },
+        {
+          "n": 294,
+          "front": "license",
+          "ipa": "/ˈlaɪsns/",
+          "back": "免許；許可する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0689"
+        },
+        {
+          "n": 295,
+          "front": "lid",
+          "ipa": "/lɪd/",
+          "back": "ふた（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0690"
+        },
+        {
+          "n": 296,
+          "front": "lifetime",
+          "ipa": "/ˈlaɪftaɪm/",
+          "back": "生涯（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0691"
+        },
+        {
+          "n": 297,
+          "front": "likely",
+          "ipa": "/ˈlaɪkli/",
+          "back": "ありそうな、たぶん（形容詞・副詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0692"
+        },
+        {
+          "n": 298,
+          "front": "limit",
+          "ipa": "/ˈlɪmɪt/",
+          "back": "限界、制限する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0693"
+        },
+        {
+          "n": 299,
+          "front": "link",
+          "ipa": "/lɪŋk/",
+          "back": "つながり、結びつける（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0694"
+        },
+        {
+          "n": 300,
+          "front": "litter",
+          "ipa": "/ˈlɪtər/",
+          "back": "ごみ、散らかす（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0695"
+        },
+        {
+          "n": 301,
+          "front": "load",
+          "ipa": "/loʊd/",
+          "back": "荷物、積む（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0696"
+        },
+        {
+          "n": 302,
+          "front": "loan",
+          "ipa": "/loʊn/",
+          "back": "貸付、ローン；貸す（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-07.html#e0697"
+        },
+        {
+          "n": 303,
+          "front": "luggage",
+          "ipa": "/ˈlʌɡɪdʒ/",
+          "back": "荷物・手荷物（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0698"
+        },
+        {
+          "n": 304,
+          "front": "magazine",
+          "ipa": "/ˈmæɡəziːn/",
+          "back": "雑誌（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0699"
+        },
+        {
+          "n": 305,
+          "front": "main",
+          "ipa": "/meɪn/",
+          "back": "主な、中心の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0700"
+        },
+        {
+          "n": 306,
+          "front": "mainly",
+          "ipa": "/ˈmeɪnli/",
+          "back": "主に（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0701"
+        },
+        {
+          "n": 307,
+          "front": "major",
+          "ipa": "/ˈmeɪdʒər/",
+          "back": "主要な；専攻；専攻する（形容詞・名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0702"
+        },
+        {
+          "n": 308,
+          "front": "male",
+          "ipa": "/meɪl/",
+          "back": "男性；男性の（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0703"
+        },
+        {
+          "n": 309,
+          "front": "manage",
+          "ipa": "/ˈmænɪdʒ/",
+          "back": "何とかやり遂げる；経営する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0704"
+        },
+        {
+          "n": 310,
+          "front": "manner",
+          "ipa": "/ˈmænər/",
+          "back": "方法；態度（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0705"
+        },
+        {
+          "n": 311,
+          "front": "master",
+          "ipa": "/ˈmæstər/",
+          "back": "習得する；達人（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0706"
+        },
+        {
+          "n": 312,
+          "front": "match",
+          "ipa": "/mætʃ/",
+          "back": "一致する；試合（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0707"
+        },
+        {
+          "n": 313,
+          "front": "material",
+          "ipa": "/məˈtɪriəl/",
+          "back": "材料、素材；物質的な（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0708"
+        },
+        {
+          "n": 314,
+          "front": "matter",
+          "ipa": "/ˈmætər/",
+          "back": "問題；重要である（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0709"
+        },
+        {
+          "n": 315,
+          "front": "maximum",
+          "ipa": "/ˈmæksɪməm/",
+          "back": "最大限（の）（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0710"
+        },
+        {
+          "n": 316,
+          "front": "measure",
+          "ipa": "/ˈmeʒər/",
+          "back": "測る；対策（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0711"
+        },
+        {
+          "n": 317,
+          "front": "medical",
+          "ipa": "/ˈmedɪkl/",
+          "back": "医療の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0712"
+        },
+        {
+          "n": 318,
+          "front": "medicine",
+          "ipa": "/ˈmedɪsn/",
+          "back": "薬・医学（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0713"
+        },
+        {
+          "n": 319,
+          "front": "melody",
+          "ipa": "/ˈmelədi/",
+          "back": "旋律（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0714"
+        },
+        {
+          "n": 320,
+          "front": "memorize",
+          "ipa": "/ˈmeməraɪz/",
+          "back": "暗記する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0715"
+        },
+        {
+          "n": 321,
+          "front": "mental",
+          "ipa": "/ˈmentl/",
+          "back": "精神の・心の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0716"
+        },
+        {
+          "n": 322,
+          "front": "method",
+          "ipa": "/ˈmeθəd/",
+          "back": "方法（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0718"
+        },
+        {
+          "n": 323,
+          "front": "mild",
+          "ipa": "/maɪld/",
+          "back": "穏やかな；軽い（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0719"
+        },
+        {
+          "n": 324,
+          "front": "minimum",
+          "ipa": "/ˈmɪnɪməm/",
+          "back": "最小限（の）（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0720"
+        },
+        {
+          "n": 325,
+          "front": "mirror",
+          "ipa": "/ˈmɪrər/",
+          "back": "鏡；反映する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0721"
+        },
+        {
+          "n": 326,
+          "front": "mission",
+          "ipa": "/ˈmɪʃn/",
+          "back": "使命；任務（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0722"
+        },
+        {
+          "n": 327,
+          "front": "model",
+          "ipa": "/ˈmɑːdl/",
+          "back": "模型、模範；模範的な（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0723"
+        },
+        {
+          "n": 328,
+          "front": "mosquito",
+          "ipa": "/məˈskiːtoʊ/",
+          "back": "蚊（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0724"
+        },
+        {
+          "n": 329,
+          "front": "mostly",
+          "ipa": "/ˈmoʊstli/",
+          "back": "主に・たいてい（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0725"
+        },
+        {
+          "n": 330,
+          "front": "muscle",
+          "ipa": "/ˈmʌsl/",
+          "back": "筋肉（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0726"
+        },
+        {
+          "n": 331,
+          "front": "mystery",
+          "ipa": "/ˈmɪstəri/",
+          "back": "謎；神秘（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0727"
+        },
+        {
+          "n": 332,
+          "front": "narrow",
+          "ipa": "/ˈnæroʊ/",
+          "back": "狭い；狭める（形容詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0728"
+        },
+        {
+          "n": 333,
+          "front": "nation",
+          "ipa": "/ˈneɪʃn/",
+          "back": "国家；国民（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0729"
+        },
+        {
+          "n": 334,
+          "front": "negative",
+          "ipa": "/ˈneɡətɪv/",
+          "back": "否定的な；負の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0730"
+        },
+        {
+          "n": 335,
+          "front": "neither",
+          "ipa": "/ˈniːðər/",
+          "back": "どちらも〜ない（形容詞・代名詞・副詞・接続詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0731"
+        },
+        {
+          "n": 336,
+          "front": "nervous",
+          "ipa": "/ˈnɜːrvəs/",
+          "back": "緊張した；神経の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0732"
+        },
+        {
+          "n": 337,
+          "front": "network",
+          "ipa": "/ˈnetwɜːrk/",
+          "back": "ネットワーク；網（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0733"
+        },
+        {
+          "n": 338,
+          "front": "nickname",
+          "ipa": "/ˈnɪkneɪm/",
+          "back": "あだ名；あだ名をつける（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0734"
+        },
+        {
+          "n": 339,
+          "front": "normal",
+          "ipa": "/ˈnɔːrml/",
+          "back": "正常な、普通の；正常な状態（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0735"
+        },
+        {
+          "n": 340,
+          "front": "normally",
+          "ipa": "/ˈnɔːrməli/",
+          "back": "通常は（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0736"
+        },
+        {
+          "n": 341,
+          "front": "note",
+          "ipa": "/noʊt/",
+          "back": "メモ、注記；気づく、注意する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0737"
+        },
+        {
+          "n": 342,
+          "front": "notice",
+          "ipa": "/ˈnoʊtɪs/",
+          "back": "気づく；通知（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0738"
+        },
+        {
+          "n": 343,
+          "front": "obey",
+          "ipa": "/oʊˈbeɪ/",
+          "back": "従う（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0739"
+        },
+        {
+          "n": 344,
+          "front": "occasion",
+          "ipa": "/əˈkeɪʒn/",
+          "back": "機会；場合（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0740"
+        },
+        {
+          "n": 345,
+          "front": "occur",
+          "ipa": "/əˈkɜːr/",
+          "back": "起こる、生じる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0741"
+        },
+        {
+          "n": 346,
+          "front": "odd",
+          "ipa": "/ɑːd/",
+          "back": "奇妙な；奇数の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0742"
+        },
+        {
+          "n": 347,
+          "front": "offer",
+          "ipa": "/ˈɔːfər/",
+          "back": "提供する；申し出（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0743"
+        },
+        {
+          "n": 348,
+          "front": "official",
+          "ipa": "/əˈfɪʃl/",
+          "back": "公式の；役人（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0744"
+        },
+        {
+          "n": 349,
+          "front": "opening",
+          "ipa": "/ˈoʊpənɪŋ/",
+          "back": "開口部；開始；空き（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0745"
+        },
+        {
+          "n": 350,
+          "front": "operate",
+          "ipa": "/ˈɑːpəreɪt/",
+          "back": "操作する；手術する；運営する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0746"
+        },
+        {
+          "n": 351,
+          "front": "opinion",
+          "ipa": "/əˈpɪnjən/",
+          "back": "意見（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0747"
+        },
+        {
+          "n": 352,
+          "front": "order",
+          "ipa": "/ˈɔːrdər/",
+          "back": "注文；順序；命令；注文する・命令する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0749"
+        },
+        {
+          "n": 353,
+          "front": "ordinary",
+          "ipa": "/ˈɔːrdəneri/",
+          "back": "普通の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0750"
+        },
+        {
+          "n": 354,
+          "front": "organize",
+          "ipa": "/ˈɔːrɡənaɪz/",
+          "back": "組織する；整理する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0751"
+        },
+        {
+          "n": 355,
+          "front": "original",
+          "ipa": "/əˈrɪdʒənl/",
+          "back": "元の、独創的な；原作（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0752"
+        },
+        {
+          "n": 356,
+          "front": "ought",
+          "ipa": "/ɔːt/",
+          "back": "〜すべきだ（助動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0753"
+        },
+        {
+          "n": 357,
+          "front": "outdoor",
+          "ipa": "/ˈaʊtdɔːr/",
+          "back": "屋外の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0754"
+        },
+        {
+          "n": 358,
+          "front": "overseas",
+          "ipa": "/ˌoʊvərˈsiːz/",
+          "back": "海外へ；海外の（副詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0755"
+        },
+        {
+          "n": 359,
+          "front": "pain",
+          "ipa": "/peɪn/",
+          "back": "痛み（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0756"
+        },
+        {
+          "n": 360,
+          "front": "passport",
+          "ipa": "/ˈpæspɔːrt/",
+          "back": "パスポート・旅券（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0757"
+        },
+        {
+          "n": 361,
+          "front": "patient",
+          "ipa": "/ˈpeɪʃnt/",
+          "back": "患者；忍耐強い（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0758"
+        },
+        {
+          "n": 362,
+          "front": "payment",
+          "ipa": "/ˈpeɪmənt/",
+          "back": "支払い（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0759"
+        },
+        {
+          "n": 363,
+          "front": "perform",
+          "ipa": "/pərˈfɔːrm/",
+          "back": "行う、演じる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0760"
+        },
+        {
+          "n": 364,
+          "front": "period",
+          "ipa": "/ˈpɪriəd/",
+          "back": "期間、時代（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0761"
+        },
+        {
+          "n": 365,
+          "front": "personal",
+          "ipa": "/ˈpɜːrsənl/",
+          "back": "個人的な、個人の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0762"
+        },
+        {
+          "n": 366,
+          "front": "persuade",
+          "ipa": "/pərˈsweɪd/",
+          "back": "説得する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0763"
+        },
+        {
+          "n": 367,
+          "front": "pharmacy",
+          "ipa": "/ˈfɑːrməsi/",
+          "back": "薬局（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0764"
+        },
+        {
+          "n": 368,
+          "front": "phase",
+          "ipa": "/feɪz/",
+          "back": "段階、局面（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0765"
+        },
+        {
+          "n": 369,
+          "front": "point",
+          "ipa": "/pɔɪnt/",
+          "back": "要点；点；指さす（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0766"
+        },
+        {
+          "n": 370,
+          "front": "positive",
+          "ipa": "/ˈpɑːzətɪv/",
+          "back": "前向きな、積極的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0767"
+        },
+        {
+          "n": 371,
+          "front": "prefer",
+          "ipa": "/prɪˈfɜːr/",
+          "back": "より好む（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0768"
+        },
+        {
+          "n": 372,
+          "front": "primary",
+          "ipa": "/ˈpraɪmeri/",
+          "back": "主要な、第一の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0769"
+        },
+        {
+          "n": 373,
+          "front": "private",
+          "ipa": "/ˈpraɪvət/",
+          "back": "私的な、民間の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0770"
+        },
+        {
+          "n": 374,
+          "front": "probably",
+          "ipa": "/ˈprɑːbəbli/",
+          "back": "おそらく（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0771"
+        },
+        {
+          "n": 375,
+          "front": "proceed",
+          "ipa": "/proʊˈsiːd/",
+          "back": "進む、続ける（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0772"
+        },
+        {
+          "n": 376,
+          "front": "profit",
+          "ipa": "/ˈprɑːfɪt/",
+          "back": "利益；利益を得る（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0773"
+        },
+        {
+          "n": 377,
+          "front": "progress",
+          "ipa": "/ˈprɑːɡres; prəˈɡres/",
+          "back": "進歩；進む（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0774"
+        },
+        {
+          "n": 378,
+          "front": "project",
+          "ipa": "/ˈprɑːdʒekt; prəˈdʒekt/",
+          "back": "計画、事業；投影する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0775"
+        },
+        {
+          "n": 379,
+          "front": "protect",
+          "ipa": "/prəˈtekt/",
+          "back": "守る、保護する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0776"
+        },
+        {
+          "n": 380,
+          "front": "prove",
+          "ipa": "/pruːv/",
+          "back": "証明する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0777"
+        },
+        {
+          "n": 381,
+          "front": "purchase",
+          "ipa": "/ˈpɜːrtʃəs/",
+          "back": "購入する；購入（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0778"
+        },
+        {
+          "n": 382,
+          "front": "quarter",
+          "ipa": "/ˈkwɔːrtər/",
+          "back": "四分の一、四半期（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0779"
+        },
+        {
+          "n": 383,
+          "front": "raise",
+          "ipa": "/reɪz/",
+          "back": "上げる、育てる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0780"
+        },
+        {
+          "n": 384,
+          "front": "rapid",
+          "ipa": "/ˈræpɪd/",
+          "back": "急速な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0781"
+        },
+        {
+          "n": 385,
+          "front": "reach",
+          "ipa": "/riːtʃ/",
+          "back": "到達する、届く（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0782"
+        },
+        {
+          "n": 386,
+          "front": "react",
+          "ipa": "/riˈækt/",
+          "back": "反応する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0783"
+        },
+        {
+          "n": 387,
+          "front": "realize",
+          "ipa": "/ˈriːəlaɪz/",
+          "back": "気づく、実現する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0784"
+        },
+        {
+          "n": 388,
+          "front": "receipt",
+          "ipa": "/rɪˈsiːt/",
+          "back": "領収書・レシート（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0785"
+        },
+        {
+          "n": 389,
+          "front": "receive",
+          "ipa": "/rɪˈsiːv/",
+          "back": "受け取る（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0786"
+        },
+        {
+          "n": 390,
+          "front": "recent",
+          "ipa": "/ˈriːsnt/",
+          "back": "最近の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0787"
+        },
+        {
+          "n": 391,
+          "front": "recently",
+          "ipa": "/ˈriːsntli/",
+          "back": "最近（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0788"
+        },
+        {
+          "n": 392,
+          "front": "recipe",
+          "ipa": "/ˈresəpi/",
+          "back": "調理法、秘訣（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0789"
+        },
+        {
+          "n": 393,
+          "front": "recover",
+          "ipa": "/rɪˈkʌvər/",
+          "back": "回復する、取り戻す（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0790"
+        },
+        {
+          "n": 394,
+          "front": "recovery",
+          "ipa": "/rɪˈkʌvəri/",
+          "back": "回復（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0791"
+        },
+        {
+          "n": 395,
+          "front": "recycle",
+          "ipa": "/ˌriːˈsaɪkl/",
+          "back": "再利用する、リサイクルする（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0792"
+        },
+        {
+          "n": 396,
+          "front": "regular",
+          "ipa": "/ˈreɡjələr/",
+          "back": "規則的な、通常の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0793"
+        },
+        {
+          "n": 397,
+          "front": "reliable",
+          "ipa": "/rɪˈlaɪəbl/",
+          "back": "信頼できる（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0794"
+        },
+        {
+          "n": 398,
+          "front": "remind",
+          "ipa": "/rɪˈmaɪnd/",
+          "back": "思い出させる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0795"
+        },
+        {
+          "n": 399,
+          "front": "remove",
+          "ipa": "/rɪˈmuːv/",
+          "back": "取り除く、除去する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0796"
+        },
+        {
+          "n": 400,
+          "front": "replace",
+          "ipa": "/rɪˈpleɪs/",
+          "back": "取り替える、置き換える（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0797"
+        },
+        {
+          "n": 401,
+          "front": "request",
+          "ipa": "/rɪˈkwest/",
+          "back": "依頼する；依頼（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0798"
+        },
+        {
+          "n": 402,
+          "front": "resident",
+          "ipa": "/ˈrezɪdənt/",
+          "back": "住民、居住者（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-08.html#e0799"
+        },
+        {
+          "n": 403,
+          "front": "right",
+          "ipa": "/raɪt/",
+          "back": "右の；正しい；権利；ちょうど（形容詞・名詞・副詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0800"
+        },
+        {
+          "n": 404,
+          "front": "rise",
+          "ipa": "/raɪz/",
+          "back": "上がる、増える；上昇（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0801"
+        },
+        {
+          "n": 405,
+          "front": "salary",
+          "ipa": "/ˈsæləri/",
+          "back": "給料（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0802"
+        },
+        {
+          "n": 406,
+          "front": "satisfy",
+          "ipa": "/ˈsætɪsfaɪ/",
+          "back": "満足させる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0803"
+        },
+        {
+          "n": 407,
+          "front": "scene",
+          "ipa": "/siːn/",
+          "back": "場面、光景（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0804"
+        },
+        {
+          "n": 408,
+          "front": "schedule",
+          "ipa": "/ˈskedʒuːl/",
+          "back": "予定・スケジュール；予定する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0805"
+        },
+        {
+          "n": 409,
+          "front": "search",
+          "ipa": "/sɜːrtʃ/",
+          "back": "探す・検索する；捜索・検索（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0806"
+        },
+        {
+          "n": 410,
+          "front": "secret",
+          "ipa": "/ˈsiːkrət/",
+          "back": "秘密の；秘密（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0807"
+        },
+        {
+          "n": 411,
+          "front": "section",
+          "ipa": "/ˈsekʃn/",
+          "back": "部分、区画（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0808"
+        },
+        {
+          "n": 412,
+          "front": "semester",
+          "ipa": "/sɪˈmestər/",
+          "back": "学期（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0809"
+        },
+        {
+          "n": 413,
+          "front": "senior",
+          "ipa": "/ˈsiːnjər/",
+          "back": "年上の・上級の；先輩・高齢者（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0810"
+        },
+        {
+          "n": 414,
+          "front": "sense",
+          "ipa": "/sens/",
+          "back": "感覚・意味・分別；感じる（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0811"
+        },
+        {
+          "n": 415,
+          "front": "separate",
+          "ipa": "/ˈsepəreɪt; ˈseprət/",
+          "back": "分ける、別々の（動詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0812"
+        },
+        {
+          "n": 416,
+          "front": "serious",
+          "ipa": "/ˈsɪriəs/",
+          "back": "深刻な、真剣な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0813"
+        },
+        {
+          "n": 417,
+          "front": "serve",
+          "ipa": "/sɜːrv/",
+          "back": "提供する、仕える（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0814"
+        },
+        {
+          "n": 418,
+          "front": "shadow",
+          "ipa": "/ˈʃædoʊ/",
+          "back": "影（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0815"
+        },
+        {
+          "n": 419,
+          "front": "share",
+          "ipa": "/ʃer/",
+          "back": "共有する・分かち合う；分け前・株式（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0816"
+        },
+        {
+          "n": 420,
+          "front": "shoulder",
+          "ipa": "/ˈʃoʊldər/",
+          "back": "肩；担う（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0817"
+        },
+        {
+          "n": 421,
+          "front": "signal",
+          "ipa": "/ˈsɪɡnəl/",
+          "back": "信号・合図・兆候；合図する・知らせる（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0818"
+        },
+        {
+          "n": 422,
+          "front": "similar",
+          "ipa": "/ˈsɪmələr/",
+          "back": "似ている（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0819"
+        },
+        {
+          "n": 423,
+          "front": "software",
+          "ipa": "/ˈsɔːftwer/",
+          "back": "ソフトウェア（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0820"
+        },
+        {
+          "n": 424,
+          "front": "solar",
+          "ipa": "/ˈsoʊlər/",
+          "back": "太陽の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0821"
+        },
+        {
+          "n": 425,
+          "front": "solve",
+          "ipa": "/sɑːlv/",
+          "back": "解く、解決する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0822"
+        },
+        {
+          "n": 426,
+          "front": "sort",
+          "ipa": "/sɔːrt/",
+          "back": "種類；分類する・整理する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0823"
+        },
+        {
+          "n": 427,
+          "front": "speech",
+          "ipa": "/spiːtʃ/",
+          "back": "演説、話し方（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0824"
+        },
+        {
+          "n": 428,
+          "front": "spend",
+          "ipa": "/spend/",
+          "back": "費やす、過ごす（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0825"
+        },
+        {
+          "n": 429,
+          "front": "standard",
+          "ipa": "/ˈstændərd/",
+          "back": "標準・基準；標準的な（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0826"
+        },
+        {
+          "n": 430,
+          "front": "succeed",
+          "ipa": "/səkˈsiːd/",
+          "back": "成功する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0827"
+        },
+        {
+          "n": 431,
+          "front": "summary",
+          "ipa": "/ˈsʌməri/",
+          "back": "要約（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0828"
+        },
+        {
+          "n": 432,
+          "front": "talent",
+          "ipa": "/ˈtælənt/",
+          "back": "才能（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0829"
+        },
+        {
+          "n": 433,
+          "front": "target",
+          "ipa": "/ˈtɑːrɡɪt/",
+          "back": "目標・標的；対象とする（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0830"
+        },
+        {
+          "n": 434,
+          "front": "taste",
+          "ipa": "/teɪst/",
+          "back": "味・好み；味わう・味がする（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0831"
+        },
+        {
+          "n": 435,
+          "front": "tax",
+          "ipa": "/tæks/",
+          "back": "税金；課税する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0832"
+        },
+        {
+          "n": 436,
+          "front": "terrible",
+          "ipa": "/ˈterəbl/",
+          "back": "ひどい（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0833"
+        },
+        {
+          "n": 437,
+          "front": "textbook",
+          "ipa": "/ˈtekstbʊk/",
+          "back": "教科書；典型的な（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0834"
+        },
+        {
+          "n": 438,
+          "front": "theater",
+          "ipa": "/ˈθiːətər/",
+          "back": "劇場・演劇（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0835"
+        },
+        {
+          "n": 439,
+          "front": "tiny",
+          "ipa": "/ˈtaɪni/",
+          "back": "とても小さい（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0836"
+        },
+        {
+          "n": 440,
+          "front": "title",
+          "ipa": "/ˈtaɪtl/",
+          "back": "題名、肩書き（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0837"
+        },
+        {
+          "n": 441,
+          "front": "tool",
+          "ipa": "/tuːl/",
+          "back": "道具（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0838"
+        },
+        {
+          "n": 442,
+          "front": "touch",
+          "ipa": "/tʌtʃ/",
+          "back": "触れる・感動させる；接触（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0839"
+        },
+        {
+          "n": 443,
+          "front": "tower",
+          "ipa": "/ˈtaʊər/",
+          "back": "塔；そびえる（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0840"
+        },
+        {
+          "n": 444,
+          "front": "trade",
+          "ipa": "/treɪd/",
+          "back": "貿易；取引する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0841"
+        },
+        {
+          "n": 445,
+          "front": "trouble",
+          "ipa": "/ˈtrʌbl/",
+          "back": "問題、困難（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0842"
+        },
+        {
+          "n": 446,
+          "front": "truck",
+          "ipa": "/trʌk/",
+          "back": "トラック（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0843"
+        },
+        {
+          "n": 447,
+          "front": "trust",
+          "ipa": "/trʌst/",
+          "back": "信頼する；信頼（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0844"
+        },
+        {
+          "n": 448,
+          "front": "truth",
+          "ipa": "/truːθ/",
+          "back": "真実（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0845"
+        },
+        {
+          "n": 449,
+          "front": "tube",
+          "ipa": "/tuːb/",
+          "back": "管、チューブ（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0846"
+        },
+        {
+          "n": 450,
+          "front": "twice",
+          "ipa": "/twaɪs/",
+          "back": "2回；2倍（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0847"
+        },
+        {
+          "n": 451,
+          "front": "twin",
+          "ipa": "/twɪn/",
+          "back": "双子の；双子の一人・対のもの（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0848"
+        },
+        {
+          "n": 452,
+          "front": "type",
+          "ipa": "/taɪp/",
+          "back": "種類、タイプする（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0849"
+        },
+        {
+          "n": 453,
+          "front": "uniform",
+          "ipa": "/ˈjuːnɪfɔːrm/",
+          "back": "制服・一様な（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0850"
+        },
+        {
+          "n": 454,
+          "front": "unit",
+          "ipa": "/ˈjuːnɪt/",
+          "back": "単位・部隊（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0851"
+        },
+        {
+          "n": 455,
+          "front": "universe",
+          "ipa": "/ˈjuːnɪvɜːrs/",
+          "back": "宇宙（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0852"
+        },
+        {
+          "n": 456,
+          "front": "unknown",
+          "ipa": "/ˌʌnˈnoʊn/",
+          "back": "未知の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0853"
+        },
+        {
+          "n": 457,
+          "front": "unlike",
+          "ipa": "/ˌʌnˈlaɪk/",
+          "back": "～とは違って（前置詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0854"
+        },
+        {
+          "n": 458,
+          "front": "update",
+          "ipa": "/ˌʌpˈdeɪt; ˈʌpdeɪt/",
+          "back": "更新する・最新情報（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0855"
+        },
+        {
+          "n": 459,
+          "front": "upset",
+          "ipa": "/ˌʌpˈset; ˈʌpset/",
+          "back": "動揺した・腹を立てた；動揺させる；番狂わせ（形容詞・動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0856"
+        },
+        {
+          "n": 460,
+          "front": "urban",
+          "ipa": "/ˈɜːrbən/",
+          "back": "都市の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0857"
+        },
+        {
+          "n": 461,
+          "front": "urgent",
+          "ipa": "/ˈɜːrdʒənt/",
+          "back": "緊急の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0858"
+        },
+        {
+          "n": 462,
+          "front": "useful",
+          "ipa": "/ˈjuːsfl/",
+          "back": "役立つ（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0859"
+        },
+        {
+          "n": 463,
+          "front": "usual",
+          "ipa": "/ˈjuːʒuəl/",
+          "back": "いつもの（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0860"
+        },
+        {
+          "n": 464,
+          "front": "vacation",
+          "ipa": "/veɪˈkeɪʃn/",
+          "back": "休暇（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0861"
+        },
+        {
+          "n": 465,
+          "front": "valley",
+          "ipa": "/ˈvæli/",
+          "back": "谷（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0862"
+        },
+        {
+          "n": 466,
+          "front": "vanish",
+          "ipa": "/ˈvænɪʃ/",
+          "back": "消える（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0863"
+        },
+        {
+          "n": 467,
+          "front": "variety",
+          "ipa": "/vəˈraɪəti/",
+          "back": "多様さ・種類（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0864"
+        },
+        {
+          "n": 468,
+          "front": "vehicle",
+          "ipa": "/ˈviːəkl/",
+          "back": "乗り物・車両（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0865"
+        },
+        {
+          "n": 469,
+          "front": "vendor",
+          "ipa": "/ˈvendər/",
+          "back": "売り手・業者（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0866"
+        },
+        {
+          "n": 470,
+          "front": "via",
+          "ipa": "/ˈvaɪə/",
+          "back": "～経由で・～を通じて（前置詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0867"
+        },
+        {
+          "n": 471,
+          "front": "victim",
+          "ipa": "/ˈvɪktɪm/",
+          "back": "被害者（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0868"
+        },
+        {
+          "n": 472,
+          "front": "victory",
+          "ipa": "/ˈvɪktəri/",
+          "back": "勝利（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0869"
+        },
+        {
+          "n": 473,
+          "front": "view",
+          "ipa": "/vjuː/",
+          "back": "見解、意見；景色；見る（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0870"
+        },
+        {
+          "n": 474,
+          "front": "violent",
+          "ipa": "/ˈvaɪələnt/",
+          "back": "激しい・暴力的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0871"
+        },
+        {
+          "n": 475,
+          "front": "virtual",
+          "ipa": "/ˈvɜːrtʃuəl/",
+          "back": "仮想の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0872"
+        },
+        {
+          "n": 476,
+          "front": "vision",
+          "ipa": "/ˈvɪʒn/",
+          "back": "視力・展望（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0873"
+        },
+        {
+          "n": 477,
+          "front": "volume",
+          "ipa": "/ˈvɑːljuːm/",
+          "back": "量・音量（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0874"
+        },
+        {
+          "n": 478,
+          "front": "vote",
+          "ipa": "/voʊt/",
+          "back": "投票する・票（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0875"
+        },
+        {
+          "n": 479,
+          "front": "warn",
+          "ipa": "/wɔːrn/",
+          "back": "警告する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0876"
+        },
+        {
+          "n": 480,
+          "front": "waste",
+          "ipa": "/weɪst/",
+          "back": "無駄にする・ごみ（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0877"
+        },
+        {
+          "n": 481,
+          "front": "wave",
+          "ipa": "/weɪv/",
+          "back": "波・手を振る（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0878"
+        },
+        {
+          "n": 482,
+          "front": "weaken",
+          "ipa": "/ˈwiːkən/",
+          "back": "弱める・弱まる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0879"
+        },
+        {
+          "n": 483,
+          "front": "wealth",
+          "ipa": "/welθ/",
+          "back": "富（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0880"
+        },
+        {
+          "n": 484,
+          "front": "weapon",
+          "ipa": "/ˈwepən/",
+          "back": "武器（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0881"
+        },
+        {
+          "n": 485,
+          "front": "weather",
+          "ipa": "/ˈweðər/",
+          "back": "天気・天候；乗り切る（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0882"
+        },
+        {
+          "n": 486,
+          "front": "wedding",
+          "ipa": "/ˈwedɪŋ/",
+          "back": "結婚式（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0883"
+        },
+        {
+          "n": 487,
+          "front": "weigh",
+          "ipa": "/weɪ/",
+          "back": "重さがある・量る（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0884"
+        },
+        {
+          "n": 488,
+          "front": "western",
+          "ipa": "/ˈwestərn/",
+          "back": "西の・西洋の；西部劇（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0885"
+        },
+        {
+          "n": 489,
+          "front": "whatever",
+          "ipa": "/wʌtˈevər/",
+          "back": "何であれ・何でも（代名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0886"
+        },
+        {
+          "n": 490,
+          "front": "whenever",
+          "ipa": "/wenˈevər/",
+          "back": "〜するときはいつでも；いつでも（接続詞・副詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0887"
+        },
+        {
+          "n": 491,
+          "front": "whisper",
+          "ipa": "/ˈwɪspər/",
+          "back": "ささやく；ささやき（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0888"
+        },
+        {
+          "n": 492,
+          "front": "widely",
+          "ipa": "/ˈwaɪdli/",
+          "back": "広く（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0889"
+        },
+        {
+          "n": 493,
+          "front": "wild",
+          "ipa": "/waɪld/",
+          "back": "野生の・荒々しい（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0890"
+        },
+        {
+          "n": 494,
+          "front": "willing",
+          "ipa": "/ˈwɪlɪŋ/",
+          "back": "進んで～する（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0891"
+        },
+        {
+          "n": 495,
+          "front": "wing",
+          "ipa": "/wɪŋ/",
+          "back": "翼（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0892"
+        },
+        {
+          "n": 496,
+          "front": "wisdom",
+          "ipa": "/ˈwɪzdəm/",
+          "back": "知恵（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0893"
+        },
+        {
+          "n": 497,
+          "front": "within",
+          "ipa": "/wɪðˈɪn/",
+          "back": "～以内に・～の中に（前置詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0894"
+        },
+        {
+          "n": 498,
+          "front": "without",
+          "ipa": "/wɪðˈaʊt/",
+          "back": "～なしで（前置詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0895"
+        },
+        {
+          "n": 499,
+          "front": "wonder",
+          "ipa": "/ˈwʌndər/",
+          "back": "不思議に思う・驚き（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0896"
+        },
+        {
+          "n": 500,
+          "front": "wooden",
+          "ipa": "/ˈwʊdən/",
+          "back": "木製の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0897"
+        },
+        {
+          "n": 501,
+          "front": "worried",
+          "ipa": "/ˈwɜːrid/",
+          "back": "心配した（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0898"
+        },
+        {
+          "n": 502,
+          "front": "worth",
+          "ipa": "/wɜːrθ/",
+          "back": "〜の価値がある；価値（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-09.html#e0899"
+        },
+        {
+          "n": 503,
+          "front": "wound",
+          "ipa": "/wuːnd/",
+          "back": "傷；傷つける（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0900"
+        },
+        {
+          "n": 504,
+          "front": "wrap",
+          "ipa": "/ræp/",
+          "back": "包む（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0901"
+        },
+        {
+          "n": 505,
+          "front": "wrist",
+          "ipa": "/rɪst/",
+          "back": "手首（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0902"
+        },
+        {
+          "n": 506,
+          "front": "x-ray",
+          "ipa": "/ˈeks ˌreɪ/",
+          "back": "エックス線・レントゲン写真；レントゲンを撮る（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0903"
+        },
+        {
+          "n": 507,
+          "front": "yearly",
+          "ipa": "/ˈjɪrli/",
+          "back": "毎年の；毎年（形容詞・副詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0904"
+        },
+        {
+          "n": 508,
+          "front": "youth",
+          "ipa": "/juːθ/",
+          "back": "若者・青春（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0905"
+        },
+        {
+          "n": 509,
+          "front": "abuse",
+          "ipa": "/əˈbjuːs; əˈbjuːz/",
+          "back": "乱用・虐待；乱用する・虐待する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0906"
+        },
+        {
+          "n": 510,
+          "front": "adapt",
+          "ipa": "/əˈdæpt/",
+          "back": "適応する；適合させる・翻案する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0907"
+        },
+        {
+          "n": 511,
+          "front": "aid",
+          "ipa": "/eɪd/",
+          "back": "援助；助ける（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0908"
+        },
+        {
+          "n": 512,
+          "front": "ban",
+          "ipa": "/bæn/",
+          "back": "禁止する；禁止（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0909"
+        },
+        {
+          "n": 513,
+          "front": "band",
+          "ipa": "/bænd/",
+          "back": "楽団；帯；集団（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0910"
+        },
+        {
+          "n": 514,
+          "front": "bank",
+          "ipa": "/bæŋk/",
+          "back": "銀行・土手・岸；銀行に預ける（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0911"
+        },
+        {
+          "n": 515,
+          "front": "bare",
+          "ipa": "/ber/",
+          "back": "むき出しの；わずかな・最低限の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0912"
+        },
+        {
+          "n": 516,
+          "front": "bend",
+          "ipa": "/bend/",
+          "back": "曲げる・曲がる；曲がり角（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0913"
+        },
+        {
+          "n": 517,
+          "front": "bias",
+          "ipa": "/ˈbaɪəs/",
+          "back": "偏り、先入観（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0914"
+        },
+        {
+          "n": 518,
+          "front": "bid",
+          "ipa": "/bɪd/",
+          "back": "入札する；申し出（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0915"
+        },
+        {
+          "n": 519,
+          "front": "bind",
+          "ipa": "/baɪnd/",
+          "back": "結ぶ；拘束する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0916"
+        },
+        {
+          "n": 520,
+          "front": "bond",
+          "ipa": "/bɑːnd/",
+          "back": "きずな；債券；結合する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0917"
+        },
+        {
+          "n": 521,
+          "front": "bush",
+          "ipa": "/bʊʃ/",
+          "back": "茂み；低木（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0918"
+        },
+        {
+          "n": 522,
+          "front": "cite",
+          "ipa": "/saɪt/",
+          "back": "引用する、挙げる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0919"
+        },
+        {
+          "n": 523,
+          "front": "core",
+          "ipa": "/kɔːr/",
+          "back": "核・中心；核となる（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0920"
+        },
+        {
+          "n": 524,
+          "front": "debt",
+          "ipa": "/det/",
+          "back": "借金・負債（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0921"
+        },
+        {
+          "n": 525,
+          "front": "deny",
+          "ipa": "/dɪˈnaɪ/",
+          "back": "否定する、拒む（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0922"
+        },
+        {
+          "n": 526,
+          "front": "edge",
+          "ipa": "/edʒ/",
+          "back": "端、優位（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0923"
+        },
+        {
+          "n": 527,
+          "front": "fade",
+          "ipa": "/feɪd/",
+          "back": "薄れる、色あせる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0924"
+        },
+        {
+          "n": 528,
+          "front": "fate",
+          "ipa": "/feɪt/",
+          "back": "運命（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0925"
+        },
+        {
+          "n": 529,
+          "front": "flow",
+          "ipa": "/floʊ/",
+          "back": "流れ、流れる（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0926"
+        },
+        {
+          "n": 530,
+          "front": "gaze",
+          "ipa": "/ɡeɪz/",
+          "back": "じっと見る；凝視（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0927"
+        },
+        {
+          "n": 531,
+          "front": "gear",
+          "ipa": "/ɡɪr/",
+          "back": "装備、歯車（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0928"
+        },
+        {
+          "n": 532,
+          "front": "gene",
+          "ipa": "/dʒiːn/",
+          "back": "遺伝子（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0929"
+        },
+        {
+          "n": 533,
+          "front": "germ",
+          "ipa": "/dʒɜːrm/",
+          "back": "病原菌；芽（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0930"
+        },
+        {
+          "n": 534,
+          "front": "herb",
+          "ipa": "/ɜːrb/",
+          "back": "ハーブ、薬草（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0931"
+        },
+        {
+          "n": 535,
+          "front": "knit",
+          "ipa": "/nɪt/",
+          "back": "編む（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0932"
+        },
+        {
+          "n": 536,
+          "front": "lack",
+          "ipa": "/læk/",
+          "back": "不足、欠く（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0933"
+        },
+        {
+          "n": 537,
+          "front": "lean",
+          "ipa": "/liːn/",
+          "back": "寄りかかる、傾く（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0934"
+        },
+        {
+          "n": 538,
+          "front": "lens",
+          "ipa": "/lenz/",
+          "back": "レンズ（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0935"
+        },
+        {
+          "n": 539,
+          "front": "mass",
+          "ipa": "/mæs/",
+          "back": "大量・大衆；大量の・大衆向けの（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0936"
+        },
+        {
+          "n": 540,
+          "front": "mode",
+          "ipa": "/moʊd/",
+          "back": "様式；方式（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0937"
+        },
+        {
+          "n": 541,
+          "front": "norm",
+          "ipa": "/nɔːrm/",
+          "back": "規範；標準（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0938"
+        },
+        {
+          "n": 542,
+          "front": "omit",
+          "ipa": "/oʊˈmɪt/",
+          "back": "省略する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0939"
+        },
+        {
+          "n": 543,
+          "front": "oral",
+          "ipa": "/ˈɔːrəl/",
+          "back": "口頭の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0940"
+        },
+        {
+          "n": 544,
+          "front": "owe",
+          "ipa": "/oʊ/",
+          "back": "借りがある；〜のおかげである（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0941"
+        },
+        {
+          "n": 545,
+          "front": "sink",
+          "ipa": "/sɪŋk/",
+          "back": "沈む・沈める；流し台（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0942"
+        },
+        {
+          "n": 546,
+          "front": "soil",
+          "ipa": "/sɔɪl/",
+          "back": "土壌（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0943"
+        },
+        {
+          "n": 547,
+          "front": "tank",
+          "ipa": "/tæŋk/",
+          "back": "タンク、戦車（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0944"
+        },
+        {
+          "n": 548,
+          "front": "tap",
+          "ipa": "/tæp/",
+          "back": "軽くたたく、水道栓（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0945"
+        },
+        {
+          "n": 549,
+          "front": "tear",
+          "ipa": "/ter; tɪr/",
+          "back": "引き裂く、涙（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0946"
+        },
+        {
+          "n": 550,
+          "front": "tide",
+          "ipa": "/taɪd/",
+          "back": "潮の満ち引き（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0947"
+        },
+        {
+          "n": 551,
+          "front": "toe",
+          "ipa": "/toʊ/",
+          "back": "足の指、つま先（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0948"
+        },
+        {
+          "n": 552,
+          "front": "toss",
+          "ipa": "/tɔːs/",
+          "back": "放り投げる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0949"
+        },
+        {
+          "n": 553,
+          "front": "trap",
+          "ipa": "/træp/",
+          "back": "わな、閉じ込める（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0950"
+        },
+        {
+          "n": 554,
+          "front": "tune",
+          "ipa": "/tuːn/",
+          "back": "曲・調子；調律する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0951"
+        },
+        {
+          "n": 555,
+          "front": "vice",
+          "ipa": "/vaɪs/",
+          "back": "悪徳；副〜（名詞・接頭辞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0952"
+        },
+        {
+          "n": 556,
+          "front": "wage",
+          "ipa": "/weɪdʒ/",
+          "back": "賃金；（戦争などを）行う（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0953"
+        },
+        {
+          "n": 557,
+          "front": "weed",
+          "ipa": "/wiːd/",
+          "back": "雑草；雑草を抜く・取り除く（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0954"
+        },
+        {
+          "n": 558,
+          "front": "yell",
+          "ipa": "/jel/",
+          "back": "叫ぶ（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0955"
+        },
+        {
+          "n": 559,
+          "front": "zeal",
+          "ipa": "/ziːl/",
+          "back": "熱意（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0956"
+        },
+        {
+          "n": 560,
+          "front": "zoom",
+          "ipa": "/zuːm/",
+          "back": "急増する・拡大する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0957"
+        },
+        {
+          "n": 561,
+          "front": "comparison",
+          "ipa": "/kəmˈpærɪsən/",
+          "back": "比較（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0958"
+        },
+        {
+          "n": 562,
+          "front": "conclusion",
+          "ipa": "/kənˈkluːʒən/",
+          "back": "結論・終わり（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0959"
+        },
+        {
+          "n": 563,
+          "front": "distinction",
+          "ipa": "/dɪˈstɪŋkʃən/",
+          "back": "区別、違い（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0960"
+        },
+        {
+          "n": 564,
+          "front": "either",
+          "ipa": "/ˈiːðər/",
+          "back": "どちらか一方の；どちらも（否定文で）；AかBのどちらか（形容詞・代名詞・副詞・接続詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0961"
+        },
+        {
+          "n": 565,
+          "front": "opponent",
+          "ipa": "/əˈpoʊnənt/",
+          "back": "対戦相手；反対者（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0962"
+        },
+        {
+          "n": 566,
+          "front": "oppose",
+          "ipa": "/əˈpoʊz/",
+          "back": "反対する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0963"
+        },
+        {
+          "n": 567,
+          "front": "opposition",
+          "ipa": "/ˌɑːpəˈzɪʃən/",
+          "back": "反対；野党（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0964"
+        },
+        {
+          "n": 568,
+          "front": "relationship",
+          "ipa": "/rɪˈleɪʃənʃɪp/",
+          "back": "関係（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0965"
+        },
+        {
+          "n": 569,
+          "front": "admission",
+          "ipa": "/ədˈmɪʃən/",
+          "back": "入場・入学・入場料（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0966"
+        },
+        {
+          "n": 570,
+          "front": "application",
+          "ipa": "/ˌæplɪˈkeɪʃən/",
+          "back": "申請・応募・応用（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0967"
+        },
+        {
+          "n": 571,
+          "front": "participate",
+          "ipa": "/pɑːrˈtɪsɪpeɪt/",
+          "back": "参加する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0968"
+        },
+        {
+          "n": 572,
+          "front": "assignment",
+          "ipa": "/əˈsaɪnmənt/",
+          "back": "課題（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0969"
+        },
+        {
+          "n": 573,
+          "front": "craft",
+          "ipa": "/kræft/",
+          "back": "工芸・技能（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0970"
+        },
+        {
+          "n": 574,
+          "front": "curriculum",
+          "ipa": "/kəˈrɪkjələm/",
+          "back": "教育課程・カリキュラム（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0971"
+        },
+        {
+          "n": 575,
+          "front": "educate",
+          "ipa": "/ˈedʒəkeɪt/",
+          "back": "教育する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0972"
+        },
+        {
+          "n": 576,
+          "front": "institute",
+          "ipa": "/ˈɪnstɪtuːt/",
+          "back": "機関・研究所；設立する・導入する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0973"
+        },
+        {
+          "n": 577,
+          "front": "secondary",
+          "ipa": "/ˈsekənderi/",
+          "back": "中等教育の；二次的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0974"
+        },
+        {
+          "n": 578,
+          "front": "tuition",
+          "ipa": "/tuˈɪʃən/",
+          "back": "授業料（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0975"
+        },
+        {
+          "n": 579,
+          "front": "agenda",
+          "ipa": "/əˈdʒendə/",
+          "back": "議題・予定表（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0976"
+        },
+        {
+          "n": 580,
+          "front": "census",
+          "ipa": "/ˈsensəs/",
+          "back": "国勢調査（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0977"
+        },
+        {
+          "n": 581,
+          "front": "cover",
+          "ipa": "/ˈkʌvər/",
+          "back": "覆う；扱う、取り上げる；表紙（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0978"
+        },
+        {
+          "n": 582,
+          "front": "publish",
+          "ipa": "/ˈpʌblɪʃ/",
+          "back": "出版する、公表する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0979"
+        },
+        {
+          "n": 583,
+          "front": "laboratory",
+          "ipa": "/ˈlæbrətɔːri/",
+          "back": "実験室（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0980"
+        },
+        {
+          "n": 584,
+          "front": "vegetation",
+          "ipa": "/ˌvedʒəˈteɪʃən/",
+          "back": "植物・植生（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0981"
+        },
+        {
+          "n": 585,
+          "front": "wildlife",
+          "ipa": "/ˈwaɪldlaɪf/",
+          "back": "野生生物（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0982"
+        },
+        {
+          "n": 586,
+          "front": "corporate",
+          "ipa": "/ˈkɔːrpərət/",
+          "back": "企業の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0983"
+        },
+        {
+          "n": 587,
+          "front": "historical",
+          "ipa": "/hɪˈstɔːrɪkəl/",
+          "back": "歴史的な、歴史上の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0984"
+        },
+        {
+          "n": 588,
+          "front": "legal",
+          "ipa": "/ˈliːɡəl/",
+          "back": "法律の、合法な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0985"
+        },
+        {
+          "n": 589,
+          "front": "workload",
+          "ipa": "/ˈwɜːrkloʊd/",
+          "back": "仕事量（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0986"
+        },
+        {
+          "n": 590,
+          "front": "boycott",
+          "ipa": "/ˈbɔɪkɑːt/",
+          "back": "ボイコットする；不買運動（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0987"
+        },
+        {
+          "n": 591,
+          "front": "campaign",
+          "ipa": "/kæmˈpeɪn/",
+          "back": "運動・選挙運動・キャンペーン；運動する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0988"
+        },
+        {
+          "n": 592,
+          "front": "concrete",
+          "ipa": "/kənˈkriːt; ˈkɑːŋkriːt/",
+          "back": "具体的な；コンクリート（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0989"
+        },
+        {
+          "n": 593,
+          "front": "domestic",
+          "ipa": "/dəˈmestɪk/",
+          "back": "国内の、家庭の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0990"
+        },
+        {
+          "n": 594,
+          "front": "medium",
+          "ipa": "/ˈmiːdiəm/",
+          "back": "中間の；媒体（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0991"
+        },
+        {
+          "n": 595,
+          "front": "well-being",
+          "ipa": "/ˌwel ˈbiːɪŋ/",
+          "back": "幸福・健康（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0992"
+        },
+        {
+          "n": 596,
+          "front": "migrate",
+          "ipa": "/ˈmaɪɡreɪt/",
+          "back": "移住する；移動する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0993"
+        },
+        {
+          "n": 597,
+          "front": "migration",
+          "ipa": "/maɪˈɡreɪʃən/",
+          "back": "移住；移動（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0994"
+        },
+        {
+          "n": 598,
+          "front": "tourism",
+          "ipa": "/ˈtʊrɪzəm/",
+          "back": "観光業（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0995"
+        },
+        {
+          "n": 599,
+          "front": "abolish",
+          "ipa": "/əˈbɑːlɪʃ/",
+          "back": "廃止する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0996"
+        },
+        {
+          "n": 600,
+          "front": "abrupt",
+          "ipa": "/əˈbrʌpt/",
+          "back": "突然の；ぶっきらぼうな（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0997"
+        },
+        {
+          "n": 601,
+          "front": "absolute",
+          "ipa": "/ˈæbsəluːt/",
+          "back": "絶対的な、完全な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0998"
+        },
+        {
+          "n": 602,
+          "front": "absorb",
+          "ipa": "/əbˈzɔːrb/",
+          "back": "吸収する；夢中にさせる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-10.html#e0999"
+        },
+        {
+          "n": 603,
+          "front": "absurd",
+          "ipa": "/əbˈsɜːrd/",
+          "back": "ばかげた；不合理な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1000"
+        },
+        {
+          "n": 604,
+          "front": "abundant",
+          "ipa": "/əˈbʌndənt/",
+          "back": "豊富な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1001"
+        },
+        {
+          "n": 605,
+          "front": "academic",
+          "ipa": "/ˌækəˈdemɪk/",
+          "back": "学問の・学業の；研究者（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1002"
+        },
+        {
+          "n": 606,
+          "front": "accelerate",
+          "ipa": "/əkˈseləreɪt/",
+          "back": "加速する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1003"
+        },
+        {
+          "n": 607,
+          "front": "accessible",
+          "ipa": "/əkˈsesəbəl/",
+          "back": "利用しやすい、近づきやすい（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1004"
+        },
+        {
+          "n": 608,
+          "front": "accommodate",
+          "ipa": "/əˈkɑːmədeɪt/",
+          "back": "収容する、適応させる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1005"
+        },
+        {
+          "n": 609,
+          "front": "accompany",
+          "ipa": "/əˈkʌmpəni/",
+          "back": "同行する；伴う（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1006"
+        },
+        {
+          "n": 610,
+          "front": "accomplish",
+          "ipa": "/əˈkɑːmplɪʃ/",
+          "back": "成し遂げる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1007"
+        },
+        {
+          "n": 611,
+          "front": "accumulate",
+          "ipa": "/əˈkjuːmjəleɪt/",
+          "back": "蓄積する、たまる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1008"
+        },
+        {
+          "n": 612,
+          "front": "accurate",
+          "ipa": "/ˈækjərət/",
+          "back": "正確な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1009"
+        },
+        {
+          "n": 613,
+          "front": "accuse",
+          "ipa": "/əˈkjuːz/",
+          "back": "非難する；告発する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1010"
+        },
+        {
+          "n": 614,
+          "front": "acknowledge",
+          "ipa": "/əkˈnɑːlɪdʒ/",
+          "back": "認める；感謝を示す（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1011"
+        },
+        {
+          "n": 615,
+          "front": "activate",
+          "ipa": "/ˈæktɪveɪt/",
+          "back": "活性化する、作動させる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1012"
+        },
+        {
+          "n": 616,
+          "front": "additional",
+          "ipa": "/əˈdɪʃənl/",
+          "back": "追加の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1013"
+        },
+        {
+          "n": 617,
+          "front": "adequate",
+          "ipa": "/ˈædɪkwət/",
+          "back": "十分な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1014"
+        },
+        {
+          "n": 618,
+          "front": "adjacent",
+          "ipa": "/əˈdʒeɪsnt/",
+          "back": "隣接する（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1015"
+        },
+        {
+          "n": 619,
+          "front": "adjust",
+          "ipa": "/əˈdʒʌst/",
+          "back": "調整する；慣れる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1016"
+        },
+        {
+          "n": 620,
+          "front": "administer",
+          "ipa": "/ədˈmɪnɪstər/",
+          "back": "管理する、投与する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1017"
+        },
+        {
+          "n": 621,
+          "front": "admire",
+          "ipa": "/ədˈmaɪər/",
+          "back": "感心する；称賛する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1018"
+        },
+        {
+          "n": 622,
+          "front": "adolescent",
+          "ipa": "/ˌædəˈlesnt/",
+          "back": "思春期の若者；思春期の（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1019"
+        },
+        {
+          "n": 623,
+          "front": "advertise",
+          "ipa": "/ˈædvərtaɪz/",
+          "back": "宣伝する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1020"
+        },
+        {
+          "n": 624,
+          "front": "agency",
+          "ipa": "/ˈeɪdʒənsi/",
+          "back": "代理店；機関（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1021"
+        },
+        {
+          "n": 625,
+          "front": "agreement",
+          "ipa": "/əˈɡriːmənt/",
+          "back": "合意・協定（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1022"
+        },
+        {
+          "n": 626,
+          "front": "agriculture",
+          "ipa": "/ˈæɡrɪkʌltʃər/",
+          "back": "農業（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1023"
+        },
+        {
+          "n": 627,
+          "front": "alert",
+          "ipa": "/əˈlɜːrt/",
+          "back": "注意深い；警戒させる；警報（形容詞・動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1024"
+        },
+        {
+          "n": 628,
+          "front": "alien",
+          "ipa": "/ˈeɪliən/",
+          "back": "異質な；外国人、宇宙人（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1025"
+        },
+        {
+          "n": 629,
+          "front": "align",
+          "ipa": "/əˈlaɪn/",
+          "back": "整列させる、一致させる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1026"
+        },
+        {
+          "n": 630,
+          "front": "allergy",
+          "ipa": "/ˈælərdʒi/",
+          "back": "アレルギー（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1027"
+        },
+        {
+          "n": 631,
+          "front": "allowance",
+          "ipa": "/əˈlaʊəns/",
+          "back": "手当・小遣い・許容量（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1028"
+        },
+        {
+          "n": 632,
+          "front": "altitude",
+          "ipa": "/ˈæltɪtuːd/",
+          "back": "高度（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1029"
+        },
+        {
+          "n": 633,
+          "front": "ambition",
+          "ipa": "/æmˈbɪʃn/",
+          "back": "野心；大志（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1030"
+        },
+        {
+          "n": 634,
+          "front": "analysis",
+          "ipa": "/əˈnæləsɪs/",
+          "back": "分析（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1031"
+        },
+        {
+          "n": 635,
+          "front": "ancestor",
+          "ipa": "/ˈænsestər/",
+          "back": "祖先（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1032"
+        },
+        {
+          "n": 636,
+          "front": "anonymous",
+          "ipa": "/əˈnɑːnɪməs/",
+          "back": "匿名の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1033"
+        },
+        {
+          "n": 637,
+          "front": "anticipate",
+          "ipa": "/ænˈtɪsɪpeɪt/",
+          "back": "予期する；楽しみに待つ（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1034"
+        },
+        {
+          "n": 638,
+          "front": "anxiety",
+          "ipa": "/æŋˈzaɪəti/",
+          "back": "不安（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1035"
+        },
+        {
+          "n": 639,
+          "front": "apparent",
+          "ipa": "/əˈpærənt/",
+          "back": "明らかな、見かけ上の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1036"
+        },
+        {
+          "n": 640,
+          "front": "appoint",
+          "ipa": "/əˈpɔɪnt/",
+          "back": "任命する；指定する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1037"
+        },
+        {
+          "n": 641,
+          "front": "appreciate",
+          "ipa": "/əˈpriːʃieɪt/",
+          "back": "感謝する；真価を認める（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1038"
+        },
+        {
+          "n": 642,
+          "front": "approval",
+          "ipa": "/əˈpruːvl/",
+          "back": "承認・賛成（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1039"
+        },
+        {
+          "n": 643,
+          "front": "approve",
+          "ipa": "/əˈpruːv/",
+          "back": "承認する；賛成する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1040"
+        },
+        {
+          "n": 644,
+          "front": "approximate",
+          "ipa": "/əˈprɑːksɪmət; 動詞 əˈprɑːksɪmeɪt/",
+          "back": "おおよその；近似する（形容詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1041"
+        },
+        {
+          "n": 645,
+          "front": "argument",
+          "ipa": "/ˈɑːrɡjumənt/",
+          "back": "議論；主張（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1042"
+        },
+        {
+          "n": 646,
+          "front": "arise",
+          "ipa": "/əˈraɪz/",
+          "back": "生じる；起こる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1043"
+        },
+        {
+          "n": 647,
+          "front": "arrangement",
+          "ipa": "/əˈreɪndʒmənt/",
+          "back": "手配・配置・取り決め（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1044"
+        },
+        {
+          "n": 648,
+          "front": "arrogant",
+          "ipa": "/ˈærəɡənt/",
+          "back": "傲慢な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1045"
+        },
+        {
+          "n": 649,
+          "front": "artificial",
+          "ipa": "/ˌɑːrtɪˈfɪʃl/",
+          "back": "人工の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1046"
+        },
+        {
+          "n": 650,
+          "front": "assemble",
+          "ipa": "/əˈsembl/",
+          "back": "集まる；組み立てる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1047"
+        },
+        {
+          "n": 651,
+          "front": "assign",
+          "ipa": "/əˈsaɪn/",
+          "back": "割り当てる；課す（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1048"
+        },
+        {
+          "n": 652,
+          "front": "associate",
+          "ipa": "/əˈsoʊʃieɪt; 名詞 əˈsoʊʃiət/",
+          "back": "関連づける；同僚（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1049"
+        },
+        {
+          "n": 653,
+          "front": "assumption",
+          "ipa": "/əˈsʌmpʃn/",
+          "back": "仮定、前提（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1050"
+        },
+        {
+          "n": 654,
+          "front": "atmosphere",
+          "ipa": "/ˈætməsfɪər/",
+          "back": "大気；雰囲気（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1051"
+        },
+        {
+          "n": 655,
+          "front": "author",
+          "ipa": "/ˈɔːθər/",
+          "back": "著者、作者（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1052"
+        },
+        {
+          "n": 656,
+          "front": "awareness",
+          "ipa": "/əˈwernəs/",
+          "back": "意識・自覚（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1053"
+        },
+        {
+          "n": 657,
+          "front": "awkward",
+          "ipa": "/ˈɔːkwərd/",
+          "back": "気まずい；ぎこちない（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1054"
+        },
+        {
+          "n": 658,
+          "front": "bachelor",
+          "ipa": "/ˈbætʃələr/",
+          "back": "独身男性；学士（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1055"
+        },
+        {
+          "n": 659,
+          "front": "backbone",
+          "ipa": "/ˈbækboʊn/",
+          "back": "背骨；支柱（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1056"
+        },
+        {
+          "n": 660,
+          "front": "backup",
+          "ipa": "/ˈbækʌp/",
+          "back": "予備；支援（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1057"
+        },
+        {
+          "n": 661,
+          "front": "bacteria",
+          "ipa": "/bækˈtɪriə/",
+          "back": "細菌（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1058"
+        },
+        {
+          "n": 662,
+          "front": "badge",
+          "ipa": "/bædʒ/",
+          "back": "バッジ；記章（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1059"
+        },
+        {
+          "n": 663,
+          "front": "balcony",
+          "ipa": "/ˈbælkəni/",
+          "back": "バルコニー（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1060"
+        },
+        {
+          "n": 664,
+          "front": "barrier",
+          "ipa": "/ˈbæriər/",
+          "back": "障壁；障害（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1061"
+        },
+        {
+          "n": 665,
+          "front": "behalf",
+          "ipa": "/bɪˈhæf/",
+          "back": "（on behalf ofで）〜に代わって、〜のために（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1062"
+        },
+        {
+          "n": 666,
+          "front": "beneath",
+          "ipa": "/bɪˈniːθ/",
+          "back": "〜の下に（前置詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1063"
+        },
+        {
+          "n": 667,
+          "front": "beneficial",
+          "ipa": "/ˌbenɪˈfɪʃl/",
+          "back": "有益な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1064"
+        },
+        {
+          "n": 668,
+          "front": "beside",
+          "ipa": "/bɪˈsaɪd/",
+          "back": "〜のそばに（前置詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1065"
+        },
+        {
+          "n": 669,
+          "front": "betray",
+          "ipa": "/bɪˈtreɪ/",
+          "back": "裏切る（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1066"
+        },
+        {
+          "n": 670,
+          "front": "bilingual",
+          "ipa": "/ˌbaɪˈlɪŋɡwəl/",
+          "back": "二言語を話す（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1067"
+        },
+        {
+          "n": 671,
+          "front": "biography",
+          "ipa": "/baɪˈɑːɡrəfi/",
+          "back": "伝記（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1068"
+        },
+        {
+          "n": 672,
+          "front": "blade",
+          "ipa": "/bleɪd/",
+          "back": "刃；葉身（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1069"
+        },
+        {
+          "n": 673,
+          "front": "bloom",
+          "ipa": "/bluːm/",
+          "back": "咲く；花（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1070"
+        },
+        {
+          "n": 674,
+          "front": "boast",
+          "ipa": "/boʊst/",
+          "back": "自慢する；誇る（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1071"
+        },
+        {
+          "n": 675,
+          "front": "boost",
+          "ipa": "/buːst/",
+          "back": "押し上げる、高める；増加（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1072"
+        },
+        {
+          "n": 676,
+          "front": "bound",
+          "ipa": "/baʊnd/",
+          "back": "〜行きの；きっと〜する；境界（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1073"
+        },
+        {
+          "n": 677,
+          "front": "breed",
+          "ipa": "/briːd/",
+          "back": "繁殖する；品種（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1074"
+        },
+        {
+          "n": 678,
+          "front": "breeze",
+          "ipa": "/briːz/",
+          "back": "そよ風（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1075"
+        },
+        {
+          "n": 679,
+          "front": "brick",
+          "ipa": "/brɪk/",
+          "back": "れんが（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1076"
+        },
+        {
+          "n": 680,
+          "front": "brilliant",
+          "ipa": "/ˈbrɪliənt/",
+          "back": "輝かしい；見事な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1077"
+        },
+        {
+          "n": 681,
+          "front": "broaden",
+          "ipa": "/ˈbrɔːdn/",
+          "back": "広げる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1078"
+        },
+        {
+          "n": 682,
+          "front": "burden",
+          "ipa": "/ˈbɜːrdn/",
+          "back": "負担；重荷（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1079"
+        },
+        {
+          "n": 683,
+          "front": "bureau",
+          "ipa": "/ˈbjʊroʊ/",
+          "back": "局；事務所（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1080"
+        },
+        {
+          "n": 684,
+          "front": "burst",
+          "ipa": "/bɜːrst/",
+          "back": "破裂する；急に〜しだす；破裂（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1081"
+        },
+        {
+          "n": 685,
+          "front": "bypass",
+          "ipa": "/ˈbaɪpæs/",
+          "back": "迂回する、回避する；バイパス（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1082"
+        },
+        {
+          "n": 686,
+          "front": "cancer",
+          "ipa": "/ˈkænsər/",
+          "back": "がん（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1083"
+        },
+        {
+          "n": 687,
+          "front": "candidate",
+          "ipa": "/ˈkændɪdət/",
+          "back": "候補者（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1084"
+        },
+        {
+          "n": 688,
+          "front": "capture",
+          "ipa": "/ˈkæptʃər/",
+          "back": "捕らえる、捉える（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1085"
+        },
+        {
+          "n": 689,
+          "front": "carbon",
+          "ipa": "/ˈkɑːrbən/",
+          "back": "炭素（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1086"
+        },
+        {
+          "n": 690,
+          "front": "category",
+          "ipa": "/ˈkætəɡɔːri/",
+          "back": "分類、範疇（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1087"
+        },
+        {
+          "n": 691,
+          "front": "cease",
+          "ipa": "/siːs/",
+          "back": "やめる、止まる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1088"
+        },
+        {
+          "n": 692,
+          "front": "certainly",
+          "ipa": "/ˈsɜːrtnli/",
+          "back": "確かに・もちろん（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1089"
+        },
+        {
+          "n": 693,
+          "front": "certificate",
+          "ipa": "/sərˈtɪfɪkət/",
+          "back": "証明書・証書（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1090"
+        },
+        {
+          "n": 694,
+          "front": "citizenship",
+          "ipa": "/ˈsɪtɪzənʃɪp/",
+          "back": "市民権・公民としての資質（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1091"
+        },
+        {
+          "n": 695,
+          "front": "civil",
+          "ipa": "/ˈsɪvl/",
+          "back": "市民の、民間の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1092"
+        },
+        {
+          "n": 696,
+          "front": "clarify",
+          "ipa": "/ˈklærəfaɪ/",
+          "back": "明確にする（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1093"
+        },
+        {
+          "n": 697,
+          "front": "classify",
+          "ipa": "/ˈklæsɪfaɪ/",
+          "back": "分類する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1094"
+        },
+        {
+          "n": 698,
+          "front": "commercial",
+          "ipa": "/kəˈmɜːrʃl/",
+          "back": "商業の、営利の；コマーシャル（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1095"
+        },
+        {
+          "n": 699,
+          "front": "commit",
+          "ipa": "/kəˈmɪt/",
+          "back": "犯す；委ねる、約束する（commit oneself toで専念する）（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1096"
+        },
+        {
+          "n": 700,
+          "front": "component",
+          "ipa": "/kəmˈpoʊnənt/",
+          "back": "構成要素、部品（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1097"
+        },
+        {
+          "n": 701,
+          "front": "difference",
+          "ipa": "/ˈdɪfərəns/",
+          "back": "違い（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1098"
+        },
+        {
+          "n": 702,
+          "front": "increase",
+          "ipa": "/ɪnˈkriːs; 名詞 ˈɪŋkriːs/",
+          "back": "増える、増やす；増加（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-11.html#e1100"
+        },
+        {
+          "n": 703,
+          "front": "discount",
+          "ipa": "/ˈdɪskaʊnt/",
+          "back": "割引（名詞）。割り引く（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1114"
+        },
+        {
+          "n": 704,
+          "front": "reservation",
+          "ipa": "/ˌrezərˈveɪʃn/",
+          "back": "予約、留保（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1118"
+        },
+        {
+          "n": 705,
+          "front": "convenient",
+          "ipa": "/kənˈviːnjənt/",
+          "back": "便利な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1173"
+        },
+        {
+          "n": 706,
+          "front": "customer",
+          "ipa": "/ˈkʌstəmər/",
+          "back": "客、顧客（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1176"
+        },
+        {
+          "n": 707,
+          "front": "evidence",
+          "ipa": "/ˈevɪdəns/",
+          "back": "証拠、根拠（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1202"
+        },
+        {
+          "n": 708,
+          "front": "necessary",
+          "ipa": "/ˈnesəseri/",
+          "back": "必要な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1234"
+        },
+        {
+          "n": 709,
+          "front": "majority",
+          "ipa": "/məˈdʒɔːrəti/",
+          "back": "大多数（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1479"
+        },
+        {
+          "n": 710,
+          "front": "statement",
+          "ipa": "/ˈsteɪtmənt/",
+          "back": "声明、記述（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1621"
+        },
+        {
+          "n": 711,
+          "front": "respondent",
+          "ipa": "/rɪˈspɒndənt/",
+          "back": "回答者（アンケート・調査の）（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e2001"
+        }
+      ]
+    },
+    {
+      "id": "kyotsu-eigo-b",
+      "title": "共通テスト英単語2,000 Bランク",
+      "subject": "共通テスト 英語",
+      "cards": [
+        {
+          "n": 1,
+          "front": "record",
+          "ipa": "/ˈrekərd/（名詞）・/rɪˈkɔːrd/（動詞）",
+          "back": "記録；記録する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1101"
+        },
+        {
+          "n": 2,
+          "front": "ally",
+          "ipa": "/ˈælaɪ; əˈlaɪ/",
+          "back": "同盟国、味方；提携する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1102"
+        },
+        {
+          "n": 3,
+          "front": "coincidence",
+          "ipa": "/koʊˈɪnsɪdəns/",
+          "back": "偶然の一致（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1103"
+        },
+        {
+          "n": 4,
+          "front": "collaborate",
+          "ipa": "/kəˈlæbəreɪt/",
+          "back": "協力する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1104"
+        },
+        {
+          "n": 5,
+          "front": "collapse",
+          "ipa": "/kəˈlæps/",
+          "back": "崩壊する、倒れる；崩壊（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1105"
+        },
+        {
+          "n": 6,
+          "front": "combine",
+          "ipa": "/kəmˈbaɪn/",
+          "back": "組み合わせる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1106"
+        },
+        {
+          "n": 7,
+          "front": "command",
+          "ipa": "/kəˈmænd/",
+          "back": "命令する；指揮（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1107"
+        },
+        {
+          "n": 8,
+          "front": "commence",
+          "ipa": "/kəˈmens/",
+          "back": "始める、始まる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1108"
+        },
+        {
+          "n": 9,
+          "front": "commission",
+          "ipa": "/kəˈmɪʃn/",
+          "back": "委員会、手数料；委任する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1109"
+        },
+        {
+          "n": 10,
+          "front": "companion",
+          "ipa": "/kəmˈpæniən/",
+          "back": "仲間、連れ（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1110"
+        },
+        {
+          "n": 11,
+          "front": "compete",
+          "ipa": "/kəmˈpiːt/",
+          "back": "競争する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1111"
+        },
+        {
+          "n": 12,
+          "front": "compromise",
+          "ipa": "/ˈkɑːmprəmaɪz/",
+          "back": "妥協・歩み寄り；妥協する、損なう（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1112"
+        },
+        {
+          "n": 13,
+          "front": "opposite",
+          "ipa": "/ˈɑːpəzət/",
+          "back": "反対の；反対のもの；〜の向かい側に（形容詞・名詞・前置詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1113"
+        },
+        {
+          "n": 14,
+          "front": "entrance",
+          "ipa": "/ˈentrəns/",
+          "back": "入口・入場（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1115"
+        },
+        {
+          "n": 15,
+          "front": "guidance",
+          "ipa": "/ˈɡaɪdns/",
+          "back": "指導、案内（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1116"
+        },
+        {
+          "n": 16,
+          "front": "register",
+          "ipa": "/ˈredʒɪstər/",
+          "back": "登録する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1117"
+        },
+        {
+          "n": 17,
+          "front": "challenge",
+          "ipa": "/ˈtʃælɪndʒ/",
+          "back": "挑戦、課題；挑戦する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1119"
+        },
+        {
+          "n": 18,
+          "front": "education",
+          "ipa": "/ˌedʒuˈkeɪʃn/",
+          "back": "教育（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1120"
+        },
+        {
+          "n": 19,
+          "front": "elementary",
+          "ipa": "/ˌelɪˈmentri/",
+          "back": "初歩の；小学校の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1121"
+        },
+        {
+          "n": 20,
+          "front": "examination",
+          "ipa": "/ɪɡˌzæmɪˈneɪʃn/",
+          "back": "試験・検査（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1122"
+        },
+        {
+          "n": 21,
+          "front": "knowledge",
+          "ipa": "/ˈnɑːlɪdʒ/",
+          "back": "知識（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1123"
+        },
+        {
+          "n": 22,
+          "front": "announce",
+          "ipa": "/əˈnaʊns/",
+          "back": "発表する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1124"
+        },
+        {
+          "n": 23,
+          "front": "announcement",
+          "ipa": "/əˈnaʊnsmənt/",
+          "back": "発表・お知らせ（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1125"
+        },
+        {
+          "n": 24,
+          "front": "timetable",
+          "ipa": "/ˈtaɪmˌteɪbl/",
+          "back": "時間割・時刻表（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1126"
+        },
+        {
+          "n": 25,
+          "front": "experiment",
+          "ipa": "/ɪkˈsperɪmənt/",
+          "back": "実験（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1127"
+        },
+        {
+          "n": 26,
+          "front": "naturally",
+          "ipa": "/ˈnætʃrəli/",
+          "back": "自然に・当然（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1128"
+        },
+        {
+          "n": 27,
+          "front": "observation",
+          "ipa": "/ˌɑːbzərˈveɪʃn/",
+          "back": "観察（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1129"
+        },
+        {
+          "n": 28,
+          "front": "pollution",
+          "ipa": "/pəˈluːʃn/",
+          "back": "汚染（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1130"
+        },
+        {
+          "n": 29,
+          "front": "community",
+          "ipa": "/kəˈmjuːnəti/",
+          "back": "地域社会、共同体（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1131"
+        },
+        {
+          "n": 30,
+          "front": "government",
+          "ipa": "/ˈɡʌvərnmənt/",
+          "back": "政府（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1132"
+        },
+        {
+          "n": 31,
+          "front": "neighborhood",
+          "ipa": "/ˈneɪbərˌhʊd/",
+          "back": "近所；地域（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1133"
+        },
+        {
+          "n": 32,
+          "front": "appliance",
+          "ipa": "/əˈplaɪəns/",
+          "back": "（家庭用）電気器具・家電（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1134"
+        },
+        {
+          "n": 33,
+          "front": "household",
+          "ipa": "/ˈhaʊsˌhoʊld/",
+          "back": "家庭、世帯；家庭の（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1135"
+        },
+        {
+          "n": 34,
+          "front": "lifestyle",
+          "ipa": "/ˈlaɪfˌstaɪl/",
+          "back": "生活様式（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1136"
+        },
+        {
+          "n": 35,
+          "front": "movement",
+          "ipa": "/ˈmuːvmənt/",
+          "back": "動き；運動（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1137"
+        },
+        {
+          "n": 36,
+          "front": "organization",
+          "ipa": "/ˌɔːrɡənəˈzeɪʃn/",
+          "back": "組織；団体（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1138"
+        },
+        {
+          "n": 37,
+          "front": "physical",
+          "ipa": "/ˈfɪzɪkl/",
+          "back": "身体の、物理的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1139"
+        },
+        {
+          "n": 38,
+          "front": "attraction",
+          "ipa": "/əˈtrækʃn/",
+          "back": "魅力・観光名所・引力（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1140"
+        },
+        {
+          "n": 39,
+          "front": "destination",
+          "ipa": "/ˌdestɪˈneɪʃn/",
+          "back": "目的地（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1141"
+        },
+        {
+          "n": 40,
+          "front": "position",
+          "ipa": "/pəˈzɪʃn/",
+          "back": "位置、立場、職（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1142"
+        },
+        {
+          "n": 41,
+          "front": "accident",
+          "ipa": "/ˈæksɪdənt/",
+          "back": "事故；偶然（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1143"
+        },
+        {
+          "n": 42,
+          "front": "activity",
+          "ipa": "/ækˈtɪvəti/",
+          "back": "活動（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1144"
+        },
+        {
+          "n": 43,
+          "front": "actually",
+          "ipa": "/ˈæktʃuəli/",
+          "back": "実際は・実のところ（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1145"
+        },
+        {
+          "n": 44,
+          "front": "advantage",
+          "ipa": "/ədˈvæntɪdʒ/",
+          "back": "利点（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1146"
+        },
+        {
+          "n": 45,
+          "front": "aggressive",
+          "ipa": "/əˈɡresɪv/",
+          "back": "攻撃的な、積極的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1147"
+        },
+        {
+          "n": 46,
+          "front": "apologize",
+          "ipa": "/əˈpɑːlədʒaɪz/",
+          "back": "謝る（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1148"
+        },
+        {
+          "n": 47,
+          "front": "attention",
+          "ipa": "/əˈtenʃn/",
+          "back": "注意（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1149"
+        },
+        {
+          "n": 48,
+          "front": "attitude",
+          "ipa": "/ˈætɪtuːd/",
+          "back": "態度（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1150"
+        },
+        {
+          "n": 49,
+          "front": "audience",
+          "ipa": "/ˈɔːdiəns/",
+          "back": "聴衆・観客（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1151"
+        },
+        {
+          "n": 50,
+          "front": "background",
+          "ipa": "/ˈbækˌɡraʊnd/",
+          "back": "背景；経歴（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1152"
+        },
+        {
+          "n": 51,
+          "front": "behavior",
+          "ipa": "/bɪˈheɪvjər/",
+          "back": "行動；振る舞い（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1153"
+        },
+        {
+          "n": 52,
+          "front": "belongings",
+          "ipa": "/bɪˈlɔːŋɪŋz/",
+          "back": "持ち物・所持品（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1154"
+        },
+        {
+          "n": 53,
+          "front": "broadcast",
+          "ipa": "/ˈbrɔːdˌkæst/",
+          "back": "放送する；放送（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1155"
+        },
+        {
+          "n": 54,
+          "front": "brochure",
+          "ipa": "/broʊˈʃʊr/",
+          "back": "パンフレット・小冊子（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1156"
+        },
+        {
+          "n": 55,
+          "front": "business",
+          "ipa": "/ˈbɪznəs/",
+          "back": "事業；商売；用事（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1157"
+        },
+        {
+          "n": 56,
+          "front": "cafeteria",
+          "ipa": "/ˌkæfəˈtɪriə/",
+          "back": "食堂・カフェテリア（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1158"
+        },
+        {
+          "n": 57,
+          "front": "calculate",
+          "ipa": "/ˈkælkjəˌleɪt/",
+          "back": "計算する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1159"
+        },
+        {
+          "n": 58,
+          "front": "carefully",
+          "ipa": "/ˈkerfəli/",
+          "back": "注意深く・丁寧に（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1160"
+        },
+        {
+          "n": 59,
+          "front": "cautious",
+          "ipa": "/ˈkɔːʃəs/",
+          "back": "慎重な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1161"
+        },
+        {
+          "n": 60,
+          "front": "celebrate",
+          "ipa": "/ˈseləˌbreɪt/",
+          "back": "祝う（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1162"
+        },
+        {
+          "n": 61,
+          "front": "ceremony",
+          "ipa": "/ˈserəˌmoʊni/",
+          "back": "儀式・式典（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1163"
+        },
+        {
+          "n": 62,
+          "front": "chemical",
+          "ipa": "/ˈkemɪkl/",
+          "back": "化学物質；化学の（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1164"
+        },
+        {
+          "n": 63,
+          "front": "classmate",
+          "ipa": "/ˈklæsˌmeɪt/",
+          "back": "同級生・クラスメート（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1165"
+        },
+        {
+          "n": 64,
+          "front": "colleague",
+          "ipa": "/ˈkɑːliːɡ/",
+          "back": "同僚（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1166"
+        },
+        {
+          "n": 65,
+          "front": "communicate",
+          "ipa": "/kəˈmjuːnɪˌkeɪt/",
+          "back": "伝える、意思疎通する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1167"
+        },
+        {
+          "n": 66,
+          "front": "competition",
+          "ipa": "/ˌkɑːmpəˈtɪʃn/",
+          "back": "競争・競技会（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1168"
+        },
+        {
+          "n": 67,
+          "front": "complain",
+          "ipa": "/kəmˈpleɪn/",
+          "back": "不満を言う、苦情を言う（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1169"
+        },
+        {
+          "n": 68,
+          "front": "complete",
+          "ipa": "/kəmˈpliːt/",
+          "back": "完了する；完全な（動詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1170"
+        },
+        {
+          "n": 69,
+          "front": "completely",
+          "ipa": "/kəmˈpliːtli/",
+          "back": "完全に（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1171"
+        },
+        {
+          "n": 70,
+          "front": "continue",
+          "ipa": "/kənˈtɪnjuː/",
+          "back": "続ける、続く（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1172"
+        },
+        {
+          "n": 71,
+          "front": "corridor",
+          "ipa": "/ˈkɔːrɪdər/",
+          "back": "廊下（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1174"
+        },
+        {
+          "n": 72,
+          "front": "currently",
+          "ipa": "/ˈkɜːrəntli/",
+          "back": "現在は（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1175"
+        },
+        {
+          "n": 73,
+          "front": "deadline",
+          "ipa": "/ˈdedˌlaɪn/",
+          "back": "締め切り（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1177"
+        },
+        {
+          "n": 74,
+          "front": "decision",
+          "ipa": "/dɪˈsɪʒn/",
+          "back": "決定・決断（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1178"
+        },
+        {
+          "n": 75,
+          "front": "decrease",
+          "ipa": "/dɪˈkriːs; 名詞 ˈdiːkriːs/",
+          "back": "減る、減らす；減少（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1179"
+        },
+        {
+          "n": 76,
+          "front": "departure",
+          "ipa": "/dɪˈpɑːrtʃər/",
+          "back": "出発（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1180"
+        },
+        {
+          "n": 77,
+          "front": "describe",
+          "ipa": "/dɪˈskraɪb/",
+          "back": "描写する、説明する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1181"
+        },
+        {
+          "n": 78,
+          "front": "dictionary",
+          "ipa": "/ˈdɪkʃəˌneri/",
+          "back": "辞書（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1182"
+        },
+        {
+          "n": 79,
+          "front": "direction",
+          "ipa": "/dəˈrekʃn/",
+          "back": "方向、指示（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1183"
+        },
+        {
+          "n": 80,
+          "front": "disappear",
+          "ipa": "/ˌdɪsəˈpɪr/",
+          "back": "消える（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1184"
+        },
+        {
+          "n": 81,
+          "front": "disaster",
+          "ipa": "/dɪˈzæstər/",
+          "back": "災害（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1185"
+        },
+        {
+          "n": 82,
+          "front": "discourage",
+          "ipa": "/dɪsˈkɜːrɪdʒ/",
+          "back": "落胆させる、思いとどまらせる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1186"
+        },
+        {
+          "n": 83,
+          "front": "discover",
+          "ipa": "/dɪˈskʌvər/",
+          "back": "発見する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1187"
+        },
+        {
+          "n": 84,
+          "front": "discovery",
+          "ipa": "/dɪˈskʌvəri/",
+          "back": "発見（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1188"
+        },
+        {
+          "n": 85,
+          "front": "discussion",
+          "ipa": "/dɪˈskʌʃn/",
+          "back": "議論・話し合い（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1189"
+        },
+        {
+          "n": 86,
+          "front": "distance",
+          "ipa": "/ˈdɪstəns/",
+          "back": "距離（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1190"
+        },
+        {
+          "n": 87,
+          "front": "document",
+          "ipa": "/ˈdɑːkjəmənt/",
+          "back": "文書、書類（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1191"
+        },
+        {
+          "n": 88,
+          "front": "dormitory",
+          "ipa": "/ˈdɔːrməˌtɔːri/",
+          "back": "寮（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1192"
+        },
+        {
+          "n": 89,
+          "front": "earthquake",
+          "ipa": "/ˈɜːrθˌkweɪk/",
+          "back": "地震（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1193"
+        },
+        {
+          "n": 90,
+          "front": "election",
+          "ipa": "/ɪˈlekʃn/",
+          "back": "選挙（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1194"
+        },
+        {
+          "n": 91,
+          "front": "electric",
+          "ipa": "/ɪˈlektrɪk/",
+          "back": "電気の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-12.html#e1195"
+        },
+        {
+          "n": 92,
+          "front": "electricity",
+          "ipa": "/ɪˌlekˈtrɪsəti/",
+          "back": "電気（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1196"
+        },
+        {
+          "n": 93,
+          "front": "emergency",
+          "ipa": "/ɪˈmɜːrdʒənsi/",
+          "back": "緊急事態（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1197"
+        },
+        {
+          "n": 94,
+          "front": "encourage",
+          "ipa": "/ɪnˈkɜːrɪdʒ/",
+          "back": "励ます、促す（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1198"
+        },
+        {
+          "n": 95,
+          "front": "entertain",
+          "ipa": "/ˌentərˈteɪn/",
+          "back": "楽しませる、もてなす（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1199"
+        },
+        {
+          "n": 96,
+          "front": "equipment",
+          "ipa": "/ɪˈkwɪpmənt/",
+          "back": "設備、装備（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1200"
+        },
+        {
+          "n": 97,
+          "front": "especially",
+          "ipa": "/ɪˈspeʃəli/",
+          "back": "特に（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1201"
+        },
+        {
+          "n": 98,
+          "front": "exchange",
+          "ipa": "/ɪksˈtʃeɪndʒ/",
+          "back": "交換する、交流（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1203"
+        },
+        {
+          "n": 99,
+          "front": "exhibition",
+          "ipa": "/ˌeksɪˈbɪʃn/",
+          "back": "展示・展覧会（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1204"
+        },
+        {
+          "n": 100,
+          "front": "explanation",
+          "ipa": "/ˌekspləˈneɪʃn/",
+          "back": "説明（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1205"
+        },
+        {
+          "n": 101,
+          "front": "facility",
+          "ipa": "/fəˈsɪləti/",
+          "back": "施設（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1206"
+        },
+        {
+          "n": 102,
+          "front": "familiar",
+          "ipa": "/fəˈmɪljər/",
+          "back": "よく知っている、なじみのある（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1207"
+        },
+        {
+          "n": 103,
+          "front": "fascinate",
+          "ipa": "/ˈfæsɪˌneɪt/",
+          "back": "魅了する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1208"
+        },
+        {
+          "n": 104,
+          "front": "festival",
+          "ipa": "/ˈfestəvl/",
+          "back": "祭り・祝祭（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1209"
+        },
+        {
+          "n": 105,
+          "front": "fortunately",
+          "ipa": "/ˈfɔːrtʃənətli/",
+          "back": "幸運にも（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1210"
+        },
+        {
+          "n": 106,
+          "front": "frequent",
+          "ipa": "/ˈfriːkwənt/",
+          "back": "頻繁な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1211"
+        },
+        {
+          "n": 107,
+          "front": "frequently",
+          "ipa": "/ˈfriːkwəntli/",
+          "back": "頻繁に（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1212"
+        },
+        {
+          "n": 108,
+          "front": "function",
+          "ipa": "/ˈfʌŋkʃn/",
+          "back": "機能、働く（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1213"
+        },
+        {
+          "n": 109,
+          "front": "furniture",
+          "ipa": "/ˈfɜːrnɪtʃər/",
+          "back": "家具（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1214"
+        },
+        {
+          "n": 110,
+          "front": "generally",
+          "ipa": "/ˈdʒenrəli/",
+          "back": "一般に・概して（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1215"
+        },
+        {
+          "n": 111,
+          "front": "generation",
+          "ipa": "/ˌdʒenəˈreɪʃn/",
+          "back": "世代（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1216"
+        },
+        {
+          "n": 112,
+          "front": "generous",
+          "ipa": "/ˈdʒenərəs/",
+          "back": "気前のよい、寛大な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1217"
+        },
+        {
+          "n": 113,
+          "front": "graduate",
+          "ipa": "/ˈɡrædʒueɪt; 名詞 ˈɡrædʒuət/",
+          "back": "卒業する、卒業生（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1218"
+        },
+        {
+          "n": 114,
+          "front": "grateful",
+          "ipa": "/ˈɡreɪtfl/",
+          "back": "感謝している（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1219"
+        },
+        {
+          "n": 115,
+          "front": "guarantee",
+          "ipa": "/ˌɡærənˈtiː/",
+          "back": "保証する、保証（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1220"
+        },
+        {
+          "n": 116,
+          "front": "headline",
+          "ipa": "/ˈhedlaɪn/",
+          "back": "見出し（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1221"
+        },
+        {
+          "n": 117,
+          "front": "highlight",
+          "ipa": "/ˈhaɪlaɪt/",
+          "back": "強調する、目立たせる；見どころ・ハイライト（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1222"
+        },
+        {
+          "n": 118,
+          "front": "immediate",
+          "ipa": "/ɪˈmiːdiət/",
+          "back": "即座の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1223"
+        },
+        {
+          "n": 119,
+          "front": "industry",
+          "ipa": "/ˈɪndəstri/",
+          "back": "産業、工業（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1224"
+        },
+        {
+          "n": 120,
+          "front": "ingredient",
+          "ipa": "/ɪnˈɡriːdiənt/",
+          "back": "材料、成分（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1225"
+        },
+        {
+          "n": 121,
+          "front": "instruction",
+          "ipa": "/ɪnˈstrʌkʃn/",
+          "back": "指示、説明（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1226"
+        },
+        {
+          "n": 122,
+          "front": "insurance",
+          "ipa": "/ɪnˈʃʊrəns/",
+          "back": "保険（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1227"
+        },
+        {
+          "n": 123,
+          "front": "invention",
+          "ipa": "/ɪnˈvenʃn/",
+          "back": "発明（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1228"
+        },
+        {
+          "n": 124,
+          "front": "landscape",
+          "ipa": "/ˈlændskeɪp/",
+          "back": "風景（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1229"
+        },
+        {
+          "n": 125,
+          "front": "language",
+          "ipa": "/ˈlæŋɡwɪdʒ/",
+          "back": "言語（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1230"
+        },
+        {
+          "n": 126,
+          "front": "lightning",
+          "ipa": "/ˈlaɪtnɪŋ/",
+          "back": "稲妻（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1231"
+        },
+        {
+          "n": 127,
+          "front": "mathematics",
+          "ipa": "/ˌmæθəˈmætɪks/",
+          "back": "数学（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1232"
+        },
+        {
+          "n": 128,
+          "front": "misunderstand",
+          "ipa": "/ˌmɪsʌndərˈstænd/",
+          "back": "誤解する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1233"
+        },
+        {
+          "n": 129,
+          "front": "newspaper",
+          "ipa": "/ˈnuːzpeɪpər/",
+          "back": "新聞（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1235"
+        },
+        {
+          "n": 130,
+          "front": "occupation",
+          "ipa": "/ˌɑːkjuˈpeɪʃn/",
+          "back": "職業；占領（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1236"
+        },
+        {
+          "n": 131,
+          "front": "opportunity",
+          "ipa": "/ˌɑːpərˈtuːnəti/",
+          "back": "機会（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1237"
+        },
+        {
+          "n": 132,
+          "front": "orchestra",
+          "ipa": "/ˈɔːrkɪstrə/",
+          "back": "管弦楽団（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1238"
+        },
+        {
+          "n": 133,
+          "front": "overnight",
+          "ipa": "/ˌoʊvərˈnaɪt/",
+          "back": "一晩、一夜にして；一泊の・夜通しの（副詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1239"
+        },
+        {
+          "n": 134,
+          "front": "particular",
+          "ipa": "/pərˈtɪkjələr/",
+          "back": "特定の、特別な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1240"
+        },
+        {
+          "n": 135,
+          "front": "passenger",
+          "ipa": "/ˈpæsɪndʒər/",
+          "back": "乗客（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1241"
+        },
+        {
+          "n": 136,
+          "front": "permission",
+          "ipa": "/pərˈmɪʃn/",
+          "back": "許可（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1242"
+        },
+        {
+          "n": 137,
+          "front": "population",
+          "ipa": "/ˌpɑːpjuˈleɪʃn/",
+          "back": "人口（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1243"
+        },
+        {
+          "n": 138,
+          "front": "practical",
+          "ipa": "/ˈpræktɪkl/",
+          "back": "実用的な、実際的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1244"
+        },
+        {
+          "n": 139,
+          "front": "pronunciation",
+          "ipa": "/prəˌnʌnsiˈeɪʃn/",
+          "back": "発音（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1245"
+        },
+        {
+          "n": 140,
+          "front": "refrigerator",
+          "ipa": "/rɪˈfrɪdʒəreɪtər/",
+          "back": "冷蔵庫（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1246"
+        },
+        {
+          "n": 141,
+          "front": "regularly",
+          "ipa": "/ˈreɡjələrli/",
+          "back": "定期的に・規則正しく（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1247"
+        },
+        {
+          "n": 142,
+          "front": "satellite",
+          "ipa": "/ˈsætəlaɪt/",
+          "back": "衛星、人工衛星（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1248"
+        },
+        {
+          "n": 143,
+          "front": "situation",
+          "ipa": "/ˌsɪtʃuˈeɪʃn/",
+          "back": "状況（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1249"
+        },
+        {
+          "n": 144,
+          "front": "supermarket",
+          "ipa": "/ˈsuːpərmɑːrkɪt/",
+          "back": "スーパーマーケット（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1250"
+        },
+        {
+          "n": 145,
+          "front": "telescope",
+          "ipa": "/ˈtelɪskoʊp/",
+          "back": "望遠鏡（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1251"
+        },
+        {
+          "n": 146,
+          "front": "temperature",
+          "ipa": "/ˈtemprətʃər/",
+          "back": "気温、温度（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1252"
+        },
+        {
+          "n": 147,
+          "front": "temporary",
+          "ipa": "/ˈtempəreri/",
+          "back": "一時的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1253"
+        },
+        {
+          "n": 148,
+          "front": "translate",
+          "ipa": "/trænzˈleɪt/",
+          "back": "翻訳する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1254"
+        },
+        {
+          "n": 149,
+          "front": "transport",
+          "ipa": "/trænˈspɔːrt; 名詞 ˈtrænspɔːrt/",
+          "back": "輸送する；輸送・交通手段（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1255"
+        },
+        {
+          "n": 150,
+          "front": "vocabulary",
+          "ipa": "/voʊˈkæbjəleri/",
+          "back": "語彙（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1256"
+        },
+        {
+          "n": 151,
+          "front": "volunteer",
+          "ipa": "/ˌvɑːlənˈtɪr/",
+          "back": "ボランティア；志願する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1257"
+        },
+        {
+          "n": 152,
+          "front": "worldwide",
+          "ipa": "/ˌwɜːrldˈwaɪd/",
+          "back": "世界中の；世界的に（形容詞・副詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1258"
+        },
+        {
+          "n": 153,
+          "front": "concentrate",
+          "ipa": "/ˈkɑːnsntreɪt/",
+          "back": "集中する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1259"
+        },
+        {
+          "n": 154,
+          "front": "confer",
+          "ipa": "/kənˈfɜːr/",
+          "back": "協議する、授与する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1260"
+        },
+        {
+          "n": 155,
+          "front": "conference",
+          "ipa": "/ˈkɑːnfərəns/",
+          "back": "会議・協議会（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1261"
+        },
+        {
+          "n": 156,
+          "front": "confidence",
+          "ipa": "/ˈkɑːnfɪdəns/",
+          "back": "自信・信頼（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1262"
+        },
+        {
+          "n": 157,
+          "front": "confirm",
+          "ipa": "/kənˈfɜːrm/",
+          "back": "確認する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1263"
+        },
+        {
+          "n": 158,
+          "front": "congestion",
+          "ipa": "/kənˈdʒestʃən/",
+          "back": "混雑・渋滞（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1264"
+        },
+        {
+          "n": 159,
+          "front": "conscious",
+          "ipa": "/ˈkɑːnʃəs/",
+          "back": "意識している（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1265"
+        },
+        {
+          "n": 160,
+          "front": "consensus",
+          "ipa": "/kənˈsensəs/",
+          "back": "合意、意見の一致（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1266"
+        },
+        {
+          "n": 161,
+          "front": "consistent",
+          "ipa": "/kənˈsɪstənt/",
+          "back": "一貫した、矛盾しない（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1267"
+        },
+        {
+          "n": 162,
+          "front": "constant",
+          "ipa": "/ˈkɑːnstənt/",
+          "back": "絶え間ない、一定の；定数（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1268"
+        },
+        {
+          "n": 163,
+          "front": "construct",
+          "ipa": "/kənˈstrʌkt/",
+          "back": "構築する、組み立てる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1269"
+        },
+        {
+          "n": 164,
+          "front": "consume",
+          "ipa": "/kənˈsuːm/",
+          "back": "消費する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1270"
+        },
+        {
+          "n": 165,
+          "front": "consumer",
+          "ipa": "/kənˈsuːmər/",
+          "back": "消費者（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1271"
+        },
+        {
+          "n": 166,
+          "front": "consumption",
+          "ipa": "/kənˈsʌmpʃn/",
+          "back": "消費（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1272"
+        },
+        {
+          "n": 167,
+          "front": "contribution",
+          "ipa": "/ˌkɑːntrɪˈbjuːʃn/",
+          "back": "貢献、寄与（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1273"
+        },
+        {
+          "n": 168,
+          "front": "convention",
+          "ipa": "/kənˈvenʃn/",
+          "back": "慣習、大会、条約（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1274"
+        },
+        {
+          "n": 169,
+          "front": "convince",
+          "ipa": "/kənˈvɪns/",
+          "back": "納得させる、確信させる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1275"
+        },
+        {
+          "n": 170,
+          "front": "cooperation",
+          "ipa": "/koʊˌɑːpəˈreɪʃn/",
+          "back": "協力（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1276"
+        },
+        {
+          "n": 171,
+          "front": "coordinate",
+          "ipa": "/koʊˈɔːrdɪneɪt/（動詞）・/koʊˈɔːrdɪnət/（名詞）",
+          "back": "調整する、連携させる；座標（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1277"
+        },
+        {
+          "n": 172,
+          "front": "correctly",
+          "ipa": "/kəˈrektli/",
+          "back": "正しく（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1278"
+        },
+        {
+          "n": 173,
+          "front": "correspond",
+          "ipa": "/ˌkɔːrəˈspɑːnd/",
+          "back": "一致する、対応する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1279"
+        },
+        {
+          "n": 174,
+          "front": "creativity",
+          "ipa": "/ˌkriːeɪˈtɪvəti/",
+          "back": "創造性（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1280"
+        },
+        {
+          "n": 175,
+          "front": "crisis",
+          "ipa": "/ˈkraɪsɪs/",
+          "back": "危機（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1281"
+        },
+        {
+          "n": 176,
+          "front": "criterion",
+          "ipa": "/kraɪˈtɪriən/",
+          "back": "基準（名詞、複数形 criteria）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1282"
+        },
+        {
+          "n": 177,
+          "front": "curiosity",
+          "ipa": "/ˌkjʊriˈɑːsəti/",
+          "back": "好奇心（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1283"
+        },
+        {
+          "n": 178,
+          "front": "currency",
+          "ipa": "/ˈkɜːrənsi/",
+          "back": "通貨（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1284"
+        },
+        {
+          "n": 179,
+          "front": "debate",
+          "ipa": "/dɪˈbeɪt/",
+          "back": "討論、議論；討論する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1285"
+        },
+        {
+          "n": 180,
+          "front": "decade",
+          "ipa": "/ˈdekeɪd/",
+          "back": "10年間（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1286"
+        },
+        {
+          "n": 181,
+          "front": "declare",
+          "ipa": "/dɪˈkler/",
+          "back": "宣言する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1287"
+        },
+        {
+          "n": 182,
+          "front": "dedicate",
+          "ipa": "/ˈdedɪkeɪt/",
+          "back": "捧げる（dedicate oneself toで専念する）（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1288"
+        },
+        {
+          "n": 183,
+          "front": "definite",
+          "ipa": "/ˈdefɪnət/",
+          "back": "明確な、確かな（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1289"
+        },
+        {
+          "n": 184,
+          "front": "democracy",
+          "ipa": "/dɪˈmɑːkrəsi/",
+          "back": "民主主義（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1290"
+        },
+        {
+          "n": 185,
+          "front": "dense",
+          "ipa": "/dens/",
+          "back": "密集した、濃い（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1291"
+        },
+        {
+          "n": 186,
+          "front": "deposit",
+          "ipa": "/dɪˈpɑːzɪt/",
+          "back": "預金；預ける（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1292"
+        },
+        {
+          "n": 187,
+          "front": "description",
+          "ipa": "/dɪˈskrɪpʃn/",
+          "back": "説明・描写（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1293"
+        },
+        {
+          "n": 188,
+          "front": "deserve",
+          "ipa": "/dɪˈzɜːrv/",
+          "back": "〜に値する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1294"
+        },
+        {
+          "n": 189,
+          "front": "destroy",
+          "ipa": "/dɪˈstrɔɪ/",
+          "back": "破壊する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1295"
+        },
+        {
+          "n": 190,
+          "front": "detect",
+          "ipa": "/dɪˈtekt/",
+          "back": "検出する、見つける（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1296"
+        },
+        {
+          "n": 191,
+          "front": "devote",
+          "ipa": "/dɪˈvoʊt/",
+          "back": "捧げる（devote oneself toで専念する）（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-13.html#e1297"
+        },
+        {
+          "n": 192,
+          "front": "diabetes",
+          "ipa": "/ˌdaɪəˈbiːtiːz/",
+          "back": "糖尿病（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1298"
+        },
+        {
+          "n": 193,
+          "front": "diagnose",
+          "ipa": "/ˈdaɪəɡnoʊs/",
+          "back": "診断する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1299"
+        },
+        {
+          "n": 194,
+          "front": "diagnosis",
+          "ipa": "/ˌdaɪəɡˈnoʊsɪs/",
+          "back": "診断（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1300"
+        },
+        {
+          "n": 195,
+          "front": "dialogue",
+          "ipa": "/ˈdaɪəlɔːɡ/",
+          "back": "対話、会話（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1301"
+        },
+        {
+          "n": 196,
+          "front": "difficulty",
+          "ipa": "/ˈdɪfɪkəlti/",
+          "back": "困難・難しさ（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1302"
+        },
+        {
+          "n": 197,
+          "front": "digest",
+          "ipa": "/daɪˈdʒest/（動詞）・/ˈdaɪdʒest/（名詞）",
+          "back": "消化する；要約（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1303"
+        },
+        {
+          "n": 198,
+          "front": "direct",
+          "ipa": "/dəˈrekt/",
+          "back": "直接の；向ける（形容詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1304"
+        },
+        {
+          "n": 199,
+          "front": "disability",
+          "ipa": "/ˌdɪsəˈbɪləti/",
+          "back": "障害（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1305"
+        },
+        {
+          "n": 200,
+          "front": "disadvantage",
+          "ipa": "/ˌdɪsədˈvæntɪdʒ/",
+          "back": "不利・欠点（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1306"
+        },
+        {
+          "n": 201,
+          "front": "discipline",
+          "ipa": "/ˈdɪsəplɪn/",
+          "back": "規律；学問分野（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1307"
+        },
+        {
+          "n": 202,
+          "front": "disclose",
+          "ipa": "/dɪsˈkloʊz/",
+          "back": "明らかにする、開示する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1308"
+        },
+        {
+          "n": 203,
+          "front": "dismiss",
+          "ipa": "/dɪsˈmɪs/",
+          "back": "退ける、解雇する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1309"
+        },
+        {
+          "n": 204,
+          "front": "dispose",
+          "ipa": "/dɪˈspoʊz/",
+          "back": "配置する（dispose ofで処分する）（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1310"
+        },
+        {
+          "n": 205,
+          "front": "distinct",
+          "ipa": "/dɪˈstɪŋkt/",
+          "back": "はっきりした、異なる（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1311"
+        },
+        {
+          "n": 206,
+          "front": "distribute",
+          "ipa": "/dɪˈstrɪbjuːt/",
+          "back": "分配する、分布させる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1312"
+        },
+        {
+          "n": 207,
+          "front": "district",
+          "ipa": "/ˈdɪstrɪkt/",
+          "back": "地区・区域（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1313"
+        },
+        {
+          "n": 208,
+          "front": "disturb",
+          "ipa": "/dɪˈstɜːrb/",
+          "back": "邪魔する、乱す（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1314"
+        },
+        {
+          "n": 209,
+          "front": "dominate",
+          "ipa": "/ˈdɑːmɪneɪt/",
+          "back": "支配する、目立つ（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1315"
+        },
+        {
+          "n": 210,
+          "front": "donate",
+          "ipa": "/ˈdoʊneɪt/",
+          "back": "寄付する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1316"
+        },
+        {
+          "n": 211,
+          "front": "doubtful",
+          "ipa": "/ˈdaʊtfəl/",
+          "back": "疑わしい、不確かな（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1317"
+        },
+        {
+          "n": 212,
+          "front": "dramatic",
+          "ipa": "/drəˈmætɪk/",
+          "back": "劇的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1318"
+        },
+        {
+          "n": 213,
+          "front": "drought",
+          "ipa": "/draʊt/",
+          "back": "干ばつ（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1319"
+        },
+        {
+          "n": 214,
+          "front": "dynamic",
+          "ipa": "/daɪˈnæmɪk/",
+          "back": "動的な、活発な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1320"
+        },
+        {
+          "n": 215,
+          "front": "ecosystem",
+          "ipa": "/ˈiːkoʊˌsɪstəm/",
+          "back": "生態系（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1321"
+        },
+        {
+          "n": 216,
+          "front": "effectively",
+          "ipa": "/ɪˈfektɪvli/",
+          "back": "効果的に・事実上（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1322"
+        },
+        {
+          "n": 217,
+          "front": "efficiency",
+          "ipa": "/ɪˈfɪʃənsi/",
+          "back": "効率（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1323"
+        },
+        {
+          "n": 218,
+          "front": "efficient",
+          "ipa": "/ɪˈfɪʃənt/",
+          "back": "効率的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1324"
+        },
+        {
+          "n": 219,
+          "front": "elect",
+          "ipa": "/ɪˈlekt/",
+          "back": "選出する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1325"
+        },
+        {
+          "n": 220,
+          "front": "electronic",
+          "ipa": "/ɪˌlekˈtrɑːnɪk/",
+          "back": "電子の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1326"
+        },
+        {
+          "n": 221,
+          "front": "eliminate",
+          "ipa": "/ɪˈlɪmɪneɪt/",
+          "back": "取り除く、排除する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1327"
+        },
+        {
+          "n": 222,
+          "front": "embrace",
+          "ipa": "/ɪmˈbreɪs/",
+          "back": "抱きしめる、受け入れる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1328"
+        },
+        {
+          "n": 223,
+          "front": "emission",
+          "ipa": "/ɪˈmɪʃən/",
+          "back": "排出（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1329"
+        },
+        {
+          "n": 224,
+          "front": "employment",
+          "ipa": "/ɪmˈplɔɪmənt/",
+          "back": "雇用（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1330"
+        },
+        {
+          "n": 225,
+          "front": "encounter",
+          "ipa": "/ɪnˈkaʊntər/",
+          "back": "出会う、遭遇する；遭遇、出会い（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1331"
+        },
+        {
+          "n": 226,
+          "front": "endanger",
+          "ipa": "/ɪnˈdeɪndʒər/",
+          "back": "危険にさらす（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1332"
+        },
+        {
+          "n": 227,
+          "front": "endangered",
+          "ipa": "/ɪnˈdeɪndʒərd/",
+          "back": "絶滅の危機にある（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1333"
+        },
+        {
+          "n": 228,
+          "front": "engage",
+          "ipa": "/ɪnˈɡeɪdʒ/",
+          "back": "従事する、引きつける（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1334"
+        },
+        {
+          "n": 229,
+          "front": "enhance",
+          "ipa": "/ɪnˈhæns/",
+          "back": "高める、向上させる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1335"
+        },
+        {
+          "n": 230,
+          "front": "enormous",
+          "ipa": "/ɪˈnɔːrməs/",
+          "back": "巨大な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1336"
+        },
+        {
+          "n": 231,
+          "front": "enthusiasm",
+          "ipa": "/ɪnˈθuːziˌæzəm/",
+          "back": "熱意（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1337"
+        },
+        {
+          "n": 232,
+          "front": "equality",
+          "ipa": "/iˈkwɑːləti/",
+          "back": "平等（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1338"
+        },
+        {
+          "n": 233,
+          "front": "equate",
+          "ipa": "/ɪˈkweɪt/",
+          "back": "同等とみなす（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1339"
+        },
+        {
+          "n": 234,
+          "front": "establish",
+          "ipa": "/ɪˈstæblɪʃ/",
+          "back": "設立する、確立する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1340"
+        },
+        {
+          "n": 235,
+          "front": "ethnic",
+          "ipa": "/ˈeθnɪk/",
+          "back": "民族の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1341"
+        },
+        {
+          "n": 236,
+          "front": "evaluation",
+          "ipa": "/ɪˌvæljuˈeɪʃən/",
+          "back": "評価（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1342"
+        },
+        {
+          "n": 237,
+          "front": "evolve",
+          "ipa": "/ɪˈvɑːlv/",
+          "back": "進化する、発展する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1343"
+        },
+        {
+          "n": 238,
+          "front": "exception",
+          "ipa": "/ɪkˈsepʃən/",
+          "back": "例外（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1344"
+        },
+        {
+          "n": 239,
+          "front": "excessive",
+          "ipa": "/ɪkˈsesɪv/",
+          "back": "過度の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1345"
+        },
+        {
+          "n": 240,
+          "front": "excitement",
+          "ipa": "/ɪkˈsaɪtmənt/",
+          "back": "興奮・わくわく感（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1346"
+        },
+        {
+          "n": 241,
+          "front": "exhaust",
+          "ipa": "/ɪɡˈzɔːst/",
+          "back": "使い果たす、疲れ果てさせる；排気ガス（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1347"
+        },
+        {
+          "n": 242,
+          "front": "exhibit",
+          "ipa": "/ɪɡˈzɪbɪt/",
+          "back": "展示する、展示品（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1348"
+        },
+        {
+          "n": 243,
+          "front": "exist",
+          "ipa": "/ɪɡˈzɪst/",
+          "back": "存在する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1349"
+        },
+        {
+          "n": 244,
+          "front": "expand",
+          "ipa": "/ɪkˈspænd/",
+          "back": "拡大する、広がる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1350"
+        },
+        {
+          "n": 245,
+          "front": "expectation",
+          "ipa": "/ˌekspekˈteɪʃən/",
+          "back": "期待・予想（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1351"
+        },
+        {
+          "n": 246,
+          "front": "explode",
+          "ipa": "/ɪkˈsploʊd/",
+          "back": "爆発する、急増する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1352"
+        },
+        {
+          "n": 247,
+          "front": "expose",
+          "ipa": "/ɪkˈspoʊz/",
+          "back": "さらす、明らかにする（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1353"
+        },
+        {
+          "n": 248,
+          "front": "extend",
+          "ipa": "/ɪkˈstend/",
+          "back": "延ばす、広げる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1354"
+        },
+        {
+          "n": 249,
+          "front": "external",
+          "ipa": "/ɪkˈstɜːrnəl/",
+          "back": "外部の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1355"
+        },
+        {
+          "n": 250,
+          "front": "extinction",
+          "ipa": "/ɪkˈstɪŋkʃən/",
+          "back": "絶滅（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1356"
+        },
+        {
+          "n": 251,
+          "front": "extreme",
+          "ipa": "/ɪkˈstriːm/",
+          "back": "極端な、極度の；極限（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1357"
+        },
+        {
+          "n": 252,
+          "front": "fabric",
+          "ipa": "/ˈfæbrɪk/",
+          "back": "布地、構造（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1358"
+        },
+        {
+          "n": 253,
+          "front": "faith",
+          "ipa": "/feɪθ/",
+          "back": "信頼、信念（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1359"
+        },
+        {
+          "n": 254,
+          "front": "fascinating",
+          "ipa": "/ˈfæsɪneɪtɪŋ/",
+          "back": "人を魅了するほど面白い、魅力的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1360"
+        },
+        {
+          "n": 255,
+          "front": "fatal",
+          "ipa": "/ˈfeɪtəl/",
+          "back": "致命的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1361"
+        },
+        {
+          "n": 256,
+          "front": "fatigue",
+          "ipa": "/fəˈtiːɡ/",
+          "back": "疲労（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1362"
+        },
+        {
+          "n": 257,
+          "front": "federal",
+          "ipa": "/ˈfedərəl/",
+          "back": "連邦の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1363"
+        },
+        {
+          "n": 258,
+          "front": "feedback",
+          "ipa": "/ˈfiːdbæk/",
+          "back": "反応、意見（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1364"
+        },
+        {
+          "n": 259,
+          "front": "fellow",
+          "ipa": "/ˈfeloʊ/",
+          "back": "仲間の、仲間（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1365"
+        },
+        {
+          "n": 260,
+          "front": "fewer",
+          "ipa": "/ˈfjuːər/",
+          "back": "より少ない（数えられるもの）（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1366"
+        },
+        {
+          "n": 261,
+          "front": "fiction",
+          "ipa": "/ˈfɪkʃən/",
+          "back": "小説、作り話（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1367"
+        },
+        {
+          "n": 262,
+          "front": "fierce",
+          "ipa": "/fɪrs/",
+          "back": "激しい、獰猛な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1368"
+        },
+        {
+          "n": 263,
+          "front": "filter",
+          "ipa": "/ˈfɪltər/",
+          "back": "ろ過する、フィルター（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1369"
+        },
+        {
+          "n": 264,
+          "front": "finance",
+          "ipa": "/ˈfaɪnæns/",
+          "back": "財政、金融；資金を供給する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1370"
+        },
+        {
+          "n": 265,
+          "front": "flexible",
+          "ipa": "/ˈfleksəbəl/",
+          "back": "柔軟な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1371"
+        },
+        {
+          "n": 266,
+          "front": "float",
+          "ipa": "/floʊt/",
+          "back": "浮く、漂う（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1372"
+        },
+        {
+          "n": 267,
+          "front": "flourish",
+          "ipa": "/ˈflɜːrɪʃ/",
+          "back": "繁栄する、栄える（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1373"
+        },
+        {
+          "n": 268,
+          "front": "fluent",
+          "ipa": "/ˈfluːənt/",
+          "back": "流暢な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1374"
+        },
+        {
+          "n": 269,
+          "front": "forecast",
+          "ipa": "/ˈfɔːrkæst/",
+          "back": "予報する、予報（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1375"
+        },
+        {
+          "n": 270,
+          "front": "formal",
+          "ipa": "/ˈfɔːrməl/",
+          "back": "公式の、形式的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1376"
+        },
+        {
+          "n": 271,
+          "front": "formula",
+          "ipa": "/ˈfɔːrmjələ/",
+          "back": "公式、方式（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1377"
+        },
+        {
+          "n": 272,
+          "front": "fossil",
+          "ipa": "/ˈfɑːsəl/",
+          "back": "化石（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1378"
+        },
+        {
+          "n": 273,
+          "front": "fragile",
+          "ipa": "/ˈfrædʒəl/",
+          "back": "壊れやすい、もろい（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1379"
+        },
+        {
+          "n": 274,
+          "front": "framework",
+          "ipa": "/ˈfreɪmwɜːrk/",
+          "back": "枠組み、骨組み（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1380"
+        },
+        {
+          "n": 275,
+          "front": "freeze",
+          "ipa": "/friːz/",
+          "back": "凍る、凍らせる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1381"
+        },
+        {
+          "n": 276,
+          "front": "frighten",
+          "ipa": "/ˈfraɪtən/",
+          "back": "怖がらせる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1382"
+        },
+        {
+          "n": 277,
+          "front": "frontier",
+          "ipa": "/frʌnˈtɪr/",
+          "back": "辺境、最先端（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1383"
+        },
+        {
+          "n": 278,
+          "front": "frustrate",
+          "ipa": "/ˈfrʌstreɪt/",
+          "back": "いらだたせる、妨げる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1384"
+        },
+        {
+          "n": 279,
+          "front": "fulfill",
+          "ipa": "/fʊlˈfɪl/",
+          "back": "果たす、満たす（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1385"
+        },
+        {
+          "n": 280,
+          "front": "galaxy",
+          "ipa": "/ˈɡæləksi/",
+          "back": "銀河（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1386"
+        },
+        {
+          "n": 281,
+          "front": "gender",
+          "ipa": "/ˈdʒendər/",
+          "back": "性別（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1387"
+        },
+        {
+          "n": 282,
+          "front": "generate",
+          "ipa": "/ˈdʒenəreɪt/",
+          "back": "生み出す、発生させる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1388"
+        },
+        {
+          "n": 283,
+          "front": "genius",
+          "ipa": "/ˈdʒiːniəs/",
+          "back": "天才（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1389"
+        },
+        {
+          "n": 284,
+          "front": "genuine",
+          "ipa": "/ˈdʒenjuɪn/",
+          "back": "本物の、心からの（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1390"
+        },
+        {
+          "n": 285,
+          "front": "geography",
+          "ipa": "/dʒiˈɑːɡrəfi/",
+          "back": "地理（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1391"
+        },
+        {
+          "n": 286,
+          "front": "gesture",
+          "ipa": "/ˈdʒestʃər/",
+          "back": "身振り、しぐさ（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1392"
+        },
+        {
+          "n": 287,
+          "front": "glacier",
+          "ipa": "/ˈɡleɪʃər/",
+          "back": "氷河（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1393"
+        },
+        {
+          "n": 288,
+          "front": "glance",
+          "ipa": "/ɡlæns/",
+          "back": "ちらりと見る；一目（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1394"
+        },
+        {
+          "n": 289,
+          "front": "glimpse",
+          "ipa": "/ɡlɪmps/",
+          "back": "ちらりと見ること；ちらりと見る（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1395"
+        },
+        {
+          "n": 290,
+          "front": "gloomy",
+          "ipa": "/ˈɡluːmi/",
+          "back": "暗い、憂鬱な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1396"
+        },
+        {
+          "n": 291,
+          "front": "glory",
+          "ipa": "/ˈɡlɔːri/",
+          "back": "栄光（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-14.html#e1397"
+        },
+        {
+          "n": 292,
+          "front": "gorgeous",
+          "ipa": "/ˈɡɔːrdʒəs/",
+          "back": "豪華な、素敵な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1398"
+        },
+        {
+          "n": 293,
+          "front": "gossip",
+          "ipa": "/ˈɡɑːsɪp/",
+          "back": "うわさ話；うわさ話をする（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1399"
+        },
+        {
+          "n": 294,
+          "front": "governor",
+          "ipa": "/ˈɡʌvərnər/",
+          "back": "知事、統治者（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1400"
+        },
+        {
+          "n": 295,
+          "front": "gradual",
+          "ipa": "/ˈɡrædʒuəl/",
+          "back": "徐々の、段階的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1401"
+        },
+        {
+          "n": 296,
+          "front": "grant",
+          "ipa": "/ɡrænt/",
+          "back": "許可する、与える；補助金（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1402"
+        },
+        {
+          "n": 297,
+          "front": "grasp",
+          "ipa": "/ɡræsp/",
+          "back": "つかむ、理解する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1403"
+        },
+        {
+          "n": 298,
+          "front": "gratitude",
+          "ipa": "/ˈɡrætɪtuːd/",
+          "back": "感謝（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1404"
+        },
+        {
+          "n": 299,
+          "front": "gravity",
+          "ipa": "/ˈɡrævəti/",
+          "back": "重力、重大さ（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1405"
+        },
+        {
+          "n": 300,
+          "front": "greed",
+          "ipa": "/ɡriːd/",
+          "back": "強欲、貪欲（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1406"
+        },
+        {
+          "n": 301,
+          "front": "greedy",
+          "ipa": "/ˈɡriːdi/",
+          "back": "欲張りな（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1407"
+        },
+        {
+          "n": 302,
+          "front": "greenhouse",
+          "ipa": "/ˈɡriːnhaʊs/",
+          "back": "温室（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1408"
+        },
+        {
+          "n": 303,
+          "front": "grief",
+          "ipa": "/ɡriːf/",
+          "back": "深い悲しみ（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1409"
+        },
+        {
+          "n": 304,
+          "front": "guideline",
+          "ipa": "/ˈɡaɪdlaɪn/",
+          "back": "指針、ガイドライン（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1410"
+        },
+        {
+          "n": 305,
+          "front": "habitat",
+          "ipa": "/ˈhæbɪtæt/",
+          "back": "生息地（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1411"
+        },
+        {
+          "n": 306,
+          "front": "habitual",
+          "ipa": "/həˈbɪtʃuəl/",
+          "back": "習慣的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1412"
+        },
+        {
+          "n": 307,
+          "front": "hardware",
+          "ipa": "/ˈhɑːrdwer/",
+          "back": "ハードウェア・機器（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1413"
+        },
+        {
+          "n": 308,
+          "front": "harmony",
+          "ipa": "/ˈhɑːrməni/",
+          "back": "調和（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1414"
+        },
+        {
+          "n": 309,
+          "front": "harvest",
+          "ipa": "/ˈhɑːrvɪst/",
+          "back": "収穫、収穫物；収穫する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1415"
+        },
+        {
+          "n": 310,
+          "front": "hazard",
+          "ipa": "/ˈhæzərd/",
+          "back": "危険、危害（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1416"
+        },
+        {
+          "n": 311,
+          "front": "heaven",
+          "ipa": "/ˈhevən/",
+          "back": "天国（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1417"
+        },
+        {
+          "n": 312,
+          "front": "heavily",
+          "ipa": "/ˈhevɪli/",
+          "back": "激しく、重く（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1418"
+        },
+        {
+          "n": 313,
+          "front": "hesitate",
+          "ipa": "/ˈhezɪteɪt/",
+          "back": "ためらう（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1419"
+        },
+        {
+          "n": 314,
+          "front": "homeless",
+          "ipa": "/ˈhoʊmləs/",
+          "back": "ホームレスの（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1420"
+        },
+        {
+          "n": 315,
+          "front": "honor",
+          "ipa": "/ˈɑːnər/",
+          "back": "名誉、敬意；敬意を表する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1421"
+        },
+        {
+          "n": 316,
+          "front": "horizon",
+          "ipa": "/həˈraɪzən/",
+          "back": "地平線、水平線（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1422"
+        },
+        {
+          "n": 317,
+          "front": "horizontal",
+          "ipa": "/ˌhɔːrɪˈzɑːntəl/",
+          "back": "水平の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1423"
+        },
+        {
+          "n": 318,
+          "front": "hospitality",
+          "ipa": "/ˌhɑːspɪˈtæləti/",
+          "back": "もてなし（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1424"
+        },
+        {
+          "n": 319,
+          "front": "humble",
+          "ipa": "/ˈhʌmbəl/",
+          "back": "謙虚な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1425"
+        },
+        {
+          "n": 320,
+          "front": "humid",
+          "ipa": "/ˈhjuːmɪd/",
+          "back": "湿気の多い（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1426"
+        },
+        {
+          "n": 321,
+          "front": "hygiene",
+          "ipa": "/ˈhaɪdʒiːn/",
+          "back": "衛生（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1427"
+        },
+        {
+          "n": 322,
+          "front": "ideal",
+          "ipa": "/aɪˈdiːəl/",
+          "back": "理想的な；理想（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1428"
+        },
+        {
+          "n": 323,
+          "front": "identical",
+          "ipa": "/aɪˈdentɪkəl/",
+          "back": "同一の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1429"
+        },
+        {
+          "n": 324,
+          "front": "illegal",
+          "ipa": "/ɪˈliːɡəl/",
+          "back": "違法な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1430"
+        },
+        {
+          "n": 325,
+          "front": "imitate",
+          "ipa": "/ˈɪmɪteɪt/",
+          "back": "まねる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1431"
+        },
+        {
+          "n": 326,
+          "front": "immigrant",
+          "ipa": "/ˈɪmɪɡrənt/",
+          "back": "移民（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1432"
+        },
+        {
+          "n": 327,
+          "front": "immigration",
+          "ipa": "/ˌɪmɪˈɡreɪʃən/",
+          "back": "移住・移民の流入（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1433"
+        },
+        {
+          "n": 328,
+          "front": "implement",
+          "ipa": "/ˈɪmplɪment/",
+          "back": "実施する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1434"
+        },
+        {
+          "n": 329,
+          "front": "improvement",
+          "ipa": "/ɪmˈpruːvmənt/",
+          "back": "改善・上達（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1435"
+        },
+        {
+          "n": 330,
+          "front": "incident",
+          "ipa": "/ˈɪnsɪdənt/",
+          "back": "事件、出来事（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1436"
+        },
+        {
+          "n": 331,
+          "front": "independence",
+          "ipa": "/ˌɪndɪˈpendəns/",
+          "back": "独立・自立（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1437"
+        },
+        {
+          "n": 332,
+          "front": "industrial",
+          "ipa": "/ɪnˈdʌstriəl/",
+          "back": "産業の、工業の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1438"
+        },
+        {
+          "n": 333,
+          "front": "inequality",
+          "ipa": "/ˌɪnɪˈkwɑːləti/",
+          "back": "不平等（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1439"
+        },
+        {
+          "n": 334,
+          "front": "infect",
+          "ipa": "/ɪnˈfekt/",
+          "back": "感染させる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1440"
+        },
+        {
+          "n": 335,
+          "front": "infection",
+          "ipa": "/ɪnˈfekʃən/",
+          "back": "感染（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1441"
+        },
+        {
+          "n": 336,
+          "front": "inflation",
+          "ipa": "/ɪnˈfleɪʃən/",
+          "back": "インフレーション・物価上昇（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1442"
+        },
+        {
+          "n": 337,
+          "front": "initially",
+          "ipa": "/ɪˈnɪʃəli/",
+          "back": "当初は・最初は（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1443"
+        },
+        {
+          "n": 338,
+          "front": "innocent",
+          "ipa": "/ˈɪnəsənt/",
+          "back": "無実の、無邪気な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1444"
+        },
+        {
+          "n": 339,
+          "front": "innovation",
+          "ipa": "/ˌɪnəˈveɪʃən/",
+          "back": "革新（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1445"
+        },
+        {
+          "n": 340,
+          "front": "insight",
+          "ipa": "/ˈɪnsaɪt/",
+          "back": "洞察、見識（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1446"
+        },
+        {
+          "n": 341,
+          "front": "insist",
+          "ipa": "/ɪnˈsɪst/",
+          "back": "主張する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1447"
+        },
+        {
+          "n": 342,
+          "front": "inspect",
+          "ipa": "/ɪnˈspekt/",
+          "back": "検査する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1448"
+        },
+        {
+          "n": 343,
+          "front": "inspire",
+          "ipa": "/ɪnˈspaɪər/",
+          "back": "刺激する、鼓舞する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1449"
+        },
+        {
+          "n": 344,
+          "front": "instance",
+          "ipa": "/ˈɪnstəns/",
+          "back": "例、事例（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1450"
+        },
+        {
+          "n": 345,
+          "front": "instrument",
+          "ipa": "/ˈɪnstrəmənt/",
+          "back": "器具、楽器（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1451"
+        },
+        {
+          "n": 346,
+          "front": "integrate",
+          "ipa": "/ˈɪntɪɡreɪt/",
+          "back": "統合する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1452"
+        },
+        {
+          "n": 347,
+          "front": "interact",
+          "ipa": "/ˌɪntərˈækt/",
+          "back": "相互作用する、交流する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1453"
+        },
+        {
+          "n": 348,
+          "front": "internal",
+          "ipa": "/ɪnˈtɜːrnəl/",
+          "back": "内部の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1454"
+        },
+        {
+          "n": 349,
+          "front": "investment",
+          "ipa": "/ɪnˈvestmənt/",
+          "back": "投資（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1455"
+        },
+        {
+          "n": 350,
+          "front": "isolate",
+          "ipa": "/ˈaɪsəleɪt/",
+          "back": "孤立させる、隔離する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1456"
+        },
+        {
+          "n": 351,
+          "front": "jealous",
+          "ipa": "/ˈdʒeləs/",
+          "back": "嫉妬した（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1457"
+        },
+        {
+          "n": 352,
+          "front": "jewel",
+          "ipa": "/ˈdʒuːəl/",
+          "back": "宝石（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1458"
+        },
+        {
+          "n": 353,
+          "front": "joint",
+          "ipa": "/dʒɔɪnt/",
+          "back": "共同の；関節（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1459"
+        },
+        {
+          "n": 354,
+          "front": "journalist",
+          "ipa": "/ˈdʒɜːrnəlɪst/",
+          "back": "ジャーナリスト（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1460"
+        },
+        {
+          "n": 355,
+          "front": "judgment",
+          "ipa": "/ˈdʒʌdʒmənt/",
+          "back": "判断、判決（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1461"
+        },
+        {
+          "n": 356,
+          "front": "jungle",
+          "ipa": "/ˈdʒʌŋɡəl/",
+          "back": "ジャングル（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1462"
+        },
+        {
+          "n": 357,
+          "front": "justice",
+          "ipa": "/ˈdʒʌstɪs/",
+          "back": "正義、公正（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1463"
+        },
+        {
+          "n": 358,
+          "front": "kindness",
+          "ipa": "/ˈkaɪndnəs/",
+          "back": "親切（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1464"
+        },
+        {
+          "n": 359,
+          "front": "kingdom",
+          "ipa": "/ˈkɪŋdəm/",
+          "back": "王国（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1465"
+        },
+        {
+          "n": 360,
+          "front": "kneel",
+          "ipa": "/niːl/",
+          "back": "ひざまずく（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1466"
+        },
+        {
+          "n": 361,
+          "front": "knight",
+          "ipa": "/naɪt/",
+          "back": "騎士（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1467"
+        },
+        {
+          "n": 362,
+          "front": "labor",
+          "ipa": "/ˈleɪbər/",
+          "back": "労働（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1468"
+        },
+        {
+          "n": 363,
+          "front": "launch",
+          "ipa": "/lɔːntʃ/",
+          "back": "開始する、打ち上げる；発売、打ち上げ（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1469"
+        },
+        {
+          "n": 364,
+          "front": "layer",
+          "ipa": "/ˈleɪər/",
+          "back": "層（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1470"
+        },
+        {
+          "n": 365,
+          "front": "leadership",
+          "ipa": "/ˈliːdərʃɪp/",
+          "back": "指導力（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1471"
+        },
+        {
+          "n": 366,
+          "front": "league",
+          "ipa": "/liːɡ/",
+          "back": "リーグ、連盟（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1472"
+        },
+        {
+          "n": 367,
+          "front": "legislate",
+          "ipa": "/ˈledʒɪsleɪt/",
+          "back": "立法する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1473"
+        },
+        {
+          "n": 368,
+          "front": "length",
+          "ipa": "/leŋθ/",
+          "back": "長さ（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1474"
+        },
+        {
+          "n": 369,
+          "front": "literacy",
+          "ipa": "/ˈlɪtərəsi/",
+          "back": "読み書き能力・リテラシー（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1475"
+        },
+        {
+          "n": 370,
+          "front": "literature",
+          "ipa": "/ˈlɪtərətʃər/",
+          "back": "文学（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1476"
+        },
+        {
+          "n": 371,
+          "front": "lively",
+          "ipa": "/ˈlaɪvli/",
+          "back": "活発な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1477"
+        },
+        {
+          "n": 372,
+          "front": "logic",
+          "ipa": "/ˈlɑːdʒɪk/",
+          "back": "論理（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1478"
+        },
+        {
+          "n": 373,
+          "front": "manufacture",
+          "ipa": "/ˌmænjəˈfæktʃər/",
+          "back": "製造する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1480"
+        },
+        {
+          "n": 374,
+          "front": "marine",
+          "ipa": "/məˈriːn/",
+          "back": "海の；海兵隊員（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1481"
+        },
+        {
+          "n": 375,
+          "front": "massive",
+          "ipa": "/ˈmæsɪv/",
+          "back": "巨大な；大量の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1482"
+        },
+        {
+          "n": 376,
+          "front": "mature",
+          "ipa": "/məˈtʃʊər/",
+          "back": "成熟した；成熟する（形容詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1483"
+        },
+        {
+          "n": 377,
+          "front": "maximize",
+          "ipa": "/ˈmæksɪmaɪz/",
+          "back": "最大化する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1484"
+        },
+        {
+          "n": 378,
+          "front": "meaningful",
+          "ipa": "/ˈmiːnɪŋfəl/",
+          "back": "意味のある（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1485"
+        },
+        {
+          "n": 379,
+          "front": "measurement",
+          "ipa": "/ˈmeʒərmənt/",
+          "back": "測定（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1486"
+        },
+        {
+          "n": 380,
+          "front": "mechanism",
+          "ipa": "/ˈmekənɪzəm/",
+          "back": "仕組み、機構（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1487"
+        },
+        {
+          "n": 381,
+          "front": "memorable",
+          "ipa": "/ˈmemərəbəl/",
+          "back": "記憶に残る（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1488"
+        },
+        {
+          "n": 382,
+          "front": "mentor",
+          "ipa": "/ˈmentɔːr/",
+          "back": "指導者、助言者；指導する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1489"
+        },
+        {
+          "n": 383,
+          "front": "merchant",
+          "ipa": "/ˈmɜːrtʃənt/",
+          "back": "商人（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1490"
+        },
+        {
+          "n": 384,
+          "front": "mercy",
+          "ipa": "/ˈmɜːrsi/",
+          "back": "慈悲；情け（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1491"
+        },
+        {
+          "n": 385,
+          "front": "merit",
+          "ipa": "/ˈmerɪt/",
+          "back": "長所；価値（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1492"
+        },
+        {
+          "n": 386,
+          "front": "milestone",
+          "ipa": "/ˈmaɪlstoʊn/",
+          "back": "節目；画期的な出来事（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1493"
+        },
+        {
+          "n": 387,
+          "front": "military",
+          "ipa": "/ˈmɪlɪteri/",
+          "back": "軍事の；軍隊（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1494"
+        },
+        {
+          "n": 388,
+          "front": "mineral",
+          "ipa": "/ˈmɪnərəl/",
+          "back": "鉱物；ミネラル（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1495"
+        },
+        {
+          "n": 389,
+          "front": "minimize",
+          "ipa": "/ˈmɪnɪmaɪz/",
+          "back": "最小限にする（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1496"
+        },
+        {
+          "n": 390,
+          "front": "minister",
+          "ipa": "/ˈmɪnɪstər/",
+          "back": "大臣（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1497"
+        },
+        {
+          "n": 391,
+          "front": "minor",
+          "ipa": "/ˈmaɪnər/",
+          "back": "小さい；未成年者（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-15.html#e1498"
+        },
+        {
+          "n": 392,
+          "front": "minority",
+          "ipa": "/maɪˈnɔːrəti/",
+          "back": "少数派（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1499"
+        },
+        {
+          "n": 393,
+          "front": "miracle",
+          "ipa": "/ˈmɪrəkəl/",
+          "back": "奇跡（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1500"
+        },
+        {
+          "n": 394,
+          "front": "moderate",
+          "ipa": "/ˈmɑːdərət/",
+          "back": "適度な；穏健な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1501"
+        },
+        {
+          "n": 395,
+          "front": "modest",
+          "ipa": "/ˈmɑːdɪst/",
+          "back": "控えめな；適度な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1502"
+        },
+        {
+          "n": 396,
+          "front": "modify",
+          "ipa": "/ˈmɑːdɪfaɪ/",
+          "back": "修正する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1503"
+        },
+        {
+          "n": 397,
+          "front": "molecule",
+          "ipa": "/ˈmɑːlɪkjuːl/",
+          "back": "分子（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1504"
+        },
+        {
+          "n": 398,
+          "front": "monitor",
+          "ipa": "/ˈmɑːnɪtər/",
+          "back": "監視する；監視装置・モニター（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1505"
+        },
+        {
+          "n": 399,
+          "front": "monument",
+          "ipa": "/ˈmɑːnjəmənt/",
+          "back": "記念碑（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1506"
+        },
+        {
+          "n": 400,
+          "front": "moral",
+          "ipa": "/ˈmɔːrəl/",
+          "back": "道徳的な；教訓（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1507"
+        },
+        {
+          "n": 401,
+          "front": "motion",
+          "ipa": "/ˈmoʊʃən/",
+          "back": "動き；動議（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1508"
+        },
+        {
+          "n": 402,
+          "front": "motivate",
+          "ipa": "/ˈmoʊtəˌveɪt/",
+          "back": "やる気にさせる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1509"
+        },
+        {
+          "n": 403,
+          "front": "motivation",
+          "ipa": "/ˌmoʊtəˈveɪʃən/",
+          "back": "意欲・動機づけ（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1510"
+        },
+        {
+          "n": 404,
+          "front": "multiple",
+          "ipa": "/ˈmʌltəpəl/",
+          "back": "複数の；倍数（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1511"
+        },
+        {
+          "n": 405,
+          "front": "mutual",
+          "ipa": "/ˈmjuːtʃuəl/",
+          "back": "相互の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1512"
+        },
+        {
+          "n": 406,
+          "front": "mysterious",
+          "ipa": "/mɪˈstɪriəs/",
+          "back": "神秘的な；不可解な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1513"
+        },
+        {
+          "n": 407,
+          "front": "nationality",
+          "ipa": "/ˌnæʃəˈnæləti/",
+          "back": "国籍（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1514"
+        },
+        {
+          "n": 408,
+          "front": "native",
+          "ipa": "/ˈneɪtɪv/",
+          "back": "生まれながらの；原産の；原住民・母語話者（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1515"
+        },
+        {
+          "n": 409,
+          "front": "necessity",
+          "ipa": "/nəˈsesəti/",
+          "back": "必要性；必需品（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1516"
+        },
+        {
+          "n": 410,
+          "front": "neglect",
+          "ipa": "/nɪˈɡlekt/",
+          "back": "怠る；無視する；怠慢・放置（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1517"
+        },
+        {
+          "n": 411,
+          "front": "neutral",
+          "ipa": "/ˈnuːtrəl/",
+          "back": "中立の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1518"
+        },
+        {
+          "n": 412,
+          "front": "noble",
+          "ipa": "/ˈnoʊbəl/",
+          "back": "高貴な；貴族（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1519"
+        },
+        {
+          "n": 413,
+          "front": "notable",
+          "ipa": "/ˈnoʊtəbəl/",
+          "back": "注目すべき（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1520"
+        },
+        {
+          "n": 414,
+          "front": "noticeable",
+          "ipa": "/ˈnoʊtɪsəbəl/",
+          "back": "目立つ；顕著な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1521"
+        },
+        {
+          "n": 415,
+          "front": "notify",
+          "ipa": "/ˈnoʊtəˌfaɪ/",
+          "back": "知らせる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1522"
+        },
+        {
+          "n": 416,
+          "front": "notion",
+          "ipa": "/ˈnoʊʃən/",
+          "back": "考え、概念（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1523"
+        },
+        {
+          "n": 417,
+          "front": "nuclear",
+          "ipa": "/ˈnuːkliər/",
+          "back": "原子力の；核の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1524"
+        },
+        {
+          "n": 418,
+          "front": "numerous",
+          "ipa": "/ˈnuːmərəs/",
+          "back": "多数の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1525"
+        },
+        {
+          "n": 419,
+          "front": "nutrition",
+          "ipa": "/nuˈtrɪʃən/",
+          "back": "栄養（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1526"
+        },
+        {
+          "n": 420,
+          "front": "obesity",
+          "ipa": "/oʊˈbiːsəti/",
+          "back": "肥満（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1527"
+        },
+        {
+          "n": 421,
+          "front": "obvious",
+          "ipa": "/ˈɑːbviəs/",
+          "back": "明らかな（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1528"
+        },
+        {
+          "n": 422,
+          "front": "occasional",
+          "ipa": "/əˈkeɪʒənəl/",
+          "back": "時折の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1529"
+        },
+        {
+          "n": 423,
+          "front": "occasionally",
+          "ipa": "/əˈkeɪʒənəli/",
+          "back": "時々（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1530"
+        },
+        {
+          "n": 424,
+          "front": "occupy",
+          "ipa": "/ˈɑːkjəˌpaɪ/",
+          "back": "占める；占領する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1531"
+        },
+        {
+          "n": 425,
+          "front": "operation",
+          "ipa": "/ˌɑːpəˈreɪʃən/",
+          "back": "手術；操作；運営（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1532"
+        },
+        {
+          "n": 426,
+          "front": "optimistic",
+          "ipa": "/ˌɑːptəˈmɪstɪk/",
+          "back": "楽観的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1533"
+        },
+        {
+          "n": 427,
+          "front": "orbit",
+          "ipa": "/ˈɔːrbɪt/",
+          "back": "軌道；周回する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1534"
+        },
+        {
+          "n": 428,
+          "front": "organ",
+          "ipa": "/ˈɔːrɡən/",
+          "back": "臓器；器官（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1535"
+        },
+        {
+          "n": 429,
+          "front": "organic",
+          "ipa": "/ɔːrˈɡænɪk/",
+          "back": "有機の；有機的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1536"
+        },
+        {
+          "n": 430,
+          "front": "origin",
+          "ipa": "/ˈɔːrɪdʒɪn/",
+          "back": "起源；出身（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1537"
+        },
+        {
+          "n": 431,
+          "front": "orphan",
+          "ipa": "/ˈɔːrfən/",
+          "back": "孤児（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1538"
+        },
+        {
+          "n": 432,
+          "front": "outbreak",
+          "ipa": "/ˈaʊtˌbreɪk/",
+          "back": "発生；勃発（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1539"
+        },
+        {
+          "n": 433,
+          "front": "outdated",
+          "ipa": "/ˌaʊtˈdeɪtɪd/",
+          "back": "時代遅れの（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1540"
+        },
+        {
+          "n": 434,
+          "front": "outline",
+          "ipa": "/ˈaʊtˌlaɪn/",
+          "back": "概要・輪郭；概要を述べる（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1541"
+        },
+        {
+          "n": 435,
+          "front": "output",
+          "ipa": "/ˈaʊtˌpʊt/",
+          "back": "産出量；出力；出力する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1542"
+        },
+        {
+          "n": 436,
+          "front": "outstanding",
+          "ipa": "/aʊtˈstændɪŋ/",
+          "back": "傑出した；未払いの（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1543"
+        },
+        {
+          "n": 437,
+          "front": "overcome",
+          "ipa": "/ˌoʊvərˈkʌm/",
+          "back": "克服する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1544"
+        },
+        {
+          "n": 438,
+          "front": "overlook",
+          "ipa": "/ˌoʊvərˈlʊk/",
+          "back": "見落とす；見下ろす（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1545"
+        },
+        {
+          "n": 439,
+          "front": "painful",
+          "ipa": "/ˈpeɪnfəl/",
+          "back": "痛い、苦痛な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1546"
+        },
+        {
+          "n": 440,
+          "front": "paragraph",
+          "ipa": "/ˈpærəˌɡræf/",
+          "back": "段落（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1547"
+        },
+        {
+          "n": 441,
+          "front": "passion",
+          "ipa": "/ˈpæʃən/",
+          "back": "情熱（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1548"
+        },
+        {
+          "n": 442,
+          "front": "patience",
+          "ipa": "/ˈpeɪʃəns/",
+          "back": "忍耐（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1549"
+        },
+        {
+          "n": 443,
+          "front": "penalty",
+          "ipa": "/ˈpenəlti/",
+          "back": "罰、罰則（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1550"
+        },
+        {
+          "n": 444,
+          "front": "perception",
+          "ipa": "/pərˈsepʃən/",
+          "back": "認識、知覚（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1551"
+        },
+        {
+          "n": 445,
+          "front": "performance",
+          "ipa": "/pərˈfɔːrməns/",
+          "back": "公演、成績、性能（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1552"
+        },
+        {
+          "n": 446,
+          "front": "permanent",
+          "ipa": "/ˈpɜːrmənənt/",
+          "back": "永続的な、常設の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1553"
+        },
+        {
+          "n": 447,
+          "front": "persist",
+          "ipa": "/pərˈsɪst/",
+          "back": "持続する、固執する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1554"
+        },
+        {
+          "n": 448,
+          "front": "pessimistic",
+          "ipa": "/ˌpesəˈmɪstɪk/",
+          "back": "悲観的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1555"
+        },
+        {
+          "n": 449,
+          "front": "philosophy",
+          "ipa": "/fəˈlɑːsəfi/",
+          "back": "哲学、考え方（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1556"
+        },
+        {
+          "n": 450,
+          "front": "poetry",
+          "ipa": "/ˈpoʊətri/",
+          "back": "詩（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1557"
+        },
+        {
+          "n": 451,
+          "front": "popularity",
+          "ipa": "/ˌpɑːpjəˈlærəti/",
+          "back": "人気（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1558"
+        },
+        {
+          "n": 452,
+          "front": "portion",
+          "ipa": "/ˈpɔːrʃən/",
+          "back": "部分、一人分（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1559"
+        },
+        {
+          "n": 453,
+          "front": "possess",
+          "ipa": "/pəˈzes/",
+          "back": "所有する、持っている（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1560"
+        },
+        {
+          "n": 454,
+          "front": "possibly",
+          "ipa": "/ˈpɑːsəbli/",
+          "back": "もしかすると、おそらく（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1561"
+        },
+        {
+          "n": 455,
+          "front": "postpone",
+          "ipa": "/poʊstˈpoʊn/",
+          "back": "延期する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1562"
+        },
+        {
+          "n": 456,
+          "front": "poverty",
+          "ipa": "/ˈpɑːvərti/",
+          "back": "貧困（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1563"
+        },
+        {
+          "n": 457,
+          "front": "precise",
+          "ipa": "/prɪˈsaɪs/",
+          "back": "正確な、精密な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1564"
+        },
+        {
+          "n": 458,
+          "front": "preference",
+          "ipa": "/ˈprefərəns/",
+          "back": "好み、優先（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1565"
+        },
+        {
+          "n": 459,
+          "front": "prejudice",
+          "ipa": "/ˈpredʒədɪs/",
+          "back": "偏見；偏見を持たせる（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1566"
+        },
+        {
+          "n": 460,
+          "front": "preserve",
+          "ipa": "/prɪˈzɜːrv/",
+          "back": "保存する、守る（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1567"
+        },
+        {
+          "n": 461,
+          "front": "pressure",
+          "ipa": "/ˈpreʃər/",
+          "back": "圧力、プレッシャー；圧力をかける（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1568"
+        },
+        {
+          "n": 462,
+          "front": "pretend",
+          "ipa": "/prɪˈtend/",
+          "back": "ふりをする（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1569"
+        },
+        {
+          "n": 463,
+          "front": "priority",
+          "ipa": "/praɪˈɔːrəti/",
+          "back": "優先事項（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1570"
+        },
+        {
+          "n": 464,
+          "front": "privacy",
+          "ipa": "/ˈpraɪvəsi/",
+          "back": "プライバシー（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1571"
+        },
+        {
+          "n": 465,
+          "front": "probability",
+          "ipa": "/ˌprɑːbəˈbɪləti/",
+          "back": "確率、可能性（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1572"
+        },
+        {
+          "n": 466,
+          "front": "procedure",
+          "ipa": "/prəˈsiːdʒər/",
+          "back": "手順、方法（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1573"
+        },
+        {
+          "n": 467,
+          "front": "producer",
+          "ipa": "/prəˈduːsər/",
+          "back": "生産者（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1574"
+        },
+        {
+          "n": 468,
+          "front": "profession",
+          "ipa": "/prəˈfeʃən/",
+          "back": "職業、専門職（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1575"
+        },
+        {
+          "n": 469,
+          "front": "programming",
+          "ipa": "/ˈproʊˌɡræmɪŋ/",
+          "back": "プログラミング（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1576"
+        },
+        {
+          "n": 470,
+          "front": "prompt",
+          "ipa": "/prɑːmpt/",
+          "back": "促す；即座の（動詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1577"
+        },
+        {
+          "n": 471,
+          "front": "property",
+          "ipa": "/ˈprɑːpərti/",
+          "back": "財産、特性（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1578"
+        },
+        {
+          "n": 472,
+          "front": "proposal",
+          "ipa": "/prəˈpoʊzəl/",
+          "back": "提案（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1579"
+        },
+        {
+          "n": 473,
+          "front": "prospect",
+          "ipa": "/ˈprɑːspekt/",
+          "back": "見通し、将来性（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1580"
+        },
+        {
+          "n": 474,
+          "front": "protein",
+          "ipa": "/ˈproʊˌtiːn/",
+          "back": "タンパク質（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1581"
+        },
+        {
+          "n": 475,
+          "front": "protest",
+          "ipa": "動詞 /prəˈtest/；名詞 /ˈproʊˌtest/",
+          "back": "抗議する；抗議（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1582"
+        },
+        {
+          "n": 476,
+          "front": "qualified",
+          "ipa": "/ˈkwɑːləˌfaɪd/",
+          "back": "資格のある、適格な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1583"
+        },
+        {
+          "n": 477,
+          "front": "qualify",
+          "ipa": "/ˈkwɑːləˌfaɪ/",
+          "back": "資格を得る、適格である（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1584"
+        },
+        {
+          "n": 478,
+          "front": "quest",
+          "ipa": "/kwest/",
+          "back": "探求、探索（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1585"
+        },
+        {
+          "n": 479,
+          "front": "quotation",
+          "ipa": "/kwoʊˈteɪʃən/",
+          "back": "引用（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1586"
+        },
+        {
+          "n": 480,
+          "front": "radiation",
+          "ipa": "/ˌreɪdiˈeɪʃən/",
+          "back": "放射線（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1587"
+        },
+        {
+          "n": 481,
+          "front": "reality",
+          "ipa": "/riˈæləti/",
+          "back": "現実（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1588"
+        },
+        {
+          "n": 482,
+          "front": "recession",
+          "ipa": "/rɪˈseʃən/",
+          "back": "景気後退（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1589"
+        },
+        {
+          "n": 483,
+          "front": "reference",
+          "ipa": "/ˈrefərəns/",
+          "back": "言及、参照、参考文献（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1590"
+        },
+        {
+          "n": 484,
+          "front": "refugee",
+          "ipa": "/ˌrefjəˈdʒiː/",
+          "back": "難民（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1591"
+        },
+        {
+          "n": 485,
+          "front": "regulation",
+          "ipa": "/ˌreɡjəˈleɪʃən/",
+          "back": "規制、規則（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1592"
+        },
+        {
+          "n": 486,
+          "front": "religion",
+          "ipa": "/rɪˈlɪdʒən/",
+          "back": "宗教（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1593"
+        },
+        {
+          "n": 487,
+          "front": "remark",
+          "ipa": "/rɪˈmɑːrk/",
+          "back": "発言、述べる（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1594"
+        },
+        {
+          "n": 488,
+          "front": "remarkable",
+          "ipa": "/rɪˈmɑːrkəbəl/",
+          "back": "注目すべき、著しい（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1595"
+        },
+        {
+          "n": 489,
+          "front": "renewable",
+          "ipa": "/rɪˈnuːəbəl/",
+          "back": "再生可能な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1596"
+        },
+        {
+          "n": 490,
+          "front": "resemble",
+          "ipa": "/rɪˈzembəl/",
+          "back": "似ている（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1597"
+        },
+        {
+          "n": 491,
+          "front": "resign",
+          "ipa": "/rɪˈzaɪn/",
+          "back": "辞職する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-16.html#e1598"
+        },
+        {
+          "n": 492,
+          "front": "restore",
+          "ipa": "/rɪˈstɔːr/",
+          "back": "回復させる、復元する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1599"
+        },
+        {
+          "n": 493,
+          "front": "revenue",
+          "ipa": "/ˈrevəˌnuː/",
+          "back": "収入、歳入（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1600"
+        },
+        {
+          "n": 494,
+          "front": "reverse",
+          "ipa": "/rɪˈvɜːrs/",
+          "back": "逆にする；逆の・逆（動詞・形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1601"
+        },
+        {
+          "n": 495,
+          "front": "review",
+          "ipa": "/rɪˈvjuː/",
+          "back": "見直す、復習する、批評（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1602"
+        },
+        {
+          "n": 496,
+          "front": "reward",
+          "ipa": "/rɪˈwɔːrd/",
+          "back": "報酬；報いる（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1603"
+        },
+        {
+          "n": 497,
+          "front": "rival",
+          "ipa": "/ˈraɪvəl/",
+          "back": "競争相手；匹敵する；競合する（名詞・動詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1604"
+        },
+        {
+          "n": 498,
+          "front": "rotation",
+          "ipa": "/roʊˈteɪʃən/",
+          "back": "回転、交代（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1605"
+        },
+        {
+          "n": 499,
+          "front": "rural",
+          "ipa": "/ˈrʊrəl/",
+          "back": "農村の・田舎の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1606"
+        },
+        {
+          "n": 500,
+          "front": "safely",
+          "ipa": "/ˈseɪfli/",
+          "back": "安全に・無事に（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1607"
+        },
+        {
+          "n": 501,
+          "front": "satisfactory",
+          "ipa": "/ˌsætɪsˈfæktəri/",
+          "back": "満足のいく（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1608"
+        },
+        {
+          "n": 502,
+          "front": "scholarship",
+          "ipa": "/ˈskɑːlərʃɪp/",
+          "back": "奨学金（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1609"
+        },
+        {
+          "n": 503,
+          "front": "seriously",
+          "ipa": "/ˈsɪriəsli/",
+          "back": "真剣に・ひどく（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1610"
+        },
+        {
+          "n": 504,
+          "front": "session",
+          "ipa": "/ˈseʃən/",
+          "back": "会合、期間（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1611"
+        },
+        {
+          "n": 505,
+          "front": "settle",
+          "ipa": "/ˈsɛtəl/",
+          "back": "落ち着く、解決する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1612"
+        },
+        {
+          "n": 506,
+          "front": "shallow",
+          "ipa": "/ˈʃæloʊ/",
+          "back": "浅い（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1613"
+        },
+        {
+          "n": 507,
+          "front": "shelter",
+          "ipa": "/ˈʃeltər/",
+          "back": "避難所；避難する・かくまう（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1614"
+        },
+        {
+          "n": 508,
+          "front": "simplify",
+          "ipa": "/ˈsɪmpləˌfaɪ/",
+          "back": "単純にする（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1615"
+        },
+        {
+          "n": 509,
+          "front": "sincere",
+          "ipa": "/sɪnˈsɪr/",
+          "back": "誠実な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1616"
+        },
+        {
+          "n": 510,
+          "front": "smooth",
+          "ipa": "/smuːð/",
+          "back": "滑らかな、円滑な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1617"
+        },
+        {
+          "n": 511,
+          "front": "somehow",
+          "ipa": "/ˈsʌmˌhaʊ/",
+          "back": "どういうわけか（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1618"
+        },
+        {
+          "n": 512,
+          "front": "specialize",
+          "ipa": "/ˈspeʃəˌlaɪz/",
+          "back": "専門とする（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1619"
+        },
+        {
+          "n": 513,
+          "front": "stare",
+          "ipa": "/ster/",
+          "back": "じっと見る（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1620"
+        },
+        {
+          "n": 514,
+          "front": "status",
+          "ipa": "/ˈsteɪtəs/",
+          "back": "地位、状態（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1622"
+        },
+        {
+          "n": 515,
+          "front": "steady",
+          "ipa": "/ˈstedi/",
+          "back": "安定した、着実な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1623"
+        },
+        {
+          "n": 516,
+          "front": "stream",
+          "ipa": "/striːm/",
+          "back": "小川、流れ；配信する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1624"
+        },
+        {
+          "n": 517,
+          "front": "strengthen",
+          "ipa": "/ˈstreŋθən/",
+          "back": "強める（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1625"
+        },
+        {
+          "n": 518,
+          "front": "stretch",
+          "ipa": "/stretʃ/",
+          "back": "伸ばす、広がる；一続きの区域・期間（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1626"
+        },
+        {
+          "n": 519,
+          "front": "strict",
+          "ipa": "/strɪkt/",
+          "back": "厳しい（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1627"
+        },
+        {
+          "n": 520,
+          "front": "suitable",
+          "ipa": "/ˈsuːtəbəl/",
+          "back": "適した（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1628"
+        },
+        {
+          "n": 521,
+          "front": "surgery",
+          "ipa": "/ˈsɜːrdʒəri/",
+          "back": "手術（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1629"
+        },
+        {
+          "n": 522,
+          "front": "surround",
+          "ipa": "/səˈraʊnd/",
+          "back": "囲む（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1630"
+        },
+        {
+          "n": 523,
+          "front": "talented",
+          "ipa": "/ˈtæləntɪd/",
+          "back": "才能のある（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1631"
+        },
+        {
+          "n": 524,
+          "front": "technical",
+          "ipa": "/ˈteknɪkəl/",
+          "back": "技術的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1632"
+        },
+        {
+          "n": 525,
+          "front": "territory",
+          "ipa": "/ˈterəˌtɔːri/",
+          "back": "領土、縄張り（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1633"
+        },
+        {
+          "n": 526,
+          "front": "textile",
+          "ipa": "/ˈtekstaɪl/",
+          "back": "織物；繊維の（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1634"
+        },
+        {
+          "n": 527,
+          "front": "therapy",
+          "ipa": "/ˈθerəpi/",
+          "back": "療法・治療（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1635"
+        },
+        {
+          "n": 528,
+          "front": "threaten",
+          "ipa": "/ˈθretən/",
+          "back": "脅かす（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1636"
+        },
+        {
+          "n": 529,
+          "front": "thumb",
+          "ipa": "/θʌm/",
+          "back": "親指（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1637"
+        },
+        {
+          "n": 530,
+          "front": "tight",
+          "ipa": "/taɪt/",
+          "back": "きつい、しっかりした（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1638"
+        },
+        {
+          "n": 531,
+          "front": "tobacco",
+          "ipa": "/təˈbækoʊ/",
+          "back": "タバコ（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1639"
+        },
+        {
+          "n": 532,
+          "front": "tongue",
+          "ipa": "/tʌŋ/",
+          "back": "舌、言語（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1640"
+        },
+        {
+          "n": 533,
+          "front": "tough",
+          "ipa": "/tʌf/",
+          "back": "厳しい、丈夫な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1641"
+        },
+        {
+          "n": 534,
+          "front": "toxic",
+          "ipa": "/ˈtɑːksɪk/",
+          "back": "有毒な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1642"
+        },
+        {
+          "n": 535,
+          "front": "track",
+          "ipa": "/træk/",
+          "back": "跡を追う、線路（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1643"
+        },
+        {
+          "n": 536,
+          "front": "tractor",
+          "ipa": "/ˈtræktər/",
+          "back": "トラクター（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1644"
+        },
+        {
+          "n": 537,
+          "front": "tragedy",
+          "ipa": "/ˈtrædʒədi/",
+          "back": "悲劇（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1645"
+        },
+        {
+          "n": 538,
+          "front": "trail",
+          "ipa": "/treɪl/",
+          "back": "小道、跡；たどる・引きずる（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1646"
+        },
+        {
+          "n": 539,
+          "front": "treasure",
+          "ipa": "/ˈtreʒər/",
+          "back": "宝物；大切にする（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1647"
+        },
+        {
+          "n": 540,
+          "front": "treatment",
+          "ipa": "/ˈtriːtmənt/",
+          "back": "治療、扱い（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1648"
+        },
+        {
+          "n": 541,
+          "front": "treaty",
+          "ipa": "/ˈtriːti/",
+          "back": "条約（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1649"
+        },
+        {
+          "n": 542,
+          "front": "tropical",
+          "ipa": "/ˈtrɑːpɪkəl/",
+          "back": "熱帯の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1650"
+        },
+        {
+          "n": 543,
+          "front": "trunk",
+          "ipa": "/trʌŋk/",
+          "back": "幹、トランク（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1651"
+        },
+        {
+          "n": 544,
+          "front": "tunnel",
+          "ipa": "/ˈtʌnəl/",
+          "back": "トンネル；掘る（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1652"
+        },
+        {
+          "n": 545,
+          "front": "twist",
+          "ipa": "/twɪst/",
+          "back": "ねじる、ひねり（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1653"
+        },
+        {
+          "n": 546,
+          "front": "uncover",
+          "ipa": "/ʌnˈkʌvər/",
+          "back": "明らかにする・発見する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1654"
+        },
+        {
+          "n": 547,
+          "front": "unemployment",
+          "ipa": "/ˌʌnɪmˈplɔɪmənt/",
+          "back": "失業（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1655"
+        },
+        {
+          "n": 548,
+          "front": "unexpected",
+          "ipa": "/ˌʌnɪkˈspektɪd/",
+          "back": "予期しない（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1656"
+        },
+        {
+          "n": 549,
+          "front": "unfair",
+          "ipa": "/ˌʌnˈfer/",
+          "back": "不公平な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1657"
+        },
+        {
+          "n": 550,
+          "front": "unfold",
+          "ipa": "/ʌnˈfoʊld/",
+          "back": "展開する・広げる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1658"
+        },
+        {
+          "n": 551,
+          "front": "union",
+          "ipa": "/ˈjuːnjən/",
+          "back": "組合・結合（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1659"
+        },
+        {
+          "n": 552,
+          "front": "unite",
+          "ipa": "/juˈnaɪt/",
+          "back": "結びつける・団結する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1660"
+        },
+        {
+          "n": 553,
+          "front": "unlikely",
+          "ipa": "/ʌnˈlaɪkli/",
+          "back": "ありそうもない（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1661"
+        },
+        {
+          "n": 554,
+          "front": "unpleasant",
+          "ipa": "/ʌnˈplezənt/",
+          "back": "不快な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1662"
+        },
+        {
+          "n": 555,
+          "front": "unreliable",
+          "ipa": "/ˌʌnrɪˈlaɪəbəl/",
+          "back": "信頼できない（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1663"
+        },
+        {
+          "n": 556,
+          "front": "unusual",
+          "ipa": "/ʌnˈjuːʒuəl/",
+          "back": "珍しい（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1664"
+        },
+        {
+          "n": 557,
+          "front": "upgrade",
+          "ipa": "/ˌʌpˈɡreɪd/",
+          "back": "改良する・格上げする；アップグレード（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1665"
+        },
+        {
+          "n": 558,
+          "front": "uphold",
+          "ipa": "/ʌpˈhoʊld/",
+          "back": "支持する・守る（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1666"
+        },
+        {
+          "n": 559,
+          "front": "upper",
+          "ipa": "/ˈʌpər/",
+          "back": "上の・上部の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1667"
+        },
+        {
+          "n": 560,
+          "front": "usage",
+          "ipa": "/ˈjuːsɪdʒ/",
+          "back": "使用法・用法（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1668"
+        },
+        {
+          "n": 561,
+          "front": "utter",
+          "ipa": "/ˈʌtər/",
+          "back": "全くの・発する（形容詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1669"
+        },
+        {
+          "n": 562,
+          "front": "vacant",
+          "ipa": "/ˈveɪkənt/",
+          "back": "空いている（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1670"
+        },
+        {
+          "n": 563,
+          "front": "vaccinate",
+          "ipa": "/ˈvæksəˌneɪt/",
+          "back": "ワクチンを接種する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1671"
+        },
+        {
+          "n": 564,
+          "front": "vaccine",
+          "ipa": "/vækˈsiːn/",
+          "back": "ワクチン（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1672"
+        },
+        {
+          "n": 565,
+          "front": "valuable",
+          "ipa": "/ˈvæljuəbəl/",
+          "back": "貴重な・価値のある（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1673"
+        },
+        {
+          "n": 566,
+          "front": "variation",
+          "ipa": "/ˌveriˈeɪʃən/",
+          "back": "変化・変動・異形（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1674"
+        },
+        {
+          "n": 567,
+          "front": "venture",
+          "ipa": "/ˈventʃər/",
+          "back": "冒険的事業・思い切ってする（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1675"
+        },
+        {
+          "n": 568,
+          "front": "verify",
+          "ipa": "/ˈverəˌfaɪ/",
+          "back": "確かめる、検証する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1676"
+        },
+        {
+          "n": 569,
+          "front": "version",
+          "ipa": "/ˈvɜːrʒən/",
+          "back": "版・型（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1677"
+        },
+        {
+          "n": 570,
+          "front": "vertical",
+          "ipa": "/ˈvɜːrtɪkəl/",
+          "back": "垂直の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1678"
+        },
+        {
+          "n": 571,
+          "front": "vessel",
+          "ipa": "/ˈvesəl/",
+          "back": "船・容器・血管（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1679"
+        },
+        {
+          "n": 572,
+          "front": "vigorous",
+          "ipa": "/ˈvɪɡərəs/",
+          "back": "精力的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1680"
+        },
+        {
+          "n": 573,
+          "front": "virus",
+          "ipa": "/ˈvaɪrəs/",
+          "back": "ウイルス（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1681"
+        },
+        {
+          "n": 574,
+          "front": "visual",
+          "ipa": "/ˈvɪʒuəl/",
+          "back": "視覚の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1682"
+        },
+        {
+          "n": 575,
+          "front": "vivid",
+          "ipa": "/ˈvɪvɪd/",
+          "back": "鮮やかな（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1683"
+        },
+        {
+          "n": 576,
+          "front": "volcano",
+          "ipa": "/vɑːlˈkeɪnoʊ/",
+          "back": "火山（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1684"
+        },
+        {
+          "n": 577,
+          "front": "wander",
+          "ipa": "/ˈwɑːndər/",
+          "back": "さまよう・歩き回る（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1685"
+        },
+        {
+          "n": 578,
+          "front": "warehouse",
+          "ipa": "/ˈwerˌhaʊs/",
+          "back": "倉庫（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1686"
+        },
+        {
+          "n": 579,
+          "front": "warranty",
+          "ipa": "/ˈwɔːrənti/",
+          "back": "保証（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1687"
+        },
+        {
+          "n": 580,
+          "front": "weakness",
+          "ipa": "/ˈwiːknəs/",
+          "back": "弱点・弱さ（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1688"
+        },
+        {
+          "n": 581,
+          "front": "wealthy",
+          "ipa": "/ˈwelθi/",
+          "back": "裕福な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1689"
+        },
+        {
+          "n": 582,
+          "front": "weary",
+          "ipa": "/ˈwɪri/",
+          "back": "疲れた（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1690"
+        },
+        {
+          "n": 583,
+          "front": "weave",
+          "ipa": "/wiːv/",
+          "back": "織る（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1691"
+        },
+        {
+          "n": 584,
+          "front": "weird",
+          "ipa": "/wɪrd/",
+          "back": "奇妙な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1692"
+        },
+        {
+          "n": 585,
+          "front": "whistle",
+          "ipa": "/ˈwɪsəl/",
+          "back": "口笛・笛；口笛を吹く・笛を吹く（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1693"
+        },
+        {
+          "n": 586,
+          "front": "wicked",
+          "ipa": "/ˈwɪkɪd/",
+          "back": "邪悪な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1694"
+        },
+        {
+          "n": 587,
+          "front": "widen",
+          "ipa": "/ˈwaɪdən/",
+          "back": "広げる・広がる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1695"
+        },
+        {
+          "n": 588,
+          "front": "widespread",
+          "ipa": "/ˌwaɪdˈspred/",
+          "back": "広く行き渡った（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1696"
+        },
+        {
+          "n": 589,
+          "front": "willingness",
+          "ipa": "/ˈwɪlɪŋnəs/",
+          "back": "意欲・進んですること（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1697"
+        },
+        {
+          "n": 590,
+          "front": "workforce",
+          "ipa": "/ˈwɜːrkˌfɔːrs/",
+          "back": "労働力・従業員（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1698"
+        },
+        {
+          "n": 591,
+          "front": "workplace",
+          "ipa": "/ˈwɜːrkˌpleɪs/",
+          "back": "職場（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-17.html#e1699"
+        },
+        {
+          "n": 592,
+          "front": "workshop",
+          "ipa": "/ˈwɜːrkˌʃɑːp/",
+          "back": "工房・研修会（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1700"
+        },
+        {
+          "n": 593,
+          "front": "approximately",
+          "ipa": "/əˈprɑːksɪmətli/",
+          "back": "およそ；約（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1727"
+        },
+        {
+          "n": 594,
+          "front": "respectively",
+          "ipa": "/rɪˈspektɪvli/",
+          "back": "それぞれ（順に）（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e2002"
+        }
+      ]
+    },
+    {
+      "id": "kyotsu-eigo-c",
+      "title": "共通テスト英単語2,000 Cランク",
+      "subject": "共通テスト 英語",
+      "cards": [
+        {
+          "n": 1,
+          "front": "worship",
+          "ipa": "/ˈwɜːrʃɪp/",
+          "back": "崇拝する・礼拝（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1701"
+        },
+        {
+          "n": 2,
+          "front": "worthwhile",
+          "ipa": "/ˌwɜːrθˈwaɪl/",
+          "back": "価値がある（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1702"
+        },
+        {
+          "n": 3,
+          "front": "worthy",
+          "ipa": "/ˈwɜːrði/",
+          "back": "～に値する（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1703"
+        },
+        {
+          "n": 4,
+          "front": "wreck",
+          "ipa": "/rek/",
+          "back": "残骸・難破；破壊する・台なしにする（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1704"
+        },
+        {
+          "n": 5,
+          "front": "wrestle",
+          "ipa": "/ˈresəl/",
+          "back": "格闘する・取り組む（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1705"
+        },
+        {
+          "n": 6,
+          "front": "youthful",
+          "ipa": "/ˈjuːθfəl/",
+          "back": "若々しい（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1706"
+        },
+        {
+          "n": 7,
+          "front": "zenith",
+          "ipa": "/ˈziːnɪθ/",
+          "back": "頂点・天頂（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1707"
+        },
+        {
+          "n": 8,
+          "front": "zigzag",
+          "ipa": "/ˈzɪɡˌzæɡ/",
+          "back": "ジグザグ；ジグザグに進む（名詞・形容詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1708"
+        },
+        {
+          "n": 9,
+          "front": "contrary",
+          "ipa": "/ˈkɑːntreri/",
+          "back": "反対の；反対（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1709"
+        },
+        {
+          "n": 10,
+          "front": "correlation",
+          "ipa": "/ˌkɔːrəˈleɪʃn/",
+          "back": "相関関係（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1710"
+        },
+        {
+          "n": 11,
+          "front": "knowledgeable",
+          "ipa": "/ˈnɑːlɪdʒəbl/",
+          "back": "知識が豊富な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1711"
+        },
+        {
+          "n": 12,
+          "front": "representative",
+          "ipa": "/ˌreprɪˈzentətɪv/",
+          "back": "代表者；代表的な（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1712"
+        },
+        {
+          "n": 13,
+          "front": "delegation",
+          "ipa": "/ˌdelɪˈɡeɪʃn/",
+          "back": "代表団・委任（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1713"
+        },
+        {
+          "n": 14,
+          "front": "demographic",
+          "ipa": "/ˌdeməˈɡræfɪk/",
+          "back": "人口統計の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1714"
+        },
+        {
+          "n": 15,
+          "front": "diminish",
+          "ipa": "/dɪˈmɪnɪʃ/",
+          "back": "減少する、弱める（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1715"
+        },
+        {
+          "n": 16,
+          "front": "inquiry",
+          "ipa": "/ɪnˈkwaɪəri/",
+          "back": "調査、問い合わせ（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1716"
+        },
+        {
+          "n": 17,
+          "front": "quantify",
+          "ipa": "/ˈkwɑːntɪfaɪ/",
+          "back": "数量で表す、定量化する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1717"
+        },
+        {
+          "n": 18,
+          "front": "biodiversity",
+          "ipa": "/ˌbaɪoʊdaɪˈvɜːrsəti/",
+          "back": "生物多様性（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1718"
+        },
+        {
+          "n": 19,
+          "front": "contaminate",
+          "ipa": "/kənˈtæmɪneɪt/",
+          "back": "汚染する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1719"
+        },
+        {
+          "n": 20,
+          "front": "contamination",
+          "ipa": "/kənˌtæmɪˈneɪʃn/",
+          "back": "汚染（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1720"
+        },
+        {
+          "n": 21,
+          "front": "organism",
+          "ipa": "/ˈɔːrɡənɪzəm/",
+          "back": "生物；有機体（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1721"
+        },
+        {
+          "n": 22,
+          "front": "infrastructure",
+          "ipa": "/ˈɪnfrəstrʌktʃər/",
+          "back": "社会基盤・インフラ（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1722"
+        },
+        {
+          "n": 23,
+          "front": "entity",
+          "ipa": "/ˈentəti/",
+          "back": "存在、実体（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1723"
+        },
+        {
+          "n": 24,
+          "front": "psychological",
+          "ipa": "/ˌsaɪkəˈlɑːdʒɪkl/",
+          "back": "心理的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1724"
+        },
+        {
+          "n": 25,
+          "front": "regime",
+          "ipa": "/reɪˈʒiːm/",
+          "back": "政権、体制（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1725"
+        },
+        {
+          "n": 26,
+          "front": "accommodation",
+          "ipa": "/əˌkɑːməˈdeɪʃn/",
+          "back": "宿泊施設・住居（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1726"
+        },
+        {
+          "n": 27,
+          "front": "architecture",
+          "ipa": "/ˈɑːrkɪtektʃər/",
+          "back": "建築（様式）（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1728"
+        },
+        {
+          "n": 28,
+          "front": "characteristic",
+          "ipa": "/ˌkærəktəˈrɪstɪk/",
+          "back": "特徴；特有の（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1729"
+        },
+        {
+          "n": 29,
+          "front": "collaboration",
+          "ipa": "/kəˌlæbəˈreɪʃn/",
+          "back": "協働・共同作業（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1730"
+        },
+        {
+          "n": 30,
+          "front": "communication",
+          "ipa": "/kəˌmjuːnɪˈkeɪʃn/",
+          "back": "意思疎通・通信（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1731"
+        },
+        {
+          "n": 31,
+          "front": "conservation",
+          "ipa": "/ˌkɑːnsərˈveɪʃn/",
+          "back": "保護、保全（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1732"
+        },
+        {
+          "n": 32,
+          "front": "considerable",
+          "ipa": "/kənˈsɪdərəbl/",
+          "back": "かなりの（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1733"
+        },
+        {
+          "n": 33,
+          "front": "construction",
+          "ipa": "/kənˈstrʌkʃn/",
+          "back": "建設・工事（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1734"
+        },
+        {
+          "n": 34,
+          "front": "contemporary",
+          "ipa": "/kənˈtempəreri/",
+          "back": "現代の、同時代の；同時代の人（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1735"
+        },
+        {
+          "n": 35,
+          "front": "discrimination",
+          "ipa": "/dɪˌskrɪmɪˈneɪʃn/",
+          "back": "差別（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1736"
+        },
+        {
+          "n": 36,
+          "front": "encouragement",
+          "ipa": "/ɪnˈkɜːrɪdʒmənt/",
+          "back": "励まし・激励（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1737"
+        },
+        {
+          "n": 37,
+          "front": "entertainment",
+          "ipa": "/ˌentərˈteɪnmənt/",
+          "back": "娯楽（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1738"
+        },
+        {
+          "n": 38,
+          "front": "extraordinary",
+          "ipa": "/ɪkˈstrɔːrdəneri/",
+          "back": "並外れた、異常な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1739"
+        },
+        {
+          "n": 39,
+          "front": "globalization",
+          "ipa": "/ˌɡloʊbələˈzeɪʃn/",
+          "back": "グローバル化（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1740"
+        },
+        {
+          "n": 40,
+          "front": "questionnaire",
+          "ipa": "/ˌkwestʃəˈner/",
+          "back": "アンケート、質問票（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1741"
+        },
+        {
+          "n": 41,
+          "front": "simultaneously",
+          "ipa": "/ˌsaɪməlˈteɪniəsli/",
+          "back": "同時に（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1742"
+        },
+        {
+          "n": 42,
+          "front": "unfortunately",
+          "ipa": "/ʌnˈfɔːrtʃənətli/",
+          "back": "不運にも（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1743"
+        },
+        {
+          "n": 43,
+          "front": "accountability",
+          "ipa": "/əˌkaʊntəˈbɪləti/",
+          "back": "説明責任（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1744"
+        },
+        {
+          "n": 44,
+          "front": "acute",
+          "ipa": "/əˈkjuːt/",
+          "back": "鋭い、深刻な、急性の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1745"
+        },
+        {
+          "n": 45,
+          "front": "adversity",
+          "ipa": "/ædˈvɜːrsəti/",
+          "back": "逆境・苦難（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1746"
+        },
+        {
+          "n": 46,
+          "front": "advocate",
+          "ipa": "動詞 /ˈædvəkeɪt/；名詞 /ˈædvəkət/",
+          "back": "主張する、擁護する；支持者（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1747"
+        },
+        {
+          "n": 47,
+          "front": "aesthetic",
+          "ipa": "/esˈθetɪk/",
+          "back": "美的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1748"
+        },
+        {
+          "n": 48,
+          "front": "aggregate",
+          "ipa": "動詞 /ˈæɡrɪˌɡeɪt/；形容詞・名詞 /ˈæɡrɪɡət/",
+          "back": "集計する；総計の・総計（動詞・形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1749"
+        },
+        {
+          "n": 49,
+          "front": "algorithm",
+          "ipa": "/ˈælɡərɪðəm/",
+          "back": "アルゴリズム・計算手順（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1750"
+        },
+        {
+          "n": 50,
+          "front": "allocate",
+          "ipa": "/ˈæləkeɪt/",
+          "back": "割り当てる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1751"
+        },
+        {
+          "n": 51,
+          "front": "ambiguity",
+          "ipa": "/ˌæmbɪˈɡjuːəti/",
+          "back": "曖昧さ（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1752"
+        },
+        {
+          "n": 52,
+          "front": "ambiguous",
+          "ipa": "/æmˈbɪɡjuəs/",
+          "back": "曖昧な、両義的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1753"
+        },
+        {
+          "n": 53,
+          "front": "amend",
+          "ipa": "/əˈmend/",
+          "back": "改正する；修正する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1754"
+        },
+        {
+          "n": 54,
+          "front": "analogy",
+          "ipa": "/əˈnælədʒi/",
+          "back": "類推、たとえ（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1755"
+        },
+        {
+          "n": 55,
+          "front": "anticipation",
+          "ipa": "/ænˌtɪsɪˈpeɪʃn/",
+          "back": "予想・期待（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1756"
+        },
+        {
+          "n": 56,
+          "front": "apparatus",
+          "ipa": "/ˌæpəˈrætəs/",
+          "back": "装置；器具（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1757"
+        },
+        {
+          "n": 57,
+          "front": "arbitrary",
+          "ipa": "/ˈɑːrbətreri/",
+          "back": "恣意的な；任意の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1758"
+        },
+        {
+          "n": 58,
+          "front": "articulate",
+          "ipa": "動詞 /ɑːrˈtɪkjəleɪt/；形容詞 /ɑːrˈtɪkjələt/",
+          "back": "明確に述べる；明瞭な（動詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1759"
+        },
+        {
+          "n": 59,
+          "front": "aspiration",
+          "ipa": "/ˌæspəˈreɪʃn/",
+          "back": "志望・強い願望（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1760"
+        },
+        {
+          "n": 60,
+          "front": "automation",
+          "ipa": "/ˌɔːtəˈmeɪʃn/",
+          "back": "自動化（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1761"
+        },
+        {
+          "n": 61,
+          "front": "autonomous",
+          "ipa": "/ɔːˈtɑːnəməs/",
+          "back": "自律的な；自治の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1762"
+        },
+        {
+          "n": 62,
+          "front": "bankruptcy",
+          "ipa": "/ˈbæŋkrʌptsi/",
+          "back": "破産（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1763"
+        },
+        {
+          "n": 63,
+          "front": "belated",
+          "ipa": "/bɪˈleɪtɪd/",
+          "back": "遅れた；遅ればせの（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1764"
+        },
+        {
+          "n": 64,
+          "front": "benchmark",
+          "ipa": "/ˈbentʃmɑːrk/",
+          "back": "基準・指標；基準と比較する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1765"
+        },
+        {
+          "n": 65,
+          "front": "benign",
+          "ipa": "/bɪˈnaɪn/",
+          "back": "良性の・害のない・好意的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1766"
+        },
+        {
+          "n": 66,
+          "front": "blur",
+          "ipa": "/blɜːr/",
+          "back": "ぼやける・ぼかす；ぼやけ（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1767"
+        },
+        {
+          "n": 67,
+          "front": "brutal",
+          "ipa": "/ˈbruːtl/",
+          "back": "残酷な；厳しい（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1768"
+        },
+        {
+          "n": 68,
+          "front": "bulk",
+          "ipa": "/bʌlk/",
+          "back": "大部分；かさ（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1769"
+        },
+        {
+          "n": 69,
+          "front": "bureaucracy",
+          "ipa": "/bjʊˈrɑːkrəsi/",
+          "back": "官僚制；官僚主義（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1770"
+        },
+        {
+          "n": 70,
+          "front": "chronic",
+          "ipa": "/ˈkrɑːnɪk/",
+          "back": "慢性の・長期にわたる（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1771"
+        },
+        {
+          "n": 71,
+          "front": "circulation",
+          "ipa": "/ˌsɜːrkjəˈleɪʃn/",
+          "back": "循環、流通（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1772"
+        },
+        {
+          "n": 72,
+          "front": "coherent",
+          "ipa": "/koʊˈhɪrənt/",
+          "back": "首尾一貫した、まとまった（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1773"
+        },
+        {
+          "n": 73,
+          "front": "coincide",
+          "ipa": "/ˌkoʊɪnˈsaɪd/",
+          "back": "一致する、同時に起こる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1774"
+        },
+        {
+          "n": 74,
+          "front": "commodity",
+          "ipa": "/kəˈmɑːdəti/",
+          "back": "商品・原材料・日用品（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1775"
+        },
+        {
+          "n": 75,
+          "front": "compensate",
+          "ipa": "/ˈkɑːmpenseɪt/",
+          "back": "補う、賠償する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1776"
+        },
+        {
+          "n": 76,
+          "front": "compensation",
+          "ipa": "/ˌkɑːmpenˈseɪʃn/",
+          "back": "補償・賠償・報酬（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1777"
+        },
+        {
+          "n": 77,
+          "front": "compile",
+          "ipa": "/kəmˈpaɪl/",
+          "back": "まとめる・編纂する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1778"
+        },
+        {
+          "n": 78,
+          "front": "complement",
+          "ipa": "名詞 /ˈkɑːmpləmənt/；動詞 /ˈkɑːmpləment/",
+          "back": "補完するもの；補う・引き立てる（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1779"
+        },
+        {
+          "n": 79,
+          "front": "complexity",
+          "ipa": "/kəmˈpleksəti/",
+          "back": "複雑さ（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1780"
+        },
+        {
+          "n": 80,
+          "front": "compliance",
+          "ipa": "/kəmˈplaɪəns/",
+          "back": "遵守・従うこと（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1781"
+        },
+        {
+          "n": 81,
+          "front": "compound",
+          "ipa": "形容詞・名詞 /ˈkɑːmpaʊnd/；動詞 /kəmˈpaʊnd/",
+          "back": "複合の；化合物；複合する・悪化させる（形容詞・名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1782"
+        },
+        {
+          "n": 82,
+          "front": "comprehensive",
+          "ipa": "/ˌkɑːmprɪˈhensɪv/",
+          "back": "包括的な、総合的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1783"
+        },
+        {
+          "n": 83,
+          "front": "compulsory",
+          "ipa": "/kəmˈpʌlsəri/",
+          "back": "義務的な、必修の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1784"
+        },
+        {
+          "n": 84,
+          "front": "concede",
+          "ipa": "/kənˈsiːd/",
+          "back": "認める、譲る（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1785"
+        },
+        {
+          "n": 85,
+          "front": "conceive",
+          "ipa": "/kənˈsiːv/",
+          "back": "心に描く、思いつく（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1786"
+        },
+        {
+          "n": 86,
+          "front": "confine",
+          "ipa": "/kənˈfaɪn/",
+          "back": "制限する、閉じ込める（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1787"
+        },
+        {
+          "n": 87,
+          "front": "confront",
+          "ipa": "/kənˈfrʌnt/",
+          "back": "直面する、立ち向かう（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1788"
+        },
+        {
+          "n": 88,
+          "front": "consent",
+          "ipa": "/kənˈsent/",
+          "back": "同意；同意する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1789"
+        },
+        {
+          "n": 89,
+          "front": "constrain",
+          "ipa": "/kənˈstreɪn/",
+          "back": "制約する、制限する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1790"
+        },
+        {
+          "n": 90,
+          "front": "contradict",
+          "ipa": "/ˌkɑːntrəˈdɪkt/",
+          "back": "矛盾する、反論する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1791"
+        },
+        {
+          "n": 91,
+          "front": "controversial",
+          "ipa": "/ˌkɑːntrəˈvɜːrʃl/",
+          "back": "議論を呼ぶ（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1792"
+        },
+        {
+          "n": 92,
+          "front": "controversy",
+          "ipa": "/ˈkɑːntrəvɜːrsi/",
+          "back": "論争（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1793"
+        },
+        {
+          "n": 93,
+          "front": "conventional",
+          "ipa": "/kənˈvenʃənl/",
+          "back": "従来の、慣習的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1794"
+        },
+        {
+          "n": 94,
+          "front": "counterpart",
+          "ipa": "/ˈkaʊntərpɑːrt/",
+          "back": "対応するもの・人（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1795"
+        },
+        {
+          "n": 95,
+          "front": "credibility",
+          "ipa": "/ˌkredəˈbɪləti/",
+          "back": "信頼性・信憑性（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1796"
+        },
+        {
+          "n": 96,
+          "front": "decay",
+          "ipa": "/dɪˈkeɪ/",
+          "back": "腐敗する・衰える；腐敗・衰退（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1797"
+        },
+        {
+          "n": 97,
+          "front": "deceive",
+          "ipa": "/dɪˈsiːv/",
+          "back": "だます（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-18.html#e1798"
+        },
+        {
+          "n": 98,
+          "front": "deduce",
+          "ipa": "/dɪˈduːs/",
+          "back": "推論する、演繹する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1799"
+        },
+        {
+          "n": 99,
+          "front": "deficiency",
+          "ipa": "/dɪˈfɪʃnsi/",
+          "back": "不足・欠乏（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1800"
+        },
+        {
+          "n": 100,
+          "front": "deforestation",
+          "ipa": "/diːˌfɔːrɪˈsteɪʃn/",
+          "back": "森林破壊（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1801"
+        },
+        {
+          "n": 101,
+          "front": "deliberate",
+          "ipa": "形容詞 /dɪˈlɪbərət/；動詞 /dɪˈlɪbəreɪt/",
+          "back": "意図的な；熟考する（形容詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1802"
+        },
+        {
+          "n": 102,
+          "front": "deliberately",
+          "ipa": "/dɪˈlɪbərətli/",
+          "back": "意図的に・慎重に（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1803"
+        },
+        {
+          "n": 103,
+          "front": "denote",
+          "ipa": "/dɪˈnoʊt/",
+          "back": "示す、意味する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1804"
+        },
+        {
+          "n": 104,
+          "front": "dependency",
+          "ipa": "/dɪˈpendənsi/",
+          "back": "依存（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1805"
+        },
+        {
+          "n": 105,
+          "front": "depict",
+          "ipa": "/dɪˈpɪkt/",
+          "back": "描く、描写する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1806"
+        },
+        {
+          "n": 106,
+          "front": "deploy",
+          "ipa": "/dɪˈplɔɪ/",
+          "back": "配備する、展開する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1807"
+        },
+        {
+          "n": 107,
+          "front": "deprive",
+          "ipa": "/dɪˈpraɪv/",
+          "back": "奪う（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1808"
+        },
+        {
+          "n": 108,
+          "front": "descend",
+          "ipa": "/dɪˈsɛnd/",
+          "back": "下る、降りる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1809"
+        },
+        {
+          "n": 109,
+          "front": "designate",
+          "ipa": "/ˈdɛzɪɡneɪt/",
+          "back": "指定する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1810"
+        },
+        {
+          "n": 110,
+          "front": "deter",
+          "ipa": "/dɪˈtɜr/",
+          "back": "思いとどまらせる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1811"
+        },
+        {
+          "n": 111,
+          "front": "deteriorate",
+          "ipa": "/dɪˈtɪriəreɪt/",
+          "back": "悪化する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1812"
+        },
+        {
+          "n": 112,
+          "front": "deterioration",
+          "ipa": "/dɪˌtɪriəˈreɪʃən/",
+          "back": "悪化・劣化（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1813"
+        },
+        {
+          "n": 113,
+          "front": "detrimental",
+          "ipa": "/ˌdɛtrəˈmɛntəl/",
+          "back": "有害な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1814"
+        },
+        {
+          "n": 114,
+          "front": "devastate",
+          "ipa": "/ˈdɛvəsteɪt/",
+          "back": "壊滅させる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1815"
+        },
+        {
+          "n": 115,
+          "front": "deviate",
+          "ipa": "/ˈdiːviˌeɪt/",
+          "back": "それる、逸脱する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1816"
+        },
+        {
+          "n": 116,
+          "front": "devise",
+          "ipa": "/dɪˈvaɪz/",
+          "back": "考案する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1817"
+        },
+        {
+          "n": 117,
+          "front": "differentiate",
+          "ipa": "/ˌdɪfəˈrɛnʃiˌeɪt/",
+          "back": "区別する、分化する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1818"
+        },
+        {
+          "n": 118,
+          "front": "dilemma",
+          "ipa": "/dɪˈlɛmə/",
+          "back": "ジレンマ、板挟み（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1819"
+        },
+        {
+          "n": 119,
+          "front": "dimension",
+          "ipa": "/dɪˈmɛnʃən/",
+          "back": "側面、次元、寸法（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1820"
+        },
+        {
+          "n": 120,
+          "front": "discourse",
+          "ipa": "/ˈdɪskɔrs/",
+          "back": "談話、言説（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1821"
+        },
+        {
+          "n": 121,
+          "front": "discrete",
+          "ipa": "/dɪˈskriːt/",
+          "back": "別々の、離散的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1822"
+        },
+        {
+          "n": 122,
+          "front": "discriminate",
+          "ipa": "/dɪˈskrɪməˌneɪt/",
+          "back": "差別する、区別する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1823"
+        },
+        {
+          "n": 123,
+          "front": "disparity",
+          "ipa": "/dɪˈspærəti/",
+          "back": "格差（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1824"
+        },
+        {
+          "n": 124,
+          "front": "dispute",
+          "ipa": "/dɪˈspjuːt/",
+          "back": "論争・争い；異議を唱える（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1825"
+        },
+        {
+          "n": 125,
+          "front": "disrupt",
+          "ipa": "/dɪsˈrʌpt/",
+          "back": "妨害する、混乱させる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1826"
+        },
+        {
+          "n": 126,
+          "front": "distort",
+          "ipa": "/dɪˈstɔrt/",
+          "back": "ゆがめる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1827"
+        },
+        {
+          "n": 127,
+          "front": "domain",
+          "ipa": "/doʊˈmeɪn/",
+          "back": "領域、分野（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1828"
+        },
+        {
+          "n": 128,
+          "front": "drastic",
+          "ipa": "/ˈdræstɪk/",
+          "back": "大幅な・思い切った（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1829"
+        },
+        {
+          "n": 129,
+          "front": "elaborate",
+          "ipa": "動詞 /ɪˈlæbəreɪt/；形容詞 /ɪˈlæbərət/",
+          "back": "詳しく述べる、精巧な（動詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1830"
+        },
+        {
+          "n": 130,
+          "front": "empathy",
+          "ipa": "/ˈɛmpəθi/",
+          "back": "共感（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1831"
+        },
+        {
+          "n": 131,
+          "front": "empirical",
+          "ipa": "/ɪmˈpɪrɪkəl/",
+          "back": "経験的な、実証的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1832"
+        },
+        {
+          "n": 132,
+          "front": "enforce",
+          "ipa": "/ɪnˈfɔrs/",
+          "back": "執行する・守らせる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1833"
+        },
+        {
+          "n": 133,
+          "front": "entrepreneur",
+          "ipa": "/ˌɑntrəprəˈnɜr/",
+          "back": "起業家（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1834"
+        },
+        {
+          "n": 134,
+          "front": "enzyme",
+          "ipa": "/ˈɛnzaɪm/",
+          "back": "酵素（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1835"
+        },
+        {
+          "n": 135,
+          "front": "equivalent",
+          "ipa": "/ɪˈkwɪvələnt/",
+          "back": "同等の、相当するもの（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1836"
+        },
+        {
+          "n": 136,
+          "front": "erosion",
+          "ipa": "/ɪˈroʊʒən/",
+          "back": "侵食（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1837"
+        },
+        {
+          "n": 137,
+          "front": "ethics",
+          "ipa": "/ˈɛθɪks/",
+          "back": "倫理、倫理学（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1838"
+        },
+        {
+          "n": 138,
+          "front": "executive",
+          "ipa": "/ɪɡˈzɛkjətɪv/",
+          "back": "幹部、経営の（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1839"
+        },
+        {
+          "n": 139,
+          "front": "explicit",
+          "ipa": "/ɪkˈsplɪsɪt/",
+          "back": "明示的な、はっきりした（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1840"
+        },
+        {
+          "n": 140,
+          "front": "extent",
+          "ipa": "/ɪkˈstɛnt/",
+          "back": "程度、範囲（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1841"
+        },
+        {
+          "n": 141,
+          "front": "extract",
+          "ipa": "動詞 /ɪkˈstrækt/；名詞 /ˈekstrækt/",
+          "back": "抽出する・抜き出す；抽出物・抜粋（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1842"
+        },
+        {
+          "n": 142,
+          "front": "facilitate",
+          "ipa": "/fəˈsɪləˌteɪt/",
+          "back": "容易にする・円滑に進める・促進する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1843"
+        },
+        {
+          "n": 143,
+          "front": "faint",
+          "ipa": "/feɪnt/",
+          "back": "かすかな、気絶する（形容詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1844"
+        },
+        {
+          "n": 144,
+          "front": "faithful",
+          "ipa": "/ˈfeɪθfəl/",
+          "back": "忠実な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1845"
+        },
+        {
+          "n": 145,
+          "front": "famine",
+          "ipa": "/ˈfæmɪn/",
+          "back": "飢饉（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1846"
+        },
+        {
+          "n": 146,
+          "front": "fancy",
+          "ipa": "/ˈfænsi/",
+          "back": "高級な・凝った；欲しがる・想像する；空想・好み（形容詞・動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1847"
+        },
+        {
+          "n": 147,
+          "front": "feasible",
+          "ipa": "/ˈfiːzəbəl/",
+          "back": "実行可能な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1848"
+        },
+        {
+          "n": 148,
+          "front": "fertile",
+          "ipa": "/ˈfɜrtəl/",
+          "back": "肥沃な、豊かな（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1849"
+        },
+        {
+          "n": 149,
+          "front": "finite",
+          "ipa": "/ˈfaɪnaɪt/",
+          "back": "有限の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1850"
+        },
+        {
+          "n": 150,
+          "front": "flee",
+          "ipa": "/fliː/",
+          "back": "逃げる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1851"
+        },
+        {
+          "n": 151,
+          "front": "flexibility",
+          "ipa": "/ˌflɛksəˈbɪləti/",
+          "back": "柔軟性（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1852"
+        },
+        {
+          "n": 152,
+          "front": "fluctuate",
+          "ipa": "/ˈflʌktʃuˌeɪt/",
+          "back": "変動する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1853"
+        },
+        {
+          "n": 153,
+          "front": "formulate",
+          "ipa": "/ˈfɔrmjəˌleɪt/",
+          "back": "策定する・言葉で表す・配合する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1854"
+        },
+        {
+          "n": 154,
+          "front": "friction",
+          "ipa": "/ˈfrɪkʃən/",
+          "back": "摩擦、あつれき（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1855"
+        },
+        {
+          "n": 155,
+          "front": "gamble",
+          "ipa": "/ˈɡæmbəl/",
+          "back": "賭ける、賭け（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1856"
+        },
+        {
+          "n": 156,
+          "front": "gauge",
+          "ipa": "/ɡeɪdʒ/",
+          "back": "測定する、計器（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1857"
+        },
+        {
+          "n": 157,
+          "front": "generalize",
+          "ipa": "/ˈdʒɛnərəˌlaɪz/",
+          "back": "一般化する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1858"
+        },
+        {
+          "n": 158,
+          "front": "genetics",
+          "ipa": "/dʒəˈnɛtɪks/",
+          "back": "遺伝学（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1859"
+        },
+        {
+          "n": 159,
+          "front": "geology",
+          "ipa": "/dʒiˈɑlədʒi/",
+          "back": "地質学（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1860"
+        },
+        {
+          "n": 160,
+          "front": "glorious",
+          "ipa": "/ˈɡlɔriəs/",
+          "back": "栄光ある、素晴らしい（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1861"
+        },
+        {
+          "n": 161,
+          "front": "governance",
+          "ipa": "/ˈɡʌvərnəns/",
+          "back": "統治、管理（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1862"
+        },
+        {
+          "n": 162,
+          "front": "grip",
+          "ipa": "/ɡrɪp/",
+          "back": "しっかりつかむ；握り・握力（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1863"
+        },
+        {
+          "n": 163,
+          "front": "gross",
+          "ipa": "/ɡroʊs/",
+          "back": "総計の・粗利益の・ひどい（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1864"
+        },
+        {
+          "n": 164,
+          "front": "heritage",
+          "ipa": "/ˈhɛrɪtɪdʒ/",
+          "back": "遺産・伝統（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1865"
+        },
+        {
+          "n": 165,
+          "front": "hierarchy",
+          "ipa": "/ˈhaɪəˌrɑrki/",
+          "back": "階層、序列（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1866"
+        },
+        {
+          "n": 166,
+          "front": "hinder",
+          "ipa": "/ˈhɪndər/",
+          "back": "妨げる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1867"
+        },
+        {
+          "n": 167,
+          "front": "hollow",
+          "ipa": "/ˈhɑloʊ/",
+          "back": "空洞の・うつろな・むなしい；くり抜く（形容詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1868"
+        },
+        {
+          "n": 168,
+          "front": "hostile",
+          "ipa": "/ˈhɑstəl/",
+          "back": "敵対的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1869"
+        },
+        {
+          "n": 169,
+          "front": "humanity",
+          "ipa": "/hjuˈmænəti/",
+          "back": "人類、人間性（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1870"
+        },
+        {
+          "n": 170,
+          "front": "ideology",
+          "ipa": "/ˌaɪdiˈɑlədʒi/",
+          "back": "思想、イデオロギー（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1871"
+        },
+        {
+          "n": 171,
+          "front": "ignorant",
+          "ipa": "/ˈɪɡnərənt/",
+          "back": "無知な、知らない（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1872"
+        },
+        {
+          "n": 172,
+          "front": "immune",
+          "ipa": "/ɪˈmjuːn/",
+          "back": "免疫の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1873"
+        },
+        {
+          "n": 173,
+          "front": "implicit",
+          "ipa": "/ɪmˈplɪsɪt/",
+          "back": "暗黙の・言外に含まれた（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1874"
+        },
+        {
+          "n": 174,
+          "front": "impose",
+          "ipa": "/ɪmˈpoʊz/",
+          "back": "課す、押しつける（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1875"
+        },
+        {
+          "n": 175,
+          "front": "incentive",
+          "ipa": "/ɪnˈsɛntɪv/",
+          "back": "誘因・奨励策（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1876"
+        },
+        {
+          "n": 176,
+          "front": "incorporate",
+          "ipa": "/ɪnˈkɔrpəˌreɪt/",
+          "back": "取り入れる、組み込む（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1877"
+        },
+        {
+          "n": 177,
+          "front": "inevitably",
+          "ipa": "/ɪnˈɛvɪtəbli/",
+          "back": "必然的に・避けられずに（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1878"
+        },
+        {
+          "n": 178,
+          "front": "inherit",
+          "ipa": "/ɪnˈhɛrɪt/",
+          "back": "受け継ぐ、相続する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1879"
+        },
+        {
+          "n": 179,
+          "front": "inhibit",
+          "ipa": "/ɪnˈhɪbɪt/",
+          "back": "抑制する、妨げる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1880"
+        },
+        {
+          "n": 180,
+          "front": "initiate",
+          "ipa": "/ɪˈnɪʃiˌeɪt/",
+          "back": "開始する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1881"
+        },
+        {
+          "n": 181,
+          "front": "initiative",
+          "ipa": "/ɪˈnɪʃətɪv/",
+          "back": "主導権、取り組み（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1882"
+        },
+        {
+          "n": 182,
+          "front": "intellectual",
+          "ipa": "/ˌɪntəˈlɛktʃuəl/",
+          "back": "知的な；知識人（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1883"
+        },
+        {
+          "n": 183,
+          "front": "interface",
+          "ipa": "/ˈɪntərˌfeɪs/",
+          "back": "インターフェース・接点；連携する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1884"
+        },
+        {
+          "n": 184,
+          "front": "interval",
+          "ipa": "/ˈɪntərvəl/",
+          "back": "間隔、合間（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1885"
+        },
+        {
+          "n": 185,
+          "front": "intervene",
+          "ipa": "/ˌɪntərˈviːn/",
+          "back": "介入する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1886"
+        },
+        {
+          "n": 186,
+          "front": "judicial",
+          "ipa": "/dʒuˈdɪʃəl/",
+          "back": "司法の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1887"
+        },
+        {
+          "n": 187,
+          "front": "jury",
+          "ipa": "/ˈdʒʊri/",
+          "back": "陪審（員団）・審査員団（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1888"
+        },
+        {
+          "n": 188,
+          "front": "justify",
+          "ipa": "/ˈdʒʌstəˌfaɪ/",
+          "back": "正当化する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1889"
+        },
+        {
+          "n": 189,
+          "front": "juvenile",
+          "ipa": "/ˈdʒuːvənəl/",
+          "back": "青少年の・幼い；青少年（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1890"
+        },
+        {
+          "n": 190,
+          "front": "keen",
+          "ipa": "/kiːn/",
+          "back": "熱心な、鋭い（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1891"
+        },
+        {
+          "n": 191,
+          "front": "landfill",
+          "ipa": "/ˈlændˌfɪl/",
+          "back": "埋立地・埋め立て；埋め立てる（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1892"
+        },
+        {
+          "n": 192,
+          "front": "lawsuit",
+          "ipa": "/ˈlɔːˌsuːt/",
+          "back": "訴訟（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1893"
+        },
+        {
+          "n": 193,
+          "front": "liability",
+          "ipa": "/ˌlaɪəˈbɪləti/",
+          "back": "責任、負債（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1894"
+        },
+        {
+          "n": 194,
+          "front": "liberal",
+          "ipa": "/ˈlɪbərəl/",
+          "back": "自由主義の・寛大な；自由主義者（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1895"
+        },
+        {
+          "n": 195,
+          "front": "liberty",
+          "ipa": "/ˈlɪbərti/",
+          "back": "自由（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1896"
+        },
+        {
+          "n": 196,
+          "front": "longevity",
+          "ipa": "/lɑnˈdʒɛvəti/",
+          "back": "長寿・長持ちすること（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1897"
+        },
+        {
+          "n": 197,
+          "front": "magnificent",
+          "ipa": "/mæɡˈnɪfɪsənt/",
+          "back": "壮大な；見事な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-19.html#e1898"
+        },
+        {
+          "n": 198,
+          "front": "magnitude",
+          "ipa": "/ˈmæɡnəˌtud/",
+          "back": "大きさ；規模（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1899"
+        },
+        {
+          "n": 199,
+          "front": "manifest",
+          "ipa": "/ˈmænəˌfɛst/",
+          "back": "明らかな；示す（形容詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1900"
+        },
+        {
+          "n": 200,
+          "front": "manipulate",
+          "ipa": "/məˈnɪpjəˌleɪt/",
+          "back": "操作する；巧みに扱う（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1901"
+        },
+        {
+          "n": 201,
+          "front": "margin",
+          "ipa": "/ˈmɑrdʒɪn/",
+          "back": "余白・差・利益率（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1902"
+        },
+        {
+          "n": 202,
+          "front": "merge",
+          "ipa": "/mɜrdʒ/",
+          "back": "合併する；融合する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1903"
+        },
+        {
+          "n": 203,
+          "front": "minimal",
+          "ipa": "/ˈmɪnəməl/",
+          "back": "最小限の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1904"
+        },
+        {
+          "n": 204,
+          "front": "mislead",
+          "ipa": "/mɪsˈliːd/",
+          "back": "誤解させる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1905"
+        },
+        {
+          "n": 205,
+          "front": "moisture",
+          "ipa": "/ˈmɔɪstʃər/",
+          "back": "湿気；水分（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1906"
+        },
+        {
+          "n": 206,
+          "front": "mortality",
+          "ipa": "/mɔrˈtæləti/",
+          "back": "死亡率（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1907"
+        },
+        {
+          "n": 207,
+          "front": "myth",
+          "ipa": "/mɪθ/",
+          "back": "神話；俗説（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1908"
+        },
+        {
+          "n": 208,
+          "front": "narrative",
+          "ipa": "/ˈnærətɪv/",
+          "back": "物語・叙述；物語の（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1909"
+        },
+        {
+          "n": 209,
+          "front": "navigate",
+          "ipa": "/ˈnævɪɡeɪt/",
+          "back": "航行する・移動する；進路を定める（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1910"
+        },
+        {
+          "n": 210,
+          "front": "negotiation",
+          "ipa": "/nɪˌɡoʊʃiˈeɪʃən/",
+          "back": "交渉（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1911"
+        },
+        {
+          "n": 211,
+          "front": "nominate",
+          "ipa": "/ˈnɑːmɪneɪt/",
+          "back": "指名する；推薦する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1912"
+        },
+        {
+          "n": 212,
+          "front": "nurture",
+          "ipa": "/ˈnɜːrtʃər/",
+          "back": "育てる・養育する；養育・育成（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1913"
+        },
+        {
+          "n": 213,
+          "front": "obscure",
+          "ipa": "/əbˈskjʊr/",
+          "back": "不明瞭な・知られていない；覆い隠す（形容詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1914"
+        },
+        {
+          "n": 214,
+          "front": "offend",
+          "ipa": "/əˈfend/",
+          "back": "人の気分を害する；違反する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1915"
+        },
+        {
+          "n": 215,
+          "front": "offensive",
+          "ipa": "/əˈfensɪv/",
+          "back": "不快な；攻撃的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1916"
+        },
+        {
+          "n": 216,
+          "front": "offspring",
+          "ipa": "/ˈɔːfsprɪŋ/",
+          "back": "子孫；子ども（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1917"
+        },
+        {
+          "n": 217,
+          "front": "onward",
+          "ipa": "/ˈɑːnwərd/",
+          "back": "前方へ・以後；前方への（副詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1918"
+        },
+        {
+          "n": 218,
+          "front": "oppress",
+          "ipa": "/əˈpres/",
+          "back": "抑圧する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1919"
+        },
+        {
+          "n": 219,
+          "front": "opt",
+          "ipa": "/ɑːpt/",
+          "back": "選ぶ（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1920"
+        },
+        {
+          "n": 220,
+          "front": "orderly",
+          "ipa": "/ˈɔːrdərli/",
+          "back": "整然とした（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1921"
+        },
+        {
+          "n": 221,
+          "front": "orient",
+          "ipa": "動詞 /ˈɔːrient/；名詞 /ˈɔːriənt/",
+          "back": "方向づける・向ける；東洋（the Orient）（動詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1922"
+        },
+        {
+          "n": 222,
+          "front": "originate",
+          "ipa": "/əˈrɪdʒəneɪt/",
+          "back": "始まる・由来する・創始する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1923"
+        },
+        {
+          "n": 223,
+          "front": "outrage",
+          "ipa": "/ˈaʊtreɪdʒ/",
+          "back": "怒り・非道な行為；憤慨させる（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1924"
+        },
+        {
+          "n": 224,
+          "front": "overwhelming",
+          "ipa": "/ˌoʊvərˈwelmɪŋ/",
+          "back": "圧倒的な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1925"
+        },
+        {
+          "n": 225,
+          "front": "ownership",
+          "ipa": "/ˈoʊnərʃɪp/",
+          "back": "所有権（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1926"
+        },
+        {
+          "n": 226,
+          "front": "paradox",
+          "ipa": "/ˈpærədɑːks/",
+          "back": "逆説、矛盾した事柄（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1927"
+        },
+        {
+          "n": 227,
+          "front": "parallel",
+          "ipa": "/ˈpærəlel/",
+          "back": "平行の・類似した；類似点；並行する・匹敵する（形容詞・名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1928"
+        },
+        {
+          "n": 228,
+          "front": "parameter",
+          "ipa": "/pəˈræmɪtər/",
+          "back": "条件・範囲を決める要素、パラメーター（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1929"
+        },
+        {
+          "n": 229,
+          "front": "partial",
+          "ipa": "/ˈpɑːrʃəl/",
+          "back": "部分的な・偏った（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1930"
+        },
+        {
+          "n": 230,
+          "front": "penetrate",
+          "ipa": "/ˈpenətreɪt/",
+          "back": "貫通する、浸透する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1931"
+        },
+        {
+          "n": 231,
+          "front": "pesticide",
+          "ipa": "/ˈpestɪsaɪd/",
+          "back": "農薬、殺虫剤（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1932"
+        },
+        {
+          "n": 232,
+          "front": "precede",
+          "ipa": "/prɪˈsiːd/",
+          "back": "先行する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1933"
+        },
+        {
+          "n": 233,
+          "front": "preliminary",
+          "ipa": "/prɪˈlɪməneri/",
+          "back": "予備的な、事前の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1934"
+        },
+        {
+          "n": 234,
+          "front": "preservation",
+          "ipa": "/ˌprezərˈveɪʃən/",
+          "back": "保護・保存（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1935"
+        },
+        {
+          "n": 235,
+          "front": "presume",
+          "ipa": "/prɪˈzuːm/",
+          "back": "推定する、仮定する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1936"
+        },
+        {
+          "n": 236,
+          "front": "prevail",
+          "ipa": "/prɪˈveɪl/",
+          "back": "広まる、優勢である（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1937"
+        },
+        {
+          "n": 237,
+          "front": "prevalent",
+          "ipa": "/ˈprevələnt/",
+          "back": "広く行き渡った・蔓延している（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1938"
+        },
+        {
+          "n": 238,
+          "front": "prime",
+          "ipa": "/praɪm/",
+          "back": "主要な・最良の；全盛期（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1939"
+        },
+        {
+          "n": 239,
+          "front": "primitive",
+          "ipa": "/ˈprɪmətɪv/",
+          "back": "原始的な、素朴な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1940"
+        },
+        {
+          "n": 240,
+          "front": "privilege",
+          "ipa": "/ˈprɪvlɪdʒ/",
+          "back": "特権（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1941"
+        },
+        {
+          "n": 241,
+          "front": "profound",
+          "ipa": "/prəˈfaʊnd/",
+          "back": "深い、深遠な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1942"
+        },
+        {
+          "n": 242,
+          "front": "prominent",
+          "ipa": "/ˈprɑːmɪnənt/",
+          "back": "目立った、有名な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1943"
+        },
+        {
+          "n": 243,
+          "front": "prosper",
+          "ipa": "/ˈprɑːspər/",
+          "back": "繁栄する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1944"
+        },
+        {
+          "n": 244,
+          "front": "prototype",
+          "ipa": "/ˈproʊtətaɪp/",
+          "back": "試作品・原型；試作する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1945"
+        },
+        {
+          "n": 245,
+          "front": "quarantine",
+          "ipa": "/ˈkwɔːrəntiːn/",
+          "back": "隔離・検疫；隔離する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1946"
+        },
+        {
+          "n": 246,
+          "front": "quota",
+          "ipa": "/ˈkwoʊtə/",
+          "back": "割り当て、ノルマ（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1947"
+        },
+        {
+          "n": 247,
+          "front": "reconcile",
+          "ipa": "/ˈrekənsaɪl/",
+          "back": "和解させる、調和させる（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1948"
+        },
+        {
+          "n": 248,
+          "front": "redundant",
+          "ipa": "/rɪˈdʌndənt/",
+          "back": "余分な、冗長な（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1949"
+        },
+        {
+          "n": 249,
+          "front": "refute",
+          "ipa": "/rɪˈfjuːt/",
+          "back": "論破する・反証する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1950"
+        },
+        {
+          "n": 250,
+          "front": "reinforce",
+          "ipa": "/ˌriːɪnˈfɔːrs/",
+          "back": "強化する、補強する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1951"
+        },
+        {
+          "n": 251,
+          "front": "reluctant",
+          "ipa": "/rɪˈlʌktənt/",
+          "back": "気が進まない（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1952"
+        },
+        {
+          "n": 252,
+          "front": "render",
+          "ipa": "/ˈrendər/",
+          "back": "～にする、提供する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1953"
+        },
+        {
+          "n": 253,
+          "front": "reproduce",
+          "ipa": "/ˌriːprəˈduːs/",
+          "back": "再生産する、複製する、繁殖する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1954"
+        },
+        {
+          "n": 254,
+          "front": "resent",
+          "ipa": "/rɪˈzent/",
+          "back": "憤慨する、恨む（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1955"
+        },
+        {
+          "n": 255,
+          "front": "residential",
+          "ipa": "/ˌrezɪˈdenʃəl/",
+          "back": "住宅の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1956"
+        },
+        {
+          "n": 256,
+          "front": "resistant",
+          "ipa": "/rɪˈzɪstənt/",
+          "back": "抵抗力のある（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1957"
+        },
+        {
+          "n": 257,
+          "front": "restrain",
+          "ipa": "/rɪˈstreɪn/",
+          "back": "抑える、制限する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1958"
+        },
+        {
+          "n": 258,
+          "front": "retrieve",
+          "ipa": "/rɪˈtriːv/",
+          "back": "回収する、取り戻す（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1959"
+        },
+        {
+          "n": 259,
+          "front": "rigid",
+          "ipa": "/ˈrɪdʒɪd/",
+          "back": "厳格な、硬い（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1960"
+        },
+        {
+          "n": 260,
+          "front": "ritual",
+          "ipa": "/ˈrɪtʃuəl/",
+          "back": "儀式・習慣的な行為；儀式の（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1961"
+        },
+        {
+          "n": 261,
+          "front": "robust",
+          "ipa": "/roʊˈbʌst/",
+          "back": "頑丈な、力強い（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1962"
+        },
+        {
+          "n": 262,
+          "front": "scarce",
+          "ipa": "/skers/",
+          "back": "乏しい、不足した（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1963"
+        },
+        {
+          "n": 263,
+          "front": "scholar",
+          "ipa": "/ˈskɑːlər/",
+          "back": "学者（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1964"
+        },
+        {
+          "n": 264,
+          "front": "scope",
+          "ipa": "/skoʊp/",
+          "back": "範囲・余地（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1965"
+        },
+        {
+          "n": 265,
+          "front": "seize",
+          "ipa": "/siːz/",
+          "back": "つかむ、奪う（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1966"
+        },
+        {
+          "n": 266,
+          "front": "sensor",
+          "ipa": "/ˈsensər/",
+          "back": "センサー・感知器（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1967"
+        },
+        {
+          "n": 267,
+          "front": "simulate",
+          "ipa": "/ˈsɪmjəleɪt/",
+          "back": "模擬する、シミュレーションする（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1968"
+        },
+        {
+          "n": 268,
+          "front": "sole",
+          "ipa": "/soʊl/",
+          "back": "唯一の；足裏・靴底（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1969"
+        },
+        {
+          "n": 269,
+          "front": "sophisticated",
+          "ipa": "/səˈfɪstɪkeɪtɪd/",
+          "back": "高度な、洗練された（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1970"
+        },
+        {
+          "n": 270,
+          "front": "speculate",
+          "ipa": "/ˈspekjəleɪt/",
+          "back": "推測する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1971"
+        },
+        {
+          "n": 271,
+          "front": "stimulate",
+          "ipa": "/ˈstɪmjəleɪt/",
+          "back": "刺激する、促進する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1972"
+        },
+        {
+          "n": 272,
+          "front": "subsidy",
+          "ipa": "/ˈsʌbsədi/",
+          "back": "補助金（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1973"
+        },
+        {
+          "n": 273,
+          "front": "superior",
+          "ipa": "/suːˈpɪriər/",
+          "back": "優れた・上位の；上司・上位者（形容詞・名詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1974"
+        },
+        {
+          "n": 274,
+          "front": "tackle",
+          "ipa": "/ˈtækəl/",
+          "back": "取り組む（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1975"
+        },
+        {
+          "n": 275,
+          "front": "testify",
+          "ipa": "/ˈtestɪfaɪ/",
+          "back": "証言する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1976"
+        },
+        {
+          "n": 276,
+          "front": "thrive",
+          "ipa": "/θraɪv/",
+          "back": "繁栄する、よく育つ（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1977"
+        },
+        {
+          "n": 277,
+          "front": "tissue",
+          "ipa": "/ˈtɪʃuː/",
+          "back": "組織、ティッシュ（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1978"
+        },
+        {
+          "n": 278,
+          "front": "tolerate",
+          "ipa": "/ˈtɑːləreɪt/",
+          "back": "許容する、耐える（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1979"
+        },
+        {
+          "n": 279,
+          "front": "transaction",
+          "ipa": "/trænˈzækʃən/",
+          "back": "取引（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1980"
+        },
+        {
+          "n": 280,
+          "front": "transmit",
+          "ipa": "/trænzˈmɪt/",
+          "back": "伝える、送信する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1981"
+        },
+        {
+          "n": 281,
+          "front": "triumph",
+          "ipa": "/ˈtraɪəmf/",
+          "back": "勝利・大成功；勝利する（名詞・動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1982"
+        },
+        {
+          "n": 282,
+          "front": "ultimate",
+          "ipa": "/ˈʌltɪmət/",
+          "back": "究極の・最終の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1983"
+        },
+        {
+          "n": 283,
+          "front": "unanimous",
+          "ipa": "/juːˈnænɪməs/",
+          "back": "全会一致の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1984"
+        },
+        {
+          "n": 284,
+          "front": "unavoidable",
+          "ipa": "/ˌʌnəˈvɔɪdəbəl/",
+          "back": "避けられない（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1985"
+        },
+        {
+          "n": 285,
+          "front": "uncertainty",
+          "ipa": "/ʌnˈsɜːrtənti/",
+          "back": "不確実性（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1986"
+        },
+        {
+          "n": 286,
+          "front": "undeniable",
+          "ipa": "/ˌʌndɪˈnaɪəbəl/",
+          "back": "否定できない（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1987"
+        },
+        {
+          "n": 287,
+          "front": "underestimate",
+          "ipa": "/ˌʌndərˈestɪmeɪt/",
+          "back": "過小評価する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1988"
+        },
+        {
+          "n": 288,
+          "front": "underlying",
+          "ipa": "/ˌʌndərˈlaɪɪŋ/",
+          "back": "根底にある（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1989"
+        },
+        {
+          "n": 289,
+          "front": "unprecedented",
+          "ipa": "/ʌnˈpresɪdentɪd/",
+          "back": "前例のない（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1990"
+        },
+        {
+          "n": 290,
+          "front": "unpredictable",
+          "ipa": "/ˌʌnprɪˈdɪktəbəl/",
+          "back": "予測できない（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1991"
+        },
+        {
+          "n": 291,
+          "front": "urbanization",
+          "ipa": "/ˌɜːrbənəˈzeɪʃən/",
+          "back": "都市化（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1992"
+        },
+        {
+          "n": 292,
+          "front": "utterly",
+          "ipa": "/ˈʌtərli/",
+          "back": "全く・完全に（副詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1993"
+        },
+        {
+          "n": 293,
+          "front": "validate",
+          "ipa": "/ˈvælɪdeɪt/",
+          "back": "妥当性を裏づける・検証する（動詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1994"
+        },
+        {
+          "n": 294,
+          "front": "verbal",
+          "ipa": "/ˈvɜːrbəl/",
+          "back": "言葉の・口頭の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1996"
+        },
+        {
+          "n": 295,
+          "front": "versatile",
+          "ipa": "/ˈvɜːrsətəl/",
+          "back": "多才な・多用途の（形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1997"
+        },
+        {
+          "n": 296,
+          "front": "veteran",
+          "ipa": "/ˈvetərən/",
+          "back": "ベテラン・退役軍人；ベテランの（名詞・形容詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1998"
+        },
+        {
+          "n": 297,
+          "front": "violation",
+          "ipa": "/ˌvaɪəˈleɪʃən/",
+          "back": "違反（名詞）。",
+          "kaisetsu": "eigo-kaisetsu-20.html#e1999"
+        }
+      ]
+    },
+    {
+      "id": "kyotsu-eigo-hojo",
+      "title": "中学英語・基本動詞・多義語復習編",
+      "subject": "共通テスト 英語",
+      "cards": [
+        {
+          "n": 1,
+          "front": "have",
+          "ipa": "/hæv/",
+          "back": "持っている；食べる・飲む；経験する",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s001"
+        },
+        {
+          "n": 2,
+          "front": "give",
+          "ipa": "/ɡɪv/",
+          "back": "与える；渡す",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s002"
+        },
+        {
+          "n": 3,
+          "front": "put",
+          "ipa": "/pʊt/",
+          "back": "置く；入れる",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s003"
+        },
+        {
+          "n": 4,
+          "front": "keep",
+          "ipa": "/kiːp/",
+          "back": "保つ；持ち続ける；守る",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s004"
+        },
+        {
+          "n": 5,
+          "front": "come",
+          "ipa": "/kʌm/",
+          "back": "来る；なる",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s005"
+        },
+        {
+          "n": 6,
+          "front": "go",
+          "ipa": "/ɡoʊ/",
+          "back": "行く；なる；進む",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s006"
+        },
+        {
+          "n": 7,
+          "front": "look",
+          "ipa": "/lʊk/",
+          "back": "見る；〜に見える",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s007"
+        },
+        {
+          "n": 8,
+          "front": "find",
+          "ipa": "/faɪnd/",
+          "back": "見つける；気づく；〜だと分かる",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s008"
+        },
+        {
+          "n": 9,
+          "front": "leave",
+          "ipa": "/liːv/",
+          "back": "去る；残す；置いていく",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s009"
+        },
+        {
+          "n": 10,
+          "front": "bring",
+          "ipa": "/brɪŋ/",
+          "back": "持ってくる；連れてくる",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s010"
+        },
+        {
+          "n": 11,
+          "front": "hold",
+          "ipa": "/hoʊld/",
+          "back": "持つ；開催する；収容できる",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s011"
+        },
+        {
+          "n": 12,
+          "front": "run",
+          "ipa": "/rʌn/",
+          "back": "走る；運営する；作動する",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s012"
+        },
+        {
+          "n": 13,
+          "front": "turn",
+          "ipa": "/tɜːrn/",
+          "back": "回る・回す；なる；曲がる",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s013"
+        },
+        {
+          "n": 14,
+          "front": "set",
+          "ipa": "/set/",
+          "back": "置く；定める；（日が）沈む",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s014"
+        },
+        {
+          "n": 15,
+          "front": "stand",
+          "ipa": "/stænd/",
+          "back": "立つ；耐える；主張する",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s015"
+        },
+        {
+          "n": 16,
+          "front": "break",
+          "ipa": "/breɪk/",
+          "back": "壊す・壊れる；破る；休憩",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s016"
+        },
+        {
+          "n": 17,
+          "front": "pass",
+          "ipa": "/pæs/",
+          "back": "通る・過ぎる；合格する；渡す",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s017"
+        },
+        {
+          "n": 18,
+          "front": "fall",
+          "ipa": "/fɔːl/",
+          "back": "落ちる；下がる；秋",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s018"
+        },
+        {
+          "n": 19,
+          "front": "carry",
+          "ipa": "/ˈkæri/",
+          "back": "運ぶ；持っている",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s019"
+        },
+        {
+          "n": 20,
+          "front": "reach",
+          "ipa": "/riːtʃ/",
+          "back": "到達する；届く；連絡を取る",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s020"
+        },
+        {
+          "n": 21,
+          "front": "catch",
+          "ipa": "/kætʃ/",
+          "back": "捕まえる；間に合う；風邪をひく",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s021"
+        },
+        {
+          "n": 22,
+          "front": "pick",
+          "ipa": "/pɪk/",
+          "back": "選ぶ；摘む",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s022"
+        },
+        {
+          "n": 23,
+          "front": "raise",
+          "ipa": "/reɪz/",
+          "back": "上げる；育てる；集める（お金）",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s023"
+        },
+        {
+          "n": 24,
+          "front": "meet",
+          "ipa": "/miːt/",
+          "back": "会う；満たす（条件・要求）",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s024"
+        },
+        {
+          "n": 25,
+          "front": "move",
+          "ipa": "/muːv/",
+          "back": "動く・動かす；引っ越す；感動させる",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s025"
+        },
+        {
+          "n": 26,
+          "front": "take",
+          "ipa": "",
+          "back": "取る；時間がかかる；乗る",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s026"
+        },
+        {
+          "n": 27,
+          "front": "make",
+          "ipa": "",
+          "back": "作る；〜させる；稼ぐ",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s027"
+        },
+        {
+          "n": 28,
+          "front": "work",
+          "ipa": "",
+          "back": "働く；機能する・うまくいく；仕事",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s028"
+        },
+        {
+          "n": 29,
+          "front": "get",
+          "ipa": "",
+          "back": "得る；〜になる；着く",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s029"
+        },
+        {
+          "n": 30,
+          "front": "mean",
+          "ipa": "",
+          "back": "意味する；意図する；平均；意地悪な",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s030"
+        },
+        {
+          "n": 31,
+          "front": "matter",
+          "ipa": "",
+          "back": "問題・事柄；重要である",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s031"
+        },
+        {
+          "n": 32,
+          "front": "present",
+          "ipa": "",
+          "back": "贈り物；現在；現在の；出席している；提示する",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s032"
+        },
+        {
+          "n": 33,
+          "front": "address",
+          "ipa": "",
+          "back": "住所；対処する；演説",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s033"
+        },
+        {
+          "n": 34,
+          "front": "issue",
+          "ipa": "",
+          "back": "問題；発行する；号（雑誌）",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s034"
+        },
+        {
+          "n": 35,
+          "front": "subject",
+          "ipa": "",
+          "back": "主題；科目；対象；〜を受けさせる",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s035"
+        },
+        {
+          "n": 36,
+          "front": "account",
+          "ipa": "",
+          "back": "口座；説明",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s036"
+        },
+        {
+          "n": 37,
+          "front": "figure",
+          "ipa": "",
+          "back": "数字；図；人物",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s037"
+        },
+        {
+          "n": 38,
+          "front": "charge",
+          "ipa": "",
+          "back": "料金；請求する；担当；充電する",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s038"
+        },
+        {
+          "n": 39,
+          "front": "state",
+          "ipa": "",
+          "back": "状態；州；述べる",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s039"
+        },
+        {
+          "n": 40,
+          "front": "support",
+          "ipa": "",
+          "back": "支持する；裏付ける；支える",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s040"
+        },
+        {
+          "n": 41,
+          "front": "apply",
+          "ipa": "",
+          "back": "申し込む；適用される；塗る",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s041"
+        },
+        {
+          "n": 42,
+          "front": "concern",
+          "ipa": "",
+          "back": "懸念；関係する",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s042"
+        },
+        {
+          "n": 43,
+          "front": "lead",
+          "ipa": "",
+          "back": "導く；〜につながる；鉛",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s043"
+        },
+        {
+          "n": 44,
+          "front": "record",
+          "ipa": "",
+          "back": "記録；記録する",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s044"
+        },
+        {
+          "n": 45,
+          "front": "right",
+          "ipa": "",
+          "back": "正しい；右；権利；すぐに",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s045"
+        },
+        {
+          "n": 46,
+          "front": "left",
+          "ipa": "",
+          "back": "左；残っている",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s046"
+        },
+        {
+          "n": 47,
+          "front": "light",
+          "ipa": "",
+          "back": "光；軽い；明るい",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s047"
+        },
+        {
+          "n": 48,
+          "front": "fine",
+          "ipa": "",
+          "back": "元気な；細かい；罰金",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s048"
+        },
+        {
+          "n": 49,
+          "front": "well",
+          "ipa": "",
+          "back": "上手に；井戸；元気な",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s049"
+        },
+        {
+          "n": 50,
+          "front": "still",
+          "ipa": "",
+          "back": "まだ；それでも；静かな",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s050"
+        },
+        {
+          "n": 51,
+          "front": "just",
+          "ipa": "",
+          "back": "ちょうど；ただ〜だけ；今しがた",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s051"
+        },
+        {
+          "n": 52,
+          "front": "even",
+          "ipa": "",
+          "back": "〜でさえ；偶数の；平らな",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s052"
+        },
+        {
+          "n": 53,
+          "front": "own",
+          "ipa": "",
+          "back": "自分の；所有する",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s053"
+        },
+        {
+          "n": 54,
+          "front": "kind",
+          "ipa": "",
+          "back": "種類；親切な",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s054"
+        },
+        {
+          "n": 55,
+          "front": "way",
+          "ipa": "",
+          "back": "方法；道；ずっと",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s055"
+        },
+        {
+          "n": 56,
+          "front": "point",
+          "ipa": "",
+          "back": "点；要点；指す",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s056"
+        },
+        {
+          "n": 57,
+          "front": "case",
+          "ipa": "",
+          "back": "場合；事件；箱",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s057"
+        },
+        {
+          "n": 58,
+          "front": "part",
+          "ipa": "",
+          "back": "部分；役割",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s058"
+        },
+        {
+          "n": 59,
+          "front": "place",
+          "ipa": "",
+          "back": "場所；置く",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s059"
+        },
+        {
+          "n": 60,
+          "front": "form",
+          "ipa": "",
+          "back": "形；用紙；形成する",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s060"
+        },
+        {
+          "n": 61,
+          "front": "rate",
+          "ipa": "",
+          "back": "率；料金；評価する",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s061"
+        },
+        {
+          "n": 62,
+          "front": "order",
+          "ipa": "",
+          "back": "順序；注文；命令",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s062"
+        },
+        {
+          "n": 63,
+          "front": "change",
+          "ipa": "",
+          "back": "変化；変える；お釣り",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s063"
+        },
+        {
+          "n": 64,
+          "front": "check",
+          "ipa": "",
+          "back": "確認する；小切手；チェック",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s064"
+        },
+        {
+          "n": 65,
+          "front": "book",
+          "ipa": "",
+          "back": "本；予約する",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s065"
+        },
+        {
+          "n": 66,
+          "front": "train",
+          "ipa": "",
+          "back": "電車；訓練する",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s066"
+        },
+        {
+          "n": 67,
+          "front": "watch",
+          "ipa": "",
+          "back": "見る；腕時計；見守る",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s067"
+        },
+        {
+          "n": 68,
+          "front": "play",
+          "ipa": "",
+          "back": "遊ぶ；演奏する；劇",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s068"
+        },
+        {
+          "n": 69,
+          "front": "study",
+          "ipa": "",
+          "back": "勉強する；研究；書斎",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s069"
+        },
+        {
+          "n": 70,
+          "front": "class",
+          "ipa": "",
+          "back": "授業；階級；クラス",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s070"
+        },
+        {
+          "n": 71,
+          "front": "school",
+          "ipa": "",
+          "back": "学校；学派",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s071"
+        },
+        {
+          "n": 72,
+          "front": "room",
+          "ipa": "",
+          "back": "部屋；余地・空間",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s072"
+        },
+        {
+          "n": 73,
+          "front": "space",
+          "ipa": "",
+          "back": "空間；宇宙；余地",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s073"
+        },
+        {
+          "n": 74,
+          "front": "mind",
+          "ipa": "",
+          "back": "心；気にする",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s074"
+        },
+        {
+          "n": 75,
+          "front": "show",
+          "ipa": "",
+          "back": "見せる；番組；示す",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s075"
+        },
+        {
+          "n": 76,
+          "front": "plan",
+          "ipa": "",
+          "back": "計画；計画する",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s076"
+        },
+        {
+          "n": 77,
+          "front": "step",
+          "ipa": "",
+          "back": "一歩；段階；踏む",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s077"
+        },
+        {
+          "n": 78,
+          "front": "ask",
+          "ipa": "",
+          "back": "尋ねる；頼む",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s078"
+        },
+        {
+          "n": 79,
+          "front": "talk",
+          "ipa": "",
+          "back": "話す；講演",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s079"
+        },
+        {
+          "n": 80,
+          "front": "seem",
+          "ipa": "",
+          "back": "〜のように思える",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s080"
+        },
+        {
+          "n": 81,
+          "front": "happen",
+          "ipa": "",
+          "back": "起こる",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s081"
+        },
+        {
+          "n": 82,
+          "front": "enough",
+          "ipa": "",
+          "back": "十分な；十分に",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s082"
+        },
+        {
+          "n": 83,
+          "front": "example",
+          "ipa": "",
+          "back": "例",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s083"
+        },
+        {
+          "n": 84,
+          "front": "interest",
+          "ipa": "",
+          "back": "興味；利息；利害",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s084"
+        },
+        {
+          "n": 85,
+          "front": "human",
+          "ipa": "",
+          "back": "人間；人間の",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s085"
+        },
+        {
+          "n": 86,
+          "front": "earth",
+          "ipa": "",
+          "back": "地球；土",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s086"
+        },
+        {
+          "n": 87,
+          "front": "gift",
+          "ipa": "",
+          "back": "贈り物；才能",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s087"
+        },
+        {
+          "n": 88,
+          "front": "club",
+          "ipa": "",
+          "back": "部活；クラブ",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s088"
+        },
+        {
+          "n": 89,
+          "front": "glass",
+          "ipa": "",
+          "back": "ガラス；コップ；眼鏡（複数）",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s089"
+        },
+        {
+          "n": 90,
+          "front": "university",
+          "ipa": "",
+          "back": "大学",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s090"
+        },
+        {
+          "n": 91,
+          "front": "classroom",
+          "ipa": "",
+          "back": "教室",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s091"
+        },
+        {
+          "n": 92,
+          "front": "essay",
+          "ipa": "",
+          "back": "小論文・エッセイ",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s092"
+        },
+        {
+          "n": 93,
+          "front": "athlete",
+          "ipa": "",
+          "back": "運動選手",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s093"
+        },
+        {
+          "n": 94,
+          "front": "tournament",
+          "ipa": "",
+          "back": "大会・トーナメント",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s094"
+        },
+        {
+          "n": 95,
+          "front": "shoe",
+          "ipa": "",
+          "back": "靴",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s095"
+        },
+        {
+          "n": 96,
+          "front": "call",
+          "ipa": "",
+          "back": "呼ぶ；電話する；電話",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s096"
+        },
+        {
+          "n": 97,
+          "front": "base",
+          "ipa": "",
+          "back": "基礎；拠点；〜に基づく",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s097"
+        },
+        {
+          "n": 98,
+          "front": "fly",
+          "ipa": "",
+          "back": "飛ぶ；ハエ",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s098"
+        },
+        {
+          "n": 99,
+          "front": "around",
+          "ipa": "",
+          "back": "周りに；約",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s099"
+        },
+        {
+          "n": 100,
+          "front": "away",
+          "ipa": "",
+          "back": "離れて",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s100"
+        },
+        {
+          "n": 101,
+          "front": "something",
+          "ipa": "",
+          "back": "何か",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s101"
+        },
+        {
+          "n": 102,
+          "front": "international",
+          "ipa": "",
+          "back": "国際的な",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s102"
+        },
+        {
+          "n": 103,
+          "front": "paint",
+          "ipa": "",
+          "back": "絵の具；塗る",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s103"
+        },
+        {
+          "n": 104,
+          "front": "sure",
+          "ipa": "",
+          "back": "確かな；もちろん",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s104"
+        },
+        {
+          "n": 105,
+          "front": "sound",
+          "ipa": "",
+          "back": "音；〜に聞こえる；健全な",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s105"
+        },
+        {
+          "n": 106,
+          "front": "campus",
+          "ipa": "",
+          "back": "キャンパス・校地",
+          "kaisetsu": "eigo-hojo-kaisetsu.html#s106"
+        }
+      ]
+    },
+    {
+      "id": "kyotsu-eigo-theme",
+      "title": "テーマカード（言い換え・論理展開・グラフ統計・設問指示文）",
+      "subject": "共通テスト 英語",
+      "cards": [
+        {
+          "n": 1,
+          "front": "increase / rise / grow",
+          "back": "いずれも「増える」。increase は数値・量、rise は水準・価格の上昇、grow は成長・拡大の含み。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t01"
+        },
+        {
+          "n": 2,
+          "front": "decrease / decline / fall",
+          "back": "いずれも「減る・下がる」。decline は緩やかな低下・衰退にも使う。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t02"
+        },
+        {
+          "n": 3,
+          "front": "purchase / buy",
+          "back": "purchase は buy の改まった言い方。広告・案内文で多用。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t03"
+        },
+        {
+          "n": 4,
+          "front": "participate in / take part in",
+          "back": "どちらも「参加する」。participate は改まった表現。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t04"
+        },
+        {
+          "n": 5,
+          "front": "require / need",
+          "back": "require は規則・条件として必要、need は一般的な必要。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t05"
+        },
+        {
+          "n": 6,
+          "front": "provide / supply",
+          "back": "provide A with B / provide B for A。supply は供給の含み。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t06"
+        },
+        {
+          "n": 7,
+          "front": "approximately / about",
+          "back": "approximately は about の改まった言い方。統計で多用。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t07"
+        },
+        {
+          "n": 8,
+          "front": "advantage / benefit",
+          "back": "advantage は比較した有利さ、benefit は利益・恩恵。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t08"
+        },
+        {
+          "n": 9,
+          "front": "however",
+          "back": "しかし（逆接）。前文との対比を示す。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t09"
+        },
+        {
+          "n": 10,
+          "front": "therefore",
+          "back": "したがって（結論）。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t10"
+        },
+        {
+          "n": 11,
+          "front": "although",
+          "back": "〜だけれども（譲歩）。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t11"
+        },
+        {
+          "n": 12,
+          "front": "despite",
+          "back": "〜にもかかわらず（前置詞。後ろは名詞・動名詞）。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t12"
+        },
+        {
+          "n": 13,
+          "front": "whereas",
+          "back": "一方で（対比の接続詞）。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t13"
+        },
+        {
+          "n": 14,
+          "front": "otherwise",
+          "back": "さもなければ；その他の点では。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t14"
+        },
+        {
+          "n": 15,
+          "front": "instead",
+          "back": "その代わりに。instead of 〜ing。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t15"
+        },
+        {
+          "n": 16,
+          "front": "in contrast",
+          "back": "対照的に。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t16"
+        },
+        {
+          "n": 17,
+          "front": "as a result",
+          "back": "結果として。result from と方向を混同しない。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t17"
+        },
+        {
+          "n": 18,
+          "front": "in addition",
+          "back": "加えて（追加）。in addition to 〜。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t18"
+        },
+        {
+          "n": 19,
+          "front": "proportion",
+          "back": "割合・比率。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t19"
+        },
+        {
+          "n": 20,
+          "front": "percentage",
+          "back": "パーセント・割合。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t20"
+        },
+        {
+          "n": 21,
+          "front": "majority",
+          "back": "大多数・過半数。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t21"
+        },
+        {
+          "n": 22,
+          "front": "minority",
+          "back": "少数派。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t22"
+        },
+        {
+          "n": 23,
+          "front": "average",
+          "back": "平均；平均的な。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t23"
+        },
+        {
+          "n": 24,
+          "front": "approximately",
+          "back": "およそ・約。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t24"
+        },
+        {
+          "n": 25,
+          "front": "respectively",
+          "back": "それぞれ（順に）。A and B are X and Y, respectively。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t25"
+        },
+        {
+          "n": 26,
+          "front": "survey",
+          "back": "調査；調査する。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t26"
+        },
+        {
+          "n": 27,
+          "front": "respondent",
+          "back": "回答者。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t27"
+        },
+        {
+          "n": 28,
+          "front": "compare",
+          "back": "比較する。compare A with B。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t28"
+        },
+        {
+          "n": 29,
+          "front": "according to",
+          "back": "〜によると。出典を示す。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t29"
+        },
+        {
+          "n": 30,
+          "front": "appropriate",
+          "back": "適切な。最も適切なものを選ぶ設問で頻出。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t30"
+        },
+        {
+          "n": 31,
+          "front": "statement",
+          "back": "記述・文。Which statement is true? 型。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t31"
+        },
+        {
+          "n": 32,
+          "front": "indicate",
+          "back": "示す・指し示す。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t32"
+        },
+        {
+          "n": 33,
+          "front": "imply",
+          "back": "暗示する・ほのめかす。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t33"
+        },
+        {
+          "n": 34,
+          "front": "infer",
+          "back": "推測する・推論する。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t34"
+        },
+        {
+          "n": 35,
+          "front": "mention",
+          "back": "述べる・言及する。過去問12回。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t35"
+        },
+        {
+          "n": 36,
+          "front": "purpose",
+          "back": "目的。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t36"
+        },
+        {
+          "n": 37,
+          "front": "evidence",
+          "back": "証拠・根拠。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t37"
+        },
+        {
+          "n": 38,
+          "front": "option",
+          "back": "選択肢。過去問42回と最頻出級。",
+          "kaisetsu": "eigo-theme-kaisetsu.html#t38"
+        }
+      ]
+    },
+    {
+      "id": "kyotsu-eigo-jukugo",
+      "title": "共通テスト対策 英語・熟語と文法",
+      "subject": "共通テスト 英語",
+      "cards": [
+        {
+          "n": 1,
+          "front": "be able to",
+          "back": "「～できる」。能力や可能性を表し、canより改まった言い方で未来・完了形でも使える。例：She will be able to swim soon.（彼女はまもなく泳げるようになるだろう。）"
+        },
+        {
+          "n": 2,
+          "front": "be about to",
+          "back": "「まさに～しようとしている」。直後に起こる動作を表す。例：The train is about to leave.（電車はまさに出発しようとしている。）"
+        },
+        {
+          "n": 3,
+          "front": "be accustomed to -ing",
+          "back": "「～することに慣れている」。toは前置詞なので後ろは動名詞。例：He is accustomed to getting up early.（彼は早起きに慣れている。）"
+        },
+        {
+          "n": 4,
+          "front": "be aware of",
+          "back": "「～に気づいている・知っている」。ofの後ろに名詞やthat節が来る。例：Are you aware of the risk?（その危険に気づいていますか。）"
+        },
+        {
+          "n": 5,
+          "front": "be based on",
+          "back": "「～に基づいている」。根拠・土台を示す受動態の形。例：The film is based on a true story.（その映画は実話に基づいている。）"
+        },
+        {
+          "n": 6,
+          "front": "be capable of",
+          "back": "「～する能力がある」。ofの後ろは名詞・動名詞。例：This machine is capable of printing photos.（この機械は写真を印刷できる。）"
+        },
+        {
+          "n": 7,
+          "front": "be composed of",
+          "back": "「～から構成されている」。部分を挙げるときに使う。例：Water is composed of hydrogen and oxygen.（水は水素と酸素から構成されている。）"
+        },
+        {
+          "n": 8,
+          "front": "be familiar with",
+          "back": "「～をよく知っている」。人が主語ならwith、物が主語ならto。例：I am familiar with this town.（私はこの町をよく知っている。）"
+        },
+        {
+          "n": 9,
+          "front": "be likely to",
+          "back": "「～しそうだ・おそらく～する」。可能性が高いことを表す。例：It is likely to rain tonight.（今夜は雨が降りそうだ。）"
+        },
+        {
+          "n": 10,
+          "front": "be made of / be made from",
+          "back": "ofは材料が見て分かる場合、fromは材料が変化した場合に使う。例：This desk is made of wood.（この机は木でできている。）"
+        },
+        {
+          "n": 11,
+          "front": "be opposed to",
+          "back": "「～に反対している」。toは前置詞なので後ろは名詞・動名詞。例：Many residents are opposed to the plan.（多くの住民がその計画に反対している。）"
+        },
+        {
+          "n": 12,
+          "front": "be responsible for",
+          "back": "「～に責任がある・～の原因である」。例：Who is responsible for this project?（この計画の責任者は誰ですか。）"
+        },
+        {
+          "n": 13,
+          "front": "be similar to",
+          "back": "「～に似ている」。反対はbe different from。例：Your idea is similar to mine.（あなたの考えは私のものに似ている。）"
+        },
+        {
+          "n": 14,
+          "front": "be used to -ing",
+          "back": "「～することに慣れている」。used to do（以前～した）と区別する。例：She is used to speaking in public.（彼女は人前で話すことに慣れている。）"
+        },
+        {
+          "n": 15,
+          "front": "used to do",
+          "back": "「以前は～したものだ」。今はしない過去の習慣・状態を表す。例：I used to play tennis every week.（以前は毎週テニスをしていた。）"
+        },
+        {
+          "n": 16,
+          "front": "would rather",
+          "back": "「むしろ～したい」。would rather A than Bで「BよりAしたい」。例：I would rather stay home than go out.（外出するより家にいたい。）"
+        },
+        {
+          "n": 17,
+          "front": "had better",
+          "back": "「～したほうがよい」。忠告だが、しないと困るという強い響きもある。否定はhad better not。例：You had better leave now.（今出発したほうがよい。）"
+        },
+        {
+          "n": 18,
+          "front": "as soon as",
+          "back": "「～するとすぐに」。時を表す接続詞で、未来のことでも現在形を使う。例：Call me as soon as you arrive.（着いたらすぐに電話して。）"
+        },
+        {
+          "n": 19,
+          "front": "as long as",
+          "back": "「～する限り・～の間」。条件や期間を表す。例：You may stay as long as you are quiet.（静かにしている限りいてよい。）"
+        },
+        {
+          "n": 20,
+          "front": "not only A but also B",
+          "back": "「AだけでなくBも」。AとBは同じ形をそろえる。例：She speaks not only English but also French.（彼女は英語だけでなくフランス語も話す。）"
+        },
+        {
+          "n": 21,
+          "front": "either A or B",
+          "back": "「AかBのどちらか」。主語のとき動詞はBに合わせる。例：Either you or he is wrong.（あなたか彼のどちらかが間違っている。）"
+        },
+        {
+          "n": 22,
+          "front": "neither A nor B",
+          "back": "「AもBも～ない」。主語のとき動詞はBに合わせる。例：Neither the teacher nor the students were late.（先生も生徒も遅刻しなかった。）"
+        },
+        {
+          "n": 23,
+          "front": "so that S can",
+          "back": "「Sが～できるように」。目的を表し、can/could/mayなどを伴う。例：Speak slowly so that everyone can understand.（みんなが分かるようにゆっくり話して。）"
+        },
+        {
+          "n": 24,
+          "front": "in spite of / despite",
+          "back": "「～にもかかわらず」。後ろは名詞・動名詞で、althoughは接続詞なので後ろは文。例：In spite of the rain, we went out.（雨にもかかわらず私たちは出かけた。）"
+        },
+        {
+          "n": 25,
+          "front": "because of",
+          "back": "「～のために」。後ろは名詞で、becauseは接続詞なので後ろは文。例：The game was canceled because of snow.（雪のために試合は中止された。）"
+        },
+        {
+          "n": 26,
+          "front": "according to",
+          "back": "「～によると・～に従って」。情報源を示すときによく使う。例：According to the report, sales rose.（報告書によると売上が上がった。）"
+        },
+        {
+          "n": 27,
+          "front": "instead of",
+          "back": "「～の代わりに」。後ろは名詞・動名詞。例：Walk instead of taking a bus.（バスに乗る代わりに歩いて。）"
+        },
+        {
+          "n": 28,
+          "front": "in addition to",
+          "back": "「～に加えて」。toは前置詞なので後ろは名詞・動名詞。例：In addition to English, she studies Spanish.（英語に加えて彼女はスペイン語を学ぶ。）"
+        },
+        {
+          "n": 29,
+          "front": "take advantage of",
+          "back": "「～を活用する・利用する」。よい機会や条件を生かす意味。例：Take advantage of this chance.（この機会を活用して。）"
+        },
+        {
+          "n": 30,
+          "front": "look forward to -ing",
+          "back": "「～するのを楽しみに待つ」。toは前置詞なので後ろは動名詞。例：I look forward to seeing you.（あなたに会うのを楽しみにしています。）"
+        },
+        {
+          "n": 31,
+          "front": "現在完了（have + 過去分詞）",
+          "back": "過去の出来事が今とつながることを表す。完了・経験・継続の用法があり、yesterdayなど過去を特定する語とは使わない。例：I have visited Kyoto twice.（私は京都を2回訪れたことがある。）"
+        },
+        {
+          "n": 32,
+          "front": "現在完了進行形（have been -ing）",
+          "back": "過去から今まで続いている動作を強調する。例：It has been raining since morning.（朝からずっと雨が降っている。）"
+        },
+        {
+          "n": 33,
+          "front": "過去完了（had + 過去分詞）",
+          "back": "過去のある時点より前に起きたことを表す。例：The train had left before we arrived.（私たちが着く前に電車は出発していた。）"
+        },
+        {
+          "n": 34,
+          "front": "受動態（be + 過去分詞）",
+          "back": "「～される」。動作を受ける側を主語にし、行為者はbyで示す。例：The bridge was built in 1990.（その橋は1990年に建てられた。）"
+        },
+        {
+          "n": 35,
+          "front": "関係代名詞 who / which / that",
+          "back": "名詞を後ろから説明する文をつなぐ。人はwho、物はwhich、どちらもthatが使える場合がある。例：The girl who is singing is my sister.（歌っている少女は私の妹だ。）"
+        },
+        {
+          "n": 36,
+          "front": "関係副詞 where / when / why",
+          "back": "場所・時・理由を表す名詞を説明する。whereはin whichなどに置き換えられる。例：This is the town where I was born.（ここは私が生まれた町だ。）"
+        },
+        {
+          "n": 37,
+          "front": "仮定法過去（if + 過去形, would + 原形）",
+          "back": "現在の事実に反する仮定を表す。be動詞は原則wereを使う。例：If I were rich, I would travel the world.（金持ちなら世界を旅するのに。）"
+        },
+        {
+          "n": 38,
+          "front": "仮定法過去完了（if + had + 過去分詞）",
+          "back": "過去の事実に反する仮定を表し、主節はwould have + 過去分詞。例：If I had studied, I would have passed.（勉強していたら合格していたのに。）"
+        },
+        {
+          "n": 39,
+          "front": "比較級（-er / more ～ than）",
+          "back": "2つを比べて「より～」を表す。thanの後ろと比較対象をそろえる。例：This bag is lighter than that one.（このかばんはあれより軽い。）"
+        },
+        {
+          "n": 40,
+          "front": "最上級（the -est / the most ～）",
+          "back": "3つ以上の中で「最も～」を表し、原則theを付ける。例：She is the tallest in her class.（彼女はクラスで最も背が高い。）"
+        },
+        {
+          "n": 41,
+          "front": "同等比較（as ～ as）",
+          "back": "「～と同じくらい…」を表す。否定はnot as ～ asで「～ほど…でない」。例：He runs as fast as I do.（彼は私と同じくらい速く走る。）"
+        },
+        {
+          "n": 42,
+          "front": "不定詞の名詞的用法（to + 原形）",
+          "back": "「～すること」。主語・目的語・補語になる。例：To learn a language takes time.（言語を学ぶには時間がかかる。）"
+        },
+        {
+          "n": 43,
+          "front": "不定詞の形容詞的用法",
+          "back": "名詞を後ろから説明し「～すべき・～するための」。例：I have a lot of homework to do.（やるべき宿題がたくさんある。）"
+        },
+        {
+          "n": 44,
+          "front": "不定詞の副詞的用法",
+          "back": "目的「～するために」や感情の原因などを表す。例：She went to the library to study.（彼女は勉強するために図書館へ行った。）"
+        },
+        {
+          "n": 45,
+          "front": "動名詞（-ing）",
+          "back": "動詞を名詞化して「～すること」。enjoy, finish, avoidなどは後ろに動名詞を取る。例：I enjoy reading novels.（私は小説を読むのを楽しむ。）"
+        },
+        {
+          "n": 46,
+          "front": "分詞構文",
+          "back": "接続詞と主語を省略し、時・理由・付帯状況などを-ingで表す。主語が主節と一致するのが原則。例：Walking home, I met an old friend.（家へ歩いて帰る途中、旧友に会った。）"
+        },
+        {
+          "n": 47,
+          "front": "分詞の形容詞用法",
+          "back": "現在分詞は「～している」、過去分詞は「～された」と名詞を説明する。例：The broken window was repaired.（割れた窓は修理された。）"
+        },
+        {
+          "n": 48,
+          "front": "助動詞 must / have to",
+          "back": "どちらも「～しなければならない」。must notは禁止、don't have toは「～する必要がない」。例：You must not run here.（ここで走ってはいけない。）"
+        },
+        {
+          "n": 49,
+          "front": "助動詞 should / ought to",
+          "back": "「～すべきだ」。忠告や当然のことを表す。例：You should see a doctor.（医者に診てもらうべきだ。）"
+        },
+        {
+          "n": 50,
+          "front": "助動詞 may / might",
+          "back": "許可「～してもよい」と推量「～かもしれない」を表す。mightは可能性がやや低い。例：It may snow tomorrow.（明日雪が降るかもしれない。）"
+        },
+        {
+          "n": 51,
+          "front": "助動詞 will",
+          "back": "未来の予測やその場で決めた意志を表す。例：I will help you with your bag.（かばんを持つのを手伝うよ。）"
+        },
+        {
+          "n": 52,
+          "front": "間接疑問文",
+          "back": "疑問文を文の中に入れる形で、語順は平叙文になる。例：Do you know where he lives?（彼がどこに住んでいるか知っていますか。）"
+        },
+        {
+          "n": 53,
+          "front": "話法の転換",
+          "back": "直接話法を間接話法に変えると、時制や代名詞、時・場所の表現がずれる。例：He said that he was busy.（彼は忙しいと言った。）"
+        },
+        {
+          "n": 54,
+          "front": "強調構文 It is ～ that",
+          "back": "強調したい部分をIt isとthatの間に置く。例：It was yesterday that I met her.（私が彼女に会ったのは昨日だった。）"
+        },
+        {
+          "n": 55,
+          "front": "部分否定（not always / not all）",
+          "back": "「いつも～とは限らない・すべてが～ではない」。notとalways/all/everyなどが組み合わさる。例：Money does not always bring happiness.（お金がいつも幸福をもたらすとは限らない。）"
+        },
+        {
+          "n": 56,
+          "front": "全否定（never / no / none）",
+          "back": "「決して～ない・一つも～ない」と完全に否定する。例：None of the students were absent.（生徒は誰も欠席しなかった。）"
+        },
+        {
+          "n": 57,
+          "front": "疑問詞 + to不定詞",
+          "back": "what to do「何をすべきか」、how to use「使い方」のように名詞の働きをする。例：I don't know what to say.（何を言えばよいか分からない。）"
+        },
+        {
+          "n": 58,
+          "front": "too ～ to / enough to",
+          "back": "too ～ toは「～すぎて…できない」、～ enough toは「…するのに十分～」。例：He is too young to drive.（彼は若すぎて運転できない。）"
+        },
+        {
+          "n": 59,
+          "front": "so ～ that / such ～ that",
+          "back": "「とても～なので…」と程度と結果を表す。suchの後ろは名詞句。例：She was so tired that she fell asleep.（彼女はとても疲れて眠ってしまった。）"
+        },
+        {
+          "n": 60,
+          "front": "接続詞 although / though / even if",
+          "back": "although/thoughは「～だけれども」、even ifは「たとえ～でも」という仮定。例：Although it was cold, we played outside.（寒かったけれども外で遊んだ。）"
+        }
+      ]
+    },
+    {
+      "id": "kyotsu-kokugo",
+      "title": "共通テスト対策 国語",
+      "subject": "共通テスト 国語",
+      "cards": [
+        {
+          "n": 1,
+          "front": "抽象",
+          "back": "物事の共通する性質だけを取り出して考えること。具体例から離れて一般化する考え方。例：「犬・猫・馬」から『動物』という抽象的な概念を作る。反対は具体。"
+        },
+        {
+          "n": 2,
+          "front": "具体",
+          "back": "実際に目に見える形や例で示されること。抽象的な話を分かりやすくする。例：「果物」ではなく『りんご』と言うと具体的になる。"
+        },
+        {
+          "n": 3,
+          "front": "概念",
+          "back": "物事を頭の中でまとめた考えの枠組み。例：「自由」という概念は、人によって中身の捉え方が異なる。言葉と概念は必ずしも一対一ではない点に注意。"
+        },
+        {
+          "n": 4,
+          "front": "普遍",
+          "back": "いつでも・どこでも当てはまること。例：人は老いるという事実は普遍的だ。反対は個別・特殊。"
+        },
+        {
+          "n": 5,
+          "front": "個別",
+          "back": "一つひとつ別々に見ること。全体や一般論ではなく、そのもの自体に注目する。例：平均ではなく個別の事情を聞く。"
+        },
+        {
+          "n": 6,
+          "front": "主観",
+          "back": "自分の感じ方や考え方から物事を見ること。例：「この絵は美しい」は主観的な判断になりやすい。反対は客観。"
+        },
+        {
+          "n": 7,
+          "front": "客観",
+          "back": "自分の好みを離れ、誰が見ても確かめられる形で物事を見ること。例：温度計の数値は客観的なデータである。完全に客観的かどうかは論点になりやすい。"
+        },
+        {
+          "n": 8,
+          "front": "相対",
+          "back": "他と比べて初めて決まること。例：「大きい・小さい」は相対的な表現で、比べる相手で変わる。反対は絶対。"
+        },
+        {
+          "n": 9,
+          "front": "絶対",
+          "back": "他と比べなくても、それ自体で成り立つこと。例：絶対的な正しさがあるかどうかが議論になる。日常の「絶対に」は強調で、哲学的な意味とはずれる。"
+        },
+        {
+          "n": 10,
+          "front": "恣意（しい）",
+          "back": "根拠なく、勝手に決めること。言葉の意味と音の結びつきは恣意的だとされる。例：「いぬ」という音でなければならない理由はない。"
+        },
+        {
+          "n": 11,
+          "front": "規範",
+          "back": "守るべき基準や決まり。例：社会の規範から外れると批判されることがある。法律だけでなく慣習も規範になる。"
+        },
+        {
+          "n": 12,
+          "front": "アイデンティティ",
+          "back": "自分が何者であるかという自己認識。例：進路を選ぶことはアイデンティティの形成に関わる。単なる個性と同義ではない。"
+        },
+        {
+          "n": 13,
+          "front": "メディアリテラシー",
+          "back": "メディアの情報を批判的に読み解き、活用する力。例：見出しだけで判断せず、出典を確認する。情報を鵜呑みにしない姿勢が核。"
+        },
+        {
+          "n": 14,
+          "front": "イデオロギー",
+          "back": "社会や政治についての考え方の体系。例：同じ出来事でもイデオロギーによって評価が分かれる。単なる個人の意見より大きな枠組みを指す。"
+        },
+        {
+          "n": 15,
+          "front": "パラダイム",
+          "back": "時代や分野で共有される、物事の見方の枠組み。例：科学のパラダイムが変わると、問いの立て方自体が変わる。"
+        },
+        {
+          "n": 16,
+          "front": "文脈",
+          "back": "言葉や出来事を取り巻く前後の流れ・背景。例：同じ一文でも文脈で意味が変わる。切り取った引用に注意が必要な理由である。"
+        },
+        {
+          "n": 17,
+          "front": "前提",
+          "back": "議論の出発点として、あらかじめ認めていること。例：前提が違えば結論も変わる。隠れた前提を見抜くことが評論読解の鍵。"
+        },
+        {
+          "n": 18,
+          "front": "逆説（パラドックス）",
+          "back": "一見矛盾しているようで、深い真理を含む言い方。例：「急がば回れ」は逆説的な助言である。単なる矛盾とは区別する。"
+        },
+        {
+          "n": 19,
+          "front": "皮肉（アイロニー）",
+          "back": "表面の言葉とは反対の意味を込める表現。例：失敗した相手に「さすがだね」と言う。文脈がなければ伝わらない。"
+        },
+        {
+          "n": 20,
+          "front": "隠喩（メタファー）",
+          "back": "「〜のようだ」と言わずに、別のものにたとえる表現。例：「人生は旅だ」。直喩（明喩）との違いは、たとえであることを明示しない点。"
+        },
+        {
+          "n": 21,
+          "front": "あはれ",
+          "back": "しみじみとした情趣や感動を表す語。例：秋の夕暮れにあはれを感じる。現代語の「哀れ（かわいそう）」だけではない点に注意。"
+        },
+        {
+          "n": 22,
+          "front": "をかし",
+          "back": "趣がある、面白い、かわいらしい。例：小さな虫の動きををかしと見る。『枕草子』の美意識を表す代表語。"
+        },
+        {
+          "n": 23,
+          "front": "いと",
+          "back": "とても、たいそう。程度を強める副詞。例：いと美し（とても美しい）。「いとほし」など別語の一部と混同しない。"
+        },
+        {
+          "n": 24,
+          "front": "げに",
+          "back": "本当に、なるほど。相手の言葉や事実に納得する気持ち。例：げに、そのとおりなり（なるほど、その通りだ）。"
+        },
+        {
+          "n": 25,
+          "front": "あさまし",
+          "back": "驚きあきれる、意外で情けない。例：あさましきこと（あきれてしまうこと）。現代語の「浅ましい（下品）」より驚きの色が強い。"
+        },
+        {
+          "n": 26,
+          "front": "あらまほし",
+          "back": "理想的だ、そうあってほしい。例：あらまほしき住まい（理想的な住まい）。願望を含む評価の語。"
+        },
+        {
+          "n": 27,
+          "front": "いみじ",
+          "back": "程度が甚だしい。文脈で「すばらしい」にも「ひどい」にもなる。例：いみじく美し／いみじき病。プラスかマイナスかは前後で判断する。"
+        },
+        {
+          "n": 28,
+          "front": "うつくし",
+          "back": "かわいらしい、小さくて美しい。例：うつくしき子（かわいらしい子ども）。現代語の「美しい」より小ささ・愛らしさを含む。"
+        },
+        {
+          "n": 29,
+          "front": "おどろく",
+          "back": "目が覚める、はっと気づく。例：夢よりおどろく（夢から覚める）。現代語の「驚く」だけではない。"
+        },
+        {
+          "n": 30,
+          "front": "かしこし",
+          "back": "恐れ多い、賢い、立派だ。文脈で意味が分かれる多義語。例：かしこき帝（賢い帝）。相手への畏れを表す場合もある。"
+        },
+        {
+          "n": 31,
+          "front": "かなし",
+          "back": "いとおしい、かわいい。また悲しい。例：かなしき子（いとおしい子）。現代語の「悲しい」一辺倒で訳さない。"
+        },
+        {
+          "n": 32,
+          "front": "けし",
+          "back": "異様だ、不思議だ、よくない。例：けしきこと（異様なこと）。「けしき（様子）」とは別語。"
+        },
+        {
+          "n": 33,
+          "front": "つれづれ",
+          "back": "することがなく退屈で、所在ない様子。例：つれづれなるままに（退屈なのに任せて）。『徒然草』の冒頭で知られる。"
+        },
+        {
+          "n": 34,
+          "front": "なつかし",
+          "back": "心が惹かれる、親しみを感じる。例：なつかしき人（心惹かれる人）。現代語の「懐かしい（過去を思い出す）」とはずれがある。"
+        },
+        {
+          "n": 35,
+          "front": "はづかし",
+          "back": "相手が立派で、こちらが恥ずかしくなるほどだ。気が引ける。例：はづかしき御容貌（立派で気後れするお姿）。単なる恥ずかしさではない。"
+        },
+        {
+          "n": 36,
+          "front": "めでたし",
+          "back": "すばらしい、立派だ、喜ばしい。例：めでたきこと（すばらしいこと）。現代語の祝い言葉より広く使う。"
+        },
+        {
+          "n": 37,
+          "front": "やむごとなし",
+          "back": "高貴だ、格別だ、並々でない。例：やむごとなき人（身分の高い人）。身分・格式の高さを表すことが多い。"
+        },
+        {
+          "n": 38,
+          "front": "わびし",
+          "back": "寂しく心細い、貧しくみじめだ。例：わびしき住まい（寂しい住まい）。「わび・さび」の美意識と結びつく場合もある。"
+        },
+        {
+          "n": 39,
+          "front": "いとほし",
+          "back": "かわいそうだ、気の毒だ。例：いとほしき子（かわいそうな子）。「いと（とても）」とは別の語として覚える。"
+        },
+        {
+          "n": 40,
+          "front": "おぼつかなし",
+          "back": "はっきりしない、不安だ、待ち遠しい。例：おぼつかなき心地（不安な気持ち）。文脈で不安か待ち遠しさかが変わる。"
+        },
+        {
+          "n": 41,
+          "front": "再読文字",
+          "back": "一度読んだ漢字を、もう一度読む文字。未・将・当・須・宜・猶・由・盍など。例：「未ダ〜ズ（まだ〜しない）」。読み方と意味をセットで覚える。"
+        },
+        {
+          "n": 42,
+          "front": "返り点",
+          "back": "漢文を日本語の語順で読むための記号。レ点・一二点・上下点など。例：レ点は直下の字から一字返って読む。"
+        },
+        {
+          "n": 43,
+          "front": "置き字",
+          "back": "訓読では読まない漢字。於・于・乎・矣・焉など。例：「於」は場所や対象を示すが読まないことが多い。意味の働きは残る点に注意。"
+        },
+        {
+          "n": 44,
+          "front": "否定形（不・非・未）",
+          "back": "打ち消しを表す形。不〜「〜しない／〜でない」、非〜「〜ではない」、未〜「まだ〜しない」。例：不レ知（知らず）。未は再読文字。"
+        },
+        {
+          "n": 45,
+          "front": "反語形（何・安・豈）",
+          "back": "疑問の形で強い否定や断定を表す。例：何ゾ〜ンや（どうして〜だろうか、いや〜ない）。答えを求める疑問文と区別する。"
+        },
+        {
+          "n": 46,
+          "front": "使役形（使・令・遣）",
+          "back": "人に〜させる形。例：使レ人読マ（人に読ませる）。使・令・遣・教などが使役を表す。"
+        },
+        {
+          "n": 47,
+          "front": "受身形（見・被・為〜所）",
+          "back": "〜される、〜られるを表す形。例：見レ笑フ（笑われる）。為A所Bは「AのBする所と為る＝AにBされる」。"
+        },
+        {
+          "n": 48,
+          "front": "仮定形（若・如・苟）",
+          "back": "もし〜ならば、という条件を表す。例：若シ〜バ（もし〜ならば）。如・苟も仮定に使う。"
+        },
+        {
+          "n": 49,
+          "front": "比較形（於・于・比）",
+          "back": "〜より、〜に比べてを表す。例：大キ於山（山より大きい）。置き字の於が比較の基準を示す。"
+        },
+        {
+          "n": 50,
+          "front": "抑揚形（況）",
+          "back": "まして〜はなおさら、と程度を強める。例：況ンヤ〜ヲヤ（まして〜は言うまでもない）。前段の内容を受けて強める働き。"
+        },
+        {
+          "n": 51,
+          "front": "万葉集",
+          "back": "奈良時代に成立した、日本最古の和歌集。大伴家持らが編纂に関わったとされる。例：天皇から庶民まで幅広い作者の歌を収める。"
+        },
+        {
+          "n": 52,
+          "front": "古今和歌集",
+          "back": "平安時代初期、905年頃に成立した最初の勅撰和歌集。紀貫之らが編纂。例：仮名序は日本初の歌論として知られる。"
+        },
+        {
+          "n": 53,
+          "front": "竹取物語",
+          "back": "平安時代初期成立とされる、日本最古の物語。かぐや姫の物語。例：「物語の出で来はじめの祖」と『源氏物語』で評される。"
+        },
+        {
+          "n": 54,
+          "front": "源氏物語",
+          "back": "平安時代中期、紫式部による長編物語。光源氏とその子孫を描く。例：物のあはれを描いた作品として知られる。"
+        },
+        {
+          "n": 55,
+          "front": "枕草子",
+          "back": "平安時代中期、清少納言による随筆。例：「春はあけぼの」で始まり、をかしの美意識が表れる。"
+        },
+        {
+          "n": 56,
+          "front": "平家物語",
+          "back": "鎌倉時代に成立した軍記物語。平家の栄華と滅亡を描く。例：「祇園精舎の鐘の声」で始まる無常観が有名。"
+        },
+        {
+          "n": 57,
+          "front": "徒然草",
+          "back": "鎌倉時代末期、兼好法師による随筆。例：「つれづれなるままに」で始まり、無常や人の生き方を論じる。"
+        },
+        {
+          "n": 58,
+          "front": "おくのほそ道",
+          "back": "江戸時代、松尾芭蕉の俳諧紀行文。例：「月日は百代の過客にして」で始まり、東北・北陸を旅する。"
+        },
+        {
+          "n": 59,
+          "front": "吾輩は猫である",
+          "back": "明治時代、夏目漱石の小説。猫の視点から人間社会を風刺する。例：「吾輩は猫である。名前はまだ無い」で始まる。"
+        },
+        {
+          "n": 60,
+          "front": "羅生門",
+          "back": "大正時代、芥川龍之介の短編小説。平安末期の荒廃した京都を舞台に、生きるための悪を問う。例：下人が老婆の着物を奪う結末が知られる。"
+        },
+        {
+          "n": 61,
+          "front": "帰納",
+          "back": "個別の事例から一般的な法則を導く推論。例：多くの観察から「金属は熱で膨張する」と結論づける。反対方向の推論は演繹。"
+        },
+        {
+          "n": 62,
+          "front": "演繹",
+          "back": "一般的な前提から個別の結論を必然的に導く推論。例：「すべての人間は死ぬ。ソクラテスは人間である。ゆえにソクラテスは死ぬ」。"
+        },
+        {
+          "n": 63,
+          "front": "仮説",
+          "back": "現象を説明するために立て、検証によって確かめる仮の説。例：「気温が上がると売上が増える」という仮説をデータで検証する。"
+        },
+        {
+          "n": 64,
+          "front": "二項対立",
+          "back": "物事を二つの相反する項に分けて捉える枠組み。例：自然／文化、自己／他者。評論ではこの対立を崩す議論に注意する。"
+        },
+        {
+          "n": 65,
+          "front": "他者",
+          "back": "自分とは異なる存在として捉えられる相手。評論では、他者を理解することの難しさや、自己が他者との関係で成り立つことが論じられる。"
+        },
+        {
+          "n": 66,
+          "front": "表象",
+          "back": "あるものを別の形で表し示すこと、またその表れ。例：言葉や絵は現実そのものではなく、現実の表象である。"
+        },
+        {
+          "n": 67,
+          "front": "記号",
+          "back": "意味を表すためのしるし。言葉は、音や文字（表現）と意味（内容）が結びついた記号として働く。"
+        },
+        {
+          "n": 68,
+          "front": "直喩",
+          "back": "「〜のようだ」「〜みたいだ」と明示してたとえる表現。例：「雪のような肌」。明示しないたとえは隠喩。"
+        },
+        {
+          "n": 69,
+          "front": "象徴",
+          "back": "具体的なものが、抽象的な意味や観念を表すこと。例：鳩が平和を象徴する。"
+        },
+        {
+          "n": 70,
+          "front": "寓意",
+          "back": "物語や表現の背後に込められた教訓や意味。例：動物の寓話は人間社会への寓意を持つことが多い。"
+        },
+        {
+          "n": 71,
+          "front": "主題",
+          "back": "作品や文章が中心として伝えようとする考え・テーマ。例：この小説の主題は「老いと孤独」である。"
+        },
+        {
+          "n": 72,
+          "front": "語り手",
+          "back": "物語を語る存在。作者本人とは限らず、一人称・三人称などの立場から出来事を伝える。"
+        },
+        {
+          "n": 73,
+          "front": "視点（小説）",
+          "back": "物語が誰の目を通して描かれるかという位置。視点が変わると、同じ出来事の意味づけも変わる。"
+        },
+        {
+          "n": 74,
+          "front": "描写",
+          "back": "情景・人物・心理などを言葉で描き出すこと。説明が概念で述べるのに対し、描写は具体的な像を示す。"
+        },
+        {
+          "n": 75,
+          "front": "論証",
+          "back": "根拠を示して主張の正しさを裏づけること。例：統計データを挙げて結論を論証する。"
+        },
+        {
+          "n": 76,
+          "front": "反論と留保",
+          "back": "反論は相手の主張に反対の根拠を示すこと。留保は主張に条件や例外を付けて断定を避けること。評論の結論部でよく使われる。"
+        },
+        {
+          "n": 77,
+          "front": "飛躍（論理の飛躍）",
+          "back": "根拠と結論の間が十分につながっていないこと。例：一つの事例だけで全体を断定すると飛躍になる。"
+        },
+        {
+          "n": 78,
+          "front": "共同体",
+          "back": "共通の目的・規範・帰属意識で結ばれた集団。例：村落共同体、言語共同体。個人との関係が評論の主題になりやすい。"
+        },
+        {
+          "n": 79,
+          "front": "伝統",
+          "back": "世代を超えて受け継がれてきた慣習・価値・様式。評論では、伝統は固定したものではなく作り直される、と論じられることがある。"
+        },
+        {
+          "n": 80,
+          "front": "近代",
+          "back": "おおむね18世紀以降、理性・科学・個人の自立を重んじるようになった時代とその考え方。日本の近代化は明治期以降に進んだ。"
+        },
+        {
+          "n": 81,
+          "front": "助動詞「き・けり」",
+          "back": "過去を表す助動詞。「き」は直接体験した過去、「けり」は伝聞・回想や詠嘆を表すことが多い。例：「見き」（見た）、「昔、男ありけり」。"
+        },
+        {
+          "n": 82,
+          "front": "助動詞「つ・ぬ」",
+          "back": "完了を表す助動詞。連用形に付く。例：「散りぬ」（散ってしまった）。「ぬ」は打消の「ず」の連体形「ぬ」と紛らわしいので接続で見分ける。"
+        },
+        {
+          "n": 83,
+          "front": "助動詞「たり・り」",
+          "back": "完了・存続を表す助動詞。「たり」は連用形、「り」はサ変の未然形・四段の已然形に付く。例：「咲きたり」「言へり」。"
+        },
+        {
+          "n": 84,
+          "front": "助動詞「む・むず」",
+          "back": "意志・推量を表す助動詞。未然形に付く。例：「行かむ」（行こう・行くだろう）。主語が一人称なら意志が多い。"
+        },
+        {
+          "n": 85,
+          "front": "助動詞「じ」",
+          "back": "打消の意志・推量を表す助動詞。未然形に付く。例：「行かじ」（行くまい・行かないだろう）。"
+        },
+        {
+          "n": 86,
+          "front": "助動詞「らむ・けむ・らし・めり」",
+          "back": "推量の助動詞。「らむ」は現在の推量、「けむ」は過去の推量、「らし」は根拠のある推定、「めり」は見た目からの推量。"
+        },
+        {
+          "n": 87,
+          "front": "助動詞「べし・まじ」",
+          "back": "「べし」は推量・意志・可能・当然・命令などを表し、「まじ」はその打消。例：「行くべし」（行くはずだ・行かなければならない）。文脈で意味を決める。"
+        },
+        {
+          "n": 88,
+          "front": "助動詞「なり」の見分け",
+          "back": "断定の「なり」は体言・連体形に付き、伝聞・推定の「なり」は終止形（ラ変は連体形）に付く。例：「男なり」（男である）／「雨降るなり」（雨が降るそうだ）。"
+        },
+        {
+          "n": 89,
+          "front": "係り結び",
+          "back": "係助詞「ぞ・なむ・や・か」は結びが連体形、「こそ」は已然形になる呼応。例：「花ぞ咲く」「こそ…けれ」。"
+        },
+        {
+          "n": 90,
+          "front": "敬語（尊敬・謙譲・丁寧）",
+          "back": "尊敬語は動作の主体を高め、謙譲語は動作の受け手を高めて自分側をへりくだらせ、丁寧語は聞き手への丁寧さを示す。例：給ふ（尊敬）、参る（謙譲）、侍り（丁寧）。"
+        },
+        {
+          "n": 91,
+          "front": "ゆかし",
+          "back": "見たい・知りたいと心が引かれるさま。例：「ゆかしきもの」＝見たいもの。現代語の「床しい」とは意味が異なる。"
+        },
+        {
+          "n": 92,
+          "front": "らうたし",
+          "back": "かわいらしい、いとしい。例：「らうたき子」＝かわいい子ども。"
+        },
+        {
+          "n": 93,
+          "front": "つとめて",
+          "back": "早朝。例：「つとめて、雪の降りたりければ」＝早朝、雪が降っていたので。"
+        },
+        {
+          "n": 94,
+          "front": "すさまじ",
+          "back": "興ざめだ、つまらない、もの寂しい。例：「すさまじきもの」＝興ざめなもの。現代語の「すさまじい（激しい）」とは異なる。"
+        },
+        {
+          "n": 95,
+          "front": "たのむ",
+          "back": "あてにする、期待する。例：「人をたのむ」＝人をあてにする。現代語の「頼む（依頼する）」より広い。"
+        },
+        {
+          "n": 96,
+          "front": "きこゆ",
+          "back": "申し上げる（謙譲語）。また「聞こえる・評判になる」の意味もある。例：「きこえ給ふ」＝申し上げなさる。"
+        },
+        {
+          "n": 97,
+          "front": "おこたる",
+          "back": "怠ける、油断する。また病気が治るの意味もある。例：「おこたることなかれ」＝怠けてはならない。"
+        },
+        {
+          "n": 98,
+          "front": "かたじけなし",
+          "back": "恐れ多い、ありがたい。例：「かたじけなき御心」＝恐れ多いお心遣い。"
+        },
+        {
+          "n": 99,
+          "front": "まめやか",
+          "back": "まじめで誠実なさま、実用的なさま。例：「まめやかなる人」＝誠実な人。"
+        },
+        {
+          "n": 100,
+          "front": "うし",
+          "back": "つらい、憂鬱だ、いやだ。例：「うき世」＝つらい世の中。形容詞「憂し」。"
+        },
+        {
+          "n": 101,
+          "front": "限定形（唯・徒）",
+          "back": "「ただ〜のみ」と範囲を限る句法。例：「唯学問のみ」＝ただ学問だけ。訓読では「ただ」と読むことが多い。"
+        },
+        {
+          "n": 102,
+          "front": "累加形（不唯）",
+          "back": "「ただに〜のみならず」と、前の事柄に後の事柄を付け加える句法。例：「不唯読書、亦運動」＝読書だけでなく運動もする。"
+        },
+        {
+          "n": 103,
+          "front": "選択形（寧・与其）",
+          "back": "「むしろ〜」と二つのうち一方を選ぶ句法。例：「与其遅、寧早」＝遅れるよりむしろ早い方がよい。"
+        },
+        {
+          "n": 104,
+          "front": "願望形（願・請）",
+          "back": "「願はくは〜」「請ふ〜」と願い・依頼を表す句法。例：「願君勉之」＝願わくは君よ、これに努めよ。"
+        },
+        {
+          "n": 105,
+          "front": "禁止形（勿・莫）",
+          "back": "「〜するなかれ」と禁止を表す句法。例：「勿忘」＝忘れるなかれ。「莫」も同じく禁止に使う。"
+        },
+        {
+          "n": 106,
+          "front": "疑問形（誰・孰・如何）",
+          "back": "疑問を表す語。「誰（たれ）」「孰（いづれ）」「如何（いかん）」など。例：「孰与」＝どちらが〜か、と比べる形も頻出。"
+        },
+        {
+          "n": 107,
+          "front": "再読文字「将・且」",
+          "back": "「まさに〜（せ）んとす」と、近い未来の動作を表す再読文字。例：「将行」＝まさに行かんとす（今にも行こうとする）。"
+        },
+        {
+          "n": 108,
+          "front": "再読文字「当・応・須」",
+          "back": "「まさに〜（す）べし」と当然・義務を表す再読文字。例：「当勉学」＝まさに勉学すべし（勉強すべきである）。"
+        },
+        {
+          "n": 109,
+          "front": "置き字「而・之・者」",
+          "back": "訓読で読まない字。「而」は接続、「之」は助詞や代名詞、「者」は「〜する者・〜こと」を表すなど、働きは文脈で決まる。"
+        },
+        {
+          "n": 110,
+          "front": "漢詩の形式（絶句・律詩）",
+          "back": "絶句は4句、律詩は8句からなる近体詩。一句の字数で五言・七言に分かれ、押韻や対句の規則がある。"
+        },
+        {
+          "n": 111,
+          "front": "伊勢物語",
+          "back": "平安時代前期の歌物語。在原業平を思わせる「昔、男ありけり」で始まる短編の集まりで、和歌と散文が組み合わさる。"
+        },
+        {
+          "n": 112,
+          "front": "新古今和歌集",
+          "back": "鎌倉時代初期に後鳥羽院の命で編まれた勅撰和歌集。藤原定家らが撰者で、技巧的で幽玄な歌風が特徴。"
+        },
+        {
+          "n": 113,
+          "front": "方丈記",
+          "back": "鎌倉時代、鴨長明の随筆。「ゆく河の流れは絶えずして」で始まり、無常観を主題とする。"
+        },
+        {
+          "n": 114,
+          "front": "大鏡",
+          "back": "平安時代後期の歴史物語。藤原道長を中心に、老人の対話形式で歴史を語る。"
+        },
+        {
+          "n": 115,
+          "front": "宇治拾遺物語",
+          "back": "鎌倉時代初期の説話集。貴族から庶民まで幅広い説話を収める。"
+        },
+        {
+          "n": 116,
+          "front": "舞姫",
+          "back": "明治時代、森鴎外の短編小説。ドイツ留学中の主人公と現地の女性エリスとの関係を通して、近代の自我と出世の葛藤を描く。"
+        },
+        {
+          "n": 117,
+          "front": "たけくらべ",
+          "back": "明治時代、樋口一葉の小説。吉原周辺に生きる少年少女の成長と、境遇による別れを描く。"
+        },
+        {
+          "n": 118,
+          "front": "みだれ髪",
+          "back": "明治時代、与謝野晶子の歌集。情熱的な恋愛の歌で、近代短歌の新しい表現を開いた。"
+        },
+        {
+          "n": 119,
+          "front": "人間失格",
+          "back": "昭和時代、太宰治の小説。主人公の手記形式で、人間社会に適応できない苦悩を描く。"
+        },
+        {
+          "n": 120,
+          "front": "雪国",
+          "back": "昭和時代、川端康成の小説。「国境の長いトンネルを抜けると雪国であった」で知られ、雪国の温泉町を舞台とする。"
+        }
+      ]
+    },
+    {
+      "id": "kyotsu-sugaku",
+      "title": "共通テスト対策 数学",
+      "subject": "共通テスト 数学",
+      "cards": [
+        {
+          "n": 1,
+          "front": "展開公式",
+          "back": "(a+b)²=a²+2ab+b²、(a-b)²=a²-2ab+b²、(a+b)(a-b)=a²-b²。かっこを外して和の形にすること。例：(x+3)²=x²+6x+9。"
+        },
+        {
+          "n": 2,
+          "front": "因数分解",
+          "back": "和の形を積の形に戻すこと。x²+(p+q)x+pq=(x+p)(x+q)、x²-a²=(x+a)(x-a)。例：x²+5x+6=(x+2)(x+3)。"
+        },
+        {
+          "n": 3,
+          "front": "絶対値",
+          "back": "数直線上で原点からの距離。|a|=a（a≧0）、|a|=-a（a<0）。例：|-3|=3、|5|=5。距離なので結果は0以上になる。"
+        },
+        {
+          "n": 4,
+          "front": "平方完成",
+          "back": "二次式を a(x-p)²+q の形に変形すること。頂点が読み取れる。例：x²-4x+1=(x-2)²-3。"
+        },
+        {
+          "n": 5,
+          "front": "二次関数の頂点",
+          "back": "y=a(x-p)²+q の頂点は (p,q)、軸は直線 x=p。a>0なら下に凸で最小値q、a<0なら上に凸で最大値q。例：y=2(x-1)²+3 の頂点は(1,3)。"
+        },
+        {
+          "n": 6,
+          "front": "二次関数の最大・最小（定義域あり）",
+          "back": "定義域の両端と頂点のうち、範囲内にある点で値を比べる。例：y=(x-2)²（0≦x≦3）は x=2 で最小値0、x=0 で最大値4。"
+        },
+        {
+          "n": 7,
+          "front": "判別式",
+          "back": "二次方程式 ax²+bx+c=0（a≠0）で D=b²-4ac。D>0で異なる2実数解、D=0で重解、D<0で実数解なし。例：x²-2x+1=0 は D=0 で重解 x=1。"
+        },
+        {
+          "n": 8,
+          "front": "解の公式",
+          "back": "ax²+bx+c=0（a≠0）の解は x=(-b±√(b²-4ac))/(2a)。因数分解できなくても解ける。例：x²-3x+1=0 の解は x=(3±√5)/2。"
+        },
+        {
+          "n": 9,
+          "front": "解と係数の関係",
+          "back": "ax²+bx+c=0 の2解をα,βとすると α+β=-b/a、αβ=c/a。例：x²-5x+6=0 の2解2,3の和は5、積は6。"
+        },
+        {
+          "n": 10,
+          "front": "三角比の定義",
+          "back": "直角三角形で、角θについて sinθ=対辺/斜辺、cosθ=隣辺/斜辺、tanθ=対辺/隣辺。例：斜辺5、対辺3、隣辺4なら sinθ=3/5、cosθ=4/5、tanθ=3/4。"
+        },
+        {
+          "n": 11,
+          "front": "三角比の相互関係",
+          "back": "sin²θ+cos²θ=1、tanθ=sinθ/cosθ、1+tan²θ=1/cos²θ。例：sinθ=3/5（鋭角）なら cos²θ=1-9/25=16/25 より cosθ=4/5。"
+        },
+        {
+          "n": 12,
+          "front": "正弦定理",
+          "back": "三角形ABCの外接円の半径をRとすると a/sinA=b/sinB=c/sinC=2R。辺と向かい合う角の組が分かると使える。例：A=30°、a=4なら 2R=4/(1/2)=8 で R=4。"
+        },
+        {
+          "n": 13,
+          "front": "余弦定理",
+          "back": "a²=b²+c²-2bc cosA（他辺も同様）。2辺とその間の角、または3辺から角を求めるときに使う。例：b=3,c=4,A=90°なら a²=9+16=25 で a=5。"
+        },
+        {
+          "n": 14,
+          "front": "三角形の面積（三角比）",
+          "back": "S=(1/2)ab sinC。2辺とその間の角で面積が求まる。例：a=4,b=5,C=30°なら S=(1/2)×4×5×(1/2)=5。"
+        },
+        {
+          "n": 15,
+          "front": "ヘロンの公式",
+          "back": "3辺a,b,c、s=(a+b+c)/2 のとき面積 S=√(s(s-a)(s-b)(s-c))。例：3,4,5の三角形は s=6、S=√(6×3×2×1)=6。"
+        },
+        {
+          "n": 16,
+          "front": "平均値",
+          "back": "データの合計を個数で割ったもの。x̄=(x₁+…+xₙ)/n。例：2,4,9の平均は (2+4+9)/3=5。"
+        },
+        {
+          "n": 17,
+          "front": "分散と標準偏差",
+          "back": "分散は偏差（値-平均）の2乗の平均、標準偏差はその平方根。ばらつきの大きさを表す。例：平均5のデータ3,5,7は分散=((−2)²+0²+2²)/3=8/3、標準偏差=√(8/3)≒1.63。"
+        },
+        {
+          "n": 18,
+          "front": "相関係数",
+          "back": "2変数の直線的な関係の強さを -1〜1 で表す。1に近いほど正の相関、-1に近いほど負の相関、0に近いほど弱い。例：身長と体重で0.8なら強い正の相関。"
+        },
+        {
+          "n": 19,
+          "front": "四分位数と箱ひげ図",
+          "back": "データを小さい順に並べ、中央値（第2四分位数）と下位・上位の中央値（第1・第3四分位数）で分布を表す。四分位範囲=第3-第1。例：1,2,3,4,5の中央値は3。"
+        },
+        {
+          "n": 20,
+          "front": "和の法則と積の法則",
+          "back": "同時に起こらない場合は足す（和の法則）、続けて起こる場合は掛ける（積の法則）。例：サイコロで1か2が出るのは2通り、2回振って両方1は1×1=1通り。"
+        },
+        {
+          "n": 21,
+          "front": "順列",
+          "back": "異なるn個からr個を選んで並べる方法は ₙPᵣ=n(n-1)…(n-r+1)。順序を区別する。例：5人から2人を順に選ぶと 5×4=20通り。"
+        },
+        {
+          "n": 22,
+          "front": "組合せ",
+          "back": "異なるn個からr個を選ぶ方法は ₙCᵣ=n!/(r!(n-r)!)。順序を区別しない。例：5人から2人を選ぶと 5!/(2!3!)=10通り。"
+        },
+        {
+          "n": 23,
+          "front": "確率の基本",
+          "back": "同様に確からしいとき P(A)=(Aの場合の数)/(全体の場合の数)。余事象は P(Ā)=1-P(A)。例：サイコロで偶数が出る確率は3/6=1/2。"
+        },
+        {
+          "n": 24,
+          "front": "条件付き確率",
+          "back": "Aが起こった条件でBが起こる確率は P_A(B)=P(A∩B)/P(A)。例：袋に赤3個・青2個、1個取り出して赤だったとき、次も赤の確率は2/4=1/2。"
+        },
+        {
+          "n": 25,
+          "front": "独立な試行",
+          "back": "一方の結果が他方に影響しない試行。P(A∩B)=P(A)P(B)。例：コイン2枚が両方表の確率は (1/2)×(1/2)=1/4。"
+        },
+        {
+          "n": 26,
+          "front": "反復試行の確率",
+          "back": "1回で事象が起こる確率pの試行をn回行い、ちょうどr回起こる確率は ₙCᵣ pʳ(1-p)ⁿ⁻ʳ。例：コイン3回で表がちょうど2回は ₃C₂(1/2)²(1/2)=3/8。"
+        },
+        {
+          "n": 27,
+          "front": "期待値",
+          "back": "値×確率の合計。平均的に得られる値の目安。E=x₁p₁+x₂p₂+…。例：確率1/2で100円、1/2で0円のくじの期待値は50円。"
+        },
+        {
+          "n": 28,
+          "front": "ユークリッドの互除法",
+          "back": "aをbで割った余りをrとすると gcd(a,b)=gcd(b,r)。最大公約数を求める方法。例：gcd(48,18)=gcd(18,12)=gcd(12,6)=6。"
+        },
+        {
+          "n": 29,
+          "front": "合同式",
+          "back": "a≡b (mod n) は a-b が n で割り切れること、つまりnで割った余りが等しいこと。例：17≡2 (mod 5)。17も2も5で割ると余り2。"
+        },
+        {
+          "n": 30,
+          "front": "円周角の定理",
+          "back": "同じ弧に対する円周角は等しく、中心角の半分。直径に対する円周角は90°。例：中心角80°の弧に対する円周角は40°。"
+        },
+        {
+          "n": 31,
+          "front": "方べきの定理",
+          "back": "円の2弦が点Pで交わると PA·PB=PC·PD。円外の点Pから接線を引くと PT²=PA·PB（Tは接点）。例：PA=2,PB=6,PC=3なら PD=12/3=4。"
+        },
+        {
+          "n": 32,
+          "front": "チェバの定理・メネラウスの定理",
+          "back": "三角形の頂点を通る直線や辺を切る直線について、辺の比の積が1になる定理。チェバは3頂点から対辺への線が1点で交わる条件、メネラウスは直線が3辺（延長含む）を切る条件。例：比が2:1、3:2、1:3なら積は1。"
+        },
+        {
+          "n": 33,
+          "front": "加法定理",
+          "back": "sin(α+β)=sinαcosβ+cosαsinβ、cos(α+β)=cosαcosβ-sinαsinβ、tan(α+β)=(tanα+tanβ)/(1-tanαtanβ)。例：sin75°=sin(45°+30°)で求められる。"
+        },
+        {
+          "n": 34,
+          "front": "2倍角の公式",
+          "back": "sin2θ=2sinθcosθ、cos2θ=cos²θ-sin²θ=2cos²θ-1=1-2sin²θ。例：sinθ=3/5,cosθ=4/5なら sin2θ=2×(3/5)×(4/5)=24/25。"
+        },
+        {
+          "n": 35,
+          "front": "三角関数の合成",
+          "back": "a sinθ+b cosθ=√(a²+b²) sin(θ+α)。ただし cosα=a/√(a²+b²)、sinα=b/√(a²+b²)。例：sinθ+cosθ=√2 sin(θ+45°)。最大値は√2。"
+        },
+        {
+          "n": 36,
+          "front": "指数法則",
+          "back": "aᵐaⁿ=aᵐ⁺ⁿ、(aᵐ)ⁿ=aᵐⁿ、a⁰=1（a≠0）、a⁻ⁿ=1/aⁿ。例：2³×2²=2⁵=32、2⁻²=1/4。"
+        },
+        {
+          "n": 37,
+          "front": "対数の定義",
+          "back": "a>0,a≠1 のとき、aˣ=M ⇔ x=logₐM。対数は「何乗したらMになるか」を表す。例：2³=8 だから log₂8=3。"
+        },
+        {
+          "n": 38,
+          "front": "対数の性質と底の変換",
+          "back": "logₐMN=logₐM+logₐN、logₐ(M/N)=logₐM-logₐN、logₐMᵏ=k logₐM、logₐb=log_c b/log_c a。例：log₂12-log₂3=log₂4=2。"
+        },
+        {
+          "n": 39,
+          "front": "微分係数と導関数",
+          "back": "f'(a)=lim[h→0](f(a+h)-f(a))/h は x=a での接線の傾き。導関数は (xⁿ)'=nxⁿ⁻¹。例：f(x)=x² なら f'(x)=2x、f'(3)=6。"
+        },
+        {
+          "n": 40,
+          "front": "接線の方程式",
+          "back": "曲線 y=f(x) 上の点 (a,f(a)) での接線は y-f(a)=f'(a)(x-a)。例：y=x² の x=1 での接線は y-1=2(x-1)、つまり y=2x-1。"
+        },
+        {
+          "n": 41,
+          "front": "関数の増減と極値",
+          "back": "f'(x)>0で増加、f'(x)<0で減少。f'の符号が+から-に変わる点が極大、-から+が極小。例：f(x)=x³-3x は f'(x)=3x²-3、x=-1で極大、x=1で極小。"
+        },
+        {
+          "n": 42,
+          "front": "不定積分と定積分",
+          "back": "∫xⁿdx=xⁿ⁺¹/(n+1)+C（n≠-1）。定積分 ∫[a,b]f(x)dx=F(b)-F(a)（Fは原始関数）。例：∫[0,2]x dx=[x²/2]₀²=2。"
+        },
+        {
+          "n": 43,
+          "front": "積分と面積",
+          "back": "曲線 y=f(x) と x軸の間の面積は、区間で f(x)≧0 なら ∫[a,b]f(x)dx。2曲線の間は ∫[a,b]|f(x)-g(x)|dx。例：y=x² と x軸、x=0〜1 の面積は ∫[0,1]x²dx=1/3。"
+        },
+        {
+          "n": 44,
+          "front": "等差数列",
+          "back": "隣り合う項の差が一定の数列。第n項 aₙ=a₁+(n-1)d、和 Sₙ=n(a₁+aₙ)/2。例：3,5,7,…は aₙ=2n+1、初めの10項の和は10×(3+21)/2=120。"
+        },
+        {
+          "n": 45,
+          "front": "等比数列",
+          "back": "隣り合う項の比が一定の数列。第n項 aₙ=a₁rⁿ⁻¹、和 Sₙ=a₁(1-rⁿ)/(1-r)（r≠1）。例：2,6,18,…は aₙ=2×3ⁿ⁻¹。"
+        },
+        {
+          "n": 46,
+          "front": "Σ（シグマ）の公式",
+          "back": "Σ[k=1,n]k=n(n+1)/2、Σk²=n(n+1)(2n+1)/6、Σk³={n(n+1)/2}²。例：1+2+…+10=10×11/2=55。"
+        },
+        {
+          "n": 47,
+          "front": "漸化式",
+          "back": "前の項から次の項を決める式。aₙ₊₁=aₙ+d は等差、aₙ₊₁=raₙ は等比、aₙ₊₁=paₙ+q は特性方程式 α=pα+q で等比に直す。例：a₁=1,aₙ₊₁=2aₙ+1 は aₙ+1=2ⁿ より aₙ=2ⁿ-1。"
+        },
+        {
+          "n": 48,
+          "front": "数学的帰納法",
+          "back": "命題P(n)について、①n=1で成り立つ、②P(k)が成り立てばP(k+1)も成り立つ、を示して全ての自然数で証明する方法。例：1+2+…+n=n(n+1)/2 の証明に使う。"
+        },
+        {
+          "n": 49,
+          "front": "ベクトルの内積",
+          "back": "a⃗·b⃗=|a⃗||b⃗|cosθ。成分では (a₁,a₂)·(b₁,b₂)=a₁b₁+a₂b₂。内積が0なら垂直。例：(1,2)·(3,-1)=3-2=1。"
+        },
+        {
+          "n": 50,
+          "front": "位置ベクトルと分点",
+          "back": "点A,Bを m:n に内分する点Pの位置ベクトルは p⃗=(n a⃗+m b⃗)/(m+n)。中点は (a⃗+b⃗)/2。例：A(0,0),B(4,2)の中点は(2,1)。"
+        },
+        {
+          "n": 51,
+          "front": "空間ベクトル",
+          "back": "成分は3つ (x,y,z)。大きさは √(x²+y²+z²)、内積は x₁x₂+y₁y₂+z₁z₂。例：(1,2,2)の大きさは √(1+4+4)=3。"
+        },
+        {
+          "n": 52,
+          "front": "複素数平面",
+          "back": "複素数 z=a+bi を点(a,b)に対応させる。絶対値 |z|=√(a²+b²)、偏角 arg z は正の実軸からの角。極形式 z=r(cosθ+i sinθ)。例：z=1+i は |z|=√2、偏角45°。"
+        },
+        {
+          "n": 53,
+          "front": "ド・モアブルの定理",
+          "back": "(cosθ+i sinθ)ⁿ=cos nθ+i sin nθ。複素数の累乗で偏角がn倍になる。例：(cos30°+i sin30°)³=cos90°+i sin90°=i。"
+        },
+        {
+          "n": 54,
+          "front": "2次曲線",
+          "back": "放物線 y²=4px、楕円 x²/a²+y²/b²=1、双曲線 x²/a²-y²/b²=1。焦点からの距離の性質で定義される。例：x²/9+y²/4=1 は長半径3、短半径2の楕円。"
+        },
+        {
+          "n": 55,
+          "front": "媒介変数表示と極座標",
+          "back": "点の座標を別の変数tで表すのが媒介変数表示（例：円 x=cos t, y=sin t）。極座標は原点からの距離rと角θで (r,θ) と表す。例：点(1,1)は極座標で (√2,45°)。"
+        },
+        {
+          "n": 56,
+          "front": "二項分布と正規分布",
+          "back": "二項分布 B(n,p) の平均は np、分散は np(1-p)。nが大きいと正規分布 N(np,np(1-p)) で近似できる。例：コイン100回で表の回数は平均50、標準偏差5。"
+        },
+        {
+          "n": 57,
+          "front": "推定と信頼区間",
+          "back": "標本平均 x̄ から母平均mを推定する。母標準偏差σが既知なら、95%信頼区間はおよそ x̄-1.96σ/√n ≦ m ≦ x̄+1.96σ/√n。例：x̄=50,σ=10,n=100なら区間は約48.0〜52.0。"
+        },
+        {
+          "n": 58,
+          "front": "円の方程式",
+          "back": "中心(a,b)、半径rの円は (x-a)²+(y-b)²=r²。例：中心(1,-2)、半径3の円は (x-1)²+(y+2)²=9。"
+        },
+        {
+          "n": 59,
+          "front": "直線の方程式と点と直線の距離",
+          "back": "直線 ax+by+c=0 と点(x₀,y₀)の距離は |ax₀+by₀+c|/√(a²+b²)。例：直線3x+4y-5=0と原点の距離は |-5|/5=1。"
+        },
+        {
+          "n": 60,
+          "front": "領域と最大・最小",
+          "back": "不等式の表す領域内で、直線 ax+by=k を平行移動し、領域と接する位置で最大・最小を取る（線形計画法）。例：x≧0,y≧0,x+y≦4 で x+2y の最大値は頂点(0,4)で8。"
+        },
+        {
+          "n": 61,
+          "front": "必要条件と十分条件",
+          "back": "pならばqであるとき、pはqであるための十分条件、qはpであるための必要条件。両方向が成り立てば必要十分条件（同値）。例：x=2 は x²=4 であるための十分条件だが、必要条件ではない。"
+        },
+        {
+          "n": 62,
+          "front": "対偶",
+          "back": "「pならばq」の対偶は「qでないならばpでない」で、真偽が一致する。逆「qならばp」や裏「pでないならばqでない」は一致しない。例：対偶を証明すれば元の命題も証明できる。"
+        },
+        {
+          "n": 63,
+          "front": "背理法",
+          "back": "結論を否定して仮定し、矛盾を導いて元の主張を証明する方法。例：√2が有理数だと仮定すると矛盾が生じるため、√2は無理数である。"
+        },
+        {
+          "n": 64,
+          "front": "平方根の計算と有理化",
+          "back": "平方根の計算は √a√b=√(ab)、√a/√b=√(a/b)（a,b>0）。分母の有理化は分母・分子に同じ平方根を掛ける。例：1/√2=√2/2。"
+        },
+        {
+          "n": 65,
+          "front": "1次不等式",
+          "back": "不等号の向きは、正の数を掛けても変わらず、負の数を掛けると逆になる。例：-2x>6 を解くと x<-3。"
+        },
+        {
+          "n": 66,
+          "front": "2次不等式",
+          "back": "因数分解してグラフとの位置関係で解く。例：x²-5x+6>0 は (x-2)(x-3)>0 より x<2 または x>3。"
+        },
+        {
+          "n": 67,
+          "front": "定義域と値域",
+          "back": "関数 y=f(x) で、xの取る値の範囲が定義域、yの取る値の範囲が値域。例：y=x²（x≧0）の値域は y≧0。"
+        },
+        {
+          "n": 68,
+          "front": "グラフの平行移動",
+          "back": "y=f(x) のグラフをx方向にp、y方向にqだけ平行移動すると y-q=f(x-p)。例：y=x² を右に2、上に3移すと y=(x-2)²+3。"
+        },
+        {
+          "n": 69,
+          "front": "グラフの対称移動",
+          "back": "x軸対称は y→-y、y軸対称は x→-x、原点対称は x→-x、y→-y と置き換える。例：y=x² のy軸対称は y=(-x)²=x² で同じ。"
+        },
+        {
+          "n": 70,
+          "front": "外接円の半径（正弦定理の応用）",
+          "back": "辺aの対角がAのとき、外接円の半径Rについて a/sinA=2R。三角形の各辺と対角の正弦の比が等しい。例：a=2、A=30°なら 2R=2/(1/2)=4、R=2。"
+        },
+        {
+          "n": 71,
+          "front": "内接円の半径と面積",
+          "back": "面積S、内接円の半径r、周の長さの半分sについて S=rs。例：3辺が3,4,5の直角三角形は S=6、s=6 なので r=1。"
+        },
+        {
+          "n": 72,
+          "front": "仮平均",
+          "back": "仮平均を基準に偏差の平均を足して求める。例：データ 98,102,100 は仮平均100との差 -2,+2,0 の平均0より、平均は100。計算を簡単にする工夫。"
+        },
+        {
+          "n": 73,
+          "front": "共分散",
+          "back": "2変数の偏差の積の平均。共分散をそれぞれの標準偏差で割ると相関係数になる。正なら一方が増えると他方も増える傾向。"
+        },
+        {
+          "n": 74,
+          "front": "円順列",
+          "back": "異なるn個を円形に並べる方法は (n-1)! 通り。回転して重なる並びを同じとみなす。例：4人の円順列は 3!=6通り。"
+        },
+        {
+          "n": 75,
+          "front": "重複順列",
+          "back": "重複を許してn種類からr個を順に選ぶ方法は nʳ 通り。例：3種類の文字を重複可で2個並べると 3²=9通り。"
+        },
+        {
+          "n": 76,
+          "front": "重複組合せ",
+          "back": "異なるn種類から重複を許してr個選ぶ方法は ₙ₊ᵣ₋₁Cᵣ 通り。例：3種類から重複可で2個選ぶと ₄C₂=6通り。"
+        },
+        {
+          "n": 77,
+          "front": "素因数分解と約数の個数",
+          "back": "整数を素数の積に分解すること。約数の個数は指数に1を足して掛ける。例：12=2²×3 の約数は (2+1)(1+1)=6個。"
+        },
+        {
+          "n": 78,
+          "front": "剰余と合同式の計算",
+          "back": "aをmで割った余りが等しいとき a≡b (mod m) と書く。和・積の余りは余り同士で計算できる。例：7≡2 (mod 5)、7²≡4 (mod 5)。"
+        },
+        {
+          "n": 79,
+          "front": "不定方程式（整数解）",
+          "back": "ax+by=c の整数解を求める方程式。解があるのは c が aとbの最大公約数の倍数のとき。例：3x+5y=1 の解の一つは x=2、y=-1。"
+        },
+        {
+          "n": 80,
+          "front": "接弦定理",
+          "back": "接点を通る接線と弦のなす角は、その弦に対する円周角に等しい。例：接線と弦ABの角は、反対側の弧ABに対する円周角と等しい。"
+        },
+        {
+          "n": 81,
+          "front": "円に内接する四角形",
+          "back": "円に内接する四角形は、対角の和が180°。逆に、対角の和が180°の四角形は円に内接する。例：∠A=80°なら対角∠C=100°。"
+        },
+        {
+          "n": 82,
+          "front": "三角形の五心",
+          "back": "重心（中線の交点）、外心（外接円の中心）、内心（内接円の中心）、垂心（垂線の交点）、傍心。重心は中線を2:1に分ける。"
+        },
+        {
+          "n": 83,
+          "front": "相加平均と相乗平均の不等式",
+          "back": "a,b>0 のとき (a+b)/2 ≧ √(ab)。等号は a=b のとき。例：x>0 で x+1/x ≧ 2√(x・1/x)=2。"
+        },
+        {
+          "n": 84,
+          "front": "恒等式",
+          "back": "等式が文字の値によらず成り立つこと。両辺の係数を比べて未知数を求める（係数比較法）。例：a(x+1)=2x+2 が恒等式なら a=2。"
+        },
+        {
+          "n": 85,
+          "front": "剰余の定理と因数定理",
+          "back": "多項式P(x)を x-a で割った余りは P(a)。P(a)=0 なら P(x) は x-a で割り切れる。例：P(x)=x²-3x+2 は P(1)=0 より x-1 を因数に持つ。"
+        },
+        {
+          "n": 86,
+          "front": "軌跡",
+          "back": "点が動くとき、その点が描く図形。条件を座標で表して方程式を導き、範囲の制限を確認する。例：原点から距離2の点の軌跡は x²+y²=4。"
+        },
+        {
+          "n": 87,
+          "front": "三角関数のグラフと周期",
+          "back": "y=sinθ、y=cosθ は周期2π、y=tanθ は周期π。y=sin2θ の周期はπに縮む。例：sinθは θ=π/2 で最大値1。"
+        },
+        {
+          "n": 88,
+          "front": "三角方程式・不等式",
+          "back": "単位円やグラフで解く。例：0≦θ<2π で sinθ=1/2 の解は θ=π/6、5π/6。範囲の指定を忘れないこと。"
+        },
+        {
+          "n": 89,
+          "front": "指数・対数関数のグラフ",
+          "back": "y=aˣ は a>1 で増加、0<a<1 で減少し、点(0,1)を通る。y=logₐx はその逆関数で点(1,0)を通る。例：y=2ˣ と y=log₂x は直線 y=x について対称。"
+        },
+        {
+          "n": 90,
+          "front": "常用対数と桁数",
+          "back": "底10の対数。整数部分から桁数が分かる。例：log₁₀2≒0.3010 より log₁₀2¹⁰≒3.010 なので 2¹⁰ は4桁。"
+        },
+        {
+          "n": 91,
+          "front": "3次関数のグラフと極値",
+          "back": "導関数 f'(x)=0 となる点の前後で符号が変われば極値。符号が +→- で極大、-→+ で極小。例：f(x)=x³-3x は x=-1 で極大、x=1 で極小。"
+        },
+        {
+          "n": 92,
+          "front": "方程式の実数解の個数",
+          "back": "方程式 f(x)=k の実数解の個数は、グラフ y=f(x) と直線 y=k の共有点の個数に等しい。例：極大値・極小値とkの大小で場合分けする。"
+        },
+        {
+          "n": 93,
+          "front": "2曲線に挟まれた面積",
+          "back": "a≦x≦b で f(x)≧g(x) のとき、2曲線に挟まれた面積は ∫[a,b]{f(x)-g(x)}dx。例：y=x と y=x²（0≦x≦1）に挟まれた面積は ∫(x-x²)dx=1/6。"
+        },
+        {
+          "n": 94,
+          "front": "数列の和と一般項",
+          "back": "数列の和 Sₙ から一般項は aₙ=Sₙ-Sₙ₋₁（n≧2）。a₁=S₁ で別に確認する。例：Sₙ=n² なら aₙ=2n-1（n≧2）、a₁=1 でも成り立つ。"
+        },
+        {
+          "n": 95,
+          "front": "漸化式の基本形",
+          "back": "aₙ₊₁=aₙ+d（等差型）、aₙ₊₁=raₙ（等比型）、aₙ₊₁=paₙ+q（特性方程式 x=px+q を解いて等比型に帰着）。例：aₙ₊₁=2aₙ+1 は aₙ+1 が等比数列。"
+        },
+        {
+          "n": 96,
+          "front": "直線のベクトル方程式",
+          "back": "直線上の点Pの位置ベクトルは、定点Aと方向ベクトルdを用いて p=a+td（tは実数）と表せる。例：t=0で点A、t=1で a+d の点。"
+        },
+        {
+          "n": 97,
+          "front": "3点が一直線上にある条件（ベクトル）",
+          "back": "異なる2点A,Bについて、点Pが直線AB上にある条件は、位置ベクトルで p=sa+tb、s+t=1 と表せること。"
+        },
+        {
+          "n": 98,
+          "front": "確率変数の期待値と分散",
+          "back": "確率変数Xの期待値 E(X) は値×確率の和、分散 V(X)=E(X²)-{E(X)}²。例：さいころの目の期待値は3.5。"
+        },
+        {
+          "n": 99,
+          "front": "標準化（正規分布）",
+          "back": "Z=(X-平均)/標準偏差 と変換すると、平均0・標準偏差1の標準正規分布に従う。例：平均50、標準偏差10で X=70 なら Z=2。"
+        },
+        {
+          "n": 100,
+          "front": "標本平均と推定",
+          "back": "標本から母平均などを推し量ること。標本平均の標準偏差は σ/√n で、nが大きいほど推定は安定する。信頼区間はこの考え方で作る。"
+        },
+        {
+          "n": 101,
+          "front": "仮説検定の考え方",
+          "back": "仮説が正しいと仮定したとき、観測された結果以上に極端な結果が起こる確率（p値）が小さいほど、仮説を棄却する根拠が強まる。"
+        },
+        {
+          "n": 102,
+          "front": "複素数の極形式",
+          "back": "複素数 z=a+bi を z=r(cosθ+i sinθ) と表す形。rは絶対値、θは偏角。積では絶対値は掛け算、偏角は足し算になる。例：i=cos90°+i sin90°。"
+        },
+        {
+          "n": 103,
+          "front": "2次曲線（楕円・双曲線・放物線）",
+          "back": "楕円は2定点からの距離の和が一定、双曲線は差の絶対値が一定、放物線は定点と定直線から等距離の点の軌跡。例：x²/9+y²/4=1 は楕円。"
+        },
+        {
+          "n": 104,
+          "front": "極座標と直交座標の変換",
+          "back": "原点からの距離rと偏角θで点を表す座標 (r,θ)。直交座標とは x=r cosθ、y=r sinθ で結ばれる。例：(r,θ)=(2,π/3) は直交座標で (1,√3)。"
+        },
+        {
+          "n": 105,
+          "front": "極方程式",
+          "back": "極座標で表した曲線の方程式。例：r=2cosθ は中心(1,0)、半径1の円。両辺にrを掛けて x²+y²=2x と変形できる。"
+        },
+        {
+          "n": 106,
+          "front": "媒介変数表示",
+          "back": "媒介変数tで x=f(t)、y=g(t) と表す方法。例：x=cos t、y=sin t は単位円 x²+y²=1 を表す。tを消去すると直交座標の方程式になる。"
+        },
+        {
+          "n": 107,
+          "front": "放物線の軸",
+          "back": "放物線 y=ax²+bx+c の軸は x=-b/(2a)。平方完成 y=a(x+b/(2a))²+… から読み取る。例：y=x²-4x+1 の軸は x=2、頂点は(2,-3)。"
+        },
+        {
+          "n": 108,
+          "front": "円の接線の方程式",
+          "back": "円 x²+y²=r² 上の点(x₁,y₁)における接線は x₁x+y₁y=r²。例：x²+y²=25 上の点(3,4)での接線は 3x+4y=25。"
+        },
+        {
+          "n": 109,
+          "front": "2直線の平行・垂直条件",
+          "back": "2直線が平行なら傾きが等しく、垂直なら傾きの積が-1（どちらもy軸に平行でないとき）。例：y=2x+1 に垂直な直線の傾きは-1/2。"
+        },
+        {
+          "n": 110,
+          "front": "内分点・外分点の公式",
+          "back": "内分点は反対側の比で重み付けする。点A,Bを m:n に内分する点は (nA+mB)/(m+n)（位置ベクトル）。例：中点は m=n=1 で (A+B)/2。"
+        },
+        {
+          "n": 111,
+          "front": "対数の真数条件",
+          "back": "a≠0、a≠1 のとき logₐM は「aを何乗するとMになるか」。例：log₂8=3。真数Mは正でなければならない。"
+        },
+        {
+          "n": 112,
+          "front": "微分と積分の関係",
+          "back": "微分は接線の傾き、積分は面積という見方でつながる。∫[a,b]f(x)dx=F(b)-F(a)（Fは原始関数）。例：∫[0,1]x dx=1/2 は三角形の面積と一致。"
+        },
+        {
+          "n": 113,
+          "front": "順列と組合せの見分け",
+          "back": "順序を区別するのが順列、区別しないのが組合せ。例：5人から委員2人を選ぶのは組合せ ₅C₂=10通り、委員長と副委員長を選ぶのは順列 ₅P₂=20通り。"
+        },
+        {
+          "n": 114,
+          "front": "余事象の確率",
+          "back": "余事象の確率は 1-（起こらない確率）。例：さいころを2回振って少なくとも1回6が出る確率は 1-(5/6)²=11/36。"
+        },
+        {
+          "n": 115,
+          "front": "平均値と中央値の使い分け",
+          "back": "平均は外れ値の影響を受けやすく、中央値は受けにくい。例：1,2,3,4,100 の平均は22、中央値は3。分布の代表値の選び方で印象が変わる。"
+        },
+        {
+          "n": 116,
+          "front": "母集団と標本",
+          "back": "標本調査では、母集団全体ではなく一部を調べる。無作為抽出で偏りを避けることが大切。例：全国調査で一部の世帯を無作為に選ぶ。"
+        },
+        {
+          "n": 117,
+          "front": "共役複素数",
+          "back": "複素数 a+bi に対して a-bi を共役複素数という。積は (a+bi)(a-bi)=a²+b² と実数になる。例：(1+i)(1-i)=2。"
+        },
+        {
+          "n": 118,
+          "front": "平面のベクトル方程式",
+          "back": "空間内の平面は、定点と法線ベクトルで決まる。法線ベクトル n と平面上の点A、任意の点Pについて n・(p-a)=0。"
+        },
+        {
+          "n": 119,
+          "front": "空間図形の角（ベクトル）",
+          "back": "直線と平面、平面同士のなす角は、法線ベクトルや方向ベクトルの内積から求める。cosθ=|内積|/(大きさの積) を使うことが多い。"
+        },
+        {
+          "n": 120,
+          "front": "文字について解く",
+          "back": "等式を変形して、求めたい文字を主語にすること。例：v=v₀+at を t について解くと t=(v-v₀)/a。理科の公式計算でも使う。"
+        }
+      ]
+    },
+    {
+      "id": "kyotsu-rika",
+      "title": "共通テスト対策 理科",
+      "subject": "共通テスト 理科",
+      "cards": [
+        {
+          "n": 1,
+          "front": "運動方程式",
+          "back": "【物理】F=ma。物体に働く力Fは、質量mと加速度aの積に等しい。例：質量2kgの物体に6Nの力を加えると a=6/2=3m/s² で加速する。"
+        },
+        {
+          "n": 2,
+          "front": "等加速度直線運動",
+          "back": "【物理】初速度v₀、加速度a、時間tで v=v₀+at、変位 x=v₀t+(1/2)at²、v²-v₀²=2ax。例：静止から a=2m/s² で3秒進むと v=6m/s、x=9m。"
+        },
+        {
+          "n": 3,
+          "front": "力学的エネルギー保存",
+          "back": "【物理】摩擦などがなければ、運動エネルギー(1/2)mv²と位置エネルギーmghの和は一定。例：高さ5mから落とした物体は、地面で (1/2)mv²=mg×5 より速さ約10m/s（g=10m/s²）。"
+        },
+        {
+          "n": 4,
+          "front": "仕事と運動エネルギー",
+          "back": "【物理】仕事 W=Fx cosθ（力×変位×角度のcos）。物体にした仕事の分だけ運動エネルギーが増える。例：10Nの力で物体を力の向きに2m動かすと仕事は20J。"
+        },
+        {
+          "n": 5,
+          "front": "運動量保存の法則",
+          "back": "【物理】運動量 p=mv。外力がなければ、衝突の前後で運動量の合計は変わらない。例：質量1kg・速さ4m/sの球が静止した質量1kgの球にくっつくと、合体後は速さ2m/s。"
+        },
+        {
+          "n": 6,
+          "front": "力のモーメントとつり合い",
+          "back": "【物理】モーメント=力×回転軸からの距離。つり合うには力の合計もモーメントの合計も0。例：支点から2mの位置に10Nの重さをかけるとモーメントは20N·m。"
+        },
+        {
+          "n": 7,
+          "front": "圧力と浮力",
+          "back": "【物理】圧力 p=F/S（力÷面積）。浮力は押しのけた液体の重さに等しい（アルキメデスの原理）。例：水に体積0.001m³沈んだ物体の浮力は約10N（水の密度1000kg/m³、g=10）。"
+        },
+        {
+          "n": 8,
+          "front": "比熱と熱量",
+          "back": "【物理】熱量 Q=mcΔT（質量×比熱×温度変化）。水の比熱は約4.2J/(g·K)。例：水100gを10K温めるには 100×4.2×10=4200J 必要。"
+        },
+        {
+          "n": 9,
+          "front": "波の基本式",
+          "back": "【物理】v=fλ。波の速さ=振動数×波長。例：振動数5Hz、波長2mの波の速さは10m/s。音速約340m/sで振動数340Hzの音の波長は1m。"
+        },
+        {
+          "n": 10,
+          "front": "ドップラー効果",
+          "back": "【物理】音源や観測者が動くと、聞こえる音の高さ（振動数）が変わる。近づくと高く、遠ざかると低くなる。例：救急車のサイレンは近づくとき高く、通り過ぎると低く聞こえる。"
+        },
+        {
+          "n": 11,
+          "front": "光の屈折と全反射",
+          "back": "【物理】光が境界面で曲がる現象。屈折率の大きい側から小さい側へ進むとき、入射角が臨界角を超えると全反射する。例：光ファイバーは全反射で光を閉じ込めて伝える。"
+        },
+        {
+          "n": 12,
+          "front": "オームの法則",
+          "back": "【物理】V=RI。電圧=抵抗×電流。例：抵抗10Ωに電圧20Vをかけると電流は2A。直列では抵抗が足し算、並列では逆数の和になる。"
+        },
+        {
+          "n": 13,
+          "front": "電力とジュール熱",
+          "back": "【物理】電力 P=VI=RI²=V²/R。抵抗で発生する熱（ジュール熱）は Pt。例：100Vで2A流れる電熱器の電力は200W、60秒で12000Jの熱を出す。"
+        },
+        {
+          "n": 14,
+          "front": "電磁誘導",
+          "back": "【物理】コイルを貫く磁束が変化すると、変化を妨げる向きに誘導起電力が生じる（ファラデー・レンツの法則）。例：磁石をコイルに近づけると電流が流れ、発電機はこの仕組みを使う。"
+        },
+        {
+          "n": 15,
+          "front": "放射線と半減期",
+          "back": "【物理】放射性原子核の数が半分になるまでの時間を半減期という。例：半減期10日の物質は、20日後に元の1/4になる。α線・β線・γ線がある。"
+        },
+        {
+          "n": 16,
+          "front": "物質量（モル）",
+          "back": "【化学】粒子6.0×10²³個を1molとする量。質量÷モル質量で求める。例：水H₂Oのモル質量は18g/molなので、水36gは2mol。"
+        },
+        {
+          "n": 17,
+          "front": "原子の構造と電子配置",
+          "back": "【化学】原子は原子核（陽子＋中性子）と電子からなる。電子はK殻・L殻・M殻…に入り、最外殻電子が性質を決める。例：ナトリウムNaは電子配置2,8,1で、最外殻の1個を失ってNa⁺になりやすい。"
+        },
+        {
+          "n": 18,
+          "front": "周期表とイオン化エネルギー",
+          "back": "【化学】元素を原子番号順に並べ、性質の似た元素が縦に並ぶ表。イオン化エネルギーは原子から電子1個を取り去るのに必要なエネルギー。例：希ガスはイオン化エネルギーが大きく、反応しにくい。"
+        },
+        {
+          "n": 19,
+          "front": "化学結合の種類",
+          "back": "【化学】イオン結合（陽イオンと陰イオンの引力）、共有結合（電子対の共有）、金属結合（自由電子による結合）。例：NaClはイオン結合、H₂Oは共有結合、銅は金属結合。"
+        },
+        {
+          "n": 20,
+          "front": "酸と塩基・pH",
+          "back": "【化学】酸はH⁺を出す物質、塩基はH⁺を受け取る物質。pH=-log₁₀[H⁺]で、7が中性、小さいほど酸性。例：[H⁺]=10⁻³mol/LならpH=3で酸性。"
+        },
+        {
+          "n": 21,
+          "front": "中和と滴定",
+          "back": "【化学】酸のH⁺と塩基のOH⁻が反応して水になること。H⁺の物質量=OH⁻の物質量で中和点。例：0.1mol/Lの塩酸10mLを中和するには、0.1mol/Lの水酸化ナトリウム水溶液10mLが必要。"
+        },
+        {
+          "n": 22,
+          "front": "酸化還元と酸化数",
+          "back": "【化学】酸化は電子を失う（酸化数が増える）、還元は電子を得る（酸化数が減る）変化。例：Zn+Cu²⁺→Zn²⁺+Cu ではZnが酸化され、Cu²⁺が還元される。"
+        },
+        {
+          "n": 23,
+          "front": "化学反応式と量的関係",
+          "back": "【化学】反応式の係数の比は物質量の比を表す。例：2H₂+O₂→2H₂O では、水素2molと酸素1molから水2molができる。"
+        },
+        {
+          "n": 24,
+          "front": "気体の状態方程式",
+          "back": "【化学】pV=nRT（圧力×体積=物質量×気体定数×絶対温度）。例：標準状態（0℃、1.0×10⁵Pa）で気体1molの体積は約22.4L。"
+        },
+        {
+          "n": 25,
+          "front": "溶液の濃度",
+          "back": "【化学】モル濃度=溶質の物質量÷溶液の体積（mol/L）。質量パーセント濃度=溶質の質量÷溶液の質量×100。例：NaCl 0.5molを水に溶かして1Lにすると0.5mol/L。"
+        },
+        {
+          "n": 26,
+          "front": "発熱反応と吸熱反応",
+          "back": "【化学】熱を出す反応が発熱反応（反応熱は負の符号で表すことが多い）、熱を吸収するのが吸熱反応。例：燃焼は発熱、硝酸アンモニウムの溶解は吸熱で冷たくなる。"
+        },
+        {
+          "n": 27,
+          "front": "化学平衡とルシャトリエの原理",
+          "back": "【化学】可逆反応で正反応と逆反応の速さが等しくなった状態が平衡。条件を変えると、変化を和らげる向きに平衡が移動する。例：N₂+3H₂⇌2NH₃ は圧力を上げるとNH₃が増える向きに移動する。"
+        },
+        {
+          "n": 28,
+          "front": "反応速度",
+          "back": "【化学】単位時間あたりの濃度変化。温度が高い、濃度が大きい、触媒があると速くなる。例：過酸化水素水に二酸化マンガンを入れると酸素が速く発生する。"
+        },
+        {
+          "n": 29,
+          "front": "有機化合物と官能基",
+          "back": "【化学】炭素を含む化合物。-OHはヒドロキシ基（アルコール）、-COOHはカルボキシ基（カルボン酸）など、性質を決める原子団を官能基という。例：エタノールC₂H₅OH、酢酸CH₃COOH。"
+        },
+        {
+          "n": 30,
+          "front": "電池と電気分解",
+          "back": "【化学】電池は化学エネルギーを電気エネルギーに変える（酸化還元反応を利用）。電気分解はその逆で、電気で化学反応を起こす。例：ダニエル電池はZnとCuの電極を使う。"
+        },
+        {
+          "n": 31,
+          "front": "細胞小器官",
+          "back": "【生物】核は遺伝情報を保存、ミトコンドリアは呼吸でATPを作り、葉緑体は光合成を行う。リボソームはタンパク質合成の場。例：植物細胞には葉緑体と細胞壁があるが、動物細胞にはない。"
+        },
+        {
+          "n": 32,
+          "front": "DNAの構造",
+          "back": "【生物】DNAはヌクレオチドが連なった二重らせん。塩基はA・T・G・Cで、A-T、G-Cが対になる（相補性）。例：一方の鎖がATGCなら、相手の鎖はTACGになる。"
+        },
+        {
+          "n": 33,
+          "front": "転写と翻訳",
+          "back": "【生物】DNAの情報をmRNAに写すのが転写、mRNAの塩基配列をアミノ酸配列に読み替えてタンパク質を作るのが翻訳。例：mRNAのコドンAUGはメチオニンを指定し、開始コドンでもある。"
+        },
+        {
+          "n": 34,
+          "front": "酵素",
+          "back": "【生物】生体内の化学反応を進めるタンパク質の触媒。基質特異性があり、最適温度・最適pHがある。例：アミラーゼはデンプンを分解するが、タンパク質は分解しない。"
+        },
+        {
+          "n": 35,
+          "front": "ATPと代謝",
+          "back": "【生物】ATPはエネルギーの通貨で、ATP→ADP+リン酸の分解でエネルギーを放出する。物質を分解する異化と、合成する同化を合わせて代謝という。例：筋肉の収縮にはATPのエネルギーが使われる。"
+        },
+        {
+          "n": 36,
+          "front": "光合成",
+          "back": "【生物】光エネルギーで二酸化炭素と水から有機物（糖）と酸素を作る反応。6CO₂+12H₂O→C₆H₁₂O₆+6O₂+6H₂O。例：葉緑体のチラコイドで光エネルギーを吸収し、ストロマで糖を合成する。"
+        },
+        {
+          "n": 37,
+          "front": "細胞呼吸",
+          "back": "【生物】有機物を分解してATPを作る反応。C₆H₁₂O₆+6O₂→6CO₂+6H₂O+エネルギー。解糖系・クエン酸回路・電子伝達系の3段階。例：グルコース1分子から最大32分子程度のATPができる。"
+        },
+        {
+          "n": 38,
+          "front": "体細胞分裂と減数分裂",
+          "back": "【生物】体細胞分裂は染色体数が変わらない分裂（成長・修復）。減数分裂は染色体数が半分になる分裂で、生殖細胞を作る。例：ヒトの体細胞は染色体46本、精子・卵は23本。"
+        },
+        {
+          "n": 39,
+          "front": "メンデルの法則",
+          "back": "【生物】分離の法則（対立遺伝子が分かれて配偶子に入る）と独立の法則（異なる遺伝子は独立に分配）。例：Aa×Aaの交配では、子はAA:Aa:aa=1:2:1、顕性:潜性=3:1になる。"
+        },
+        {
+          "n": 40,
+          "front": "恒常性（ホメオスタシス）",
+          "back": "【生物】体温や血糖値など体内環境を一定に保つ仕組み。神経系と内分泌系（ホルモン）が調節する。例：血糖値が上がるとインスリンが分泌され、血糖値を下げる。"
+        },
+        {
+          "n": 41,
+          "front": "免疫",
+          "back": "【生物】病原体など異物を排除する仕組み。自然免疫と、抗体を作る獲得免疫（体液性免疫・細胞性免疫）がある。例：ワクチンは免疫記憶を作り、次に同じ病原体が来たとき速く反応できるようにする。"
+        },
+        {
+          "n": 42,
+          "front": "神経と興奮の伝導",
+          "back": "【生物】ニューロン内では電気信号（活動電位）で伝導し、シナプスでは神経伝達物質で伝達する。例：刺激を受けるとNa⁺が流入して膜電位が逆転し、興奮が伝わる。"
+        },
+        {
+          "n": 43,
+          "front": "生態系と炭素循環",
+          "back": "【生物】生産者（植物）・消費者（動物）・分解者が食物連鎖でつながる。炭素は光合成で取り込まれ、呼吸や分解で二酸化炭素として戻る。例：植物→バッタ→カエル→ヘビは食物連鎖の一例。"
+        },
+        {
+          "n": 44,
+          "front": "進化と自然選択",
+          "back": "【生物】遺伝的変異の中から、環境に適したものが生き残り子孫を残すことで集団の性質が変わる。例：抗生物質の効かない細菌が生き残って増えるのは自然選択の例。"
+        },
+        {
+          "n": 45,
+          "front": "発生と分化",
+          "back": "【生物】受精卵が分裂（卵割）を繰り返し、細胞が特定の役割を持つようになるのが分化。例：ヒトでは受精卵から、神経・筋肉・皮膚など多様な細胞が分化してできる。"
+        },
+        {
+          "n": 46,
+          "front": "地球の内部構造",
+          "back": "【地学】地球は地殻・マントル・核（外核は液体、内核は固体）に分かれる。地震波の伝わり方から推定される。例：地殻は厚さ数km〜数十kmで、マントルより密度が小さい。"
+        },
+        {
+          "n": 47,
+          "front": "プレートテクトニクス",
+          "back": "【地学】地球表面は十数枚のプレートに分かれ、ゆっくり動いている。境界で地震・火山・山脈ができる。例：日本列島は4枚のプレートの境界付近にあり、地震が多い。"
+        },
+        {
+          "n": 48,
+          "front": "地震波とマグニチュード",
+          "back": "【地学】P波は速く小さな揺れ、S波は遅く大きな揺れ。マグニチュードは地震のエネルギーの大きさで、1増えるとエネルギーは約32倍。例：P波とS波の到着時刻の差（初期微動継続時間）から震源までの距離が分かる。"
+        },
+        {
+          "n": 49,
+          "front": "火山と火成岩",
+          "back": "【地学】マグマが冷えて固まった岩石が火成岩。地表で急に冷えると火山岩（細かい結晶）、地下でゆっくり冷えると深成岩（大きな結晶）。例：玄武岩は火山岩、花こう岩は深成岩。"
+        },
+        {
+          "n": 50,
+          "front": "地層と化石・地質年代",
+          "back": "【地学】地層は下ほど古い（地層累重の法則）。示準化石は年代の特定、示相化石は当時の環境の推定に使う。例：アンモナイトは中生代の示準化石、サンゴの化石は暖かい浅い海を示す。"
+        },
+        {
+          "n": 51,
+          "front": "大気圏の構造",
+          "back": "【地学】下から対流圏・成層圏・中間圏・熱圏。天気の変化は対流圏で起こり、オゾン層は成層圏にある。例：対流圏では高度が上がるほど気温が下がり、約1kmで6.5℃下がる。"
+        },
+        {
+          "n": 52,
+          "front": "前線と低気圧",
+          "back": "【地学】寒気と暖気の境目が前線。温暖前線では長く弱い雨、寒冷前線では短く強い雨が降りやすい。低気圧では空気が上昇して雲ができる。例：温帯低気圧は寒気と暖気の境目で発達する。"
+        },
+        {
+          "n": 53,
+          "front": "大気の大循環",
+          "back": "【地学】赤道付近で上昇した空気が緯度30°付近で下降するなど、地球規模の空気の循環がある。地表では貿易風（低緯度）や偏西風（中緯度）が吹く。例：日本上空の偏西風は西から東へ吹き、天気は西から東へ変わる。"
+        },
+        {
+          "n": 54,
+          "front": "海流とエルニーニョ現象",
+          "back": "【地学】暖流と寒流が熱を運ぶ。エルニーニョ現象は赤道太平洋東部の海面水温が平年より高くなる現象で、世界各地の天候に影響する。例：日本近海では黒潮（暖流）と親潮（寒流）がぶつかる。"
+        },
+        {
+          "n": 55,
+          "front": "温室効果と気候変動",
+          "back": "【地学】二酸化炭素やメタンなどの温室効果ガスが地表からの赤外線を吸収し、大気を温める。例：金星は二酸化炭素の大気で表面温度が約460℃と非常に高い。"
+        },
+        {
+          "n": 56,
+          "front": "太陽系の惑星",
+          "back": "【地学】水星・金星・地球・火星が地球型惑星（岩石質）、木星・土星が木星型惑星（ガス質）、天王星・海王星が天王星型惑星。例：木星は太陽系最大の惑星で、質量は地球の約318倍。"
+        },
+        {
+          "n": 57,
+          "front": "太陽の活動",
+          "back": "【地学】太陽表面の黒点は周囲より温度が低く暗く見える。フレアなどの活動は約11年周期で増減する。例：太陽風が地球の磁場と作用してオーロラが生じる。"
+        },
+        {
+          "n": 58,
+          "front": "恒星とHR図",
+          "back": "【地学】恒星の明るさ（絶対等級）と表面温度（色）の関係を表した図。多くの星は主系列星の帯に並ぶ。例：太陽は表面温度約5800Kの主系列星。"
+        },
+        {
+          "n": 59,
+          "front": "宇宙の膨張",
+          "back": "【地学】遠くの銀河ほど速く遠ざかっており（ハッブルの法則）、宇宙は膨張している。始まりは約138億年前のビッグバンとされる。例：宇宙マイクロ波背景放射は初期宇宙の名残とされる。"
+        },
+        {
+          "n": 60,
+          "front": "月と潮汐",
+          "back": "【地学】月の引力などで海面が満ち引きするのが潮汐。月と太陽が一直線に並ぶ新月・満月の頃は大潮になる。例：月の公転周期は約27.3日で、満ち欠けの周期は約29.5日。"
+        },
+        {
+          "n": 61,
+          "front": "作用・反作用の法則",
+          "back": "物体AがBに力を加えると、BもAに大きさが等しく向きが反対の力を加える。例：壁を押すと、壁から押し返される。作用と反作用は別の物体に働く。"
+        },
+        {
+          "n": 62,
+          "front": "摩擦力",
+          "back": "静止摩擦力は最大で μN（μは静止摩擦係数、Nは垂直抗力）、動摩擦力は μ'N。例：μ=0.5、N=20Nなら最大静止摩擦力は10N。"
+        },
+        {
+          "n": 63,
+          "front": "フックの法則",
+          "back": "ばねの弾性力は F=kx（kはばね定数、xは伸び）。例：k=100N/mのばねを0.1m伸ばすと10Nの力が働く。"
+        },
+        {
+          "n": 64,
+          "front": "円運動と向心力",
+          "back": "等速円運動では、中心向きの加速度 v²/r が生じ、向心力は mv²/r。例：速さが2倍になると向心力は4倍になる。"
+        },
+        {
+          "n": 65,
+          "front": "単振動の周期",
+          "back": "ばね振り子の周期は T=2π√(m/k)、単振り子の周期は T=2π√(l/g)。例：単振り子は糸が長いほど周期が長い。振幅にはよらない（小さい振れのとき）。"
+        },
+        {
+          "n": 66,
+          "front": "万有引力とケプラーの法則",
+          "back": "2物体の間に F=G Mm/r² の引力が働く。惑星の公転周期の2乗は軌道半径の3乗に比例する（ケプラーの第3法則）。例：地球より遠い惑星ほど公転周期が長い。"
+        },
+        {
+          "n": 67,
+          "front": "仕事率",
+          "back": "単位時間あたりの仕事。P=W/t=Fv。例：100Jの仕事を2秒で行うと仕事率は50W。"
+        },
+        {
+          "n": 68,
+          "front": "熱力学第一法則",
+          "back": "内部エネルギーの変化 ΔU は、加えた熱量Qとされた仕事Wの和。ΔU=Q+W。例：断熱圧縮ではQ=0で、された仕事の分だけ内部エネルギーが増える。"
+        },
+        {
+          "n": 69,
+          "front": "理想気体の状態方程式",
+          "back": "pV=nRT（p圧力、V体積、n物質量、R気体定数、T絶対温度）。例：温度一定で体積を半分にすると圧力は2倍になる。"
+        },
+        {
+          "n": 70,
+          "front": "波の重ね合わせと干渉",
+          "back": "波が重なると変位は足し合わされる。山と山が重なれば強め合い、山と谷が重なれば弱め合う。例：2つのスピーカーの音が場所によって大きく聞こえたり小さくなったりする。"
+        },
+        {
+          "n": 71,
+          "front": "弦の振動と定常波",
+          "back": "両端を固定した弦では、波長が弦の長さの2倍、1倍、2/3倍…の定常波ができる。例：弦を短くすると高い音が出る。"
+        },
+        {
+          "n": 72,
+          "front": "電場と電位",
+          "back": "電場は単位電荷あたりの力、電位は単位電荷あたりの位置エネルギー。例：電位の高い所から低い所へ正電荷は移動しやすい。"
+        },
+        {
+          "n": 73,
+          "front": "コンデンサー",
+          "back": "蓄えられる電気量 Q=CV（C電気容量、V電圧）。例：C=2μF、V=10Vなら Q=20μC。極板間隔を広げると電気容量は小さくなる。"
+        },
+        {
+          "n": 74,
+          "front": "ローレンツ力",
+          "back": "磁場中を動く荷電粒子は、速度と磁場の両方に垂直な力（ローレンツ力）を受け、円運動をする。例：電子ビームが磁石で曲げられる。"
+        },
+        {
+          "n": 75,
+          "front": "光電効果",
+          "back": "金属に光を当てると電子が飛び出す現象。光の振動数が限界振動数より小さいと、いくら強くしても電子は出ない。光の粒子性を示す。"
+        },
+        {
+          "n": 76,
+          "front": "同位体",
+          "back": "同じ元素で中性子の数が異なる原子。同位体同士は化学的性質がほぼ同じ。例：炭素12と炭素14。炭素14は放射性で年代測定に使われる。"
+        },
+        {
+          "n": 77,
+          "front": "化学結合の極性",
+          "back": "結合する原子の電気陰性度の差が大きいと、結合に電荷の偏り（極性）が生じる。例：水分子は酸素側が負に帯電し、分子全体も極性を持つ。"
+        },
+        {
+          "n": 78,
+          "front": "水素結合",
+          "back": "水素原子を介した分子間の引力。N・O・Fと結合した水素で強く働く。例：水の沸点が同程度の分子量の物質より高い一因。"
+        },
+        {
+          "n": 79,
+          "front": "結晶の種類",
+          "back": "粒子が規則正しく並んだ固体の構造。例：塩化ナトリウムはイオン結晶、ダイヤモンドは共有結合の結晶、金属は金属結晶。"
+        },
+        {
+          "n": 80,
+          "front": "コロイド",
+          "back": "液体中に微粒子が分散した状態。光を当てると光の筋が見える（チンダル現象）。例：牛乳、霧、墨汁。"
+        },
+        {
+          "n": 81,
+          "front": "ヘスの法則",
+          "back": "反応熱は、反応の経路によらず最初と最後の状態だけで決まる。例：直接測れない反応熱を、別の反応の熱の和や差で求められる。"
+        },
+        {
+          "n": 82,
+          "front": "ファラデーの法則",
+          "back": "電気分解で析出する物質の量は、流れた電気量に比例する。例：同じ電気量では、Ag⁺から析出する銀の物質量はCu²⁺から析出する銅の2倍。"
+        },
+        {
+          "n": 83,
+          "front": "弱酸の電離平衡",
+          "back": "弱酸は一部だけ電離し、電離平衡が成り立つ。例：酢酸は水溶液中で CH₃COOH ⇌ CH₃COO⁻+H⁺ と一部だけ電離する。"
+        },
+        {
+          "n": 84,
+          "front": "緩衝液",
+          "back": "弱酸とその塩の混合溶液などは、少量の酸・塩基を加えてもpHが大きく変わらない。例：酢酸と酢酸ナトリウムの混合液。"
+        },
+        {
+          "n": 85,
+          "front": "溶解度積",
+          "back": "難溶性塩の飽和溶液で、イオン濃度の積が一定の値になる。例：AgClでは [Ag⁺][Cl⁻] が溶解度積に等しい。これを超えると沈殿する。"
+        },
+        {
+          "n": 86,
+          "front": "構造異性体",
+          "back": "同じ分子式で構造や性質が異なる物質。例：C₄H₁₀には直鎖のブタンと枝分かれしたイソブタンの2種類がある。"
+        },
+        {
+          "n": 87,
+          "front": "アルコールとフェノール",
+          "back": "-OHを持つ化合物。アルコールは中性、フェノールは弱酸性を示す。例：エタノールはアルコール、フェノールはベンゼン環に-OHが直接付く。"
+        },
+        {
+          "n": 88,
+          "front": "エステル化とけん化",
+          "back": "カルボン酸とアルコールからエステルと水ができる反応がエステル化。逆に塩基で加水分解するのがけん化。例：油脂をけん化すると石けんができる。"
+        },
+        {
+          "n": 89,
+          "front": "芳香族化合物の置換反応",
+          "back": "ベンゼン環の水素が置換される反応。例：濃硝酸と濃硫酸でニトロベンゼンができる（ニトロ化）。付加反応より置換反応が起こりやすい。"
+        },
+        {
+          "n": 90,
+          "front": "高分子化合物",
+          "back": "単量体が多数つながった大きな分子。例：ポリエチレンはエチレンの付加重合、ナイロンは縮合重合でできる。タンパク質やデンプンも高分子。"
+        },
+        {
+          "n": 91,
+          "front": "細胞膜と物質輸送",
+          "back": "細胞膜は物質の出入りを選別する。濃度勾配に沿う拡散はエネルギー不要、逆らう能動輸送はATPを使う。例：ナトリウムポンプは能動輸送。"
+        },
+        {
+          "n": 92,
+          "front": "酵素の性質",
+          "back": "酵素は特定の基質にだけ働き（基質特異性）、最適温度・最適pHを持つ。例：カタラーゼは過酸化水素を分解する。高温では失活する。"
+        },
+        {
+          "n": 93,
+          "front": "発酵",
+          "back": "酸素を使わずに糖を分解してエネルギーを得る。例：乳酸発酵ではグルコースから乳酸ができ、アルコール発酵ではエタノールと二酸化炭素ができる。"
+        },
+        {
+          "n": 94,
+          "front": "DNAの複製",
+          "back": "DNAが複製されるとき、元の鎖が鋳型となり、新しい鎖と対になる（半保存的複製）。例：塩基はAとT、GとCが対合する。"
+        },
+        {
+          "n": 95,
+          "front": "PCR法",
+          "back": "DNAの特定部分を繰り返し複製して増幅する方法。加熱で2本鎖を分け、冷却でプライマーを結合させ、DNAポリメラーゼで伸長する。"
+        },
+        {
+          "n": 96,
+          "front": "連鎖と組換え",
+          "back": "同じ染色体上にある遺伝子同士は連鎖し、減数分裂の乗換えで組換えが起こる。組換え価が小さいほど遺伝子同士は近い。"
+        },
+        {
+          "n": 97,
+          "front": "誘導（発生）",
+          "back": "発生の過程で、ある細胞群が隣の細胞群の運命を決める働きかけ。例：原口背唇部が神経管の形成を誘導する（形成体）。"
+        },
+        {
+          "n": 98,
+          "front": "植物ホルモン",
+          "back": "植物の成長や反応を調節する物質。例：オーキシンは細胞の伸長を促し、光屈性に関わる。ジベレリンは種子の発芽に関わる。"
+        },
+        {
+          "n": 99,
+          "front": "腎臓と尿の生成",
+          "back": "腎臓で血液をろ過し、必要な物質を再吸収して尿を作る。例：グルコースは通常すべて再吸収され、尿には出ない。"
+        },
+        {
+          "n": 100,
+          "front": "自然免疫と適応免疫",
+          "back": "病原体などが入ると、まず好中球やマクロファージが働き（自然免疫）、続いてB細胞が抗体を作りT細胞が感染細胞を攻撃する（適応免疫）。"
+        },
+        {
+          "n": 101,
+          "front": "個体群",
+          "back": "ある地域に生息する同種個体の集まり。個体数は出生・死亡・移入・移出で変化し、環境収容力に近づくと増え方が緩やかになる。"
+        },
+        {
+          "n": 102,
+          "front": "共生（相利共生と寄生）",
+          "back": "異なる種の間で利益を与え合う関係が相利共生、一方が利益を得て他方が害を受けるのが寄生。例：マメ科植物と根粒菌は相利共生。"
+        },
+        {
+          "n": 103,
+          "front": "物質生産",
+          "back": "生産者が光合成で作る有機物の量。総生産量から呼吸量を引いたものが純生産量。例：森林は純生産量が大きく、炭素を蓄える。"
+        },
+        {
+          "n": 104,
+          "front": "遺伝子発現の調節",
+          "back": "遺伝子の発現は、必要なときに必要な遺伝子だけが働くよう調節される。例：大腸菌ではラクトースがあるときにその分解酵素の遺伝子が働く。"
+        },
+        {
+          "n": 105,
+          "front": "刺激の受容と反応",
+          "back": "生物が外界の刺激を受け取り、神経やホルモンで伝え、反応する仕組み。例：瞳孔は明るい所で小さくなる（瞳孔反射）。"
+        },
+        {
+          "n": 106,
+          "front": "プレート境界の種類",
+          "back": "プレート同士が近づく境界（海溝・山脈）、離れる境界（海嶺）、すれ違う境界がある。例：日本海溝は沈み込みの境界。"
+        },
+        {
+          "n": 107,
+          "front": "変成岩",
+          "back": "岩石が熱や圧力で性質を変えてできた岩石。例：石灰岩が変成すると大理石、泥岩が変成すると粘板岩になる。"
+        },
+        {
+          "n": 108,
+          "front": "相対年代と化石",
+          "back": "岩石や地層が堆積した順序や化石から、時代の新旧を決める方法。例：示準化石は地層の年代、示相化石は当時の環境を示す。"
+        },
+        {
+          "n": 109,
+          "front": "絶対年代（放射年代）",
+          "back": "放射性同位体の割合から岩石などの年代を数値で求める方法。例：ウラン-鉛法で地球の年齢は約46億年と推定される。"
+        },
+        {
+          "n": 110,
+          "front": "海洋底拡大",
+          "back": "海底が海嶺で生まれ、両側へ広がっていくこと。地磁気の逆転の縞模様が海底に残ることが証拠の一つ。"
+        },
+        {
+          "n": 111,
+          "front": "偏西風とジェット気流",
+          "back": "中緯度上空を西から東へ吹く強い風。日本の天気は偏西風の影響で西から東へ変わることが多い。"
+        },
+        {
+          "n": 112,
+          "front": "フェーン現象",
+          "back": "湿った空気が山を越えるとき、風上側で雨を降らせ、風下側では乾燥して高温の風になる現象。例：山越えの熱風。"
+        },
+        {
+          "n": 113,
+          "front": "海風と陸風",
+          "back": "昼は海から陸へ海風、夜は陸から海へ陸風が吹く。陸と海の温まりやすさの違いが原因。"
+        },
+        {
+          "n": 114,
+          "front": "雲のでき方",
+          "back": "空気が上昇して冷え、水蒸気が凝結して雲ができる。例：積乱雲は強い上昇気流で発達し、雷雨をもたらす。"
+        },
+        {
+          "n": 115,
+          "front": "海洋の深層循環",
+          "back": "海水は冷たく塩分が多いほど密度が大きく沈み込む。これが深層の大きな循環を生む。例：北大西洋で沈んだ海水が世界を巡る。"
+        },
+        {
+          "n": 116,
+          "front": "日食と月食",
+          "back": "月が太陽と地球の間に入ると日食、地球の影に月が入ると月食が起こる。例：皆既日食では太陽が完全に見えなくなる。"
+        },
+        {
+          "n": 117,
+          "front": "恒星の進化",
+          "back": "恒星は星間ガスから生まれ、主系列星として長く輝き、やがて赤色巨星などを経て白色矮星や超新星爆発へ進む。太陽は主系列星。"
+        },
+        {
+          "n": 118,
+          "front": "宇宙背景放射",
+          "back": "宇宙のあらゆる方向から届く弱い電波で、宇宙が高温高密度の状態から膨張して冷えたことの証拠とされる。"
+        },
+        {
+          "n": 119,
+          "front": "大陸地殻と海洋地殻",
+          "back": "地殻は密度の小さい大陸地殻と、密度の大きい海洋地殻に分かれる。例：大陸地殻は厚く、海洋地殻は薄い。"
+        },
+        {
+          "n": 120,
+          "front": "台風",
+          "back": "台風は熱帯の海上で発生する強い低気圧で、暖かい海水からエネルギーを得る。日本付近では偏西風の影響で進路が東寄りに変わることが多い。"
+        }
+      ]
+    },
+    {
+      "id": "kyotsu-shakai",
+      "title": "共通テスト対策 社会",
+      "subject": "共通テスト 社会",
+      "cards": [
+        {
+          "n": 1,
+          "front": "プレートテクトニクス",
+          "back": "【地理】地球の表面を覆う硬い岩盤（プレート）が少しずつ動き、地震や火山、山脈の形成を起こすという考え方。平たく言うと、地面の下の大きな板同士がぶつかったり離れたりしている。例：日本列島の近くではプレートが沈み込むため地震や火山が多い。"
+        },
+        {
+          "n": 2,
+          "front": "ケッペンの気候区分",
+          "back": "【地理】気温と降水量をもとに世界の気候を分類した方法。熱帯・乾燥帯・温帯・冷帯・寒帯などに分ける。例：地中海性気候は夏に乾燥し冬に雨が多く、オリーブ栽培に向く。"
+        },
+        {
+          "n": 3,
+          "front": "モンスーン",
+          "back": "【地理】季節によって風向きが大きく変わる季節風。夏は海から湿った風、冬は陸から乾いた風が吹く。例：アジアでは夏のモンスーンが稲作に必要な雨をもたらす。"
+        },
+        {
+          "n": 4,
+          "front": "扇状地",
+          "back": "【地理】山地から平地に出た川が土砂を扇形に堆積させてできた地形。水はけがよく果樹園に使われることが多い。例：甲府盆地の扇状地ではブドウやモモが栽培される。"
+        },
+        {
+          "n": 5,
+          "front": "三角州（デルタ）",
+          "back": "【地理】川が海や湖に注ぐ河口で土砂が堆積してできた低く平らな土地。肥沃だが洪水の危険もある。例：ナイル川の三角州は古くから農業の中心だった。"
+        },
+        {
+          "n": 6,
+          "front": "人口ピラミッド",
+          "back": "【地理】年齢階級ごとに男女別人口を示したグラフ。国の人口構成や少子高齢化の進み方が分かる。例：底が狭く上が膨らむ形は少子高齢化が進んでいることを示す。"
+        },
+        {
+          "n": 7,
+          "front": "都市化",
+          "back": "【地理】人口や産業が都市に集中し、都市の面積や人口割合が増えること。例：農村から都市へ人が移ると、住宅不足や交通渋滞が起きやすくなる。"
+        },
+        {
+          "n": 8,
+          "front": "ドーナツ化現象",
+          "back": "【地理】都市中心部の人口が減り、郊外の人口が増えて、人口分布がドーナツの輪のようになる現象。例：地価の高い中心部から郊外の住宅地へ家族が移る。"
+        },
+        {
+          "n": 9,
+          "front": "モノカルチャー経済",
+          "back": "【地理】特定の農産物や鉱産物など一つの産品の輸出に経済が頼っている状態。価格変動に弱い。例：コーヒーだけに頼る国は国際価格が下がると収入が大きく減る。"
+        },
+        {
+          "n": 10,
+          "front": "フェアトレード",
+          "back": "【地理】生産者に適正な価格を支払い、労働環境や環境にも配慮した貿易の仕組み。例：フェアトレードのコーヒーは生産者の生活改善につながることを目指す。"
+        },
+        {
+          "n": 11,
+          "front": "GIS（地理情報システム）",
+          "back": "【地理】地図上の位置情報とさまざまなデータをコンピュータで重ねて分析する仕組み。例：洪水が起きやすい場所と人口を重ねて避難計画を立てる。"
+        },
+        {
+          "n": 12,
+          "front": "ハザードマップ",
+          "back": "【地理】地震・洪水・土砂災害などの危険な場所や避難場所を示した地図。例：自宅周辺の浸水想定区域を事前に確認できる。"
+        },
+        {
+          "n": 13,
+          "front": "再生可能エネルギー",
+          "back": "【地理】太陽光・風力・水力・地熱など、自然の力で繰り返し利用できるエネルギー。例：風の強い海岸では風力発電が向いている。"
+        },
+        {
+          "n": 14,
+          "front": "食料自給率",
+          "back": "【地理】国内で消費される食料のうち、国内生産でまかなえている割合。カロリーベースなどで表す。例：自給率が低いと輸入が止まったときに食料不足の心配が大きい。"
+        },
+        {
+          "n": 15,
+          "front": "サステナブルツーリズム",
+          "back": "【地理】環境や地域文化を守りながら、地域経済にも役立つ持続可能な観光のあり方。例：観光客数を制限して自然や町並みを守る取り組み。"
+        },
+        {
+          "n": 16,
+          "front": "律令制",
+          "back": "【日本史】律（刑法）と令（行政法など）に基づいて国を治める仕組み。奈良・平安時代の国家制度の柱。例：大宝律令により中央集権的な政治が整えられた。"
+        },
+        {
+          "n": 17,
+          "front": "班田収授法",
+          "back": "【日本史】戸籍をもとに人々に口分田を与え、死後に国へ返す制度。律令制の土地制度。例：6年ごとの戸籍作成に合わせて田が配分された。"
+        },
+        {
+          "n": 18,
+          "front": "荘園",
+          "back": "【日本史】貴族や寺社が持つ私有地で、税が免除されるなどの特権を持った土地。例：地方の有力者が土地を貴族に寄進して荘園化し、税を逃れた。"
+        },
+        {
+          "n": 19,
+          "front": "鎌倉幕府",
+          "back": "【日本史】源頼朝が開いた武士による政権。守護・地頭を置いて地方を治めた。例：御恩と奉公の関係で武士をまとめ上げた。"
+        },
+        {
+          "n": 20,
+          "front": "御恩と奉公",
+          "back": "【日本史】幕府が武士に土地や地位を保障する代わりに、武士が軍事奉仕をする主従関係。例：戦で功績をあげた武士に新たな領地が与えられた。"
+        },
+        {
+          "n": 21,
+          "front": "戦国大名",
+          "back": "【日本史】戦国時代に各地で独立した支配を行った大名。分国法を作り領国経営を行った。例：今川氏や武田氏は独自の法で領内を統治した。"
+        },
+        {
+          "n": 22,
+          "front": "参勤交代",
+          "back": "【日本史】江戸時代に大名が江戸と領地を往復し、妻子を江戸に住まわせる制度。大名の力を抑える狙いがあった。例：大名行列は街道や宿場町の発展にもつながった。"
+        },
+        {
+          "n": 23,
+          "front": "鎖国",
+          "back": "【日本史】江戸幕府が外国との貿易や交流を厳しく制限した政策。長崎など限られた窓口でのみ交流した。例：オランダと中国とは長崎で貿易が続けられた。"
+        },
+        {
+          "n": 24,
+          "front": "明治維新",
+          "back": "【日本史】江戸幕府が倒れ、明治政府による近代国家づくりが始まった大きな変革。例：廃藩置県や地租改正、徴兵令などが進められた。"
+        },
+        {
+          "n": 25,
+          "front": "自由民権運動",
+          "back": "【日本史】明治時代に国民の政治参加や憲法制定、国会開設を求めた運動。例：板垣退助らが国会開設を訴えた。"
+        },
+        {
+          "n": 26,
+          "front": "大日本帝国憲法",
+          "back": "【日本史】明治時代に制定された憲法。天皇主権を基本とし、帝国議会が置かれた。例：国民の権利は法律の範囲内で認められた。"
+        },
+        {
+          "n": 27,
+          "front": "日清戦争・日露戦争",
+          "back": "【日本史】明治期に日本が清・ロシアと戦った戦争。勝利により国際的地位が上がったが、植民地支配も進んだ。例：日露戦争後は韓国併合へと進んだ。"
+        },
+        {
+          "n": 28,
+          "front": "大正デモクラシー",
+          "back": "【日本史】大正時代に民主主義的な思想や運動が広がった風潮。普通選挙や政党政治が進んだ。例：護憲運動により政党内閣が実現した。"
+        },
+        {
+          "n": 29,
+          "front": "日本国憲法",
+          "back": "【日本史】第二次世界大戦後に制定された憲法。国民主権・基本的人権の尊重・平和主義を三原則とする。例：第9条で戦争放棄と戦力不保持を定める。"
+        },
+        {
+          "n": 30,
+          "front": "高度経済成長",
+          "back": "【日本史】戦後の日本で経済が急速に成長した時期。工業化と都市化が進み生活水準が上がった。例：家電の普及や新幹線開業がその象徴とされる。"
+        },
+        {
+          "n": 31,
+          "front": "メソポタミア文明",
+          "back": "【世界史】チグリス川とユーフラテス川流域に生まれた古代文明。楔形文字や法典で知られる。例：ハンムラビ法典は「目には目を」で知られる。"
+        },
+        {
+          "n": 32,
+          "front": "エジプト文明",
+          "back": "【世界史】ナイル川流域に生まれた古代文明。ピラミッドや象形文字（ヒエログリフ）で知られる。例：ナイルの氾濫が肥沃な土をもたらし農業を支えた。"
+        },
+        {
+          "n": 33,
+          "front": "ポリス",
+          "back": "【世界史】古代ギリシアの都市国家。市民が政治に参加する民主政が発達した都市もあった。例：アテネでは市民による民主政が行われた。"
+        },
+        {
+          "n": 34,
+          "front": "ローマ帝国",
+          "back": "【世界史】地中海世界を支配した古代の大帝国。法や道路、水道などの制度を整えた。例：ローマ法は後のヨーロッパの法に影響を与えた。"
+        },
+        {
+          "n": 35,
+          "front": "封建制",
+          "back": "【世界史】中世ヨーロッパで、領主と家臣が土地を介して結びついた仕組み。例：家臣は軍事奉仕の代わりに領地を与えられた。"
+        },
+        {
+          "n": 36,
+          "front": "十字軍",
+          "back": "【世界史】中世にキリスト教徒が聖地エルサレム奪回を目指して行った遠征。例：遠征を通じて東西の交流や商業が活発になった。"
+        },
+        {
+          "n": 37,
+          "front": "ルネサンス",
+          "back": "【世界史】中世末から近世にかけてイタリアを中心に起きた、古代文化の復興と人間中心の文化運動。例：レオナルド・ダ・ヴィンチの絵画や科学的探究が代表的。"
+        },
+        {
+          "n": 38,
+          "front": "宗教改革",
+          "back": "【世界史】16世紀にカトリック教会のあり方を批判して起きた改革運動。プロテスタントが生まれた。例：ルターは贖宥状の販売を批判した。"
+        },
+        {
+          "n": 39,
+          "front": "大航海時代",
+          "back": "【世界史】ヨーロッパ諸国が海路でアジアやアメリカへ進出した時代。世界の一体化が進んだ一方、植民地支配も広がった。例：コロンブスの航海でアメリカ大陸とヨーロッパが結ばれた。"
+        },
+        {
+          "n": 40,
+          "front": "市民革命",
+          "back": "【世界史】市民が王権を制限・打倒し、自由や権利を求めた革命。例：フランス革命では人権宣言が出され、自由・平等が掲げられた。"
+        },
+        {
+          "n": 41,
+          "front": "産業革命",
+          "back": "【世界史】機械による大量生産が始まり、社会や生活が大きく変わった変革。イギリスから始まった。例：蒸気機関の利用で工場制機械工業が発達した。"
+        },
+        {
+          "n": 42,
+          "front": "帝国主義",
+          "back": "【世界史】列強が海外に植民地や勢力圏を広げようとした動き。例：アフリカ分割ではヨーロッパ諸国が競って領土を分けた。"
+        },
+        {
+          "n": 43,
+          "front": "第一次世界大戦",
+          "back": "【世界史】ヨーロッパを中心に多くの国が巻き込まれた大戦。同盟関係の対立から始まった。例：戦後は国際連盟が作られ平和維持が目指された。"
+        },
+        {
+          "n": 44,
+          "front": "第二次世界大戦",
+          "back": "【世界史】枢軸国と連合国が世界規模で戦った大戦。戦後は国際連合が設立された。例：戦後の世界はアメリカとソ連を中心とする冷戦へ移った。"
+        },
+        {
+          "n": 45,
+          "front": "冷戦",
+          "back": "【世界史】第二次世界大戦後、アメリカ中心の資本主義陣営とソ連中心の社会主義陣営が直接戦わず対立した状態。例：キューバ危機では核戦争の危機が高まった。"
+        },
+        {
+          "n": 46,
+          "front": "国民主権",
+          "back": "【公共】国の政治のあり方を最終的に決める力が国民にあるという原則。例：選挙で代表者を選ぶことがその表れである。"
+        },
+        {
+          "n": 47,
+          "front": "基本的人権の尊重",
+          "back": "【公共】人が生まれながらに持つ自由や権利を国家が侵してはならないという原則。例：表現の自由や法の下の平等が含まれる。"
+        },
+        {
+          "n": 48,
+          "front": "三権分立",
+          "back": "【公共】立法・行政・司法の権力を分け、互いにチェックし合う仕組み。権力の集中を防ぐ。例：国会が法律を作り、内閣が執行し、裁判所が裁判を行う。"
+        },
+        {
+          "n": 49,
+          "front": "違憲審査権",
+          "back": "【公共】法律や行政の行為が憲法に反していないかを裁判所が判断する権限。例：最高裁判所は「憲法の番人」と呼ばれる。"
+        },
+        {
+          "n": 50,
+          "front": "地方自治",
+          "back": "【公共】地域のことは地域住民の意思に基づいて治める仕組み。「民主主義の学校」とも言われる。例：首長や地方議会議員を住民が直接選ぶ。"
+        },
+        {
+          "n": 51,
+          "front": "市場経済",
+          "back": "【公共】価格を目安に、企業と家計が自由に取引する経済の仕組み。需要と供給で価格が決まる。例：人気商品は需要が増えると価格が上がりやすい。"
+        },
+        {
+          "n": 52,
+          "front": "需要と供給",
+          "back": "【公共】買いたい量（需要）と売りたい量（供給）の関係で価格や取引量が決まる考え方。例：供給が不足すると価格は上昇しやすい。"
+        },
+        {
+          "n": 53,
+          "front": "独占・寡占",
+          "back": "【公共】一社（独占）や少数の企業（寡占）が市場を支配する状態。価格競争が弱まりやすい。例：独占禁止法は公正な競争を守るためにある。"
+        },
+        {
+          "n": 54,
+          "front": "財政政策",
+          "back": "【公共】政府が税金や公共事業などの支出を通じて景気を調整する政策。例：不景気のときに公共事業を増やして需要を支える。"
+        },
+        {
+          "n": 55,
+          "front": "金融政策",
+          "back": "【公共】中央銀行が金利や通貨量を調整して物価や景気を安定させる政策。例：日本銀行が政策金利を上げると借入が抑えられやすい。"
+        },
+        {
+          "n": 56,
+          "front": "社会保障制度",
+          "back": "【公共】病気・老齢・失業などの生活上の困難に備え、社会全体で支える制度。例：年金・医療保険・介護保険・生活保護などがある。"
+        },
+        {
+          "n": 57,
+          "front": "SDGs（持続可能な開発目標）",
+          "back": "【公共】貧困や環境など世界の課題を解決し、将来世代も暮らせる社会を目指す国際目標。例：気候変動対策や質の高い教育などが含まれる。"
+        },
+        {
+          "n": 58,
+          "front": "功利主義",
+          "back": "【倫理】行為の正しさを、幸福の総量が最大になるかどうかで判断する考え方。ベンサムやミルが代表。例：多くの人の幸福を増やす政策をよいと考える。"
+        },
+        {
+          "n": 59,
+          "front": "カントの義務論",
+          "back": "【倫理】結果ではなく、理性に基づく義務や普遍的な道徳法則に従うことを重視する考え方。例：嘘は結果がよくても普遍化できないため許されないとする。"
+        },
+        {
+          "n": 60,
+          "front": "社会契約説",
+          "back": "【公共】国家の権力は人々の合意（契約）に基づくとする考え方。ホッブズ・ロック・ルソーが代表。例：ロックは生命・自由・財産を守るために政府が作られると考えた。"
+        },
+        {
+          "n": 61,
+          "front": "地図投影法",
+          "back": "地球を平面の地図に表す方法。メルカトル図法は角度が正しく航海に便利だが高緯度で面積が拡大する。正距方位図法は中心からの距離と方位が正しい。"
+        },
+        {
+          "n": 62,
+          "front": "時差",
+          "back": "経度15度で1時間の時差がある。東へ行くほど時刻は進む。例：日本（東経135度標準時）とロンドン（経度0度）の時差は9時間。"
+        },
+        {
+          "n": 63,
+          "front": "安定陸塊と変動帯",
+          "back": "長期間安定し平坦な大地形（安定陸塊）と、造山運動が続く変動帯がある。例：日本列島は変動帯にあり地震・火山が多い。"
+        },
+        {
+          "n": 64,
+          "front": "氾濫原",
+          "back": "河川の下流で、洪水のたびに土砂が堆積してできる平野。自然堤防や後背湿地が見られる。例：濃尾平野。"
+        },
+        {
+          "n": 65,
+          "front": "カルスト地形",
+          "back": "石灰岩が雨水に溶けてできる地形。例：鍾乳洞、ドリーネ（すり鉢状のくぼ地）。山口県の秋吉台が知られる。"
+        },
+        {
+          "n": 66,
+          "front": "バイオーム（生物群系）",
+          "back": "気温と降水量で決まる、地域を代表する植生のまとまり。例：熱帯雨林、サバンナ、ステップ、ツンドラ。"
+        },
+        {
+          "n": 67,
+          "front": "農業立地（チューネン）",
+          "back": "市場に近いほど輸送費が安いため、集約的な農業が立地するというモデル。例：都市近郊の野菜栽培は市場に近い立地を生かす。"
+        },
+        {
+          "n": 68,
+          "front": "工業立地（ウェーバー）",
+          "back": "輸送費・労働費・集積の利益を比べて工場の立地が決まるという考え方。例：原料が重い製鉄業は港湾近くに立地しやすい。"
+        },
+        {
+          "n": 69,
+          "front": "人口転換",
+          "back": "出生率と死亡率の変化で人口が増減する過程。多産多死から多産少死を経て少産少死へ移る。例：多くの先進国は少産少死の段階にある。"
+        },
+        {
+          "n": 70,
+          "front": "国際人口移動",
+          "back": "仕事や生活の場を求めて国境を越えて移動する人々。例：労働力不足の国へ外国人労働者が移動する。送金が母国の経済を支えることもある。"
+        },
+        {
+          "n": 71,
+          "front": "排他的経済水域（EEZ）",
+          "back": "沿岸国が天然資源の探査・開発などの権利を持つ、領海の外側の海域。基線から200海里まで。例：日本は広い排他的経済水域を持つ。"
+        },
+        {
+          "n": 72,
+          "front": "地域統合（EU・ASEAN）",
+          "back": "EUは欧州の国々が経済・政治の統合を進める組織、ASEANは東南アジア諸国の協力組織。例：EU加盟国の多くは共通通貨ユーロを使う。"
+        },
+        {
+          "n": 73,
+          "front": "都市問題",
+          "back": "都市への人口集中で起こる住宅不足・交通渋滞・大気汚染など。例：スラムの形成やインフラ不足が途上国の大都市で課題になる。"
+        },
+        {
+          "n": 74,
+          "front": "観光と地域",
+          "back": "外国人旅行者の受け入れは経済効果が大きい一方、混雑や環境負荷などの課題もある。例：持続可能な観光の両立が求められる。"
+        },
+        {
+          "n": 75,
+          "front": "防災と減災",
+          "back": "【地理】災害の発生を防ぐ防災と、被害を小さくする減災の考え方。例：堤防の整備は防災、避難訓練やハザードマップの確認は減災につながる。"
+        },
+        {
+          "n": 76,
+          "front": "縄文時代と弥生時代",
+          "back": "縄文時代は狩猟・採集と土器、弥生時代は水稲耕作と金属器の伝来が特徴。例：弥生時代には環濠集落や高床倉庫が見られる。"
+        },
+        {
+          "n": 77,
+          "front": "大化の改新",
+          "back": "645年、中大兄皇子らが蘇我氏を倒して始めた政治改革。公地公民や中央集権化を目指した。"
+        },
+        {
+          "n": 78,
+          "front": "摂関政治",
+          "back": "平安時代、藤原氏が天皇の外戚として摂政・関白となり実権を握った政治。例：藤原道長・頼通の頃に全盛期を迎えた。"
+        },
+        {
+          "n": 79,
+          "front": "院政と平氏政権",
+          "back": "平安時代後期、上皇が院政を行い、武士の平氏が台頭した。例：平清盛は太政大臣となり、娘を天皇の后とした。"
+        },
+        {
+          "n": 80,
+          "front": "応仁の乱",
+          "back": "1467年に始まった戦乱で、室町幕府の力が衰え、各地に戦国大名が現れるきっかけとなった。"
+        },
+        {
+          "n": 81,
+          "front": "検地と刀狩り",
+          "back": "豊臣秀吉が全国の土地を測量して石高を定めた太閤検地と、農民から武器を取り上げた刀狩りにより、兵農分離が進んだ。"
+        },
+        {
+          "n": 82,
+          "front": "幕藩体制",
+          "back": "江戸時代、将軍を頂点とする幕府と、各地の大名が治める藩からなる支配の仕組み。参勤交代などで大名を統制した。"
+        },
+        {
+          "n": 83,
+          "front": "江戸の三大改革",
+          "back": "江戸時代、幕府の財政を立て直すために行われた改革。徳川吉宗の享保の改革、松平定信の寛政の改革、水野忠邦の天保の改革が三大改革。"
+        },
+        {
+          "n": 84,
+          "front": "不平等条約",
+          "back": "1858年の日米修好通商条約など、関税自主権がなく領事裁判権を認める不平等条約が結ばれた。条約改正は明治政府の大きな課題となった。"
+        },
+        {
+          "n": 85,
+          "front": "殖産興業と地租改正",
+          "back": "明治政府が官営工場などを建てて産業の近代化を進めた政策。例：富岡製糸場。あわせて地租改正で安定した税収を確保した。"
+        },
+        {
+          "n": 86,
+          "front": "日中戦争と太平洋戦争",
+          "back": "1937年に始まった日中戦争は長期化し、1941年には太平洋戦争へ拡大した。1945年に日本はポツダム宣言を受け入れて降伏した。"
+        },
+        {
+          "n": 87,
+          "front": "戦後の民主化改革",
+          "back": "第二次世界大戦後、連合国の占領下で農地改革・財閥解体・労働組合の育成など民主化が進められた。"
+        },
+        {
+          "n": 88,
+          "front": "サンフランシスコ平和条約",
+          "back": "1951年、日本はサンフランシスコ平和条約で独立を回復し、日米安全保障条約を結んだ。"
+        },
+        {
+          "n": 89,
+          "front": "55年体制",
+          "back": "1955年以降、自由民主党と日本社会党を中心とする政治体制が長く続いた。1993年に非自民連立政権が成立して崩れた。"
+        },
+        {
+          "n": 90,
+          "front": "バブル経済",
+          "back": "1980年代後半、地価や株価が高騰した好景気。1990年代初めに崩壊し、長期の不況の要因となった。"
+        },
+        {
+          "n": 91,
+          "front": "アテネの民主政",
+          "back": "古代ギリシアのアテネで、市民が政治に参加する民主政が発達した。例：民会で政策を決め、くじ引きで役人を選ぶ仕組みもあった。"
+        },
+        {
+          "n": 92,
+          "front": "ヘレニズム文化",
+          "back": "アレクサンドロス大王の東征により、ギリシア文化とオリエント文化が融合したヘレニズム文化が広がった。"
+        },
+        {
+          "n": 93,
+          "front": "秦・漢の統一",
+          "back": "秦の始皇帝が中国を統一し、続く漢が中央集権体制を整えた。例：漢はシルクロードを通じた交易で西方とつながった。"
+        },
+        {
+          "n": 94,
+          "front": "唐と宋",
+          "back": "唐は律令制と科挙で栄え、宋では商業や都市文化が発達した。例：宋代には紙幣や火薬、羅針盤の利用が進んだ。"
+        },
+        {
+          "n": 95,
+          "front": "モンゴル帝国",
+          "back": "13世紀、モンゴル帝国がユーラシアの広い地域を支配し、東西の交流が活発になった。例：マルコ・ポーロが中国を訪れた。"
+        },
+        {
+          "n": 96,
+          "front": "イスラームの成立と拡大",
+          "back": "7世紀にムハンマドが開いた宗教で、アラビア半島から西アジア・北アフリカへ広がった。例：イスラーム世界では数学や医学が発達した。"
+        },
+        {
+          "n": 97,
+          "front": "絶対王政",
+          "back": "16〜17世紀のヨーロッパで、国王が官僚と常備軍を背景に強い権力を握った体制。例：フランスのルイ14世。"
+        },
+        {
+          "n": 98,
+          "front": "啓蒙思想",
+          "back": "理性によって社会を改革しようとする18世紀の思想。例：モンテスキューは三権分立、ルソーは人民主権を唱えた。"
+        },
+        {
+          "n": 99,
+          "front": "アメリカ独立宣言",
+          "back": "1776年、アメリカの13植民地がイギリスからの独立を宣言した。独立宣言は人間の平等と自然権をうたった。"
+        },
+        {
+          "n": 100,
+          "front": "フランス革命",
+          "back": "1789年に始まり、身分制を廃止して人権宣言を発表した。例：「自由・平等・友愛」が理念として掲げられた。"
+        },
+        {
+          "n": 101,
+          "front": "ウィーン体制",
+          "back": "1815年のウィーン会議で、革命前の秩序を回復しようとする体制が作られた。例：メッテルニヒが主導した。民族主義や自由主義の動きは抑えられた。"
+        },
+        {
+          "n": 102,
+          "front": "ドイツ・イタリアの統一",
+          "back": "1871年、プロイセンのビスマルクがドイツ統一を成し遂げ、ドイツ帝国が成立した。イタリアも1861年に統一王国が成立した。"
+        },
+        {
+          "n": 103,
+          "front": "ロシア革命",
+          "back": "1917年、ロシアで革命が起こり、世界初の社会主義政権が成立した。例：レーニンの指導するボリシェヴィキが権力を握った。"
+        },
+        {
+          "n": 104,
+          "front": "世界恐慌",
+          "back": "1929年のアメリカの株価暴落から世界に広がった経済危機。各国はブロック経済で対抗し、国際協調が崩れていった。"
+        },
+        {
+          "n": 105,
+          "front": "植民地の独立",
+          "back": "第二次世界大戦後、アジア・アフリカの植民地が次々と独立した。例：インドは1947年にイギリスから独立した。"
+        },
+        {
+          "n": 106,
+          "front": "平和主義（憲法第9条）",
+          "back": "日本国憲法第9条は戦争の放棄と戦力の不保持を定める。自衛隊の位置づけについては解釈をめぐる議論が続いている。"
+        },
+        {
+          "n": 107,
+          "front": "自由権と社会権",
+          "back": "自由権は国家の干渉を受けない権利、社会権は人間らしい生活の保障を求める権利。例：表現の自由は自由権、生存権は社会権。"
+        },
+        {
+          "n": 108,
+          "front": "選挙制度（小選挙区制と比例代表制）",
+          "back": "1選挙区から1人を選ぶ小選挙区制は大政党に有利で政権が安定しやすく、得票率に応じて議席を配る比例代表制は少数意見を反映しやすい。"
+        },
+        {
+          "n": 109,
+          "front": "政党と圧力団体",
+          "back": "政党は政権の獲得を目指して政策を掲げる組織。圧力団体は特定の利益を政治に反映させようとする団体で、政権獲得自体は目指さない。"
+        },
+        {
+          "n": 110,
+          "front": "労働三権",
+          "back": "労働者が団結して交渉し、争議を行う権利。憲法第28条で団結権・団体交渉権・団体行動権が保障される。"
+        },
+        {
+          "n": 111,
+          "front": "外部不経済",
+          "back": "企業の活動が環境汚染など、市場を通さずに第三者へ与える悪影響。例：公害。政府の規制や課税で対応することがある。"
+        },
+        {
+          "n": 112,
+          "front": "GDP（国内総生産）",
+          "back": "一国内で生産された財・サービスの付加価値の合計。経済の規模や成長を測る代表的な指標。例：GDP成長率は経済の伸びを示す。"
+        },
+        {
+          "n": 113,
+          "front": "インフレーションとデフレーション",
+          "back": "物価が持続的に上がるのがインフレーション、下がるのがデフレーション。例：インフレでは貨幣の価値が下がり、デフレでは消費が冷え込みやすい。"
+        },
+        {
+          "n": 114,
+          "front": "円高と円安",
+          "back": "円高は1ドルあたりの円の額が少なくなること、円安は多くなること。例：円高では輸入品が安くなり、輸出企業の円建て収入は減りやすい。"
+        },
+        {
+          "n": 115,
+          "front": "直接税と間接税",
+          "back": "税金は、所得に課す直接税と、消費などに課す間接税に分かれる。例：所得税は直接税、消費税は間接税。"
+        },
+        {
+          "n": 116,
+          "front": "社会保障の仕組み",
+          "back": "年金・医療・介護・雇用などの制度で、国民の生活を支える仕組み。少子高齢化で給付と負担のバランスが課題になっている。"
+        },
+        {
+          "n": 117,
+          "front": "国際連合",
+          "back": "1945年に設立された国際機関で、安全保障理事会が国際の平和と安全の維持に責任を持つ。例：常任理事国は拒否権を持つ。"
+        },
+        {
+          "n": 118,
+          "front": "国際法と条約",
+          "back": "国家間の取り決めで、批准した国を法的に拘束する。例：条約は憲法に次ぐ国内法上の効力を持つとされる。"
+        },
+        {
+          "n": 119,
+          "front": "消費者主権",
+          "back": "消費者が商品・サービスを選ぶことが、生産のあり方を決めるという考え方。例：消費者の選択が企業の商品開発を左右する。"
+        },
+        {
+          "n": 120,
+          "front": "企業の社会的責任（CSR）",
+          "back": "企業が利益だけでなく、環境や地域社会への配慮など社会的な責任を果たすべきだという考え方。"
+        }
+      ]
+    },
+    {
+      "id": "kyotsu-joho",
+      "title": "共通テスト対策 情報",
+      "subject": "共通テスト 情報",
+      "cards": [
+        {
+          "n": 1,
+          "front": "ビットとバイト",
+          "back": "情報量の最小単位がビットで、0か1のどちらかを示す。8ビットで1バイトとなり、文字1つ分ほどの情報量の目安になる。例：1バイトで256通りの組み合わせを表せる。"
+        },
+        {
+          "n": 2,
+          "front": "2進数",
+          "back": "0と1だけで数を表す方法。コンピュータは電気のオン・オフに対応させて処理する。例：2進数の1010は10進数で10である。"
+        },
+        {
+          "n": 3,
+          "front": "CPU（中央処理装置）",
+          "back": "コンピュータの頭脳にあたる部品で、計算や命令の実行を行う。例：アプリを開くときの処理は主にCPUが担う。"
+        },
+        {
+          "n": 4,
+          "front": "主記憶装置（メモリ）",
+          "back": "実行中のプログラムやデータを一時的に置く場所。電源を切ると内容は消える。例：作業中の文書はメモリ上で処理される。"
+        },
+        {
+          "n": 5,
+          "front": "補助記憶装置",
+          "back": "データを長期間保存する装置。SSDやHDDなどがあり、電源を切っても残る。例：写真や文書ファイルをSSDに保存する。"
+        },
+        {
+          "n": 6,
+          "front": "OS（オペレーティングシステム）",
+          "back": "コンピュータ全体を管理し、アプリが動く土台となる基本ソフトウェア。例：WindowsやmacOS、スマートフォンのAndroidなどがOSである。"
+        },
+        {
+          "n": 7,
+          "front": "ファイル形式（拡張子）",
+          "back": "ファイルの種類を示す仕組みで、名前の末尾の「.jpg」などが拡張子。例：「.pdf」は文書、「.mp3」は音声ファイルを示す。"
+        },
+        {
+          "n": 8,
+          "front": "解像度",
+          "back": "画像や画面の細かさを表す指標で、ピクセル（画素）の数で示す。例：解像度が高いほど写真はきめ細かく表示される。"
+        },
+        {
+          "n": 9,
+          "front": "標本化・量子化・符号化",
+          "back": "アナログ信号をデジタル化する手順。一定間隔で測り（標本化）、数値に丸め（量子化）、2進数で表す（符号化）。例：音声を録音してデジタルデータにする過程。"
+        },
+        {
+          "n": 10,
+          "front": "圧縮",
+          "back": "データの容量を小さくすること。可逆圧縮は元に戻せ、非可逆圧縮は一部を捨てて小さくする。例：ZIPは可逆、JPEGやMP3は非可逆圧縮を使う。"
+        },
+        {
+          "n": 11,
+          "front": "文字コード",
+          "back": "文字を数値で表すための対応表。Unicodeは世界中の文字を扱える。例：同じ文字でも文字コードが違うと文字化けが起きる。"
+        },
+        {
+          "n": 12,
+          "front": "入出力装置",
+          "back": "コンピュータに情報を入れる装置（入力）と、外に出す装置（出力）。例：キーボードやマウスは入力、ディスプレイやプリンタは出力装置。"
+        },
+        {
+          "n": 13,
+          "front": "LANとWAN",
+          "back": "LANは建物内など狭い範囲のネットワーク、WANは離れた場所を結ぶ広い範囲のネットワーク。例：家庭内はLAN、インターネットは世界規模のネットワークである。"
+        },
+        {
+          "n": 14,
+          "front": "IPアドレス",
+          "back": "ネットワーク上の機器を識別するための住所のような番号。例：Webサイトへ接続するとき、相手のIPアドレス宛にデータが送られる。"
+        },
+        {
+          "n": 15,
+          "front": "DNS",
+          "back": "ドメイン名とIPアドレスを対応付ける仕組み。人に分かりやすい名前を番号に変換する。例：ブラウザにサイト名を入れるとDNSが接続先を調べる。"
+        },
+        {
+          "n": 16,
+          "front": "URL",
+          "back": "インターネット上の情報の場所を示す表記。通信方法やサーバ名、ファイルの場所を含む。例：「https://」で始まる文字列がWebページの住所になる。"
+        },
+        {
+          "n": 17,
+          "front": "HTTPとHTTPS",
+          "back": "Webページをやり取りする通信の決まり（プロトコル）。HTTPSは暗号化されて安全に通信できる。例：パスワード入力画面ではHTTPSが使われる。"
+        },
+        {
+          "n": 18,
+          "front": "プロトコル",
+          "back": "通信の手順や形式を定めた約束事。機器同士が正しくやり取りするために必要。例：メール送受信やWeb閲覧にはそれぞれ専用のプロトコルがある。"
+        },
+        {
+          "n": 19,
+          "front": "ルータ",
+          "back": "異なるネットワーク同士をつなぎ、データの通り道を選ぶ機器。例：家庭のルータが家の中とインターネットをつなぐ。"
+        },
+        {
+          "n": 20,
+          "front": "パケット通信",
+          "back": "データを小さな塊（パケット）に分けて送る方式。効率よく、混雑に強い。例：動画のデータも細かく分けられて届き、受信側で組み立て直される。"
+        },
+        {
+          "n": 21,
+          "front": "クライアントサーバシステム",
+          "back": "サービスを求める側（クライアント）と提供する側（サーバ）に分かれた仕組み。例：ブラウザ（クライアント）がWebサーバからページを受け取る。"
+        },
+        {
+          "n": 22,
+          "front": "クラウドサービス",
+          "back": "インターネット経由でサーバの機能や保存場所を利用するサービス。例：オンラインストレージにファイルを保存して複数端末で共有する。"
+        },
+        {
+          "n": 23,
+          "front": "IoT",
+          "back": "身の回りのモノをインターネットにつなぎ、データを集めて活用する仕組み。例：センサー付き家電が使用状況を自動で送信する。"
+        },
+        {
+          "n": 24,
+          "front": "5Gなどの移動通信",
+          "back": "スマートフォンなどを無線でつなぐ通信規格で、世代が進むほど高速・大容量・低遅延になる。例：動画の視聴やオンライン会議が快適になる。"
+        },
+        {
+          "n": 25,
+          "front": "データベース",
+          "back": "大量のデータを整理して蓄積し、検索や更新をしやすくした仕組み。例：図書館の蔵書検索はデータベースで管理されている。"
+        },
+        {
+          "n": 26,
+          "front": "主キー",
+          "back": "データベースの表で、各行を一意に識別するための項目。重複しない。例：生徒番号を主キーにすれば同姓同名でも区別できる。"
+        },
+        {
+          "n": 27,
+          "front": "平均値・中央値・最頻値",
+          "back": "データの中心を示す代表値。平均は合計÷個数、中央値は真ん中の値、最頻値は最も多い値。例：極端に大きい値があると平均は引っ張られやすい。"
+        },
+        {
+          "n": 28,
+          "front": "分散と標準偏差",
+          "back": "データのばらつきの大きさを示す指標。標準偏差が大きいほど値が散らばっている。例：平均点が同じでも標準偏差が大きいクラスは点差が大きい。"
+        },
+        {
+          "n": 29,
+          "front": "相関関係",
+          "back": "二つの量の間に、一方が増えると他方も増える（または減る）傾向がある関係。例：気温とアイスクリームの売上には正の相関が見られることがある。"
+        },
+        {
+          "n": 30,
+          "front": "因果関係と相関の違い",
+          "back": "相関があっても原因と結果とは限らない。第三の要因が影響している場合もある。例：アイスの売上と水難事故は気温という共通要因で相関して見える。"
+        },
+        {
+          "n": 31,
+          "front": "散布図",
+          "back": "二つの量の関係を点で表したグラフ。相関の強さや向きが一目で分かる。例：勉強時間とテストの点数の関係を点で描く。"
+        },
+        {
+          "n": 32,
+          "front": "ヒストグラム",
+          "back": "データの分布を階級ごとの棒で表したグラフ。分布の形が分かる。例：身長の分布が山型になっているかを確認できる。"
+        },
+        {
+          "n": 33,
+          "front": "外れ値",
+          "back": "他の値から極端に離れた値。入力ミスや特別な事情が原因のこともある。例：体重データに桁違いの値が混ざると平均が大きくずれる。"
+        },
+        {
+          "n": 34,
+          "front": "オープンデータ",
+          "back": "誰でも自由に利用できるよう公開されたデータ。行政などが提供する。例：気象データや人口データを活用してアプリを作る。"
+        },
+        {
+          "n": 35,
+          "front": "データの可視化",
+          "back": "数値データをグラフや図にして分かりやすく表すこと。例：棒グラフや折れ線グラフで推移を伝える。"
+        },
+        {
+          "n": 36,
+          "front": "シミュレーション",
+          "back": "現実の仕組みをモデル化し、コンピュータ上で試して結果を予測すること。例：感染症の広がり方や交通の流れを予測する。"
+        },
+        {
+          "n": 37,
+          "front": "アルゴリズム",
+          "back": "問題を解くための手順を明確に示したもの。プログラムの設計図にあたる。例：料理のレシピのように、順序立てた手順を示す。"
+        },
+        {
+          "n": 38,
+          "front": "フローチャート",
+          "back": "処理の流れを図記号で表したもの。分岐や繰り返しを視覚的に確認できる。例：条件で進む道が分かれる様子をひし形で表す。"
+        },
+        {
+          "n": 39,
+          "front": "変数",
+          "back": "プログラムで値を入れておく箱のようなもの。名前を付けて中身を変えられる。例：「score」という変数に点数を入れて計算に使う。"
+        },
+        {
+          "n": 40,
+          "front": "代入",
+          "back": "変数に値を入れる操作。プログラムでは「=」が等しいではなく代入を意味することが多い。例：x = x + 1 はxの値を1増やす処理になる。"
+        },
+        {
+          "n": 41,
+          "front": "条件分岐",
+          "back": "条件が成り立つかどうかで処理を分ける仕組み。if文などで書く。例：点数が60以上なら「合格」と表示する。"
+        },
+        {
+          "n": 42,
+          "front": "繰り返し（ループ）",
+          "back": "同じ処理を何度も実行する仕組み。for文やwhile文で書く。例：1から100までの合計を繰り返し足して求める。"
+        },
+        {
+          "n": 43,
+          "front": "配列（リスト）",
+          "back": "複数の値を順番にまとめて扱うデータ構造。番号（添字）で取り出す。例：クラス全員の点数を一つのリストに入れて処理する。"
+        },
+        {
+          "n": 44,
+          "front": "関数",
+          "back": "まとまった処理に名前を付け、呼び出して使えるようにしたもの。再利用しやすい。例：平均を求める関数を作れば何度でも使える。"
+        },
+        {
+          "n": 45,
+          "front": "デバッグ",
+          "back": "プログラムの誤り（バグ）を見つけて修正すること。例：思った通りに動かない原因を一つずつ確かめて直す。"
+        },
+        {
+          "n": 46,
+          "front": "二分探索",
+          "back": "整列済みデータの真ん中と比べて探す範囲を半分ずつ狭める探索方法。速い。例：辞書を真ん中から開いて言葉を探すイメージ。"
+        },
+        {
+          "n": 47,
+          "front": "線形探索",
+          "back": "先頭から順に一つずつ調べる探索方法。単純だがデータが多いと時間がかかる。例：名簿を上から順に名前を探す。"
+        },
+        {
+          "n": 48,
+          "front": "ソート（整列）",
+          "back": "データを小さい順や大きい順などに並び替える処理。例：点数の高い順に並べて順位を付ける。"
+        },
+        {
+          "n": 49,
+          "front": "個人情報",
+          "back": "氏名や住所など、特定の個人を識別できる情報。法律で保護され、取り扱いに注意が必要。例：メールアドレスや顔写真も個人情報にあたる場合がある。"
+        },
+        {
+          "n": 50,
+          "front": "知的財産権",
+          "back": "創作や発明など知的活動の成果を守る権利の総称。著作権や特許権などがある。例：他人の文章や画像を無断で使うと著作権侵害になる。"
+        },
+        {
+          "n": 51,
+          "front": "著作権",
+          "back": "作品を作った人が持つ権利で、無断複製や公開を制限できる。例：音楽やイラストを許可なく配布してはいけない。"
+        },
+        {
+          "n": 52,
+          "front": "情報モラル",
+          "back": "情報社会で他者を傷つけず、ルールを守って行動するための態度や判断力。例：SNSに他人の写真を無断で投稿しない。"
+        },
+        {
+          "n": 53,
+          "front": "デジタルデバイド（情報格差）",
+          "back": "情報機器やインターネットを使える人と使えない人の間に生じる格差。例：高齢者がオンライン手続きに取り残される問題。"
+        },
+        {
+          "n": 54,
+          "front": "フィッシング詐欺",
+          "back": "本物そっくりのメールやサイトでパスワードなどをだまし取る手口。例：銀行を装ったメールで偽サイトへ誘導される。"
+        },
+        {
+          "n": 55,
+          "front": "マルウェア",
+          "back": "コンピュータに害を与える悪意のあるソフトウェアの総称。ウイルスなどが含まれる。例：添付ファイルを開くと感染し情報を盗まれる。"
+        },
+        {
+          "n": 56,
+          "front": "パスワード管理と二要素認証",
+          "back": "推測されにくいパスワードを使い回さず、さらに確認コードなど二つ目の要素で本人確認する仕組み。例：パスワードに加えてスマートフォンのコード入力を求める。"
+        },
+        {
+          "n": 57,
+          "front": "暗号化",
+          "back": "データを第三者に読めない形に変換すること。鍵を持つ相手だけが元に戻せる。例：HTTPS通信では内容が暗号化されて送られる。"
+        },
+        {
+          "n": 58,
+          "front": "公開鍵暗号方式",
+          "back": "公開鍵で暗号化し、対になる秘密鍵でだけ復号できる方式。鍵の受け渡し問題を解決する。例：相手の公開鍵で暗号化すれば、秘密鍵を持つ本人だけが読める。"
+        },
+        {
+          "n": 59,
+          "front": "デジタル署名",
+          "back": "データが改ざんされていないことと、作成者が本人であることを証明する仕組み。例：電子契約で署名の代わりに使われる。"
+        },
+        {
+          "n": 60,
+          "front": "AI（人工知能）と機械学習",
+          "back": "コンピュータがデータからパターンを学び、判断や予測を行う技術。機械学習はその代表的手法。例：大量の画像を学んで写真の中の物体を分類する。"
+        },
+        {
+          "n": 61,
+          "front": "情報の特性",
+          "back": "情報は、複製しても減らない、伝わりやすく拡散しやすい、形を変えても内容を保てるといった特性を持つ。例：デジタルデータは劣化なく複製できる。"
+        },
+        {
+          "n": 62,
+          "front": "フェイクニュース",
+          "back": "誤った情報や意図的に作られた虚偽のニュース。発信元や根拠を確認し、複数の情報源で確かめることが大切。"
+        },
+        {
+          "n": 63,
+          "front": "メディアリテラシー",
+          "back": "情報をうのみにせず、発信者・根拠・目的を考えて読み解く力。例：広告と記事の区別、統計の見せ方の意図を考える。"
+        },
+        {
+          "n": 64,
+          "front": "個人情報保護法",
+          "back": "個人情報の適正な取り扱いを定めた法律。個人情報取扱事業者は、利用目的の通知や安全管理などの義務を負う。"
+        },
+        {
+          "n": 65,
+          "front": "プライバシー権",
+          "back": "私生活をみだりに公開されない権利。個人情報の保護と深く関わる。例：本人の同意なく私的な写真を公開することは侵害になりうる。"
+        },
+        {
+          "n": 66,
+          "front": "肖像権",
+          "back": "自分の姿を勝手に撮影・公開されない権利。例：他人の顔写真を無断でSNSに投稿することは問題になりうる。"
+        },
+        {
+          "n": 67,
+          "front": "産業財産権",
+          "back": "発明や商標などを保護する権利の総称。特許権・商標権・意匠権などがある。著作権とは別の制度。"
+        },
+        {
+          "n": 68,
+          "front": "クリエイティブ・コモンズ・ライセンス",
+          "back": "著作物の利用条件を作者があらかじめ示す仕組み。例：表示すれば自由に使える、などの条件を記号で示せる。"
+        },
+        {
+          "n": 69,
+          "front": "オープンソースソフトウェア",
+          "back": "ソースコードが公開され、条件のもとで自由に利用・改変できるソフトウェア。例：Linuxなど。"
+        },
+        {
+          "n": 70,
+          "front": "情報セキュリティの3要素",
+          "back": "機密性（許可された人だけがアクセスできる）、完全性（改ざんされない）、可用性（必要なときに使える）の3要素。"
+        },
+        {
+          "n": 71,
+          "front": "不正アクセス",
+          "back": "他人のID・パスワードを使ってシステムに侵入する行為。不正アクセス禁止法で禁じられている。"
+        },
+        {
+          "n": 72,
+          "front": "ソーシャルエンジニアリング",
+          "back": "人の心理の隙を突いて情報を盗む手口。例：関係者を装った電話でパスワードを聞き出す。技術だけでは防げない。"
+        },
+        {
+          "n": 73,
+          "front": "バックアップ",
+          "back": "データの複製を別の場所に保存しておくこと。例：故障や災害に備えて、定期的に外部ストレージへ保存する。"
+        },
+        {
+          "n": 74,
+          "front": "ユニバーサルデザイン",
+          "back": "年齢・障害・言語などによらず、誰もが使いやすいように設計すること。例：段差のない建物、読みやすい文字サイズ。"
+        },
+        {
+          "n": 75,
+          "front": "アクセシビリティ",
+          "back": "Webサイトや機器を、障害のある人を含め誰もが利用できる度合い。例：画像に代替テキストを付けると音声読み上げで伝わる。"
+        },
+        {
+          "n": 76,
+          "front": "アナログとデジタル",
+          "back": "アナログは連続的に変化する量、デジタルは離散的な値で表す量。例：水銀温度計はアナログ、数値で表示する温度計はデジタル。"
+        },
+        {
+          "n": 77,
+          "front": "サンプリング周波数",
+          "back": "音をデジタル化するとき、1秒間に何回測定するかを示す値。例：CDは44.1kHz。大きいほど高い音まで記録できる。"
+        },
+        {
+          "n": 78,
+          "front": "RGBとCMYK",
+          "back": "光の三原色は赤・緑・青（RGB）で、混ぜるほど明るくなる。印刷ではシアン・マゼンタ・イエロー・黒（CMYK）が使われる。"
+        },
+        {
+          "n": 79,
+          "front": "ラスタ形式",
+          "back": "画像を点（ピクセル）の集まりで表す形式。拡大すると粗くなる。例：写真のJPEGやPNG。"
+        },
+        {
+          "n": 80,
+          "front": "ベクタ形式",
+          "back": "図形を数式や座標で表す形式。拡大しても粗くならない。例：ロゴやアイコンに使われるSVG。"
+        },
+        {
+          "n": 81,
+          "front": "フレームレート",
+          "back": "1秒間に表示する画像の枚数。例：30fpsは1秒間に30枚。大きいほど動きが滑らかになるが、データ量も増える。"
+        },
+        {
+          "n": 82,
+          "front": "UIとUX",
+          "back": "UIは画面やボタンなど人と機器の接点、UXは利用を通じて得られる体験全体。例：押しやすいボタンはUI、使い心地の良さはUX。"
+        },
+        {
+          "n": 83,
+          "front": "情報デザインの原則",
+          "back": "近接・整列・反復・対比の原則で情報を整理して伝える。例：関係する項目を近くに置き、見出しをそろえて並べる。"
+        },
+        {
+          "n": 84,
+          "front": "ピクトグラム",
+          "back": "言葉によらず、絵記号で意味を伝えるもの。例：非常口やトイレの表示。言語が違っても伝わりやすい。"
+        },
+        {
+          "n": 85,
+          "front": "インフォグラフィック",
+          "back": "データや情報を図やイラストで視覚的に表したもの。例：数値の比較を棒グラフとアイコンで示す。"
+        },
+        {
+          "n": 86,
+          "front": "論理演算（AND・OR・NOT）",
+          "back": "アンド（AND）は両方が真のとき真、オア（OR）は少なくとも一方が真のとき真、ノット（NOT）は真偽を反転する。例：検索の絞り込みにAND検索が使われる。"
+        },
+        {
+          "n": 87,
+          "front": "真理値表",
+          "back": "入力の真偽の組み合わせと、出力の真偽を表にまとめたもの。例：AND演算では両方が真の行だけ出力が真になる。"
+        },
+        {
+          "n": 88,
+          "front": "16進数",
+          "back": "0〜9とA〜Fの16種類の記号で数を表す方法。2進数4桁が16進数1桁に対応する。例：16進数のFFは10進数で255。"
+        },
+        {
+          "n": 89,
+          "front": "2の補数",
+          "back": "負の数を表すための仕組み。8ビットでは、-1は11111111と表される。引き算を足し算として計算できる。"
+        },
+        {
+          "n": 90,
+          "front": "浮動小数点数の誤差",
+          "back": "コンピュータの小数表現には限りがあるため、計算結果にわずかな誤差が生じること。例：0.1を2進数で正確に表すことはできない。"
+        },
+        {
+          "n": 91,
+          "front": "オーバーフロー",
+          "back": "決められた桁数を超えて、数が正しく表せなくなること。例：8ビットで255に1を足すと0に戻ってしまう。"
+        },
+        {
+          "n": 92,
+          "front": "クロック周波数",
+          "back": "CPUが1秒間に刻む動作のリズム。例：3GHzは1秒間に30億回。同じ設計なら大きいほど処理が速い目安になる。"
+        },
+        {
+          "n": 93,
+          "front": "キャッシュメモリ",
+          "back": "CPUの近くに置かれた高速な記憶装置。よく使うデータを置いて、主記憶へのアクセス回数を減らす。"
+        },
+        {
+          "n": 94,
+          "front": "コンパイラとインタプリタ",
+          "back": "コンパイラはプログラム全体を機械語に翻訳してから実行し、インタプリタは1行ずつ翻訳しながら実行する。"
+        },
+        {
+          "n": 95,
+          "front": "引数と戻り値",
+          "back": "関数に渡す値が引数、関数から返ってくる値が戻り値。例：合計を求める関数に2つの数を渡し、和を受け取る。"
+        },
+        {
+          "n": 96,
+          "front": "変数のスコープ",
+          "back": "変数が有効な範囲。関数の中で作った変数は、通常その関数の中だけで使える。例：同じ名前の変数を別の関数で使っても干渉しない。"
+        },
+        {
+          "n": 97,
+          "front": "再帰処理",
+          "back": "関数が自分自身を呼び出す処理。例：階乗の計算は「nの階乗＝n×(n-1)の階乗」と再帰的に表せる。終了条件が必要。"
+        },
+        {
+          "n": 98,
+          "front": "計算量（オーダー）",
+          "back": "データ量が増えたとき、処理時間がどれくらい増えるかの目安。例：二分探索はデータが2倍になっても手間が1回分しか増えない。"
+        },
+        {
+          "n": 99,
+          "front": "バブルソートと選択ソート",
+          "back": "隣り合う要素を比べて交換していく整列。選択ソートは最小値を選んで先頭と交換していく。どちらもデータが多いと遅くなる。"
+        },
+        {
+          "n": 100,
+          "front": "スタックとキュー",
+          "back": "スタックは後に入れたものを先に出す（LIFO）、キューは先に入れたものを先に出す（FIFO）データ構造。例：キューの例は順番待ちの列。"
+        },
+        {
+          "n": 101,
+          "front": "モデル化",
+          "back": "現実の事象を、目的に応じて単純化して表すこと。例：天気の変化を数式で表してシミュレーションする。"
+        },
+        {
+          "n": 102,
+          "front": "MACアドレス",
+          "back": "ネットワーク機器ごとに割り当てられた固有の番号。例：LANの中で機器を識別するために使われる。"
+        },
+        {
+          "n": 103,
+          "front": "IPv4とIPv6",
+          "back": "IPv4は32ビット、IPv6は128ビットのアドレス。インターネットの普及でIPv4アドレスが不足し、IPv6への移行が進んでいる。"
+        },
+        {
+          "n": 104,
+          "front": "DHCP",
+          "back": "機器がネットワークに接続したとき、IPアドレスなどを自動で割り当てる仕組み。例：家庭のルータがスマホにアドレスを配る。"
+        },
+        {
+          "n": 105,
+          "front": "Wi-FiとBluetooth",
+          "back": "無線LANの規格の一つで、電波を使って機器をネットワークにつなぐ。Bluetoothは近距離の機器同士の接続に使われる。"
+        },
+        {
+          "n": 106,
+          "front": "通信速度（bps）",
+          "back": "1秒間に送れるデータ量。例：100Mbpsは1秒間に100メガビット。ファイルの転送時間は、データ量÷通信速度で見積もれる。"
+        },
+        {
+          "n": 107,
+          "front": "API",
+          "back": "ソフトウェア同士がやり取りするための決まりや窓口。例：天気情報のAPIを使うと、自分のアプリに予報を表示できる。"
+        },
+        {
+          "n": 108,
+          "front": "データ形式（CSV・JSON）",
+          "back": "CSVはカンマ区切りの表形式、JSONは名前と値の組み合わせで表す形式。どちらもデータを交換するときによく使われる。"
+        },
+        {
+          "n": 109,
+          "front": "リレーショナルデータベース",
+          "back": "表の形でデータを管理するデータベース。行をレコード、列をフィールドという。例：顧客表の1行が1人分のデータ。"
+        },
+        {
+          "n": 110,
+          "front": "SQL",
+          "back": "データベースから条件に合うデータを取り出したり更新したりするための言語。例：SELECT文で検索する。"
+        },
+        {
+          "n": 111,
+          "front": "欠損値",
+          "back": "データが記録されていない部分。分析の前に、欠損の割合や原因を確認し、除外や補完の方法を決める必要がある。"
+        },
+        {
+          "n": 112,
+          "front": "標準化と偏差値",
+          "back": "平均との差を標準偏差で割った値。異なるテストの結果を比べやすくする。例：偏差値は平均50、標準偏差10に換算した値。"
+        },
+        {
+          "n": 113,
+          "front": "回帰直線と最小二乗法",
+          "back": "2変数の関係を直線で近似したもの。最小二乗法は、データと直線のずれの2乗の和が最小になる直線を求める。"
+        },
+        {
+          "n": 114,
+          "front": "母集団と標本（情報）",
+          "back": "調べたい集団全体が母集団、その一部が標本。偏りなく選ぶために無作為抽出が使われる。例：世論調査は標本調査。"
+        },
+        {
+          "n": 115,
+          "front": "機械学習の種類",
+          "back": "教師あり学習は正解付きデータで学び、教師なし学習は正解なしでデータのまとまりを見つけ、強化学習は試行錯誤と報酬で学ぶ。"
+        },
+        {
+          "n": 116,
+          "front": "過学習",
+          "back": "訓練データに合わせすぎて、未知のデータでは精度が下がること。例：練習問題だけに最適化して本番で解けない状態に似ている。"
+        },
+        {
+          "n": 117,
+          "front": "訓練データとテストデータ",
+          "back": "機械学習では、データを学習用（訓練データ）と評価用（テストデータ）に分け、未知のデータへの性能を確かめる。"
+        },
+        {
+          "n": 118,
+          "front": "GPS（衛星測位システム）",
+          "back": "人工衛星からの信号で現在位置を求める仕組み。例：スマートフォンの地図アプリで現在地を表示する。"
+        },
+        {
+          "n": 119,
+          "front": "キャッシュレス決済",
+          "back": "現金を使わず、カードやスマートフォンなどで支払う方法。例：交通系ICカードやQRコード決済。利用履歴がデータとして残る。"
+        },
+        {
+          "n": 120,
+          "front": "情報システムの信頼性",
+          "back": "システムが止まらず正しく動く度合い。例：稼働率は、稼働時間÷（稼働時間＋故障時間）で表される。重要なシステムでは予備機を用意する。"
+        }
+      ]
+    },
+    {
+      "id": "eigo-124",
+      "title": "おまけ：4コマ英単語124語（半分遊び）",
+      "cards": [
+        {
+          "n": 1,
+          "front": "movie",
+          "back": "映画（名詞）。例：...Trailers are part of the movie, too.（…予告も、映画のうちだし）",
+          "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
+        },
+        {
+          "n": 2,
+          "front": "go",
+          "back": "行く（動詞）。メモ：went は go の過去形、gone は過去分詞。go up で「上がる」。。例：...Five more minutes, then I'll go.（…あと5ふんしたら、いくし）",
+          "kaisetsu": "/english/furokyan.html"
+        },
+        {
+          "n": 3,
+          "front": "okay",
+          "back": "よい、いいよ（形容詞／感嘆詞）。メモ：文末の okay? は「〜ね？」と確認する言い方。。例：...Fine. I'll get in, okay?（…しょうがない、入りますよ）",
+          "kaisetsu": "/english/furokyan.html"
+        },
+        {
+          "n": 4,
+          "front": "paguo",
+          "back": "ぱぐお（このサイトのマスコット犬の名前）（固有名詞）。メモ：白くて丸いパグのキャラクター。しっぽが正直なのが特徴。。例：Paguo, want a treat?（ぱぐお、おやつ食べる？）",
+          "kaisetsu": "/english/shippo-seijitsu.html"
+        },
+        {
+          "n": 5,
+          "front": "today",
+          "back": "今日（名詞／副詞）。例：It's raining, so no walk today, okay?（雨だから、今日のおさんぽはなしね）",
+          "kaisetsu": "/english/ame-no-hi-wa-denai.html"
+        },
+        {
+          "n": 6,
+          "front": "anything",
+          "back": "何か、（否定で）何も（代名詞）。メモ：or anything は「とか、そういうの」とぼかす言い方。。例：...It's not like I was expecting anything.（…べつに、なにも求めてないし）",
+          "kaisetsu": "/english/kaerimichi-mo-eiga.html"
+        },
+        {
+          "n": 7,
+          "front": "bad",
+          "back": "悪い（形容詞）。メモ：isn&#x27;t bad で「悪くない」。否定と合わせると褒め言葉になる。。例：...Once in a while isn't bad, I guess.（…たまには、いいし）",
+          "kaisetsu": "/english/osanpo-ikitakunaishi.html"
+        },
+        {
+          "n": 8,
+          "front": "care",
+          "back": "気にする、世話（する）（動詞／名詞）。メモ：I don&#x27;t care は「気にしない」。take care of 〜 は「〜の世話をする」。。例：...I don't need one. Not that I care.（…べつに、いらないし）",
+          "kaisetsu": "/english/shippo-seijitsu.html"
+        },
+        {
+          "n": 9,
+          "front": "get",
+          "back": "〜になる、手に入れる（動詞）。メモ：get in は「（おふろに）入る」、get late は「遅くなる」。場面で意味が変わる万能動詞。。例：...Fine. I'll get in, okay?（…しょうがない、入りますよ）",
+          "kaisetsu": "/english/furokyan.html"
+        },
+        {
+          "n": 10,
+          "front": "time",
+          "back": "時間、〜の時間（名詞）。メモ：dinner time（ごはんの時間）のように「○○の時間」と使われることが多い。。例：Paguo, bath time.（ぱぐお、おふろ入るよ）",
+          "kaisetsu": "/english/furokyan.html"
+        },
+        {
+          "n": 11,
+          "front": "wait",
+          "back": "待つ（動詞）。メモ：Just wait は「ちょっと待って」。。例：Just wait a little longer, okay?（ちょっと待っててね）",
+          "kaisetsu": "/english/gohan-mada.html"
+        },
+        {
+          "n": 12,
+          "front": "cold",
+          "back": "寒い、寒さ（形容詞／名詞）。メモ：the cold と名詞になると「寒さ」。。例：...Not a fan of the cold, that's all.（…さむいの、にがてだし）",
+          "kaisetsu": "/english/hatsuyuki-samuishi.html"
+        },
+        {
+          "n": 13,
+          "front": "day",
+          "back": "日、一日（名詞）。メモ：Tomorrow&#x27;s vet day のように「○○の日」とも使う。。例：...On rainy days, I don't go out.（…雨の日は、でない）",
+          "kaisetsu": "/english/ame-no-hi-wa-denai.html"
+        },
+        {
+          "n": 14,
+          "front": "fine",
+          "back": "よい、申し分ない（形容詞）。メモ：文頭の Fine. は「しょうがない、いいよ」のニュアンス。。例：...Fine. I'll get in, okay?（…しょうがない、入りますよ）",
+          "kaisetsu": "/english/furokyan.html"
+        },
+        {
+          "n": 15,
+          "front": "later",
+          "back": "あとで、〜の後（副詞）。メモ：Three hours later（3時間後）のように時間を飛ばす合図。。例：One hour later（1時間後）",
+          "kaisetsu": "/english/furokyan.html"
+        },
+        {
+          "n": 16,
+          "front": "sleep",
+          "back": "眠る（動詞）。メモ：sleeping は sleep の進行形。。例：...I'm not checking it. And I'm sleeping just fine.（…べつに、見てないし ぐっすり眠れてるし）",
+          "kaisetsu": "/english/nisa-hajimeta.html"
+        },
+        {
+          "n": 17,
+          "front": "want",
+          "back": "ほしい、〜したい（動詞）。メモ：want a treat? は「おやつ食べる？」という誘いの形。。例：Paguo, want a treat?（ぱぐお、おやつ食べる？）",
+          "kaisetsu": "/english/shippo-seijitsu.html"
+        },
+        {
+          "n": 18,
+          "front": "already",
+          "back": "もう、すでに（副詞）。メモ：It&#x27;s already gone は「もう無くなった」。。例：...It's already gone.（…もう、ないし）",
+          "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
+        },
+        {
+          "n": 19,
+          "front": "big",
+          "back": "大きい（形容詞）。メモ：a big cleanup は「大掃除」。。例：We're doing a big cleanup today.（今日は大掃除するよ）",
+          "kaisetsu": "/english/osoji-kara-kakurerushi.html"
+        },
+        {
+          "n": 20,
+          "front": "do",
+          "back": "する（動詞）。メモ：We&#x27;re doing 〜 は「〜をしているところ」。。例：...It does look good on me, though.（…似合ってるし）",
+          "kaisetsu": "/english/muffler-makaretashi.html"
+        },
+        {
+          "n": 21,
+          "front": "him",
+          "back": "彼を、彼に（代名詞）。例：...Not like I'm worried about him or anything.（…心配じゃ、ないし）",
+          "kaisetsu": "/english/aitsu-sentaku-chu.html"
+        },
+        {
+          "n": 22,
+          "front": "home",
+          "back": "家（へ）、うち（名詞／副詞）。メモ：the long way home は「遠回りして家へ」。。例：Guess I'll take the long way home today.（今日は少し、遠回りして、帰るか）",
+          "kaisetsu": "/english/nande-konna-toko-ni.html"
+        },
+        {
+          "n": 23,
+          "front": "hour",
+          "back": "時間（60分）（名詞）。メモ：One hour later は物語の「1時間後」。later とセットで覚える。。例：One hour later（1時間後）",
+          "kaisetsu": "/english/furokyan.html"
+        },
+        {
+          "n": 24,
+          "front": "long",
+          "back": "長い（形容詞）。メモ：longer は long の比較級「より長い」。。例：Just wait a little longer, okay?（ちょっと待っててね）",
+          "kaisetsu": "/english/gohan-mada.html"
+        },
+        {
+          "n": 25,
+          "front": "look",
+          "back": "見る、〜に見える（動詞）。メモ：look like 〜 は「〜みたい」、look good on 人 は「（人に）似合う」。。例：...It does look good on me, though.（…似合ってるし）",
+          "kaisetsu": "/english/muffler-makaretashi.html"
+        },
+        {
+          "n": 26,
+          "front": "new",
+          "back": "新しい（形容詞）。例：I bought you a new toy.（新しいおもちゃ、買ってきたよ）",
+          "kaisetsu": "/english/atarashii-omocha.html"
+        },
+        {
+          "n": 27,
+          "front": "popcorn",
+          "back": "ポップコーン（名詞）。例：...The popcorn's just a side thing, anyway.（…べつに、ついでだし）",
+          "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
+        },
+        {
+          "n": 28,
+          "front": "see",
+          "back": "見る、分かる（動詞）。メモ：See? は「ほらね？」と相手に念を押す言い方。。例：...See? It went up.（…ほら、上がったし）",
+          "kaisetsu": "/english/nisa-hajimeta.html"
+        },
+        {
+          "n": 29,
+          "front": "start",
+          "back": "始まる、始める（動詞）。メモ：The movie starts は「映画が始まる」。。例：The movie starts（本編開始）",
+          "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
+        },
+        {
+          "n": 30,
+          "front": "tail",
+          "back": "しっぽ（名詞）。メモ：Blame my tail. は「しっぽのせいにして」という言い訳の表現。。例：...Blame my tail.（…しっぽのせいだし）",
+          "kaisetsu": "/english/shippo-seijitsu.html"
+        },
+        {
+          "n": 31,
+          "front": "thing",
+          "back": "こと、もの（名詞）。メモ：具体的な名前をぼかしたいときに使う便利な語。。例：...The popcorn's just a side thing, anyway.（…べつに、ついでだし）",
+          "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
+        },
+        {
+          "n": 32,
+          "front": "think",
+          "back": "思う、考える（動詞）。メモ：I think 〜 は「〜だと思う」。I&#x27;m still thinking は「まだ考え続けている」。。例：...It's not like I'm still thinking about the movie.（…べつに、余韻とか、ないし）",
+          "kaisetsu": "/english/kaerimichi-mo-eiga.html"
+        },
+        {
+          "n": 33,
+          "front": "three",
+          "back": "3（数）（名詞）。例：Three hours later（3時間後）",
+          "kaisetsu": "/english/orusuban-no-pro.html"
+        },
+        {
+          "n": 34,
+          "front": "tomorrow",
+          "back": "明日（名詞／副詞）。メモ：Tomorrow&#x27;s vet day は「明日は病院の日」。。例：Tomorrow's vet day.（明日は病院の日だよ）",
+          "kaisetsu": "/english/carry-case-no-kehai.html"
+        },
+        {
+          "n": 35,
+          "front": "walk",
+          "back": "散歩、歩く（名詞／動詞）。メモ：go for a walk / time for a walk で「散歩の時間」。。例：Paguo, time for a walk.（ぱぐお、おさんぽ行くよ）",
+          "kaisetsu": "/english/osanpo-ikitakunaishi.html"
+        },
+        {
+          "n": 36,
+          "front": "way",
+          "back": "道、方法（名詞）。メモ：the long way は「遠回り」。近い way ではなく長い way。。例：Guess I'll take the long way home today.（今日は少し、遠回りして、帰るか）",
+          "kaisetsu": "/english/nande-konna-toko-ni.html"
+        },
+        {
+          "n": 37,
+          "front": "yet",
+          "back": "まだ（〜ない）（副詞）。メモ：not yet は「まだ〜ない」。Not yet? は「まだ？」の催促。。例：...Not yet?（…まだ？）",
+          "kaisetsu": "/english/gohan-mada.html"
+        },
+        {
+          "n": 38,
+          "front": "art",
+          "back": "芸術（名詞）。メモ：It&#x27;s art. は「これは芸術だ」。窓の肉球スタンプも芸術、らしい。。例：...It's art.（…芸術だし）",
+          "kaisetsu": "/english/mado-ni-nikukyu-stamp.html"
+        },
+        {
+          "n": 39,
+          "front": "bath",
+          "back": "おふろ、入浴（名詞）。メモ：bath time で「おふろの時間」。。例：Paguo, bath time.（ぱぐお、おふろ入るよ）",
+          "kaisetsu": "/english/furokyan.html"
+        },
+        {
+          "n": 40,
+          "front": "best",
+          "back": "一番よい、最高の（形容詞）。メモ：the best で「一番の」。good の最上級。。例：...This one's the best.（…これが、いいし）",
+          "kaisetsu": "/english/atarashii-omocha.html"
+        },
+        {
+          "n": 41,
+          "front": "boat",
+          "back": "船、ボート（名詞）。例：...It looks like a boat.（…船みたいだし）",
+          "kaisetsu": "/english/happa-no-fune-shukkou.html"
+        },
+        {
+          "n": 42,
+          "front": "box",
+          "back": "箱（名詞）。例：...It's not like I care about the box.（…箱には、興味ないし）",
+          "kaisetsu": "/english/mikan-no-hako-saiko.html"
+        },
+        {
+          "n": 43,
+          "front": "buy",
+          "back": "買う（動詞）。メモ：bought は buy の過去形。。例：I bought you a new toy.（新しいおもちゃ、買ってきたよ）",
+          "kaisetsu": "/english/atarashii-omocha.html"
+        },
+        {
+          "n": 44,
+          "front": "clean",
+          "back": "きれいな、きれいにする（形容詞／動詞）。メモ：get all clean で「すっかりきれいになる」。。例：...It got all clean.（…きれいに、なったし）",
+          "kaisetsu": "/english/osoji-kara-kakurerushi.html"
+        },
+        {
+          "n": 45,
+          "front": "come",
+          "back": "来る、出てくる（動詞）。メモ：come out は「出てくる」。。例：...No reason to come out, that's all.（…出る理由が、ないし）",
+          "kaisetsu": "/english/kotatsu-kara-derarenai.html"
+        },
+        {
+          "n": 46,
+          "front": "corner",
+          "back": "角、コーナー（名詞）。メモ：around the corner は「角のあたり」。。例：...In a movie, we'd meet right around this corner.（…映画なら、この角で、出会うし）",
+          "kaisetsu": "/english/kaerimichi-mo-eiga.html"
+        },
+        {
+          "n": 47,
+          "front": "different",
+          "back": "違う、異なる（形容詞）。例：...He smells different now.（…におい、変わったし）",
+          "kaisetsu": "/english/aitsu-sentaku-chu.html"
+        },
+        {
+          "n": 48,
+          "front": "dinner",
+          "back": "夕ごはん（名詞）。メモ：dinner time は「ごはんの時間」。。例：Paguo, dinner time.（ぱぐお、ごはんだよ）",
+          "kaisetsu": "/english/kotatsu-kara-derarenai.html"
+        },
+        {
+          "n": 49,
+          "front": "end",
+          "back": "終わり、終わる（名詞／動詞）。メモ：End credits は映画の「エンドロール（終わりの字幕）」。。例：End credits（エンドロール）",
+          "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
+        },
+        {
+          "n": 50,
+          "front": "everyone",
+          "back": "みんな、全員（代名詞）。メモ：everyone&#x27;s into 〜 は「みんなが〜にハマっている」。。例：Should I start one of those NISA things everyone's into? Not that I care.（最近流行りのNISA始めるか、興味ないけど）",
+          "kaisetsu": "/english/nisa-hajimeta.html"
+        },
+        {
+          "n": 51,
+          "front": "five",
+          "back": "5（数）（名詞）。例：...Five more minutes, then I'll go.（…あと5ふんしたら、いくし）",
+          "kaisetsu": "/english/furokyan.html"
+        },
+        {
+          "n": 52,
+          "front": "happy",
+          "back": "うれしい、幸せな（形容詞）。メモ：I&#x27;m not happy about it は「納得していない」。。例：...I'll go, but I'm not happy about it.（…行くけど、納得してないし）",
+          "kaisetsu": "/english/carry-case-no-kehai.html"
+        },
+        {
+          "n": 53,
+          "front": "hear",
+          "back": "聞こえる、聞く（動詞）。メモ：Didn&#x27;t hear that. は「聞こえなかったことにする」の言い方。。例：...Didn't hear that.（…きこえないし）",
+          "kaisetsu": "/english/carry-case-no-kehai.html"
+        },
+        {
+          "n": 54,
+          "front": "help",
+          "back": "手伝う、助ける（動詞）。例：...I'm not helping.（…手伝わないし）",
+          "kaisetsu": "/english/osoji-kara-kakurerushi.html"
+        },
+        {
+          "n": 55,
+          "front": "house",
+          "back": "家（名詞）。メモ：take care of the house は「家のことをよろしく＝留守番してね」。。例：I'm heading out. Take care of the house, okay?（行ってくるね。お留守番、よろしく）",
+          "kaisetsu": "/english/orusuban-no-pro.html"
+        },
+        {
+          "n": 56,
+          "front": "kid",
+          "back": "子ども（名詞）。メモ：I&#x27;m not a kid は「子どもじゃない」。少し意地っ張りな言い方。。例：...I'm not a kid, you know.（…子供じゃ、ないし）",
+          "kaisetsu": "/english/muffler-makaretashi.html"
+        },
+        {
+          "n": 57,
+          "front": "know",
+          "back": "知っている（動詞）。メモ：you know は「ほら、〜でしょ」と念を押す口癖。。例：...I'm not a kid, you know.（…子供じゃ、ないし）",
+          "kaisetsu": "/english/muffler-makaretashi.html"
+        },
+        {
+          "n": 58,
+          "front": "late",
+          "back": "遅い（形容詞）。メモ：get late で「遅くなる」。。例：I'm getting way too late.（遅くなりすぎちゃったし）",
+          "kaisetsu": "/english/nande-konna-toko-ni.html"
+        },
+        {
+          "n": 59,
+          "front": "little",
+          "back": "少し、小さい（形容詞）。メモ：a little longer で「もう少し長く」。。例：Just wait a little longer, okay?（ちょっと待っててね）",
+          "kaisetsu": "/english/gohan-mada.html"
+        },
+        {
+          "n": 60,
+          "front": "meet",
+          "back": "会う、出会う（動詞）。例：...In a movie, we'd meet right around this corner.（…映画なら、この角で、出会うし）",
+          "kaisetsu": "/english/kaerimichi-mo-eiga.html"
+        },
+        {
+          "n": 61,
+          "front": "minute",
+          "back": "分（時間の単位）（名詞）。メモ：Five more minutes で「あと5分」。more は「あと〜」の感じ。。例：...Five more minutes, then I'll go.（…あと5ふんしたら、いくし）",
+          "kaisetsu": "/english/furokyan.html"
+        },
+        {
+          "n": 62,
+          "front": "move",
+          "back": "動く、移る（動詞）。メモ：It moved. は「（日なたが）動いた」。。例：...Huh. It moved.（…あれ、だし）",
+          "kaisetsu": "/english/hinatabokko-no-tokuseki.html"
+        },
+        {
+          "n": 63,
+          "front": "need",
+          "back": "必要とする（動詞）。メモ：I don&#x27;t need one は「いらない」。。例：...I don't need one. Not that I care.（…べつに、いらないし）",
+          "kaisetsu": "/english/shippo-seijitsu.html"
+        },
+        {
+          "n": 64,
+          "front": "now",
+          "back": "今（副詞）。例：...He smells different now.（…におい、変わったし）",
+          "kaisetsu": "/english/aitsu-sentaku-chu.html"
+        },
+        {
+          "n": 65,
+          "front": "open",
+          "back": "開いている、開ける（形容詞／動詞）。メモ：This spot was open は「この場所が空いていた」。。例：...This spot was open, that's all.（…ここ、空いてたし）",
+          "kaisetsu": "/english/amaetai-kedo-ienai.html"
+        },
+        {
+          "n": 66,
+          "front": "orange",
+          "back": "みかん、オレンジ（名詞）。メモ：mikan oranges は「みかん」のこと。。例：The mikan oranges are here.（みかん、届いたよ）",
+          "kaisetsu": "/english/mikan-no-hako-saiko.html"
+        },
+        {
+          "n": 67,
+          "front": "part",
+          "back": "部分、一部（名詞）。メモ：part of 〜 で「〜の一部」。。例：...Trailers are part of the movie, too.（…予告も、映画のうちだし）",
+          "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
+        },
+        {
+          "n": 68,
+          "front": "play",
+          "back": "遊ぶ（動詞）。例：...It's not like I'm playing or anything.（…べつに、遊んでないし）",
+          "kaisetsu": "/english/mado-ni-nikukyu-stamp.html"
+        },
+        {
+          "n": 69,
+          "front": "rain",
+          "back": "雨、雨が降る（名詞／動詞）。メモ：It&#x27;s raining は「雨が降っている」。。例：It's raining, so no walk today, okay?（雨だから、今日のおさんぽはなしね）",
+          "kaisetsu": "/english/ame-no-hi-wa-denai.html"
+        },
+        {
+          "n": 70,
+          "front": "rainy",
+          "back": "雨の（形容詞）。メモ：rainy days は「雨の日々」。。例：...On rainy days, I don't go out.（…雨の日は、でない）",
+          "kaisetsu": "/english/ame-no-hi-wa-denai.html"
+        },
+        {
+          "n": 71,
+          "front": "reason",
+          "back": "理由（名詞）。メモ：No reason to 〜 は「〜する理由がない」。。例：...No reason to come out, that's all.（…出る理由が、ないし）",
+          "kaisetsu": "/english/kotatsu-kara-derarenai.html"
+        },
+        {
+          "n": 72,
+          "front": "seat",
+          "back": "席、座る場所（名詞）。例：...This is the prime seat, right here.（…ここが、特等席だし）",
+          "kaisetsu": "/english/hinatabokko-no-tokuseki.html"
+        },
+        {
+          "n": 73,
+          "front": "second",
+          "back": "秒（名詞）。メモ：Three seconds later は「3秒後」。話のオチの合図。。例：Three seconds later（3秒後）",
+          "kaisetsu": "/english/neochi-sanbyo-mae.html"
+        },
+        {
+          "n": 74,
+          "front": "side",
+          "back": "わき、横、ついでのもの（名詞）。メモ：a side thing は「ついでのもの」という意味で登場。。例：...The popcorn's just a side thing, anyway.（…べつに、ついでだし）",
+          "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
+        },
+        {
+          "n": 75,
+          "front": "smell",
+          "back": "においがする（動詞）。メモ：smell different は「いつもと違うにおいがする」。。例：...He smells different now.（…におい、変わったし）",
+          "kaisetsu": "/english/aitsu-sentaku-chu.html"
+        },
+        {
+          "n": 76,
+          "front": "snow",
+          "back": "雪、雪が降る（名詞／動詞）。メモ：It&#x27;s snowing は「雪が降っている」。。例：Paguo, it's snowing.（ぱぐお、雪だよ）",
+          "kaisetsu": "/english/hatsuyuki-samuishi.html"
+        },
+        {
+          "n": 77,
+          "front": "some",
+          "back": "いくつかの（代名詞）。メモ：some popcorn は「ポップコーン（を少し）」。。例：Huh? I think I just stepped on some popcorn.（え、なんかポップコーン踏んじゃったんだけど）",
+          "kaisetsu": "/english/nande-konna-toko-ni.html"
+        },
+        {
+          "n": 78,
+          "front": "step",
+          "back": "踏む、一歩進む（動詞）。メモ：step on 〜 で「〜を踏む」。。例：Huh? I think I just stepped on some popcorn.（え、なんかポップコーン踏んじゃったんだけど）",
+          "kaisetsu": "/english/nande-konna-toko-ni.html"
+        },
+        {
+          "n": 79,
+          "front": "those",
+          "back": "あれら、それら（代名詞）。メモ：one of those 〜 で「ああいう〜のひとつ」。。例：Should I start one of those NISA things everyone's into? Not that I care.（最近流行りのNISA始めるか、興味ないけど）",
+          "kaisetsu": "/english/nisa-hajimeta.html"
+        },
+        {
+          "n": 80,
+          "front": "toy",
+          "back": "おもちゃ（名詞）。例：I bought you a new toy.（新しいおもちゃ、買ってきたよ）",
+          "kaisetsu": "/english/atarashii-omocha.html"
+        },
+        {
+          "n": 81,
+          "front": "war",
+          "back": "戦争、戦い（名詞）。メモ：ブラッシングを戦いにたとえた大げさな表現。。例：...This is war.（…戦いだし）",
+          "kaisetsu": "/english/kankoki-wa-tatakai.html"
+        },
+        {
+          "n": 82,
+          "front": "wash",
+          "back": "洗う（動詞）。例：I'm washing that one today, okay?（今日はあれ、洗うね）",
+          "kaisetsu": "/english/aitsu-sentaku-chu.html"
+        },
+        {
+          "n": 83,
+          "front": "win",
+          "back": "勝つ（動詞）。メモ：I win. は「勝った」。。例：...I win.（…勝ったし）",
+          "kaisetsu": "/english/kankoki-wa-tatakai.html"
+        },
+        {
+          "n": 84,
+          "front": "worried",
+          "back": "心配している（形容詞）。メモ：worried about 〜 で「〜が心配」。。例：...Not like I'm worried about him or anything.（…心配じゃ、ないし）",
+          "kaisetsu": "/english/aitsu-sentaku-chu.html"
+        },
+        {
+          "n": 85,
+          "front": "guess",
+          "back": "推測する、〜だと思う（動詞）。メモ：I guess は「たぶん〜だと思う」。断言をやわらげる言い方。。例：...Once in a while isn't bad, I guess.（…たまには、いいし）",
+          "kaisetsu": "/english/osanpo-ikitakunaishi.html"
+        },
+        {
+          "n": 86,
+          "front": "still",
+          "back": "まだ、それでも（副詞）。メモ：still thinking は「まだ考え続けている」。。例：...It's not like I'm still thinking about the movie.（…べつに、余韻とか、ないし）",
+          "kaisetsu": "/english/kaerimichi-mo-eiga.html"
+        },
+        {
+          "n": 87,
+          "front": "though",
+          "back": "だけれど、でも（接続詞／副詞）。メモ：文末の though は「でもね」と軽く付け足す口語表現。。例：...This is heaven, though.（…ごくらくだし）",
+          "kaisetsu": "/english/furokyan.html"
+        },
+        {
+          "n": 88,
+          "front": "expect",
+          "back": "期待する、予期する（動詞）。メモ：expecting anything は「何か（いいこと）を期待する」。。例：...It's not like I was expecting anything.（…べつに、なにも求めてないし）",
+          "kaisetsu": "/english/kaerimichi-mo-eiga.html"
+        },
+        {
+          "n": 89,
+          "front": "head",
+          "back": "向かう（動詞）。メモ：I&#x27;m heading out は「出かけるところ」。head out で「出発する」。。例：I'm heading out. Take care of the house, okay?（行ってくるね。お留守番、よろしく）",
+          "kaisetsu": "/english/orusuban-no-pro.html"
+        },
+        {
+          "n": 90,
+          "front": "sail",
+          "back": "航海する、出航（動詞／名詞）。メモ：Set sail!! は「出航！」の命令文。。例：Set sail!!（出航ーー！！）",
+          "kaisetsu": "/english/happa-no-fune-shukkou.html"
+        },
+        {
+          "n": 91,
+          "front": "spot",
+          "back": "場所、地点（名詞）。メモ：This spot は「この場所」。お気に入りの場所を指すときに使う。。例：...This spot was open, that's all.（…ここ、空いてたし）",
+          "kaisetsu": "/english/amaetai-kedo-ienai.html"
+        },
+        {
+          "n": 92,
+          "front": "take",
+          "back": "取る、（take care of で）世話をする（動詞）。メモ：take care of the house で「家のことを引き受ける＝留守番する」。。例：I'm heading out. Take care of the house, okay?（行ってくるね。お留守番、よろしく）",
+          "kaisetsu": "/english/orusuban-no-pro.html"
+        },
+        {
+          "n": 93,
+          "front": "trailer",
+          "back": "予告編（名詞）。メモ：映画の trailer は「予告編」。複数形 Trailers で登場。。例：Trailers（予告編）",
+          "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
+        },
+        {
+          "n": 94,
+          "front": "anyway",
+          "back": "とにかく、どうせ（副詞）。メモ：話をまとめる・切り上げるときの「とにかく」。。例：...The popcorn's just a side thing, anyway.（…べつに、ついでだし）",
+          "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
+        },
+        {
+          "n": 95,
+          "front": "asleep",
+          "back": "眠って（形容詞）。メモ：not asleep yet は「まだ寝ていない」。。例：...I'm not asleep yet.（…まだ、ねてないし）",
+          "kaisetsu": "/english/neochi-sanbyo-mae.html"
+        },
+        {
+          "n": 96,
+          "front": "attention",
+          "back": "注意、注目（名詞）。メモ：want attention は「かまってほしい」。。例：...It's not like I want attention or anything...（…べつに、かまってほしいわけじゃ…）",
+          "kaisetsu": "/english/amaetai-kedo-ienai.html"
+        },
+        {
+          "n": 97,
+          "front": "blame",
+          "back": "せいにする（動詞）。メモ：Blame my tail. は「しっぽのせいにして」。命令文の形。。例：...Blame my tail.（…しっぽのせいだし）",
+          "kaisetsu": "/english/shippo-seijitsu.html"
+        },
+        {
+          "n": 98,
+          "front": "brush",
+          "back": "ブラシをかける（動詞）。メモ：brushing day は「ブラッシングの日」。。例：Today's brushing day.（今日はブラッシングの日だよ）",
+          "kaisetsu": "/english/kankoki-wa-tatakai.html"
+        },
+        {
+          "n": 99,
+          "front": "check",
+          "back": "確かめる、見る（動詞）。メモ：値動きを check する＝「確認する」。。例：...I'm not checking it. And I'm sleeping just fine.（…べつに、見てないし ぐっすり眠れてるし）",
+          "kaisetsu": "/english/nisa-hajimeta.html"
+        },
+        {
+          "n": 100,
+          "front": "even",
+          "back": "〜でさえ、〜でも（副詞）。メモ：even good は「（思ったより）よかった」。強調の副詞。。例：...It's not like the movie was even good.（…べつに、面白くなかったし）",
+          "kaisetsu": "/english/nande-konna-toko-ni.html"
+        },
+        {
+          "n": 101,
+          "front": "fan",
+          "back": "ファン、〜好き（名詞）。メモ：be a fan of 〜 は「〜が好き」、not a fan of 〜 は「〜は苦手」。。例：...Not a fan of the cold, that's all.（…さむいの、にがてだし）",
+          "kaisetsu": "/english/hatsuyuki-samuishi.html"
+        },
+        {
+          "n": 102,
+          "front": "heaven",
+          "back": "天国、極楽（名詞）。メモ：おふろの気持ちよさを heaven（極楽）と表現。。例：...This is heaven, though.（…ごくらくだし）",
+          "kaisetsu": "/english/furokyan.html"
+        },
+        {
+          "n": 103,
+          "front": "once",
+          "back": "一度、かつて（副詞）。メモ：once in a while は熟語で「たまには」。。例：...Once in a while isn't bad, I guess.（…たまには、いいし）",
+          "kaisetsu": "/english/osanpo-ikitakunaishi.html"
+        },
+        {
+          "n": 104,
+          "front": "panic",
+          "back": "あわてる、パニックになる（動詞）。メモ：I&#x27;m not panicking は「焦ってない」。現在進行形で否定するのがポイント。。例：...I'm not panicking. Not at all.（…べつに、焦ってないし）",
+          "kaisetsu": "/english/nisa-hajimeta.html"
+        },
+        {
+          "n": 105,
+          "front": "pro",
+          "back": "プロ、専門家（名詞）。メモ：a pro at 〜 で「〜のプロ」。。例：...I'm a pro at this.（…プロだし）",
+          "kaisetsu": "/english/orusuban-no-pro.html"
+        },
+        {
+          "n": 106,
+          "front": "pure",
+          "back": "純粋な、まさに〜（形容詞）。メモ：pure bliss で「まさに至福」。。例：...Pure bliss, that's what this is.（…ごくらくだし）",
+          "kaisetsu": "/english/hinatabokko-no-tokuseki.html"
+        },
+        {
+          "n": 107,
+          "front": "scarf",
+          "back": "マフラー、スカーフ（名詞）。例：It's cold, so I'll wrap a scarf on you, okay?（寒いからマフラー巻くね）",
+          "kaisetsu": "/english/muffler-makaretashi.html"
+        },
+        {
+          "n": 108,
+          "front": "sink",
+          "back": "沈む（動詞）。メモ：sank は sink の過去形。。例：...It sank.（…沈んだし）",
+          "kaisetsu": "/english/happa-no-fune-shukkou.html"
+        },
+        {
+          "n": 109,
+          "front": "smooth",
+          "back": "順調な、なめらかな（形容詞）。メモ：smooth sailing は「順調な航海」から「物事が順調」の意味。。例：...Smooth sailing.（…いい航海だし）",
+          "kaisetsu": "/english/happa-no-fune-shukkou.html"
+        },
+        {
+          "n": 110,
+          "front": "treat",
+          "back": "おやつ、ごほうび（名詞）。メモ：ペットへの treat は「おやつ」。人には「ごほうび」の意味でも使う。。例：Paguo, want a treat?（ぱぐお、おやつ食べる？）",
+          "kaisetsu": "/english/shippo-seijitsu.html"
+        },
+        {
+          "n": 111,
+          "front": "vet",
+          "back": "獣医、動物病院（名詞）。メモ：veterinarian（獣医）の短い言い方。。例：Tomorrow's vet day.（明日は病院の日だよ）",
+          "kaisetsu": "/english/carry-case-no-kehai.html"
+        },
+        {
+          "n": 112,
+          "front": "wrap",
+          "back": "包む、巻く（動詞）。メモ：wrap a scarf は「マフラーを巻く」。。例：It's cold, so I'll wrap a scarf on you, okay?（寒いからマフラー巻くね）",
+          "kaisetsu": "/english/muffler-makaretashi.html"
+        },
+        {
+          "n": 113,
+          "front": "huh",
+          "back": "は？、へ？（感嘆詞）。メモ：驚いたり聞き返したりするときの声。…Huh. は「ふーん」の感じにも。。例：Huh? I think I just stepped on some popcorn.（え、なんかポップコーン踏んじゃったんだけど）",
+          "kaisetsu": "/english/nande-konna-toko-ni.html"
+        },
+        {
+          "n": 114,
+          "front": "achoo",
+          "back": "ハクション（くしゃみの音）（感嘆詞）。メモ：英語のくしゃみは Achoo! と書く。。例：Achoo!（ハクション！）",
+          "kaisetsu": "/english/nande-konna-toko-ni.html"
+        },
+        {
+          "n": 115,
+          "front": "bliss",
+          "back": "至福、この上ない幸せ（名詞）。メモ：pure bliss で「まさに至福」。日なたぼっこの気持ちよさ。。例：...Pure bliss, that's what this is.（…ごくらくだし）",
+          "kaisetsu": "/english/hinatabokko-no-tokuseki.html"
+        },
+        {
+          "n": 116,
+          "front": "cleanup",
+          "back": "大掃除、片づけ（名詞）。メモ：a big cleanup は「大掃除」。動詞 clean up からできた名詞。。例：We're doing a big cleanup today.（今日は大掃除するよ）",
+          "kaisetsu": "/english/osoji-kara-kakurerushi.html"
+        },
+        {
+          "n": 117,
+          "front": "comfy",
+          "back": "居心地のよい（形容詞）。メモ：comfortable のくだけた言い方。日常会話でよく使う。。例：...This spot is comfy.（…ここ、落ち着くし）",
+          "kaisetsu": "/english/mikan-no-hako-saiko.html"
+        },
+        {
+          "n": 118,
+          "front": "credit",
+          "back": "クレジット（映画のスタッフ表示）（名詞）。メモ：End credits は「エンドロール」。映画の終わりのスタッフ字幕。。例：End credits（エンドロール）",
+          "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
+        },
+        {
+          "n": 119,
+          "front": "flip",
+          "back": "ひっくり返る、裏返す（動詞）。メモ：葉っぱの船が Flip...（クルッ）と転覆する場面。。例：Flip...（クルッ）",
+          "kaisetsu": "/english/happa-no-fune-shukkou.html"
+        },
+        {
+          "n": 120,
+          "front": "fog",
+          "back": "霧、くもり（名詞／動詞）。メモ：fogged up は「（窓が）くもった」。熟語 fog up。。例：...It's all fogged up.（…くもってるし）",
+          "kaisetsu": "/english/mado-ni-nikukyu-stamp.html"
+        },
+        {
+          "n": 121,
+          "front": "mikan",
+          "back": "みかん（名詞）。メモ：日本語のみかんがそのまま英語になった言葉。。例：The mikan oranges are here.（みかん、届いたよ）",
+          "kaisetsu": "/english/mikan-no-hako-saiko.html"
+        },
+        {
+          "n": 122,
+          "front": "nisa",
+          "back": "NISA（少額投資非課税制度）（名詞）。メモ：日本の投資のしくみの名前。そのまま英語の文に出てくる。。例：Should I start one of those NISA things everyone's into? Not that I care.（最近流行りのNISA始めるか、興味ないけど）",
+          "kaisetsu": "/english/nisa-hajimeta.html"
+        },
+        {
+          "n": 123,
+          "front": "prime",
+          "back": "最上の、第一の（形容詞）。メモ：the prime seat は「特等席」。prime は「最も重要な」の意味。。例：...This is the prime seat, right here.（…ここが、特等席だし）",
+          "kaisetsu": "/english/hinatabokko-no-tokuseki.html"
+        },
+        {
+          "n": 124,
+          "front": "whatever",
+          "back": "どうでもいい、なんでも（代名詞／感嘆詞）。メモ：…Whatever. は「…どうでもいいし」とそっけなく返す口語表現。。例：...Huh. Whatever.（…ふーん、だし）",
+          "kaisetsu": "/english/atarashii-omocha.html"
+        }
+      ],
+      "subject": "英語（おまけ・4コマ）"
+    },
+    {
+      "id": "eigo-level1",
+      "title": "英単語レベル1（中学生レベル・84語）",
+      "cards": [
+        {
+          "n": 1,
+          "front": "movie",
+          "back": "映画（名詞）。例：...Trailers are part of the movie, too.（…予告も、映画のうちだし）",
+          "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
+        },
+        {
+          "n": 2,
+          "front": "go",
+          "back": "行く（動詞）。メモ：went は go の過去形、gone は過去分詞。go up で「上がる」。。例：...Five more minutes, then I'll go.（…あと5ふんしたら、いくし）",
+          "kaisetsu": "/english/furokyan.html"
+        },
+        {
+          "n": 3,
+          "front": "okay",
+          "back": "よい、いいよ（形容詞／感嘆詞）。メモ：文末の okay? は「〜ね？」と確認する言い方。。例：...Fine. I'll get in, okay?（…しょうがない、入りますよ）",
+          "kaisetsu": "/english/furokyan.html"
+        },
+        {
+          "n": 4,
+          "front": "paguo",
+          "back": "ぱぐお（このサイトのマスコット犬の名前）（固有名詞）。メモ：白くて丸いパグのキャラクター。しっぽが正直なのが特徴。。例：Paguo, want a treat?（ぱぐお、おやつ食べる？）",
+          "kaisetsu": "/english/shippo-seijitsu.html"
+        },
+        {
+          "n": 5,
+          "front": "today",
+          "back": "今日（名詞／副詞）。例：It's raining, so no walk today, okay?（雨だから、今日のおさんぽはなしね）",
+          "kaisetsu": "/english/ame-no-hi-wa-denai.html"
+        },
+        {
+          "n": 6,
+          "front": "anything",
+          "back": "何か、（否定で）何も（代名詞）。メモ：or anything は「とか、そういうの」とぼかす言い方。。例：...It's not like I was expecting anything.（…べつに、なにも求めてないし）",
+          "kaisetsu": "/english/kaerimichi-mo-eiga.html"
+        },
+        {
+          "n": 7,
+          "front": "bad",
+          "back": "悪い（形容詞）。メモ：isn&#x27;t bad で「悪くない」。否定と合わせると褒め言葉になる。。例：...Once in a while isn't bad, I guess.（…たまには、いいし）",
+          "kaisetsu": "/english/osanpo-ikitakunaishi.html"
+        },
+        {
+          "n": 8,
+          "front": "care",
+          "back": "気にする、世話（する）（動詞／名詞）。メモ：I don&#x27;t care は「気にしない」。take care of 〜 は「〜の世話をする」。。例：...I don't need one. Not that I care.（…べつに、いらないし）",
+          "kaisetsu": "/english/shippo-seijitsu.html"
+        },
+        {
+          "n": 9,
+          "front": "get",
+          "back": "〜になる、手に入れる（動詞）。メモ：get in は「（おふろに）入る」、get late は「遅くなる」。場面で意味が変わる万能動詞。。例：...Fine. I'll get in, okay?（…しょうがない、入りますよ）",
+          "kaisetsu": "/english/furokyan.html"
+        },
+        {
+          "n": 10,
+          "front": "time",
+          "back": "時間、〜の時間（名詞）。メモ：dinner time（ごはんの時間）のように「○○の時間」と使われることが多い。。例：Paguo, bath time.（ぱぐお、おふろ入るよ）",
+          "kaisetsu": "/english/furokyan.html"
+        },
+        {
+          "n": 11,
+          "front": "wait",
+          "back": "待つ（動詞）。メモ：Just wait は「ちょっと待って」。。例：Just wait a little longer, okay?（ちょっと待っててね）",
+          "kaisetsu": "/english/gohan-mada.html"
+        },
+        {
+          "n": 12,
+          "front": "cold",
+          "back": "寒い、寒さ（形容詞／名詞）。メモ：the cold と名詞になると「寒さ」。。例：...Not a fan of the cold, that's all.（…さむいの、にがてだし）",
+          "kaisetsu": "/english/hatsuyuki-samuishi.html"
+        },
+        {
+          "n": 13,
+          "front": "day",
+          "back": "日、一日（名詞）。メモ：Tomorrow&#x27;s vet day のように「○○の日」とも使う。。例：...On rainy days, I don't go out.（…雨の日は、でない）",
+          "kaisetsu": "/english/ame-no-hi-wa-denai.html"
+        },
+        {
+          "n": 14,
+          "front": "fine",
+          "back": "よい、申し分ない（形容詞）。メモ：文頭の Fine. は「しょうがない、いいよ」のニュアンス。。例：...Fine. I'll get in, okay?（…しょうがない、入りますよ）",
+          "kaisetsu": "/english/furokyan.html"
+        },
+        {
+          "n": 15,
+          "front": "later",
+          "back": "あとで、〜の後（副詞）。メモ：Three hours later（3時間後）のように時間を飛ばす合図。。例：One hour later（1時間後）",
+          "kaisetsu": "/english/furokyan.html"
+        },
+        {
+          "n": 16,
+          "front": "sleep",
+          "back": "眠る（動詞）。メモ：sleeping は sleep の進行形。。例：...I'm not checking it. And I'm sleeping just fine.（…べつに、見てないし ぐっすり眠れてるし）",
+          "kaisetsu": "/english/nisa-hajimeta.html"
+        },
+        {
+          "n": 17,
+          "front": "want",
+          "back": "ほしい、〜したい（動詞）。メモ：want a treat? は「おやつ食べる？」という誘いの形。。例：Paguo, want a treat?（ぱぐお、おやつ食べる？）",
+          "kaisetsu": "/english/shippo-seijitsu.html"
+        },
+        {
+          "n": 18,
+          "front": "already",
+          "back": "もう、すでに（副詞）。メモ：It&#x27;s already gone は「もう無くなった」。。例：...It's already gone.（…もう、ないし）",
+          "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
+        },
+        {
+          "n": 19,
+          "front": "big",
+          "back": "大きい（形容詞）。メモ：a big cleanup は「大掃除」。。例：We're doing a big cleanup today.（今日は大掃除するよ）",
+          "kaisetsu": "/english/osoji-kara-kakurerushi.html"
+        },
+        {
+          "n": 20,
+          "front": "do",
+          "back": "する（動詞）。メモ：We&#x27;re doing 〜 は「〜をしているところ」。。例：...It does look good on me, though.（…似合ってるし）",
+          "kaisetsu": "/english/muffler-makaretashi.html"
+        },
+        {
+          "n": 21,
+          "front": "him",
+          "back": "彼を、彼に（代名詞）。例：...Not like I'm worried about him or anything.（…心配じゃ、ないし）",
+          "kaisetsu": "/english/aitsu-sentaku-chu.html"
+        },
+        {
+          "n": 22,
+          "front": "home",
+          "back": "家（へ）、うち（名詞／副詞）。メモ：the long way home は「遠回りして家へ」。。例：Guess I'll take the long way home today.（今日は少し、遠回りして、帰るか）",
+          "kaisetsu": "/english/nande-konna-toko-ni.html"
+        },
+        {
+          "n": 23,
+          "front": "hour",
+          "back": "時間（60分）（名詞）。メモ：One hour later は物語の「1時間後」。later とセットで覚える。。例：One hour later（1時間後）",
+          "kaisetsu": "/english/furokyan.html"
+        },
+        {
+          "n": 24,
+          "front": "long",
+          "back": "長い（形容詞）。メモ：longer は long の比較級「より長い」。。例：Just wait a little longer, okay?（ちょっと待っててね）",
+          "kaisetsu": "/english/gohan-mada.html"
+        },
+        {
+          "n": 25,
+          "front": "look",
+          "back": "見る、〜に見える（動詞）。メモ：look like 〜 は「〜みたい」、look good on 人 は「（人に）似合う」。。例：...It does look good on me, though.（…似合ってるし）",
+          "kaisetsu": "/english/muffler-makaretashi.html"
+        },
+        {
+          "n": 26,
+          "front": "new",
+          "back": "新しい（形容詞）。例：I bought you a new toy.（新しいおもちゃ、買ってきたよ）",
+          "kaisetsu": "/english/atarashii-omocha.html"
+        },
+        {
+          "n": 27,
+          "front": "popcorn",
+          "back": "ポップコーン（名詞）。例：...The popcorn's just a side thing, anyway.（…べつに、ついでだし）",
+          "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
+        },
+        {
+          "n": 28,
+          "front": "see",
+          "back": "見る、分かる（動詞）。メモ：See? は「ほらね？」と相手に念を押す言い方。。例：...See? It went up.（…ほら、上がったし）",
+          "kaisetsu": "/english/nisa-hajimeta.html"
+        },
+        {
+          "n": 29,
+          "front": "start",
+          "back": "始まる、始める（動詞）。メモ：The movie starts は「映画が始まる」。。例：The movie starts（本編開始）",
+          "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
+        },
+        {
+          "n": 30,
+          "front": "tail",
+          "back": "しっぽ（名詞）。メモ：Blame my tail. は「しっぽのせいにして」という言い訳の表現。。例：...Blame my tail.（…しっぽのせいだし）",
+          "kaisetsu": "/english/shippo-seijitsu.html"
+        },
+        {
+          "n": 31,
+          "front": "thing",
+          "back": "こと、もの（名詞）。メモ：具体的な名前をぼかしたいときに使う便利な語。。例：...The popcorn's just a side thing, anyway.（…べつに、ついでだし）",
+          "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
+        },
+        {
+          "n": 32,
+          "front": "think",
+          "back": "思う、考える（動詞）。メモ：I think 〜 は「〜だと思う」。I&#x27;m still thinking は「まだ考え続けている」。。例：...It's not like I'm still thinking about the movie.（…べつに、余韻とか、ないし）",
+          "kaisetsu": "/english/kaerimichi-mo-eiga.html"
+        },
+        {
+          "n": 33,
+          "front": "three",
+          "back": "3（数）（名詞）。例：Three hours later（3時間後）",
+          "kaisetsu": "/english/orusuban-no-pro.html"
+        },
+        {
+          "n": 34,
+          "front": "tomorrow",
+          "back": "明日（名詞／副詞）。メモ：Tomorrow&#x27;s vet day は「明日は病院の日」。。例：Tomorrow's vet day.（明日は病院の日だよ）",
+          "kaisetsu": "/english/carry-case-no-kehai.html"
+        },
+        {
+          "n": 35,
+          "front": "walk",
+          "back": "散歩、歩く（名詞／動詞）。メモ：go for a walk / time for a walk で「散歩の時間」。。例：Paguo, time for a walk.（ぱぐお、おさんぽ行くよ）",
+          "kaisetsu": "/english/osanpo-ikitakunaishi.html"
+        },
+        {
+          "n": 36,
+          "front": "way",
+          "back": "道、方法（名詞）。メモ：the long way は「遠回り」。近い way ではなく長い way。。例：Guess I'll take the long way home today.（今日は少し、遠回りして、帰るか）",
+          "kaisetsu": "/english/nande-konna-toko-ni.html"
+        },
+        {
+          "n": 37,
+          "front": "yet",
+          "back": "まだ（〜ない）（副詞）。メモ：not yet は「まだ〜ない」。Not yet? は「まだ？」の催促。。例：...Not yet?（…まだ？）",
+          "kaisetsu": "/english/gohan-mada.html"
+        },
+        {
+          "n": 38,
+          "front": "art",
+          "back": "芸術（名詞）。メモ：It&#x27;s art. は「これは芸術だ」。窓の肉球スタンプも芸術、らしい。。例：...It's art.（…芸術だし）",
+          "kaisetsu": "/english/mado-ni-nikukyu-stamp.html"
+        },
+        {
+          "n": 39,
+          "front": "bath",
+          "back": "おふろ、入浴（名詞）。メモ：bath time で「おふろの時間」。。例：Paguo, bath time.（ぱぐお、おふろ入るよ）",
+          "kaisetsu": "/english/furokyan.html"
+        },
+        {
+          "n": 40,
+          "front": "best",
+          "back": "一番よい、最高の（形容詞）。メモ：the best で「一番の」。good の最上級。。例：...This one's the best.（…これが、いいし）",
+          "kaisetsu": "/english/atarashii-omocha.html"
+        },
+        {
+          "n": 41,
+          "front": "boat",
+          "back": "船、ボート（名詞）。例：...It looks like a boat.（…船みたいだし）",
+          "kaisetsu": "/english/happa-no-fune-shukkou.html"
+        },
+        {
+          "n": 42,
+          "front": "box",
+          "back": "箱（名詞）。例：...It's not like I care about the box.（…箱には、興味ないし）",
+          "kaisetsu": "/english/mikan-no-hako-saiko.html"
+        },
+        {
+          "n": 43,
+          "front": "buy",
+          "back": "買う（動詞）。メモ：bought は buy の過去形。。例：I bought you a new toy.（新しいおもちゃ、買ってきたよ）",
+          "kaisetsu": "/english/atarashii-omocha.html"
+        },
+        {
+          "n": 44,
+          "front": "clean",
+          "back": "きれいな、きれいにする（形容詞／動詞）。メモ：get all clean で「すっかりきれいになる」。。例：...It got all clean.（…きれいに、なったし）",
+          "kaisetsu": "/english/osoji-kara-kakurerushi.html"
+        },
+        {
+          "n": 45,
+          "front": "come",
+          "back": "来る、出てくる（動詞）。メモ：come out は「出てくる」。。例：...No reason to come out, that's all.（…出る理由が、ないし）",
+          "kaisetsu": "/english/kotatsu-kara-derarenai.html"
+        },
+        {
+          "n": 46,
+          "front": "corner",
+          "back": "角、コーナー（名詞）。メモ：around the corner は「角のあたり」。。例：...In a movie, we'd meet right around this corner.（…映画なら、この角で、出会うし）",
+          "kaisetsu": "/english/kaerimichi-mo-eiga.html"
+        },
+        {
+          "n": 47,
+          "front": "different",
+          "back": "違う、異なる（形容詞）。例：...He smells different now.（…におい、変わったし）",
+          "kaisetsu": "/english/aitsu-sentaku-chu.html"
+        },
+        {
+          "n": 48,
+          "front": "dinner",
+          "back": "夕ごはん（名詞）。メモ：dinner time は「ごはんの時間」。。例：Paguo, dinner time.（ぱぐお、ごはんだよ）",
+          "kaisetsu": "/english/kotatsu-kara-derarenai.html"
+        },
+        {
+          "n": 49,
+          "front": "end",
+          "back": "終わり、終わる（名詞／動詞）。メモ：End credits は映画の「エンドロール（終わりの字幕）」。。例：End credits（エンドロール）",
+          "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
+        },
+        {
+          "n": 50,
+          "front": "everyone",
+          "back": "みんな、全員（代名詞）。メモ：everyone&#x27;s into 〜 は「みんなが〜にハマっている」。。例：Should I start one of those NISA things everyone's into? Not that I care.（最近流行りのNISA始めるか、興味ないけど）",
+          "kaisetsu": "/english/nisa-hajimeta.html"
+        },
+        {
+          "n": 51,
+          "front": "five",
+          "back": "5（数）（名詞）。例：...Five more minutes, then I'll go.（…あと5ふんしたら、いくし）",
+          "kaisetsu": "/english/furokyan.html"
+        },
+        {
+          "n": 52,
+          "front": "happy",
+          "back": "うれしい、幸せな（形容詞）。メモ：I&#x27;m not happy about it は「納得していない」。。例：...I'll go, but I'm not happy about it.（…行くけど、納得してないし）",
+          "kaisetsu": "/english/carry-case-no-kehai.html"
+        },
+        {
+          "n": 53,
+          "front": "hear",
+          "back": "聞こえる、聞く（動詞）。メモ：Didn&#x27;t hear that. は「聞こえなかったことにする」の言い方。。例：...Didn't hear that.（…きこえないし）",
+          "kaisetsu": "/english/carry-case-no-kehai.html"
+        },
+        {
+          "n": 54,
+          "front": "help",
+          "back": "手伝う、助ける（動詞）。例：...I'm not helping.（…手伝わないし）",
+          "kaisetsu": "/english/osoji-kara-kakurerushi.html"
+        },
+        {
+          "n": 55,
+          "front": "house",
+          "back": "家（名詞）。メモ：take care of the house は「家のことをよろしく＝留守番してね」。。例：I'm heading out. Take care of the house, okay?（行ってくるね。お留守番、よろしく）",
+          "kaisetsu": "/english/orusuban-no-pro.html"
+        },
+        {
+          "n": 56,
+          "front": "kid",
+          "back": "子ども（名詞）。メモ：I&#x27;m not a kid は「子どもじゃない」。少し意地っ張りな言い方。。例：...I'm not a kid, you know.（…子供じゃ、ないし）",
+          "kaisetsu": "/english/muffler-makaretashi.html"
+        },
+        {
+          "n": 57,
+          "front": "know",
+          "back": "知っている（動詞）。メモ：you know は「ほら、〜でしょ」と念を押す口癖。。例：...I'm not a kid, you know.（…子供じゃ、ないし）",
+          "kaisetsu": "/english/muffler-makaretashi.html"
+        },
+        {
+          "n": 58,
+          "front": "late",
+          "back": "遅い（形容詞）。メモ：get late で「遅くなる」。。例：I'm getting way too late.（遅くなりすぎちゃったし）",
+          "kaisetsu": "/english/nande-konna-toko-ni.html"
+        },
+        {
+          "n": 59,
+          "front": "little",
+          "back": "少し、小さい（形容詞）。メモ：a little longer で「もう少し長く」。。例：Just wait a little longer, okay?（ちょっと待っててね）",
+          "kaisetsu": "/english/gohan-mada.html"
+        },
+        {
+          "n": 60,
+          "front": "meet",
+          "back": "会う、出会う（動詞）。例：...In a movie, we'd meet right around this corner.（…映画なら、この角で、出会うし）",
+          "kaisetsu": "/english/kaerimichi-mo-eiga.html"
+        },
+        {
+          "n": 61,
+          "front": "minute",
+          "back": "分（時間の単位）（名詞）。メモ：Five more minutes で「あと5分」。more は「あと〜」の感じ。。例：...Five more minutes, then I'll go.（…あと5ふんしたら、いくし）",
+          "kaisetsu": "/english/furokyan.html"
+        },
+        {
+          "n": 62,
+          "front": "move",
+          "back": "動く、移る（動詞）。メモ：It moved. は「（日なたが）動いた」。。例：...Huh. It moved.（…あれ、だし）",
+          "kaisetsu": "/english/hinatabokko-no-tokuseki.html"
+        },
+        {
+          "n": 63,
+          "front": "need",
+          "back": "必要とする（動詞）。メモ：I don&#x27;t need one は「いらない」。。例：...I don't need one. Not that I care.（…べつに、いらないし）",
+          "kaisetsu": "/english/shippo-seijitsu.html"
+        },
+        {
+          "n": 64,
+          "front": "now",
+          "back": "今（副詞）。例：...He smells different now.（…におい、変わったし）",
+          "kaisetsu": "/english/aitsu-sentaku-chu.html"
+        },
+        {
+          "n": 65,
+          "front": "open",
+          "back": "開いている、開ける（形容詞／動詞）。メモ：This spot was open は「この場所が空いていた」。。例：...This spot was open, that's all.（…ここ、空いてたし）",
+          "kaisetsu": "/english/amaetai-kedo-ienai.html"
+        },
+        {
+          "n": 66,
+          "front": "orange",
+          "back": "みかん、オレンジ（名詞）。メモ：mikan oranges は「みかん」のこと。。例：The mikan oranges are here.（みかん、届いたよ）",
+          "kaisetsu": "/english/mikan-no-hako-saiko.html"
+        },
+        {
+          "n": 67,
+          "front": "part",
+          "back": "部分、一部（名詞）。メモ：part of 〜 で「〜の一部」。。例：...Trailers are part of the movie, too.（…予告も、映画のうちだし）",
+          "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
+        },
+        {
+          "n": 68,
+          "front": "play",
+          "back": "遊ぶ（動詞）。例：...It's not like I'm playing or anything.（…べつに、遊んでないし）",
+          "kaisetsu": "/english/mado-ni-nikukyu-stamp.html"
+        },
+        {
+          "n": 69,
+          "front": "rain",
+          "back": "雨、雨が降る（名詞／動詞）。メモ：It&#x27;s raining は「雨が降っている」。。例：It's raining, so no walk today, okay?（雨だから、今日のおさんぽはなしね）",
+          "kaisetsu": "/english/ame-no-hi-wa-denai.html"
+        },
+        {
+          "n": 70,
+          "front": "rainy",
+          "back": "雨の（形容詞）。メモ：rainy days は「雨の日々」。。例：...On rainy days, I don't go out.（…雨の日は、でない）",
+          "kaisetsu": "/english/ame-no-hi-wa-denai.html"
+        },
+        {
+          "n": 71,
+          "front": "reason",
+          "back": "理由（名詞）。メモ：No reason to 〜 は「〜する理由がない」。。例：...No reason to come out, that's all.（…出る理由が、ないし）",
+          "kaisetsu": "/english/kotatsu-kara-derarenai.html"
+        },
+        {
+          "n": 72,
+          "front": "seat",
+          "back": "席、座る場所（名詞）。例：...This is the prime seat, right here.（…ここが、特等席だし）",
+          "kaisetsu": "/english/hinatabokko-no-tokuseki.html"
+        },
+        {
+          "n": 73,
+          "front": "second",
+          "back": "秒（名詞）。メモ：Three seconds later は「3秒後」。話のオチの合図。。例：Three seconds later（3秒後）",
+          "kaisetsu": "/english/neochi-sanbyo-mae.html"
+        },
+        {
+          "n": 74,
+          "front": "side",
+          "back": "わき、横、ついでのもの（名詞）。メモ：a side thing は「ついでのもの」という意味で登場。。例：...The popcorn's just a side thing, anyway.（…べつに、ついでだし）",
+          "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
+        },
+        {
+          "n": 75,
+          "front": "smell",
+          "back": "においがする（動詞）。メモ：smell different は「いつもと違うにおいがする」。。例：...He smells different now.（…におい、変わったし）",
+          "kaisetsu": "/english/aitsu-sentaku-chu.html"
+        },
+        {
+          "n": 76,
+          "front": "snow",
+          "back": "雪、雪が降る（名詞／動詞）。メモ：It&#x27;s snowing は「雪が降っている」。。例：Paguo, it's snowing.（ぱぐお、雪だよ）",
+          "kaisetsu": "/english/hatsuyuki-samuishi.html"
+        },
+        {
+          "n": 77,
+          "front": "some",
+          "back": "いくつかの（代名詞）。メモ：some popcorn は「ポップコーン（を少し）」。。例：Huh? I think I just stepped on some popcorn.（え、なんかポップコーン踏んじゃったんだけど）",
+          "kaisetsu": "/english/nande-konna-toko-ni.html"
+        },
+        {
+          "n": 78,
+          "front": "step",
+          "back": "踏む、一歩進む（動詞）。メモ：step on 〜 で「〜を踏む」。。例：Huh? I think I just stepped on some popcorn.（え、なんかポップコーン踏んじゃったんだけど）",
+          "kaisetsu": "/english/nande-konna-toko-ni.html"
+        },
+        {
+          "n": 79,
+          "front": "those",
+          "back": "あれら、それら（代名詞）。メモ：one of those 〜 で「ああいう〜のひとつ」。。例：Should I start one of those NISA things everyone's into? Not that I care.（最近流行りのNISA始めるか、興味ないけど）",
+          "kaisetsu": "/english/nisa-hajimeta.html"
+        },
+        {
+          "n": 80,
+          "front": "toy",
+          "back": "おもちゃ（名詞）。例：I bought you a new toy.（新しいおもちゃ、買ってきたよ）",
+          "kaisetsu": "/english/atarashii-omocha.html"
+        },
+        {
+          "n": 81,
+          "front": "war",
+          "back": "戦争、戦い（名詞）。メモ：ブラッシングを戦いにたとえた大げさな表現。。例：...This is war.（…戦いだし）",
+          "kaisetsu": "/english/kankoki-wa-tatakai.html"
+        },
+        {
+          "n": 82,
+          "front": "wash",
+          "back": "洗う（動詞）。例：I'm washing that one today, okay?（今日はあれ、洗うね）",
+          "kaisetsu": "/english/aitsu-sentaku-chu.html"
+        },
+        {
+          "n": 83,
+          "front": "win",
+          "back": "勝つ（動詞）。メモ：I win. は「勝った」。。例：...I win.（…勝ったし）",
+          "kaisetsu": "/english/kankoki-wa-tatakai.html"
+        },
+        {
+          "n": 84,
+          "front": "worried",
+          "back": "心配している（形容詞）。メモ：worried about 〜 で「〜が心配」。。例：...Not like I'm worried about him or anything.（…心配じゃ、ないし）",
+          "kaisetsu": "/english/aitsu-sentaku-chu.html"
+        }
+      ],
+      "subject": "英語（おまけ・4コマ）"
+    },
+    {
+      "id": "eigo-level2",
+      "title": "英単語レベル2（高校生・大学受験レベル・28語）",
+      "cards": [
+        {
+          "n": 1,
+          "front": "guess",
+          "back": "推測する、〜だと思う（動詞）。メモ：I guess は「たぶん〜だと思う」。断言をやわらげる言い方。。例：...Once in a while isn't bad, I guess.（…たまには、いいし）",
+          "kaisetsu": "/english/osanpo-ikitakunaishi.html"
+        },
+        {
+          "n": 2,
+          "front": "still",
+          "back": "まだ、それでも（副詞）。メモ：still thinking は「まだ考え続けている」。。例：...It's not like I'm still thinking about the movie.（…べつに、余韻とか、ないし）",
+          "kaisetsu": "/english/kaerimichi-mo-eiga.html"
+        },
+        {
+          "n": 3,
+          "front": "though",
+          "back": "だけれど、でも（接続詞／副詞）。メモ：文末の though は「でもね」と軽く付け足す口語表現。。例：...This is heaven, though.（…ごくらくだし）",
+          "kaisetsu": "/english/furokyan.html"
+        },
+        {
+          "n": 4,
+          "front": "expect",
+          "back": "期待する、予期する（動詞）。メモ：expecting anything は「何か（いいこと）を期待する」。。例：...It's not like I was expecting anything.（…べつに、なにも求めてないし）",
+          "kaisetsu": "/english/kaerimichi-mo-eiga.html"
+        },
+        {
+          "n": 5,
+          "front": "head",
+          "back": "向かう（動詞）。メモ：I&#x27;m heading out は「出かけるところ」。head out で「出発する」。。例：I'm heading out. Take care of the house, okay?（行ってくるね。お留守番、よろしく）",
+          "kaisetsu": "/english/orusuban-no-pro.html"
+        },
+        {
+          "n": 6,
+          "front": "sail",
+          "back": "航海する、出航（動詞／名詞）。メモ：Set sail!! は「出航！」の命令文。。例：Set sail!!（出航ーー！！）",
+          "kaisetsu": "/english/happa-no-fune-shukkou.html"
+        },
+        {
+          "n": 7,
+          "front": "spot",
+          "back": "場所、地点（名詞）。メモ：This spot は「この場所」。お気に入りの場所を指すときに使う。。例：...This spot was open, that's all.（…ここ、空いてたし）",
+          "kaisetsu": "/english/amaetai-kedo-ienai.html"
+        },
+        {
+          "n": 8,
+          "front": "take",
+          "back": "取る、（take care of で）世話をする（動詞）。メモ：take care of the house で「家のことを引き受ける＝留守番する」。。例：I'm heading out. Take care of the house, okay?（行ってくるね。お留守番、よろしく）",
+          "kaisetsu": "/english/orusuban-no-pro.html"
+        },
+        {
+          "n": 9,
+          "front": "trailer",
+          "back": "予告編（名詞）。メモ：映画の trailer は「予告編」。複数形 Trailers で登場。。例：Trailers（予告編）",
+          "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
+        },
+        {
+          "n": 10,
+          "front": "anyway",
+          "back": "とにかく、どうせ（副詞）。メモ：話をまとめる・切り上げるときの「とにかく」。。例：...The popcorn's just a side thing, anyway.（…べつに、ついでだし）",
+          "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
+        },
+        {
+          "n": 11,
+          "front": "asleep",
+          "back": "眠って（形容詞）。メモ：not asleep yet は「まだ寝ていない」。。例：...I'm not asleep yet.（…まだ、ねてないし）",
+          "kaisetsu": "/english/neochi-sanbyo-mae.html"
+        },
+        {
+          "n": 12,
+          "front": "attention",
+          "back": "注意、注目（名詞）。メモ：want attention は「かまってほしい」。。例：...It's not like I want attention or anything...（…べつに、かまってほしいわけじゃ…）",
+          "kaisetsu": "/english/amaetai-kedo-ienai.html"
+        },
+        {
+          "n": 13,
+          "front": "blame",
+          "back": "せいにする（動詞）。メモ：Blame my tail. は「しっぽのせいにして」。命令文の形。。例：...Blame my tail.（…しっぽのせいだし）",
+          "kaisetsu": "/english/shippo-seijitsu.html"
+        },
+        {
+          "n": 14,
+          "front": "brush",
+          "back": "ブラシをかける（動詞）。メモ：brushing day は「ブラッシングの日」。。例：Today's brushing day.（今日はブラッシングの日だよ）",
+          "kaisetsu": "/english/kankoki-wa-tatakai.html"
+        },
+        {
+          "n": 15,
+          "front": "check",
+          "back": "確かめる、見る（動詞）。メモ：値動きを check する＝「確認する」。。例：...I'm not checking it. And I'm sleeping just fine.（…べつに、見てないし ぐっすり眠れてるし）",
+          "kaisetsu": "/english/nisa-hajimeta.html"
+        },
+        {
+          "n": 16,
+          "front": "even",
+          "back": "〜でさえ、〜でも（副詞）。メモ：even good は「（思ったより）よかった」。強調の副詞。。例：...It's not like the movie was even good.（…べつに、面白くなかったし）",
+          "kaisetsu": "/english/nande-konna-toko-ni.html"
+        },
+        {
+          "n": 17,
+          "front": "fan",
+          "back": "ファン、〜好き（名詞）。メモ：be a fan of 〜 は「〜が好き」、not a fan of 〜 は「〜は苦手」。。例：...Not a fan of the cold, that's all.（…さむいの、にがてだし）",
+          "kaisetsu": "/english/hatsuyuki-samuishi.html"
+        },
+        {
+          "n": 18,
+          "front": "heaven",
+          "back": "天国、極楽（名詞）。メモ：おふろの気持ちよさを heaven（極楽）と表現。。例：...This is heaven, though.（…ごくらくだし）",
+          "kaisetsu": "/english/furokyan.html"
+        },
+        {
+          "n": 19,
+          "front": "once",
+          "back": "一度、かつて（副詞）。メモ：once in a while は熟語で「たまには」。。例：...Once in a while isn't bad, I guess.（…たまには、いいし）",
+          "kaisetsu": "/english/osanpo-ikitakunaishi.html"
+        },
+        {
+          "n": 20,
+          "front": "panic",
+          "back": "あわてる、パニックになる（動詞）。メモ：I&#x27;m not panicking は「焦ってない」。現在進行形で否定するのがポイント。。例：...I'm not panicking. Not at all.（…べつに、焦ってないし）",
+          "kaisetsu": "/english/nisa-hajimeta.html"
+        },
+        {
+          "n": 21,
+          "front": "pro",
+          "back": "プロ、専門家（名詞）。メモ：a pro at 〜 で「〜のプロ」。。例：...I'm a pro at this.（…プロだし）",
+          "kaisetsu": "/english/orusuban-no-pro.html"
+        },
+        {
+          "n": 22,
+          "front": "pure",
+          "back": "純粋な、まさに〜（形容詞）。メモ：pure bliss で「まさに至福」。。例：...Pure bliss, that's what this is.（…ごくらくだし）",
+          "kaisetsu": "/english/hinatabokko-no-tokuseki.html"
+        },
+        {
+          "n": 23,
+          "front": "scarf",
+          "back": "マフラー、スカーフ（名詞）。例：It's cold, so I'll wrap a scarf on you, okay?（寒いからマフラー巻くね）",
+          "kaisetsu": "/english/muffler-makaretashi.html"
+        },
+        {
+          "n": 24,
+          "front": "sink",
+          "back": "沈む（動詞）。メモ：sank は sink の過去形。。例：...It sank.（…沈んだし）",
+          "kaisetsu": "/english/happa-no-fune-shukkou.html"
+        },
+        {
+          "n": 25,
+          "front": "smooth",
+          "back": "順調な、なめらかな（形容詞）。メモ：smooth sailing は「順調な航海」から「物事が順調」の意味。。例：...Smooth sailing.（…いい航海だし）",
+          "kaisetsu": "/english/happa-no-fune-shukkou.html"
+        },
+        {
+          "n": 26,
+          "front": "treat",
+          "back": "おやつ、ごほうび（名詞）。メモ：ペットへの treat は「おやつ」。人には「ごほうび」の意味でも使う。。例：Paguo, want a treat?（ぱぐお、おやつ食べる？）",
+          "kaisetsu": "/english/shippo-seijitsu.html"
+        },
+        {
+          "n": 27,
+          "front": "vet",
+          "back": "獣医、動物病院（名詞）。メモ：veterinarian（獣医）の短い言い方。。例：Tomorrow's vet day.（明日は病院の日だよ）",
+          "kaisetsu": "/english/carry-case-no-kehai.html"
+        },
+        {
+          "n": 28,
+          "front": "wrap",
+          "back": "包む、巻く（動詞）。メモ：wrap a scarf は「マフラーを巻く」。。例：It's cold, so I'll wrap a scarf on you, okay?（寒いからマフラー巻くね）",
+          "kaisetsu": "/english/muffler-makaretashi.html"
+        }
+      ],
+      "subject": "英語（おまけ・4コマ）"
+    },
+    {
+      "id": "eigo-level3",
+      "title": "英単語レベル3（受験レベル以上・くだけた表現・12語）",
+      "cards": [
+        {
+          "n": 1,
+          "front": "huh",
+          "back": "は？、へ？（感嘆詞）。メモ：驚いたり聞き返したりするときの声。…Huh. は「ふーん」の感じにも。。例：Huh? I think I just stepped on some popcorn.（え、なんかポップコーン踏んじゃったんだけど）",
+          "kaisetsu": "/english/nande-konna-toko-ni.html"
+        },
+        {
+          "n": 2,
+          "front": "achoo",
+          "back": "ハクション（くしゃみの音）（感嘆詞）。メモ：英語のくしゃみは Achoo! と書く。。例：Achoo!（ハクション！）",
+          "kaisetsu": "/english/nande-konna-toko-ni.html"
+        },
+        {
+          "n": 3,
+          "front": "bliss",
+          "back": "至福、この上ない幸せ（名詞）。メモ：pure bliss で「まさに至福」。日なたぼっこの気持ちよさ。。例：...Pure bliss, that's what this is.（…ごくらくだし）",
+          "kaisetsu": "/english/hinatabokko-no-tokuseki.html"
+        },
+        {
+          "n": 4,
+          "front": "cleanup",
+          "back": "大掃除、片づけ（名詞）。メモ：a big cleanup は「大掃除」。動詞 clean up からできた名詞。。例：We're doing a big cleanup today.（今日は大掃除するよ）",
+          "kaisetsu": "/english/osoji-kara-kakurerushi.html"
+        },
+        {
+          "n": 5,
+          "front": "comfy",
+          "back": "居心地のよい（形容詞）。メモ：comfortable のくだけた言い方。日常会話でよく使う。。例：...This spot is comfy.（…ここ、落ち着くし）",
+          "kaisetsu": "/english/mikan-no-hako-saiko.html"
+        },
+        {
+          "n": 6,
+          "front": "credit",
+          "back": "クレジット（映画のスタッフ表示）（名詞）。メモ：End credits は「エンドロール」。映画の終わりのスタッフ字幕。。例：End credits（エンドロール）",
+          "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
+        },
+        {
+          "n": 7,
+          "front": "flip",
+          "back": "ひっくり返る、裏返す（動詞）。メモ：葉っぱの船が Flip...（クルッ）と転覆する場面。。例：Flip...（クルッ）",
+          "kaisetsu": "/english/happa-no-fune-shukkou.html"
+        },
+        {
+          "n": 8,
+          "front": "fog",
+          "back": "霧、くもり（名詞／動詞）。メモ：fogged up は「（窓が）くもった」。熟語 fog up。。例：...It's all fogged up.（…くもってるし）",
+          "kaisetsu": "/english/mado-ni-nikukyu-stamp.html"
+        },
+        {
+          "n": 9,
+          "front": "mikan",
+          "back": "みかん（名詞）。メモ：日本語のみかんがそのまま英語になった言葉。。例：The mikan oranges are here.（みかん、届いたよ）",
+          "kaisetsu": "/english/mikan-no-hako-saiko.html"
+        },
+        {
+          "n": 10,
+          "front": "nisa",
+          "back": "NISA（少額投資非課税制度）（名詞）。メモ：日本の投資のしくみの名前。そのまま英語の文に出てくる。。例：Should I start one of those NISA things everyone's into? Not that I care.（最近流行りのNISA始めるか、興味ないけど）",
+          "kaisetsu": "/english/nisa-hajimeta.html"
+        },
+        {
+          "n": 11,
+          "front": "prime",
+          "back": "最上の、第一の（形容詞）。メモ：the prime seat は「特等席」。prime は「最も重要な」の意味。。例：...This is the prime seat, right here.（…ここが、特等席だし）",
+          "kaisetsu": "/english/hinatabokko-no-tokuseki.html"
+        },
+        {
+          "n": 12,
+          "front": "whatever",
+          "back": "どうでもいい、なんでも（代名詞／感嘆詞）。メモ：…Whatever. は「…どうでもいいし」とそっけなく返す口語表現。。例：...Huh. Whatever.（…ふーん、だし）",
+          "kaisetsu": "/english/atarashii-omocha.html"
+        }
+      ],
+      "subject": "英語（おまけ・4コマ）"
+    }
+  ]
+};

@@ -1,0 +1,161 @@
+/* ぱぐおと受験 共通ストア
+   単語帳とゲームでコイン残高・学習統計を共有するための単一の保存先。
+   - 保存キー: paguo-juken-shared-v1（単語帳 paguo-juken-wordbook-v1 / ゲーム jukenSlotGameV1 とは別キー）
+   - コイン仕様は資格・ビジと整合: 裏面を開く+1（1カード1日1回）/ 覚えた初回+2 / 1周完走+5（勉強分は1日上限50）
+     ＋解説閲覧+1（1日上限10）
+   - 学習統計（覚えた・解説・完走の当日分と累計、ストリーク）もここで一元管理し、
+     ゲームのミッション判定はこの統計を読む。
+   - あいことば: 単語帳 JWB1- / ゲーム JSLT1- のどちらにも shared のスナップショットを含める。
+     旧形式（shared を含まない平坦なセーブ）の読み込みも受け付ける（後方互換）。 */
+(function () {
+  "use strict";
+  var KEY = "paguo-juken-shared-v1";
+  var EARN = { flip: 1, learned: 2, complete: 5, kaisetsu: 1 };
+  var CAP = { study: 50, kaisetsu: 10 };
+
+  function todayStr() {
+    var d = new Date();
+    return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate();
+  }
+  function fresh() {
+    return {
+      v: 1,
+      coins: 0,
+      earnDay: todayStr(), earnStudy: 0, earnKaisetsu: 0,
+      flipDay: todayStr(), flipKeys: [],       // 裏面+1 を付けたカード（当日分）
+      completeDay: todayStr(), completeKeys: [], // 完走+5 を付けた範囲（当日分）
+      statsDay: todayStr(),
+      stats: {
+        learned: 0, kaisetsu: 0, complete: 0,           // 当日分（ミッション用）
+        learnedTotal: 0, kaisetsuTotal: 0, completeTotal: 0,
+        marks: 0, marksMax: 0,  // 自作単語帳の★追加数（現在数と到達した最大数。ミッション判定は marksMax）
+        streak: 0, lastStudyDay: ""
+      }
+    };
+  }
+
+  var existed = false;
+  var S = fresh();
+  try {
+    var raw = localStorage.getItem(KEY);
+    if (raw) {
+      existed = true;
+      var parsed = JSON.parse(raw);
+      var f = fresh();
+      for (var k in f) if (typeof parsed[k] !== "undefined") f[k] = parsed[k];
+      f.stats = Object.assign(fresh().stats, parsed.stats || {});
+      S = f;
+    }
+  } catch (e) { /* ignore */ }
+
+  function save() {
+    try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* ignore */ }
+    paintCoins();
+  }
+  /* コイン残高を両ページで常に見える形にする（Ikeda優先事項 2026-12-07）。
+     [data-coin-balance] 要素へ現在残高を描く。勉強・消費のたびに save() 経由で更新される。 */
+  function paintCoins() {
+    try {
+      var els = document.querySelectorAll("[data-coin-balance]");
+      for (var i = 0; i < els.length; i++) els[i].textContent = S.coins.toLocaleString();
+    } catch (e) { /* ignore */ }
+  }
+  if (typeof document !== "undefined") {
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", paintCoins);
+    else paintCoins();
+  }
+  function rollDay() {
+    var t = todayStr();
+    if (S.earnDay !== t) { S.earnDay = t; S.earnStudy = 0; S.earnKaisetsu = 0; }
+    if (S.flipDay !== t) { S.flipDay = t; S.flipKeys = []; }
+    if (S.completeDay !== t) { S.completeDay = t; S.completeKeys = []; }
+    if (S.statsDay !== t) {
+      S.statsDay = t;
+      S.stats.learned = 0; S.stats.kaisetsu = 0; S.stats.complete = 0;
+    }
+  }
+  function touchStreak() {
+    var t = todayStr();
+    if (S.stats.lastStudyDay === t) return;
+    var d = new Date(); d.setDate(d.getDate() - 1);
+    var y = d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate();
+    S.stats.streak = (S.stats.lastStudyDay === y) ? S.stats.streak + 1 : 1;
+    S.stats.lastStudyDay = t;
+  }
+
+  /* 学習行動を記録してコインを付ける。kind: flip/learned/complete/kaisetsu
+     opts.key: flip はカード参照、complete は範囲キー（当日1回だけ付ける判定に使う）
+     戻り値: 実際に付いたコイン数 */
+  function earn(kind, opts) {
+    opts = opts || {};
+    rollDay();
+    touchStreak();
+    var amt = EARN[kind] || 0;
+    if (kind === "flip" && opts.key) {
+      if (S.flipKeys.indexOf(opts.key) >= 0) { save(); return 0; }
+      S.flipKeys.push(opts.key);
+    }
+    if (kind === "complete" && opts.key) {
+      if (S.completeKeys.indexOf(opts.key) >= 0) { save(); return 0; }
+      S.completeKeys.push(opts.key);
+    }
+    // 統計は上限到達後も数える（ミッションは学習行動そのものを見る）
+    if (kind === "learned") { S.stats.learned += 1; S.stats.learnedTotal += 1; }
+    if (kind === "kaisetsu") { S.stats.kaisetsu += 1; S.stats.kaisetsuTotal += 1; }
+    if (kind === "complete") { S.stats.complete += 1; S.stats.completeTotal += 1; }
+    var paid = 0;
+    if (kind === "kaisetsu") {
+      paid = Math.min(amt, Math.max(0, CAP.kaisetsu - S.earnKaisetsu));
+      S.earnKaisetsu += paid;
+    } else {
+      paid = Math.min(amt, Math.max(0, CAP.study - S.earnStudy));
+      S.earnStudy += paid;
+    }
+    S.coins += paid;
+    save();
+    return paid;
+  }
+
+  window.JukenShared = {
+    existed: existed,
+    EARN: EARN, CAP: CAP,
+    get coins() { rollDay(); return S.coins; },
+    get stats() { rollDay(); return S.stats; },
+    today: function () {
+      rollDay();
+      return { earnStudy: S.earnStudy, earnKaisetsu: S.earnKaisetsu, capStudy: CAP.study, capKaisetsu: CAP.kaisetsu };
+    },
+    earn: earn,
+    /* 自作単語帳の★追加数を同期する。外しても到達記録 marksMax は減らない
+       （追加→削除→再追加の繰り返しで水増しできない形） */
+    setMarks: function (n) {
+      if (typeof n !== "number" || n < 0) return;
+      S.stats.marks = n;
+      if (n > (S.stats.marksMax || 0)) S.stats.marksMax = n;
+      save();
+    },
+    spend: function (n) {
+      rollDay();
+      if (S.coins < n) return false;
+      S.coins -= n; save(); return true;
+    },
+    addCoins: function (n) { rollDay(); S.coins += n; save(); },
+    /* 旧ゲームセーブ（コイン・統計を内蔵）からの移行用。shared が無いときだけ呼ぶ */
+    seedFromLegacy: function (coins, stats) {
+      if (existed) return false;
+      if (typeof coins === "number") S.coins = coins;
+      if (stats) S.stats = Object.assign(S.stats, stats);
+      existed = true; save(); return true;
+    },
+    snapshot: function () { rollDay(); return JSON.parse(JSON.stringify(S)); },
+    restore: function (snap) {
+      if (!snap || typeof snap.coins !== "number") return false;
+      var f = fresh();
+      for (var k in f) if (typeof snap[k] !== "undefined") f[k] = snap[k];
+      f.stats = Object.assign(fresh().stats, snap.stats || {});
+      S = f; existed = true; save(); return true;
+    },
+    save: save
+  };
+  rollDay(); save();
+})();

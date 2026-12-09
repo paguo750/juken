@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>共テ満点への道｜ぱぐおと受験</title>
+<meta name="description" content="単語カード学習でコインを貯め、ミッションでガチャチケットを集めて学生を入手し、模試で学力を上げて、共通テスト本番のスロットに一発勝負で挑むゲーム。">
+<link rel="stylesheet" href="../style.css">
+<style>
+.game-wrap{max-width:640px;margin:0 auto;padding:16px 16px 56px}
+.panel{background:#ffffff;color:#1c2b36;border:1px solid #cfdde8;border-radius:14px;padding:16px;margin:14px 0}
+.panel h2{border:none;margin:0 0 8px;font-size:1.1rem}
+.coinbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;background:#155e86;color:#ffffff;border-radius:14px;padding:12px 16px}
+.coinbar .coins{font-size:1.3rem;font-weight:700}
+.btn{display:inline-block;background:#1d7fb8;color:#ffffff;border:none;border-radius:999px;padding:10px 20px;font-size:1rem;font-weight:700;cursor:pointer}
+.btn:disabled{background:#9db8c6;color:#ffffff;cursor:not-allowed}
+.btn.sub{background:#ffffff;color:#155e86;border:2px solid #1d7fb8}
+.btn.big{font-size:1.15rem;padding:14px 28px;width:100%}
+.btnrow{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.student-grid{display:flex;flex-wrap:wrap;gap:10px}
+.student{flex:1 1 140px;border:2px solid #cfdde8;border-radius:12px;padding:10px;background:#f2f8fc;color:#1c2b36;cursor:pointer;text-align:left;font-size:.92rem}
+.student.sel{border-color:#1d7fb8;background:#e3f0f8}
+.student.locked{opacity:.55;cursor:default}
+.student img{display:block;margin:0 auto 4px}
+.detail-flex{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.gacha-result img{display:block;margin:6px auto}
+.rarity{font-weight:800;font-size:.8rem}
+.r1{color:#5a6b78}.r2{color:#3a8a5c}.r3{color:#1d7fb8}.r4{color:#8a5aa8}.r5{color:#b8860b}
+.reels{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}
+.reel{background:#10222f;color:#ffffff;border-radius:12px;padding:12px 6px;text-align:center}
+.reel .subj{font-size:.8rem;color:#a7d4f0}
+.reel .score{font-size:1.7rem;font-weight:800;font-variant-numeric:tabular-nums}
+.reel .max{font-size:.75rem;color:#a7d4f0}
+.reel.done{outline:3px solid #4db2e8}
+.total{font-size:1.6rem;font-weight:800;text-align:center;margin:8px 0}
+.band{text-align:center;font-size:1.05rem;font-weight:700;color:#155e86}
+.meter{height:12px;background:#e3f0f8;border-radius:999px;overflow:hidden}
+.meter>i{display:block;height:100%;background:#1d7fb8}
+.small{font-size:.85rem;color:#5a6b78}
+label.chk{display:inline-flex;gap:6px;align-items:center;margin:6px 12px 6px 0}
+textarea{width:100%;box-sizing:border-box;border:1px solid #cfdde8;border-radius:8px;padding:8px;font-size:.85rem;background:#ffffff;color:#1c2b36}
+.record-card{background:#fff7e0;color:#1c2b36;border:2px solid #e3b341;border-radius:14px;padding:14px;margin:12px 0;text-align:center}
+.record-card .score{font-size:1.8rem;font-weight:800}
+.gacha-result{text-align:center;font-size:1.1rem;font-weight:700;min-height:1.6em}
+.zukan-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.zukan-card{background:#fff7e0;color:#1c2b36;border:2px solid #e3b341;border-radius:16px;padding:14px;text-align:center}
+.zukan-card img{display:block;margin:0 auto 6px}
+.zukan-card .zname{font-size:1.15rem;font-weight:800}
+.zukan-card .zscore{font-size:2rem;font-weight:900;line-height:1.15}
+.zukan-card .zband{font-weight:700;color:#155e86}
+.zukan-card .btn{padding:8px 14px;font-size:.92rem}
+.zukan-empty{border:2px dashed #cfdde8;border-radius:14px;padding:18px;text-align:center}
+.hero-char{background:linear-gradient(160deg,#eaf5fc,#fff7e0);color:#1c2b36;border:2px solid #1d7fb8;border-radius:20px;padding:18px 16px;margin:14px 0;text-align:center}
+.hero-char .hero-label{font-weight:800;color:#155e86;letter-spacing:.08em;font-size:.9rem}
+.hero-char img{display:block;margin:10px auto;width:min(248px,72vw);height:auto;aspect-ratio:1;object-fit:cover}
+.hero-char .hero-name{font-size:2rem;font-weight:900;line-height:1.2}
+.hero-char .hero-type{font-weight:700;color:#44586a}
+.hero-char .hero-desc{max-width:34em;margin:8px auto;color:#33475a}
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0 8px}
+@media (max-width:520px){.hero-stats{grid-template-columns:repeat(2,1fr)}}
+.hero-stat{background:#ffffff;color:#1c2b36;border:1px solid #cfdde8;border-radius:14px;padding:10px 4px}
+.hero-stat .k{font-size:.78rem;font-weight:700;color:#5a6b78}
+.hero-stat .v{font-size:1.35rem;font-weight:900;line-height:1.25}
+.hero-stat .v small{font-size:.8rem;font-weight:700}
+.hero-char .meter{height:16px;margin:10px 0 6px}
+.hero-band{font-weight:800;color:#155e86;margin:4px 0}
+.hero-switch{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:12px}
+.hero-switch button{display:flex;flex-direction:column;align-items:center;gap:2px;background:#ffffff;color:#1c2b36;border:2px solid #cfdde8;border-radius:14px;padding:6px 8px;cursor:pointer;font-size:.82rem;font-weight:700;min-width:72px}
+.hero-switch button img{width:52px;height:52px;margin:0}
+.hero-switch button.sel{border-color:#1d7fb8;background:#e3f0f8;box-shadow:0 0 0 2px #bfe0f2}
+.hero-switch button:focus-visible{outline:3px solid #155e86;outline-offset:2px}
+
+@media (prefers-color-scheme:dark){
+  .panel{background:#1a242e;color:#e8f1f7;border-color:#33475a}
+  .student{background:#22384c;color:#e8f1f7;border-color:#33475a}
+  .student.sel{background:#1d3042;border-color:#4db2e8}
+  .band{color:#8fd0f5}
+  .small{color:#a7bccb}
+  textarea{background:#1a242e;color:#e8f1f7;border-color:#33475a}
+  .record-card{background:#2a2415;color:#f5ead0;border-color:#e3b341}
+  .zukan-card{background:#2a2415;color:#f5ead0}
+  .zukan-card .zband{color:#8fd0f5}
+  .zukan-empty{border-color:#33475a}
+  .hero-char{background:linear-gradient(160deg,#17384f,#2a2415);color:#f2f7fb;border-color:#4db2e8}
+  .hero-char .hero-label,.hero-band{color:#8fd0f5}
+  .hero-char .hero-type,.hero-char .hero-desc{color:#d6e4ee}
+  .hero-stat{background:#1a242e;color:#e8f1f7;border-color:#33475a}
+  .hero-stat .k{color:#a7bccb}
+  .hero-switch button{background:#22384c;color:#e8f1f7;border-color:#33475a}
+  .hero-switch button.sel{background:#1d3042;border-color:#4db2e8;box-shadow:0 0 0 2px #2b5a7d}
+}
+</style>
+<meta name="theme-color" content="#155e86">
+<link rel="canonical" href="https://juken.pug-o.jp/game/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ぱぐおと受験">
+<meta property="og:title" content="共テ満点への道｜ぱぐおと受験">
+<meta property="og:description" content="単語カード学習でコインを貯め、ミッションでガチャチケットを集めて学生を入手し、模試で学力を上げて、共通テスト本番のスロットに一発勝負で挑むゲーム。">
+<meta property="og:url" content="https://juken.pug-o.jp/game/">
+<meta property="og:image" content="https://juken.pug-o.jp/images/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ぱぐおと受験">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://juken.pug-o.jp/images/ogp.png">
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-669BYPTSKL');
+</script>
+</head>
+<body class="has-switchbar">
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../">ぱぐおと受験<small>大学編入・総合型選抜ガイド</small></a>
+    <nav class="site-nav">
+      <a href="../">トップ</a>
+      <a class="nav-main" href="../wordbook/">📚 ⭐︎自作単語帳</a>
+      <a class="nav-main" href="../game/">🎮 共テ満点への道</a>
+      <a href="../english/">英語4コマ</a>
+      <a href="../hennyu/">編入ガイド</a>
+      <a href="../sogogata/">総合型選抜ガイド</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="game-wrap">
+<p class="breadcrumb"><a href="../">トップ</a> ＞ <a href="about/">ゲーム紹介</a> ＞ 共テ満点への道</p>
+<h1>共テ満点への道</h1>
+<section class="hero-char" id="hero-char" aria-label="育てている学生"></section>
+<p>単語カードで勉強してコインを貯め、模試で学力を上げて、共通テスト本番は一発勝負のスロットで挑みます。模試を積み重ねれば満点にも届きますが、道のりは非常に長く作ってあります。本番には運の振れがあり、実力通りの点数になるとは限りません。模試を積み重ねるほど、本番でも実力通りの点数が出やすくなります。本番は学生1人につき1回だけです。その学生との本番の結果は記録として残るので、模試でしっかり育ててから挑んでください。次は別の学生を育てて挑む形です。勉強が主役、ゲームはご褒美です。</p>
+
+<div class="coinbar">
+  <span class="coins">🪙 <span id="coins">0</span> コイン</span>
+  <span class="coins">🎫 <span id="tickets">0</span> チケット</span>
+  <span class="coins">🌟 <span id="rare-tickets">0</span> レアチケット</span>
+  <span id="records" class="small" style="color:#d6ecfa"></span>
+</div>
+
+<section class="panel" id="earn-panel">
+  <h2>コインを貯める（勉強）</h2>
+  <p class="small">コインは<a href="../wordbook/">⭐︎自作単語帳</a>の勉強で貯まります。裏面を開く+1（1カード1日1回）／覚えた初回+2／1周完走+5（勉強分は1日上限50）、解説を見る+1（1日上限10）。単語帳とゲームでコイン残高と学習統計を共有しています。</p>
+  <p><a class="btn" href="../wordbook/">自作単語帳&amp;共テ満点への道はこちら →</a></p>
+  <p class="small" id="earn-status"></p>
+</section>
+
+<section class="panel">
+  <h2>ミッション（節目報酬）</h2>
+  <p class="small">ミッションの報酬はコインです。ガチャチケットは特別なもので、自作単語帳へのカード追加の節目（10枚・50枚で通常チケット、100枚でレアチケット。いずれも最初だけ）でのみもらえます。</p>
+  <div id="missions"></div>
+  <p class="small" id="mission-status" aria-live="polite"></p>
+</section>
+
+<section class="panel">
+  <h2>学生ガチャ（1回チケット1枚）</h2>
+  <p class="small">受ける学生をガチャで入手します。学生ごとに素質（最初の学力）・得意科目・伸びやすさが違います。レア度は見た目の華やかさで、学力の伸びとは別軸です。レア度5は華やかですが伸びはゆっくりで、低レアでも伸びやすい学生がいます。課金要素はありません。チケットは自作単語帳へのカード追加の節目でのみもらえます。</p>
+  <p class="small">確率：レア度1 45%／レア度2 30%／レア度3 15%／レア度4 9%／レア度5 1%。</p>
+  <button class="btn" id="gacha-btn">ガチャを引く（チケット1枚）</button>
+  <p class="small" style="margin-top:14px"><strong>レアガチャ</strong>：レアガチャチケット1枚で引く、レア度が高い学生が出やすいガチャです。確率：レア度3 85%／レア度4 10%／レア度5 5%（レア度3以上しか出ません）。レアガチャチケットは、自作単語帳にカードを100枚追加したときの節目報酬でのみもらえます（最初だけ）。</p>
+  <button class="btn" id="rare-gacha-btn">レアガチャを引く（レアチケット1枚）</button>
+  <p class="gacha-result" id="gacha-result" aria-live="polite"></p>
+</section>
+
+<section class="panel" id="students-panel">
+  <h2>学生を選ぶ</h2>
+  <div class="btnrow" role="group" aria-label="文系理系">
+    <button class="btn sub" id="course-bun">文系</button>
+    <button class="btn sub" id="course-ri">理系</button>
+  </div>
+  <div class="student-grid" id="students"></div>
+  <div id="student-detail"></div>
+</section>
+
+<section class="panel">
+  <h2>模試で学力を上げる（1回30コイン）</h2>
+  <p class="small">模試を受けるたびに学力が少しずつ上がります。上がり幅は学力が高いほど小さくなります。</p>
+  <div class="btnrow">
+    <button class="btn" id="mock-btn">模試を受ける（30コイン）</button>
+  </div>
+  <label class="chk"><input type="checkbox" id="auto-mock"> 自動模試（コインが貯まれば自動で受ける）</label>
+  <label class="chk"><input type="checkbox" id="reserve-final" checked> 本番分の100コインを残す</label>
+  <p class="small">受験生の時間を奪わないため、模試は自動化できます。本番だけは自分で回して楽しんでください。</p>
+</section>
+
+<section class="panel">
+  <h2>共通テスト本番（学生1人につき1回だけ・100コイン）</h2>
+  <p class="small">本番はその学生にとって一度きりです。結果はその学生の記録として残ります。模試は何度でも受けられるので、納得いくまで育ててから挑んでください。</p>
+  <div class="reels" id="reels"></div>
+  <p class="total" id="total"></p>
+  <p class="band" id="band" aria-live="polite"></p>
+  <button class="btn big" id="final-btn">本番スロットを回す（100コイン）</button>
+  <p class="small">合格圏の表示は、公表されている共通テスト得点率の目安をもとにしたゲーム内の目安です。実際の合否は大学・学部・年度・二次試験で変わります。「合格できます」と保証するものではありません。</p>
+</section>
+
+<section class="panel" id="zukan">
+  <h2>🎓 本番記録図鑑</h2>
+  <p class="small">本番を受けた学生は、ここに記録として収められます。本番は学生1人につき1回だけ。その一度きりの結果を、一枚の画像カードとして保存したり、SNSにシェアしたりできます。</p>
+  <div class="zukan-grid" id="zukan-grid"></div>
+  <p class="small" id="zukan-status" aria-live="polite"></p>
+</section>
+
+<section class="panel">
+  <h2>セーブとあいことば</h2>
+  <p class="small">セーブはこの端末のブラウザ内に保存されます。あいことばを控えておくと、別の端末へ引き継げます。あいことばはセーブそのものなので、公開しないでください。</p>
+  <div class="btnrow">
+    <button class="btn sub" id="export-btn">あいことばを表示</button>
+    <button class="btn sub" id="import-btn">あいことばを読み込む</button>
+  </div>
+  <textarea id="aikotoba" rows="3" placeholder="あいことば（JSLT1-…）"></textarea>
+</section>
+
+<p class="sources">出典・目安の根拠：共通テストの科目・配点は大学入試センター公表の2025年度以降の出題教科・科目（6教科、1000点満点）に基づく簡略化です。合格圏の得点率は予備校等が公表する共通テスト得点率の目安の一般的な水準をもとにしたゲーム内の目安で、特定大学の合否を保証しません（2026-12-07確認、試作）。</p>
+</div>
+</main>
+<nav class="switchbar" aria-label="自作単語帳と共テ満点への道の切り替え">
+  <div class="switchbar-inner">
+    <div class="coin-line">🪙 コイン残高 <span data-coin-balance>0</span> <small>（模試30コイン／本番100コイン）</small></div>
+    <a href="../wordbook/">📚 ⭐︎自作単語帳</a>
+    <a href="../game/" aria-current="page">🎮 共テ満点への道</a>
+  </div>
+</nav>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p>ぱぐおと受験｜大学編入・総合型選抜ガイド</p>
+    <p>© 2026 ぱぐお（ぱぐのしっぽ）</p>
+  <nav class="footer-nav" aria-label="フッターメニュー"><a href="/about/">ぱぐおと受験について</a><a href="/privacy/">プライバシーポリシー</a><a href="/contact/">お問い合わせ</a></nav></div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="students.js"></script>
+<script>
+"use strict";
+var SH = window.JukenShared;
+// ===== 定数（バランス検証: hidden_files/juken/balance_sim.py） =====
+const SAVE_KEY = "jukenSlotGameV1";
+const C = 0.03;               // 模試1回の学力成長係数: mu += C * 伸び倍率 * (1-mu)^2 * (0.45+0.55*mu)
+// 初期係数 (0.45+0.55*mu): 学力が低いうちは伸びを抑え（開始時×0.64）、高くなるほど通常に戻る（Ikeda指示 2026-12-07「初期の伸び幅はもう少し下げてもいい」）
+const MOCK_COST = 30;
+const FINAL_COST = 100;
+const GACHA_COST = 1; // チケット1枚（コインでは引けない）
+const PITY_MAX = 100;         // 100回でレア度4以上確定
+// コイン仕様・上限は ../shared.js が正本（裏面+1/覚えた+2/完走+5・勉強分1日上限50、解説+1・上限10）
+
+// ミッション報酬はコイン（デイリー配布なし）。ガチャチケットは単語カード追加の節目3枚のみで特別扱い（Ikeda指示 2026-12-07）。すべて1回限り
+// stat は共有ストアの学習統計キー、または totalMocks/totalFinals/bestScore
+const MISSIONS = [
+  // ストリーク
+  {id:"s-3", kind:"once", stat:"streak", goal:3, coins:100, label:"3日連続で勉強する"},
+  {id:"s-7", kind:"once", stat:"streak", goal:7, coins:150, label:"7日連続で勉強する"},
+  {id:"s-30", kind:"once", stat:"streak", goal:30, coins:250, label:"30日連続で勉強する"},
+  {id:"s-60", kind:"once", stat:"streak", goal:60, coins:250, label:"60日連続で勉強する"},
+  {id:"s-100", kind:"once", stat:"streak", goal:100, coins:500, label:"100日連続で勉強する"},
+  // 学習の累計
+  {id:"t-learned-50", kind:"once", stat:"learnedTotal", goal:50, coins:50, label:"「覚えた」累計50枚"},
+  {id:"t-learned-100", kind:"once", stat:"learnedTotal", goal:100, coins:100, label:"「覚えた」累計100枚"},
+  {id:"t-learned-250", kind:"once", stat:"learnedTotal", goal:250, coins:150, label:"「覚えた」累計250枚"},
+  {id:"t-learned-500", kind:"once", stat:"learnedTotal", goal:500, coins:250, label:"「覚えた」累計500枚"},
+  {id:"t-learned-1000", kind:"once", stat:"learnedTotal", goal:1000, coins:500, label:"「覚えた」累計1,000枚"},
+  {id:"t-learned-2000", kind:"once", stat:"learnedTotal", goal:2000, coins:500, label:"「覚えた」累計2,000枚"},
+  {id:"t-complete-5", kind:"once", stat:"completeTotal", goal:5, coins:50, label:"1周完走 累計5回"},
+  {id:"t-complete-25", kind:"once", stat:"completeTotal", goal:25, coins:150, label:"1周完走 累計25回"},
+  {id:"t-complete-50", kind:"once", stat:"completeTotal", goal:50, coins:250, label:"1周完走 累計50回"},
+  {id:"t-complete-100", kind:"once", stat:"completeTotal", goal:100, coins:500, label:"1周完走 累計100回"},
+  {id:"t-kaisetsu-30", kind:"once", stat:"kaisetsuTotal", goal:30, coins:50, label:"解説を見た累計30回"},
+  {id:"t-kaisetsu-100", kind:"once", stat:"kaisetsuTotal", goal:100, coins:150, label:"解説を見た累計100回"},
+  {id:"t-kaisetsu-250", kind:"once", stat:"kaisetsuTotal", goal:250, coins:250, label:"解説を見た累計250回"},
+  {id:"t-kaisetsu-500", kind:"once", stat:"kaisetsuTotal", goal:500, coins:500, label:"解説を見た累計500回"},
+  // 自作単語帳への追加枚数の節目（いずれも最初だけ・1回限り）
+  {id:"t-marks-10", kind:"once", stat:"marksMax", goal:10, tickets:1, label:"自作単語帳にカードを10枚追加する"},
+  {id:"t-marks-50", kind:"once", stat:"marksMax", goal:50, tickets:1, label:"自作単語帳にカードを50枚追加する"},
+  {id:"t-marks-100", kind:"once", stat:"marksMax", goal:100, rareTickets:1, label:"自作単語帳にカードを100枚追加する"},
+  {id:"t-marks-250", kind:"once", stat:"marksMax", goal:250, coins:100, label:"自作単語帳にカードを250枚追加する"},
+  {id:"t-marks-500", kind:"once", stat:"marksMax", goal:500, coins:150, label:"自作単語帳にカードを500枚追加する"},
+  {id:"t-marks-1000", kind:"once", stat:"marksMax", goal:1000, coins:250, label:"自作単語帳にカードを1,000枚追加する"},
+  // ゲーム進行
+  {id:"g-mock-10", kind:"once", stat:"totalMocks", goal:10, coins:50, label:"模試を累計10回受ける"},
+  {id:"g-mock-30", kind:"once", stat:"totalMocks", goal:30, coins:100, label:"模試を累計30回受ける"},
+  {id:"g-mock-100", kind:"once", stat:"totalMocks", goal:100, coins:150, label:"模試を累計100回受ける"},
+  {id:"g-mock-300", kind:"once", stat:"totalMocks", goal:300, coins:250, label:"模試を累計300回受ける"},
+  {id:"g-mock-500", kind:"once", stat:"totalMocks", goal:500, coins:250, label:"模試を累計500回受ける"},
+  {id:"g-mock-1000", kind:"once", stat:"totalMocks", goal:1000, coins:500, label:"模試を累計1,000回受ける"},
+  {id:"g-final-1", kind:"once", stat:"totalFinals", goal:1, coins:50, label:"共通テスト本番に初めて挑む"},
+  {id:"g-final-2", kind:"once", stat:"totalFinals", goal:2, coins:100, label:"共通テスト本番に累計2回挑む（学生2人）"},
+  {id:"g-final-3", kind:"once", stat:"totalFinals", goal:3, coins:200, label:"共通テスト本番に累計3回挑む（学生3人）"},
+  {id:"g-final-4", kind:"once", stat:"totalFinals", goal:4, coins:300, label:"共通テスト本番に累計4回挑む（学生4人）"},
+  {id:"g-score-600", kind:"once", stat:"bestScore", goal:600, coins:100, label:"本番で600点に到達する"},
+  {id:"g-score-700", kind:"once", stat:"bestScore", goal:700, coins:150, label:"本番で700点に到達する"},
+  {id:"g-score-800", kind:"once", stat:"bestScore", goal:800, coins:250, label:"本番で800点に到達する"},
+  {id:"g-score-900", kind:"once", stat:"bestScore", goal:900, coins:500, label:"本番で900点に到達する"},
+  {id:"g-score-950", kind:"once", stat:"bestScore", goal:950, coins:500, label:"本番で950点に到達する"},
+];
+
+// 科目: [名前, 満点] 文系・理系とも1000点満点
+const SUBJECTS = {
+  bun: [["国語",200],["社会（2科目）",200],["数学",200],["理科基礎",100],["英語",200],["情報",100]],
+  ri:  [["国語",200],["社会",100],["数学",200],["理科（2科目）",200],["英語",200],["情報",100]],
+};
+const SUBJ_KEYS = ["国語","社会","数学","理科","英語","情報"];
+
+// 学生ロスター30人（レア度1〜5 各6人）とイラストは students.js が正本
+const STUDENTS = window.JukenStudents.list;
+const RARITY_P = [[5,0.01],[4,0.09],[3,0.15],[2,0.30],[1,0.45]]; // Ikeda確定 2026-12-07: レア度1=45%／2=30%／3=15%／4=9%／5=1%
+const RARE_RARITY_P = [[5,0.05],[4,0.10],[3,0.85]]; // レアガチャ（Ikeda確定 2026-12-07）: レア度3以上のみ。3=85%／4=10%／5=5%
+
+// 合格圏の目安（得点率%の下限, 表示）— ゲーム内の目安、断定しない
+const BANDS = [
+  [95,"東京大学・京都大学・医学部医学科 圏の目安"],
+  [90,"旧帝大・東京科学大学・一橋大学 圏の目安"],
+  [85,"難関国公立（神戸・筑波・横浜国立など）・早慶 圏の目安"],
+  [80,"有力国公立（千葉・広島・金沢など）・上智・MARCH上位 圏の目安"],
+  [75,"国公立・MARCH・関関同立 圏の目安"],
+  [70,"国公立・日東駒専／産近甲龍上位 圏の目安"],
+  [60,"私立中堅 圏の目安"],
+  [50,"私立 圏の目安"],
+  [0, "基礎固め期。ここから伸びしろが大きい"],
+];
+function bandOf(score){
+  const rate = score / 10;
+  for (const [min,label] of BANDS) if (rate >= min) return label;
+  return BANDS[BANDS.length-1][1];
+}
+
+// ===== 状態 =====
+function todayStr(){ const d=new Date(); return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate(); }
+function freshState(){
+  return {
+    tickets: 0, // チケットは特別扱い：初回ボーナスなし。単語帳追加の節目でのみ入手
+    rareTickets: 0, // レアガチャチケット（通常チケットと別枠）
+    bonusGiven: false, // 初回コインボーナス100（共有ストアへ1回だけ）
+    missionsClaimedDaily: [], missionsClaimed: [], missionDay: todayStr(),
+    course: "bun",
+    owned: { paguo: {count:1, mu:0.35, mocks:0, finals:0, best:0} },
+    selected: "paguo",
+    pity: 0,
+    autoMock: false,
+    reserveFinal: true,
+    totalMocks: 0, totalFinals: 0, bestScore: 0, bestBand: "",
+  };
+}
+let S = freshState();
+try {
+  const raw = localStorage.getItem(SAVE_KEY);
+  if (raw){
+    const parsed = JSON.parse(raw);
+    // 旧セーブ移行: コイン・学習統計がゲーム内にあった頃の形式は共有ストアへ引き継ぐ
+    if (!SH.existed && (typeof parsed.coins === "number" || parsed.stats)) {
+      SH.seedFromLegacy(parsed.coins, parsed.stats);
+      parsed.bonusGiven = true; // 旧セーブはボーナス済み扱い（二重付与防止）
+    }
+    S = Object.assign(freshState(), parsed);
+    delete S.coins; delete S.stats; delete S.earnDay; delete S.earnStudy; delete S.earnKaisetsu;
+  }
+} catch(e) {}
+if (!S.bonusGiven) { SH.addCoins(100); S.bonusGiven = true; } // 初回ボーナス（本番1回分）
+function save(){ try { localStorage.setItem(SAVE_KEY, JSON.stringify(S)); } catch(e) {} }
+function studentDef(id){ return STUDENTS.find(s=>s.id===id); }
+function cur(){ return S.owned[S.selected]; }
+function curDef(){ return studentDef(S.selected); }
+
+// ===== ミッションとチケット =====
+function statVal(key){
+  if (key === "totalMocks") return S.totalMocks;
+  if (key === "totalFinals") return S.totalFinals;
+  if (key === "bestScore") return S.bestScore;
+  return SH.stats[key] || 0;
+}
+function checkMissions(){
+  if (S.missionDay !== todayStr()){
+    S.missionDay = todayStr();
+    S.missionsClaimedDaily = [];
+    // 当日分の学習統計リセットは shared.js 側で行う
+  }
+  const got = [];
+  for (const m of MISSIONS){
+    const claimed = m.kind === "daily" ? S.missionsClaimedDaily : S.missionsClaimed;
+    if (claimed.includes(m.id)) continue;
+    if (statVal(m.stat) >= m.goal){
+      claimed.push(m.id);
+      if (m.rareTickets) {
+        S.rareTickets = (S.rareTickets || 0) + m.rareTickets;
+        got.push("「" + m.label + "」クリア！ レアガチャチケット+" + m.rareTickets);
+      } else if (m.tickets) {
+        S.tickets += m.tickets;
+        got.push("「" + m.label + "」クリア！ ガチャチケット+" + m.tickets);
+      } else if (m.coins) {
+        SH.addCoins(m.coins);
+        got.push("「" + m.label + "」クリア！ コイン+" + m.coins);
+      }
+    }
+  }
+  if (got.length) document.getElementById("mission-status").textContent = got.join("／");
+}
+function renderMissions(){
+  const el = document.getElementById("missions");
+  const rows = MISSIONS.map(m=>{
+    const claimed = m.kind === "daily" ? S.missionsClaimedDaily : S.missionsClaimed;
+    const done = claimed.includes(m.id);
+    const cur = Math.min(statVal(m.stat), m.goal);
+    const mark = done ? "✅" : "⬜";
+    const tag = m.kind === "daily" ? "（毎日）" : "";
+    return '<p class="small" style="margin:4px 0">' + mark + " " + m.label + tag
+      + "　" + cur + "/" + m.goal + "　→ " + (m.rareTickets ? "レアガチャチケット" + m.rareTickets + "枚" : m.tickets ? "ガチャチケット" + m.tickets + "枚" : "コイン" + m.coins) + "</p>";
+  });
+  el.innerHTML = rows.join("");
+}
+
+function flash(msg){ document.getElementById("earn-status").textContent = msg; }
+
+// ===== ガチャ =====
+function drawGacha(rare){
+  if (rare) {
+    if ((S.rareTickets || 0) < 1) return;
+    S.rareTickets -= 1;
+  } else {
+    if (S.tickets < GACHA_COST) return;
+    S.tickets -= GACHA_COST;
+  }
+  S.pity += 1;
+  let rarity;
+  if (S.pity >= PITY_MAX){
+    rarity = Math.random() < 0.1 ? 5 : 4; // 天井はレア度4以上（内訳も明示）
+  } else {
+    const table = rare ? RARE_RARITY_P : RARITY_P;
+    const r = Math.random(); let acc = 0; rarity = table[table.length-1][0];
+    for (const [lv,p] of table){ acc += p; if (r < acc){ rarity = lv; break; } }
+  }
+  if (rarity >= 4) S.pity = 0;
+  const pool = STUDENTS.filter(s=>s.rarity===rarity);
+  const def = pool[Math.floor(Math.random()*pool.length)];
+  let msg;
+  if (S.owned[def.id]){
+    S.owned[def.id].count += 1;
+    // 重複は学力の種に変換: その学生のmuをわずかに上げる（上限に近づくほど小さい）
+    const st = S.owned[def.id];
+    st.mu += 0.002 * (1 - st.mu);
+    msg = "レア度" + def.rarity + "「" + def.name + "」（重複→学力の種になりました）";
+  } else {
+    S.owned[def.id] = { count:1, mu:0.35 + def.base, mocks:0, finals:0, best:0 };
+    msg = "レア度" + def.rarity + "「" + def.name + "」が仲間になりました！";
+  }
+  document.getElementById("gacha-result").innerHTML = window.JukenStudents.svg(def,120) + (rare ? "🌟レアガチャ：" : "") + msg;
+  save(); render();
+}
+
+// ===== 模試 =====
+function doMock(){
+  const st = cur(); if (!st || SH.coins < MOCK_COST) return false;
+  SH.spend(MOCK_COST);
+  st.mu += C * curDef().growth * Math.pow(1 - st.mu, 2) * (0.45 + 0.55 * st.mu);
+  if (st.mu > 0.9999) st.mu = 0.9999;
+  st.mocks += 1; S.totalMocks += 1;
+  checkMissions();
+  return true;
+}
+function autoMockRun(){
+  if (!S.autoMock) return;
+  const floor = S.reserveFinal ? FINAL_COST : 0;
+  let n = 0;
+  while (SH.coins - MOCK_COST >= floor && doMock()) n++;
+  if (n > 0) flash("自動模試を" + n + "回受けました");
+}
+function afterCoinGain(){ autoMockRun(); save(); render(); }
+
+// ===== 本番スロット（運要素・詳細は非開示） =====
+// 本番には運の振れがある。学力が高いほど下振れしにくく、
+// その学生の模試回数が多いほど再現性が上がって実力通りの点数が出やすくなる（Ikeda指示 2026-12-07）。
+// 数式・確率・区間などの詳細は公開面に出さない（内部記録 hidden_files/juken/ 参照）。
+function gauss(){
+  let u=0,v=0;
+  while(u===0) u=Math.random();
+  while(v===0) v=Math.random();
+  return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v);
+}
+function subjectScore(mu, max, fav, mocks){
+  const m = Math.min(0.9999, mu + (fav ? 0.03 : 0));
+  const repro = Math.max(0.5, 1 / Math.sqrt(1 + (mocks || 0) / 60));
+  const spread = max * 0.09 * Math.sqrt(4*m*(1-m)) * repro;
+  const s = Math.round(m*max + gauss()*spread);
+  return Math.max(0, Math.min(max, s));
+}
+let spinning = false;
+function doFinal(){
+  const st = cur(); if (!st || SH.coins < FINAL_COST || spinning || st.finals >= 1) return; // 本番は学生1人につき1回だけ
+  SH.spend(FINAL_COST);
+  spinning = true;
+  const subjects = SUBJECTS[S.course];
+  const def = curDef();
+  const scores = subjects.map(([name,max],i)=>subjectScore(st.mu, max, def.fav===-1 || def.fav===i, st.mocks));
+  const reelsEl = document.getElementById("reels");
+  document.getElementById("total").textContent = "";
+  document.getElementById("band").textContent = "";
+  renderReels(subjects, subjects.map(()=>null));
+  subjects.forEach(([name,max],i)=>{
+    const reel = reelsEl.children[i];
+    const scoreEl = reel.querySelector(".score");
+    const iv = setInterval(()=>{ scoreEl.textContent = Math.floor(Math.random()*(max+1)); }, 60);
+    setTimeout(()=>{
+      clearInterval(iv);
+      scoreEl.textContent = scores[i];
+      reel.classList.add("done");
+      if (i === subjects.length-1){
+        const total = scores.reduce((a,b)=>a+b,0);
+        st.finals += 1; S.totalFinals += 1;
+        st.finalScore = total; st.finalBand = bandOf(total);
+        st.finalCourse = S.course; st.finalMocks = st.mocks;
+        st.finalDate = todayStr();
+        if (total > st.best) st.best = total;
+        if (total > S.bestScore){ S.bestScore = total; S.bestBand = bandOf(total); }
+        document.getElementById("total").textContent = total + " 点 / 1000点（" + (total/10).toFixed(1) + "%）";
+        document.getElementById("band").textContent = bandOf(total) + "／" + def.name + "は本番記録図鑑に収められました。画像カードを保存・シェアできます。次は別の学生を育てて挑みましょう。";
+        checkMissions();
+        spinning = false;
+        save(); render();
+      }
+    }, 700 + i*450);
+  });
+  save(); render();
+}
+function renderReels(subjects, scores){
+  const el = document.getElementById("reels");
+  el.innerHTML = subjects.map(([name,max],i)=>
+    '<div class="reel"><div class="subj">'+name+'</div><div class="score">'+(scores[i]==null?"---":scores[i])+'</div><div class="max">/ '+max+'点</div></div>'
+  ).join("");
+}
+
+
+// ===== 本番記録図鑑・画像カード・シェア =====
+// シェア文面のリンク先
+const SHARE_URL = "https://juken.pug-o.jp/game/";
+const SITE_NAME = "ぱぐおと受験";
+function finalRecord(def){
+  const st = S.owned[def.id];
+  if (!st || st.finals < 1) return null;
+  const score = st.finalScore != null ? st.finalScore : st.best;
+  return {
+    def: def, score: score,
+    band: st.finalBand || bandOf(score),
+    course: st.finalCourse === "ri" ? "理系" : st.finalCourse === "bun" ? "文系" : "",
+    mocks: st.finalMocks != null ? st.finalMocks : st.mocks,
+    date: st.finalDate ? st.finalDate.replace(/-/g,"/") : ""
+  };
+}
+function shareText(rec){
+  return "🎓 " + rec.def.name + "が共通テスト本番で" + rec.score + "点！\n"
+    + rec.band + "\n"
+    + "模試" + rec.mocks.toLocaleString() + "回を積み重ねて挑んだ、一度きりの本番でした。\n"
+    + "#" + SITE_NAME + " #共テ満点への道";
+}
+function wrapText(ctx, text, maxWidth){
+  const lines = []; let line = "";
+  for (const ch of text){
+    if (ctx.measureText(line + ch).width > maxWidth && line){ lines.push(line); line = ch; }
+    else line += ch;
+  }
+  if (line) lines.push(line);
+  return lines;
+}
+function loadStudentImage(def){
+  return new Promise((resolve, reject)=>{
+    const img = new Image();
+    img.onload = ()=>resolve(img);
+    img.onerror = reject;
+    // プレビュー単一HTMLでは data URI、通常は students/<id>.webp（students.js の src が正本）
+    img.src = window.JukenStudents.src ? window.JukenStudents.src(def) : ("students/" + def.id + ".webp");
+  });
+}
+// 一枚の画像カード（1200×630、SNSシェア向け）を Canvas で生成
+async function makeRecordCardCanvas(rec){
+  const W = 1200, H = 630;
+  const canvas = document.createElement("canvas");
+  canvas.width = W; canvas.height = H;
+  const ctx = canvas.getContext("2d");
+  const ring = {1:"#8fa5b5",2:"#3a8a5c",3:"#1d7fb8",4:"#8a5aa8",5:"#b8860b"}[rec.def.rarity];
+  const grad = ctx.createLinearGradient(0,0,W,H);
+  grad.addColorStop(0,"#155e86"); grad.addColorStop(1,"#1d7fb8");
+  ctx.fillStyle = grad; ctx.fillRect(0,0,W,H);
+  ctx.fillStyle = "#fffaf0";
+  ctx.beginPath(); ctx.roundRect(36,36,W-72,H-72,36); ctx.fill();
+  ctx.strokeStyle = ring; ctx.lineWidth = 8;
+  ctx.beginPath(); ctx.roundRect(36,36,W-72,H-72,36); ctx.stroke();
+  // イラスト（左）
+  try {
+    const img = await loadStudentImage(rec.def);
+    ctx.save();
+    ctx.beginPath(); ctx.roundRect(84,110,410,410,32); ctx.clip();
+    ctx.drawImage(img,84,110,410,410);
+    ctx.restore();
+    ctx.strokeStyle = ring; ctx.lineWidth = 6;
+    ctx.beginPath(); ctx.roundRect(84,110,410,410,32); ctx.stroke();
+  } catch(e) { /* 画像が読めなくても文字カードとして成立させる */ }
+  // 文字（右）
+  const x = 548;
+  ctx.fillStyle = "#155e86"; ctx.textAlign = "left";
+  ctx.font = "700 34px sans-serif";
+  ctx.fillText("🎓 本番記録図鑑", x, 110);
+  ctx.fillStyle = ring; ctx.font = "800 40px sans-serif";
+  ctx.fillText("★".repeat(rec.def.rarity) + " " + rec.def.type, x, 164);
+  ctx.fillStyle = "#1c2b36"; ctx.font = "900 72px sans-serif";
+  ctx.fillText(rec.def.name, x, 240);
+  ctx.font = "900 96px sans-serif"; ctx.fillStyle = "#155e86";
+  ctx.fillText(rec.score + "点", x, 344);
+  const scoreW = ctx.measureText(rec.score + "点").width;
+  ctx.font = "700 32px sans-serif"; ctx.fillStyle = "#1c2b36";
+  ctx.fillText("/ 1000点（" + (rec.score/10).toFixed(1) + "%）", x + scoreW + 16, 344);
+  ctx.font = "700 32px sans-serif"; ctx.fillStyle = "#155e86";
+  let y = 396;
+  for (const line of wrapText(ctx, rec.band, 560)){ ctx.fillText(line, x, y); y += 40; }
+  ctx.font = "400 27px sans-serif"; ctx.fillStyle = "#44586a";
+  const meta = [rec.course, "模試" + rec.mocks.toLocaleString() + "回を積み重ねて挑戦", rec.date].filter(Boolean).join("／");
+  y += 10;
+  for (const line of wrapText(ctx, meta, 560)){ ctx.fillText(line, x, y); y += 34; }
+  ctx.font = "700 30px sans-serif"; ctx.fillStyle = "#155e86";
+  ctx.fillText(SITE_NAME + "｜共テ満点への道", 84, H - 64);
+  ctx.font = "400 26px sans-serif"; ctx.fillStyle = "#5a6b78"; ctx.textAlign = "right";
+  ctx.fillText("juken.pug-o.jp/game/", W - 84, H - 64);
+  return canvas;
+}
+function canvasToBlob(canvas){
+  return new Promise(resolve=>canvas.toBlob(resolve, "image/png"));
+}
+async function saveRecordImage(id){
+  const rec = finalRecord(studentDef(id)); if (!rec) return;
+  const status = document.getElementById("zukan-status");
+  try {
+    const blob = await canvasToBlob(await makeRecordCardCanvas(rec));
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "juken-record-" + id + "-" + rec.score + ".png";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(()=>URL.revokeObjectURL(a.href), 4000);
+    status.textContent = rec.def.name + "の記録画像を保存しました。";
+  } catch(e){ status.textContent = "画像の保存に失敗しました。"; }
+}
+async function shareRecordImage(id){
+  const rec = finalRecord(studentDef(id)); if (!rec) return;
+  const status = document.getElementById("zukan-status");
+  try {
+    const blob = await canvasToBlob(await makeRecordCardCanvas(rec));
+    const file = new File([blob], "juken-record-" + id + "-" + rec.score + ".png", {type:"image/png"});
+    if (navigator.canShare && navigator.canShare({files:[file]})){
+      await navigator.share({files:[file], text: shareText(rec) + "\n" + SHARE_URL, title: SITE_NAME + " 本番記録"});
+      status.textContent = "シェアしました。";
+    } else {
+      status.textContent = "この端末では画像シェアに対応していないため、画像を保存してから添付してください。";
+    }
+  } catch(e){ if (!e || e.name !== "AbortError") status.textContent = "シェアに失敗しました。"; }
+}
+function shareRecordX(id){
+  const rec = finalRecord(studentDef(id)); if (!rec) return;
+  const url = "https://twitter.com/intent/tweet?text=" + encodeURIComponent(shareText(rec))
+    + "&url=" + encodeURIComponent(SHARE_URL);
+  window.open(url, "_blank", "noopener");
+  document.getElementById("zukan-status").textContent =
+    "Xの投稿画面を開きました。記録画像は「画像を保存」して添付できます。";
+}
+function renderZukan(){
+  const grid = document.getElementById("zukan-grid");
+  if (!grid) return;
+  const recs = STUDENTS.map(finalRecord).filter(Boolean)
+    .sort((a,b)=>(a.date||"").localeCompare(b.date||"") || b.score - a.score);
+  if (!recs.length){
+    grid.innerHTML = '<div class="zukan-empty">まだ本番を受けた学生はいません。<br>模試で育てて、本番に挑んだ学生がここに収められます。</div>';
+    return;
+  }
+  const canFileShare = !!(navigator.canShare && navigator.share);
+  grid.innerHTML = recs.map(rec=>
+    '<article class="zukan-card">'
+    + window.JukenStudents.svg(rec.def,140)
+    + '<div class="rarity r'+rec.def.rarity+'">'+'★'.repeat(rec.def.rarity)+' '+rec.def.type+'</div>'
+    + '<div class="zname">'+rec.def.name+'</div>'
+    + '<div class="zscore">'+rec.score+'点</div>'
+    + '<div class="small">/ 1000点（'+(rec.score/10).toFixed(1)+'%）</div>'
+    + '<div class="zband">'+rec.band+'</div>'
+    + '<p class="small">'+[rec.course,"模試"+rec.mocks.toLocaleString()+"回を積み重ねて挑戦",rec.date].filter(Boolean).join("／")+'</p>'
+    + '<div class="btnrow" style="justify-content:center">'
+    + '<button class="btn sub" data-zukan-save="'+rec.def.id+'">画像を保存</button>'
+    + '<button class="btn" data-zukan-x="'+rec.def.id+'">Xでシェア</button>'
+    + (canFileShare ? '<button class="btn sub" data-zukan-share="'+rec.def.id+'">画像をシェア</button>' : '')
+    + '</div></article>'
+  ).join("");
+  grid.querySelectorAll("[data-zukan-save]").forEach(b=>b.addEventListener("click",()=>saveRecordImage(b.dataset.zukanSave)));
+  grid.querySelectorAll("[data-zukan-x]").forEach(b=>b.addEventListener("click",()=>shareRecordX(b.dataset.zukanX)));
+  grid.querySelectorAll("[data-zukan-share]").forEach(b=>b.addEventListener("click",()=>shareRecordImage(b.dataset.zukanShare)));
+}
+
+
+// ===== 育てている学生（1番上のヒーロー表示） =====
+// 入ったらまず選択中キャラを大きく見せ、今の学力と一緒に表示して愛着が湧く形にする（Ikeda指示 2026-12-07）。
+// 運要素の詳細数値は出さない（期待得点・模試回数などの定性／実績表示のみ）。
+function renderHero(){
+  const el = document.getElementById("hero-char");
+  if (!el) return;
+  const st = cur(), def = curDef();
+  if (!st || !def){ el.innerHTML = ""; return; }
+  const expected = Math.round(st.mu * 1000);
+  const ownedDefs = STUDENTS.filter(d => S.owned[d.id]);
+  const finalLine = st.finals >= 1
+    ? '<p class="hero-band">🎓 本番記録 ' + (st.finalScore != null ? st.finalScore : st.best) + '点（記録は下の図鑑に収められています）</p>'
+    : '<p class="hero-band">本番はまだ。模試で育てて、納得いくタイミングで挑みましょう。</p>';
+  el.innerHTML =
+    '<div class="hero-label">いま育てている学生</div>'
+    + window.JukenStudents.svg(def, 248)
+    + '<div class="rarity r' + def.rarity + '">' + '★'.repeat(def.rarity) + ' レア度' + def.rarity + '</div>'
+    + '<div class="hero-name">' + def.name + '</div>'
+    + '<div class="hero-type">' + def.type + '／得意：' + (def.fav === -1 ? '全科目' : SUBJ_KEYS[def.fav]) + '／' + (S.course === "ri" ? "理系" : "文系") + '</div>'
+    + '<p class="hero-desc">' + def.desc + '</p>'
+    + '<div class="hero-stats">'
+    +   '<div class="hero-stat"><div class="k">今の学力（期待得点）</div><div class="v">約' + expected + '<small>点</small></div></div>'
+    +   '<div class="hero-stat"><div class="k">得点率の目安</div><div class="v">' + (st.mu * 100).toFixed(1) + '<small>%</small></div></div>'
+    +   '<div class="hero-stat"><div class="k">模試を受けた回数</div><div class="v">' + st.mocks.toLocaleString() + '<small>回</small></div></div>'
+    +   '<div class="hero-stat"><div class="k">🪙 コイン残高</div><div class="v"><span data-coin-balance>' + SH.coins.toLocaleString() + '</span><small>コイン</small></div></div>'
+    + '</div>'
+    + '<div class="meter" aria-hidden="true"><i style="width:' + (st.mu * 100).toFixed(1) + '%"></i></div>'
+    + '<p class="hero-band">今の学力の目安：' + bandOf(expected) + '</p>'
+    + '<p class="small">' + def.name + 'と一緒に、模試はあと' + Math.floor(SH.coins / MOCK_COST) + '回分受けられます'
+    + (SH.coins >= FINAL_COST ? '。本番にも挑めます。' : '。本番（100コイン）まであと' + (FINAL_COST - SH.coins) + 'コインです。単語帳で勉強して貯めましょう。') + '</p>'
+    + finalLine
+    + '<div class="hero-label" style="margin-top:14px">育てる学生を切り替える</div>'
+    + '<div class="hero-switch" role="group" aria-label="育てる学生を切り替える">'
+    + ownedDefs.map(d =>
+        '<button type="button" data-hero-student="' + d.id + '"' + (d.id === S.selected ? ' class="sel" aria-pressed="true"' : ' aria-pressed="false"') + '>'
+        + window.JukenStudents.svg(d, 52)
+        + '<span>' + d.name + '</span>'
+        + '<span class="rarity r' + d.rarity + '">' + '★'.repeat(d.rarity) + '</span>'
+        + '</button>').join("")
+    + '</div>'
+    + '<p class="small" style="margin-top:8px">学生の一覧・詳細は<a href="#students-panel">下の「学生を選ぶ」</a>からも確認できます。</p>';
+  el.querySelectorAll("[data-hero-student]").forEach(b=>{
+    b.addEventListener("click", ()=>{ S.selected = b.dataset.heroStudent; save(); render(); });
+  });
+}
+
+// ===== 描画 =====
+function render(){
+  renderHero();
+  document.getElementById("coins").textContent = SH.coins;
+  document.getElementById("tickets").textContent = S.tickets;
+  document.getElementById("rare-tickets").textContent = S.rareTickets || 0;
+  renderMissions();
+  renderZukan();
+  document.getElementById("records").textContent =
+    "模試 " + S.totalMocks + "回／本番 " + S.totalFinals + "回" +
+    (S.bestScore ? "／最高 " + S.bestScore + "点" : "");
+  document.getElementById("gacha-btn").disabled = S.tickets < GACHA_COST;
+  document.getElementById("rare-gacha-btn").disabled = (S.rareTickets || 0) < 1;
+  document.getElementById("mock-btn").disabled = SH.coins < MOCK_COST || !cur();
+  const finalDone = !!(cur() && cur().finals >= 1);
+  document.getElementById("final-btn").disabled = SH.coins < FINAL_COST || !cur() || spinning || finalDone;
+  document.getElementById("final-btn").textContent = finalDone
+    ? (curDef() ? curDef().name : "") + "は本番を受け終わりました（記録は下に残っています）"
+    : "本番スロットを回す（100コイン・この学生は1回だけ）";
+  document.getElementById("auto-mock").checked = S.autoMock;
+  document.getElementById("reserve-final").checked = S.reserveFinal;
+  document.getElementById("course-bun").style.fontWeight = S.course==="bun" ? "800" : "400";
+  document.getElementById("course-ri").style.fontWeight = S.course==="ri" ? "800" : "400";
+  const td = SH.today();
+  flash("今日の獲得：勉強 " + td.earnStudy + "/" + td.capStudy + "、解説 " + td.earnKaisetsu + "/" + td.capKaisetsu);
+  const grid = document.getElementById("students");
+  grid.innerHTML = STUDENTS.map(def=>{
+    const owned = S.owned[def.id];
+    if (!owned){
+      return '<div class="student locked"><span style="filter:grayscale(1);opacity:.5;display:block">'+window.JukenStudents.svg(def,72)+'</span><span class="rarity r'+def.rarity+'">'+'★'.repeat(def.rarity)+'</span> ？？？<br><span class="small">ガチャで入手</span></div>';
+    }
+    const sel = S.selected===def.id ? " sel" : "";
+    return '<button class="student'+sel+'" data-student="'+def.id+'">'
+      + window.JukenStudents.svg(def,72)
+      + '<span class="rarity r'+def.rarity+'">'+'★'.repeat(def.rarity)+'</span> <strong>'+def.name+'</strong>'
+      + (owned.count>1 ? ' ×'+owned.count : '')
+      + '<br><span class="small">'+def.type+'</span>'
+      + '<br><span class="small">得意：'+(def.fav===-1?'全科目':SUBJ_KEYS[def.fav])+'／伸び ×'+def.growth.toFixed(2)+'</span>'
+      + '<br><span class="small">学力（期待得点）約'+Math.round(owned.mu*1000)+'点</span>'
+      + (owned.finals>=1 ? '<br><span class="small">🎓 本番記録 '+(owned.finalScore!=null?owned.finalScore:owned.best)+'点</span>' : '')
+      + '</button>';
+  }).join("");
+  grid.querySelectorAll("[data-student]").forEach(b=>{
+    b.addEventListener("click", ()=>{ S.selected = b.dataset.student; save(); render(); });
+  });
+  const st = cur(), def = curDef();
+  const detail = document.getElementById("student-detail");
+  if (st && def){
+    detail.innerHTML = '<div class="detail-flex">' + window.JukenStudents.svg(def,120)
+      + '<p><strong>'+def.name+'</strong>（レア度'+def.rarity+' '+'★'.repeat(def.rarity)+'・'+def.type+'）'+def.desc+'</p></div>'
+      + '<div class="meter"><i style="width:'+(st.mu*100).toFixed(1)+'%"></i></div>'
+      + '<p class="small">学力：期待得点 約'+Math.round(st.mu*1000)+'点／1000点（得点率 '+(st.mu*100).toFixed(1)+'%）'
+      + '／模試 '+st.mocks+'回／本番 '+(st.finals>=1?"受験済み":"まだ")+'</p>'
+      + (st.finals>=1
+        ? '<div class="record-card"><div>🎓 '+def.name+'の本番記録</div>'
+          + '<div class="score">'+(st.finalScore!=null?st.finalScore:st.best)+' 点 / 1000点</div>'
+          + '<div>'+(st.finalBand||bandOf(st.finalScore!=null?st.finalScore:st.best))+'</div>'
+          + '<p class="small">'+(st.finalCourse==="ri"?"理系":st.finalCourse==="bun"?"文系":"")
+          + (st.finalMocks!=null?'／模試'+st.finalMocks+'回を積み重ねて挑戦':'')
+          + (st.finalDate?'／'+st.finalDate.replace(/-/g,"/"):'')
+          + '<br>この学生の本番は一度きりでした。記録は大切に残ります。次は別の学生を育てて挑みましょう。</p></div>'
+        : '<p class="small">この学生の本番はまだです。模試で育てて、納得いくタイミングで挑んでください（本番は1回だけ）。</p>');
+  } else detail.innerHTML = "";
+  if (!spinning) renderReels(SUBJECTS[S.course], SUBJECTS[S.course].map(()=>null));
+}
+
+// ===== あいことば =====
+function exportCode(){
+  const json = JSON.stringify({ game: S, shared: SH.snapshot() });
+  const b64 = btoa(unescape(encodeURIComponent(json)));
+  document.getElementById("aikotoba").value = "JSLT1-" + b64;
+}
+function importCode(){
+  const v = document.getElementById("aikotoba").value.trim();
+  if (!v.startsWith("JSLT1-")){ alert("あいことばの形式が違います"); return; }
+  try {
+    const json = decodeURIComponent(escape(atob(v.slice(6))));
+    const obj = JSON.parse(json);
+    if (obj && obj.game) { S = Object.assign(freshState(), obj.game); if (obj.shared) SH.restore(obj.shared); }
+    else { // 旧形式（平坦なゲームセーブ）も読める
+      if (typeof obj.coins === "number" || obj.stats) SH.seedFromLegacy(obj.coins, obj.stats);
+      S = Object.assign(freshState(), obj);
+      delete S.coins; delete S.stats;
+    }
+    save(); render();
+    alert("読み込みました");
+  } catch(e){ alert("読み込めませんでした"); }
+}
+
+// ===== イベント =====
+document.getElementById("gacha-btn").addEventListener("click", ()=>drawGacha(false));
+document.getElementById("rare-gacha-btn").addEventListener("click", ()=>drawGacha(true));
+document.getElementById("mock-btn").addEventListener("click", ()=>{ if (doMock()){ save(); render(); } });
+document.getElementById("final-btn").addEventListener("click", doFinal);
+document.getElementById("course-bun").addEventListener("click", ()=>{ S.course="bun"; save(); render(); });
+document.getElementById("course-ri").addEventListener("click", ()=>{ S.course="ri"; save(); render(); });
+document.getElementById("auto-mock").addEventListener("change", e=>{ S.autoMock=e.target.checked; autoMockRun(); save(); render(); });
+document.getElementById("reserve-final").addEventListener("change", e=>{ S.reserveFinal=e.target.checked; save(); render(); });
+document.getElementById("export-btn").addEventListener("click", exportCode);
+document.getElementById("import-btn").addEventListener("click", importCode);
+
+checkMissions();
+autoMockRun();
+save();
+render();
+</script>
+</body>
+</html>
