@@ -16047,6 +16047,606 @@ window.JUKEN_WORDBOOK_DATA = {
           "front": "雪国",
           "back": "昭和時代、川端康成の小説。「国境の長いトンネルを抜けると雪国であった」で知られ、雪国の温泉町を舞台とする。",
           "kaisetsu": "kokugo-kaisetsu-04.html#kokugo0120"
+        },
+        {
+          "front": "措定（そてい）",
+          "back": "前提として置くこと。例：人間を理性的存在と措定する。",
+          "kaisetsu": "kokugo-kaisetsu-05.html#kokugo0121"
+        },
+        {
+          "front": "還元（かんげん）",
+          "back": "複雑なものを、より基本的な要素に置き換えて説明すること。例：心の働きを脳の活動に還元する。",
+          "kaisetsu": "kokugo-kaisetsu-05.html#kokugo0122"
+        },
+        {
+          "front": "捨象（しゃしょう）",
+          "back": "共通点を取り出すため、個々の違いを切り捨てること。例：色や形を捨象して「図形」と捉える。",
+          "kaisetsu": "kokugo-kaisetsu-05.html#kokugo0123"
+        },
+        {
+          "front": "敷衍（ふえん）",
+          "back": "意味を押し広げて詳しく説明すること。例：格言の意味を敷衍して述べる。",
+          "kaisetsu": "kokugo-kaisetsu-05.html#kokugo0124"
+        },
+        {
+          "front": "帰結（きけつ）",
+          "back": "ある前提や原因から導かれる結論・結果。例：放漫経営の帰結として倒産した。",
+          "kaisetsu": "kokugo-kaisetsu-05.html#kokugo0125"
+        },
+        {
+          "front": "妥当性",
+          "back": "主張や判断が、根拠に照らして正しく当てはまること。例：その結論の妥当性を検証する。",
+          "kaisetsu": "kokugo-kaisetsu-05.html#kokugo0126"
+        },
+        {
+          "front": "整合性",
+          "back": "部分同士が矛盾なく一致していること。例：証言の整合性を確認する。",
+          "kaisetsu": "kokugo-kaisetsu-05.html#kokugo0127"
+        },
+        {
+          "front": "必然性と偶然性",
+          "back": "必然＝必ずそうなること。偶然＝たまたまそうなること。例：落下は必然、宝くじの当選は偶然。",
+          "kaisetsu": "kokugo-kaisetsu-05.html#kokugo0128"
+        },
+        {
+          "front": "特殊性",
+          "back": "あるものだけに当てはまる性質。例：この地域の特殊性を踏まえる。",
+          "kaisetsu": "kokugo-kaisetsu-05.html#kokugo0129"
+        },
+        {
+          "front": "一般化",
+          "back": "個別の事例から、広く当てはまる法則や結論を導くこと。例：一部の調査結果を全体に一般化する。",
+          "kaisetsu": "kokugo-kaisetsu-05.html#kokugo0130"
+        },
+        {
+          "front": "類推",
+          "back": "似ている点をもとに、他の点も似ていると推し量ること。例：過去の事例から類推する。",
+          "kaisetsu": "kokugo-kaisetsu-05.html#kokugo0131"
+        },
+        {
+          "front": "反証",
+          "back": "主張が成り立たないことを示す証拠や事例。例：反証が見つかり説は修正された。",
+          "kaisetsu": "kokugo-kaisetsu-05.html#kokugo0132"
+        },
+        {
+          "front": "検証",
+          "back": "仮説や主張が正しいか、事実に照らして確かめること。例：実験で仮説を検証する。",
+          "kaisetsu": "kokugo-kaisetsu-05.html#kokugo0133"
+        },
+        {
+          "front": "因果関係",
+          "back": "原因と結果のつながり。例：喫煙と肺がんには因果関係がある。",
+          "kaisetsu": "kokugo-kaisetsu-05.html#kokugo0134"
+        },
+        {
+          "front": "相関関係",
+          "back": "二つの量が連動して増減する関係。例：気温とアイスクリームの売上には相関がある。",
+          "kaisetsu": "kokugo-kaisetsu-05.html#kokugo0135"
+        },
+        {
+          "front": "対比（評論読解）",
+          "back": "二つ以上のものを並べて違いを際立たせること。例：都市と農村を対比して論じる。",
+          "kaisetsu": "kokugo-kaisetsu-05.html#kokugo0136"
+        },
+        {
+          "front": "換言（かんげん）",
+          "back": "別の言葉で言い換えること。例：「すなわち」「つまり」の後が換言。",
+          "kaisetsu": "kokugo-kaisetsu-05.html#kokugo0137"
+        },
+        {
+          "front": "逆接の接続語",
+          "back": "前の内容と反対・食い違う内容を続ける接続語。例：しかし、ところが、にもかかわらず。",
+          "kaisetsu": "kokugo-kaisetsu-05.html#kokugo0138"
+        },
+        {
+          "front": "順接の接続語",
+          "back": "前の内容から自然に続く結果・結論を導く接続語。例：だから、したがって、そのため。",
+          "kaisetsu": "kokugo-kaisetsu-05.html#kokugo0139"
+        },
+        {
+          "front": "指示語の指す内容",
+          "back": "「これ・それ・この・その」などが指す、直前の語句や内容。例：「それ」は前文の主張を指す。",
+          "kaisetsu": "kokugo-kaisetsu-05.html#kokugo0140"
+        },
+        {
+          "front": "段落の役割",
+          "back": "文章全体の中で各段落が果たす働き。例：問題提起・具体例・結論など。",
+          "kaisetsu": "kokugo-kaisetsu-05.html#kokugo0141"
+        },
+        {
+          "front": "筆者の主張と根拠",
+          "back": "主張＝筆者の言いたいこと。根拠＝それを支える理由や事実。例：主張「読書は大切だ」、根拠「語彙が増える」。",
+          "kaisetsu": "kokugo-kaisetsu-05.html#kokugo0142"
+        },
+        {
+          "front": "具体例の役割",
+          "back": "抽象的な主張を分かりやすくし、根拠として支えること。例：主張の後に体験談を置く。",
+          "kaisetsu": "kokugo-kaisetsu-05.html#kokugo0143"
+        },
+        {
+          "front": "問いと答えの対応（評論）",
+          "back": "冒頭などで出された問いに、本文のどこでどう答えているかを追うこと。例：問い「なぜ〜か」→結論部で回答。",
+          "kaisetsu": "kokugo-kaisetsu-05.html#kokugo0144"
+        },
+        {
+          "front": "概念規定",
+          "back": "言葉の意味範囲を定めてから議論すること。例：「ここでいう自由とは〜である」。",
+          "kaisetsu": "kokugo-kaisetsu-05.html#kokugo0145"
+        },
+        {
+          "front": "二分法",
+          "back": "物事を二つの対立する範疇に分けて考える方法。例：善と悪、主体と客体。",
+          "kaisetsu": "kokugo-kaisetsu-05.html#kokugo0146"
+        },
+        {
+          "front": "価値判断と事実判断",
+          "back": "事実判断＝事実かどうか。価値判断＝良い悪い・すべきかどうか。例：「雨だ」は事実、「雨は嫌だ」は価値。",
+          "kaisetsu": "kokugo-kaisetsu-05.html#kokugo0147"
+        },
+        {
+          "front": "感情移入",
+          "back": "自分の感情を対象に重ね、対象の気持ちになったように感じること。例：主人公に感情移入して読む。",
+          "kaisetsu": "kokugo-kaisetsu-05.html#kokugo0148"
+        },
+        {
+          "front": "情報の取捨選択（実用文）",
+          "back": "目的に合わせて必要な情報を選び、不要なものを除くこと。例：複数の資料から条件に合うものだけ使う。",
+          "kaisetsu": "kokugo-kaisetsu-05.html#kokugo0149"
+        },
+        {
+          "front": "自明（じめい）",
+          "back": "説明しなくても明らかなこと。例：自明の理として扱う。",
+          "kaisetsu": "kokugo-kaisetsu-05.html#kokugo0150"
+        },
+        {
+          "front": "あいなし",
+          "back": "つまらない・味気ない。例：あいなしと思ふ＝つまらないと思う。",
+          "kaisetsu": "kokugo-kaisetsu-06.html#kokugo0151"
+        },
+        {
+          "front": "あくがる",
+          "back": "魂が体を離れてさまよう・うわの空になる。例：心あくがれて＝心がうわの空で。",
+          "kaisetsu": "kokugo-kaisetsu-06.html#kokugo0152"
+        },
+        {
+          "front": "あぢきなし",
+          "back": "つまらない・どうしようもない。例：あぢきなき世＝つまらない世の中。",
+          "kaisetsu": "kokugo-kaisetsu-06.html#kokugo0153"
+        },
+        {
+          "front": "あながち",
+          "back": "むやみに・一概に（下に打消を伴うことが多い）。例：あながちに言へず＝一概には言えない。",
+          "kaisetsu": "kokugo-kaisetsu-06.html#kokugo0154"
+        },
+        {
+          "front": "あやし",
+          "back": "不思議だ・身分が低い・粗末だ。例：あやしき者＝身分の低い者。",
+          "kaisetsu": "kokugo-kaisetsu-06.html#kokugo0155"
+        },
+        {
+          "front": "いざ",
+          "back": "さあ（誘い・促し）。例：いざ行かむ＝さあ行こう。",
+          "kaisetsu": "kokugo-kaisetsu-06.html#kokugo0156"
+        },
+        {
+          "front": "いで",
+          "back": "さあ・いやはや。例：いで、聞かむ＝さあ、聞こう。",
+          "kaisetsu": "kokugo-kaisetsu-06.html#kokugo0157"
+        },
+        {
+          "front": "うたて",
+          "back": "いっそう・ますます（不快な方向に）。例：うたて思ふ＝いっそう嫌に思う。",
+          "kaisetsu": "kokugo-kaisetsu-06.html#kokugo0158"
+        },
+        {
+          "front": "おぼゆ",
+          "back": "思われる・思い出される・似ている。例：昔のことがおぼゆ＝思い出される。",
+          "kaisetsu": "kokugo-kaisetsu-06.html#kokugo0159"
+        },
+        {
+          "front": "かく",
+          "back": "このように・こう。例：かく言ふ＝こう言う。",
+          "kaisetsu": "kokugo-kaisetsu-06.html#kokugo0160"
+        },
+        {
+          "front": "かたはらいたし",
+          "back": "傍らで見ていて気の毒だ・恥ずかしい。例：かたはらいたく見る＝気の毒に思って見る。",
+          "kaisetsu": "kokugo-kaisetsu-06.html#kokugo0161"
+        },
+        {
+          "front": "かへすがへす",
+          "back": "繰り返し・くれぐれも。例：かへすがへす思ふ＝繰り返し思う。",
+          "kaisetsu": "kokugo-kaisetsu-06.html#kokugo0162"
+        },
+        {
+          "front": "こころもとなし",
+          "back": "不安だ・待ち遠しい・はっきりしない。例：返事がなく心もとなし＝不安だ。",
+          "kaisetsu": "kokugo-kaisetsu-06.html#kokugo0163"
+        },
+        {
+          "front": "さながら",
+          "back": "そのまま・まるで。例：夢のさながら＝夢のまま。",
+          "kaisetsu": "kokugo-kaisetsu-06.html#kokugo0164"
+        },
+        {
+          "front": "しるし",
+          "back": "効き目がある・はっきりしている（著し）。例：しるき証拠＝はっきりした証拠。",
+          "kaisetsu": "kokugo-kaisetsu-06.html#kokugo0165"
+        },
+        {
+          "front": "すずろなり",
+          "back": "何となく・むやみに。例：すずろに涙出づ＝何となく涙が出る。",
+          "kaisetsu": "kokugo-kaisetsu-06.html#kokugo0166"
+        },
+        {
+          "front": "せめて",
+          "back": "しいて・切に・せめて。例：せめて思ふ＝切に思う。",
+          "kaisetsu": "kokugo-kaisetsu-06.html#kokugo0167"
+        },
+        {
+          "front": "ただに",
+          "back": "ただ・そのまま・直接に。例：ただに言ふ＝直接言う。",
+          "kaisetsu": "kokugo-kaisetsu-06.html#kokugo0168"
+        },
+        {
+          "front": "つゆ",
+          "back": "少しも（打消を伴う）・露。例：つゆ知らず＝少しも知らない。",
+          "kaisetsu": "kokugo-kaisetsu-06.html#kokugo0169"
+        },
+        {
+          "front": "なべて",
+          "back": "一般に・総じて。例：なべての人＝一般の人々。",
+          "kaisetsu": "kokugo-kaisetsu-06.html#kokugo0170"
+        },
+        {
+          "front": "ねんごろなり",
+          "back": "丁寧だ・親密だ。例：ねんごろに扱ふ＝丁寧に扱う。",
+          "kaisetsu": "kokugo-kaisetsu-06.html#kokugo0171"
+        },
+        {
+          "front": "はかなし",
+          "back": "頼りない・むなしい・ちょっとした。例：はかなき命＝はかない命。",
+          "kaisetsu": "kokugo-kaisetsu-06.html#kokugo0172"
+        },
+        {
+          "front": "ほいなし",
+          "back": "本意でない・不本意だ。例：ほいなきこと＝不本意なこと。",
+          "kaisetsu": "kokugo-kaisetsu-06.html#kokugo0173"
+        },
+        {
+          "front": "むげなり",
+          "back": "ひどい・むやみだ・一概に。例：むげに言ふ＝むやみに言う。",
+          "kaisetsu": "kokugo-kaisetsu-06.html#kokugo0174"
+        },
+        {
+          "front": "やがて",
+          "back": "そのまま・すぐに。例：やがて帰る＝すぐに帰る／そのまま帰る。",
+          "kaisetsu": "kokugo-kaisetsu-06.html#kokugo0175"
+        },
+        {
+          "front": "助動詞「る・らる」",
+          "back": "受身・尊敬・自発・可能の四つの意味。例：人に笑はる＝笑われる（受身）。",
+          "kaisetsu": "kokugo-kaisetsu-06.html#kokugo0176"
+        },
+        {
+          "front": "助動詞「す・さす・しむ」",
+          "back": "使役・尊敬の意味。例：人に書かす＝書かせる（使役）。",
+          "kaisetsu": "kokugo-kaisetsu-06.html#kokugo0177"
+        },
+        {
+          "front": "助動詞「たし」",
+          "back": "〜したい（願望）。例：見たし＝見たい。",
+          "kaisetsu": "kokugo-kaisetsu-06.html#kokugo0178"
+        },
+        {
+          "front": "助動詞「まほし」",
+          "back": "〜したい・〜であってほしい（願望）。例：あらまほし＝あってほしい。",
+          "kaisetsu": "kokugo-kaisetsu-06.html#kokugo0179"
+        },
+        {
+          "front": "助動詞「ごとし」",
+          "back": "〜のようだ（比況）。例：雪のごとし＝雪のようだ。",
+          "kaisetsu": "kokugo-kaisetsu-06.html#kokugo0180"
+        },
+        {
+          "front": "助動詞「ず・ざり」",
+          "back": "打消（〜ない）。例：行かず＝行かない。",
+          "kaisetsu": "kokugo-kaisetsu-07.html#kokugo0181"
+        },
+        {
+          "front": "助詞「ば」の用法",
+          "back": "未然形＋ば＝仮定（もし〜なら）。已然形＋ば＝確定（〜ので・〜と）。例：行かば／行けば。",
+          "kaisetsu": "kokugo-kaisetsu-07.html#kokugo0182"
+        },
+        {
+          "front": "助詞「に」の用法",
+          "back": "場所・時間・対象・原因などを表す格助詞。例：都に住む／秋に実る。",
+          "kaisetsu": "kokugo-kaisetsu-07.html#kokugo0183"
+        },
+        {
+          "front": "助詞「を」の用法",
+          "back": "目的語を示す格助詞／接続助詞「〜のに・〜けれども」。例：花を見る／雨降るを出づ。",
+          "kaisetsu": "kokugo-kaisetsu-07.html#kokugo0184"
+        },
+        {
+          "front": "助詞「の・が」の主格",
+          "back": "連体形の述語に対して主語を示す用法。例：花の咲く頃＝花が咲く頃。",
+          "kaisetsu": "kokugo-kaisetsu-07.html#kokugo0185"
+        },
+        {
+          "front": "係助詞「は・も・こそ」",
+          "back": "強調を表す助詞。こそは已然形で結ぶ。例：これこそ真なり。",
+          "kaisetsu": "kokugo-kaisetsu-07.html#kokugo0186"
+        },
+        {
+          "front": "副助詞「だに・すら・さへ」",
+          "back": "だに＝せめて〜だけでも／すら＝〜でさえ／さへ＝〜までも。例：夢にだに見たし。",
+          "kaisetsu": "kokugo-kaisetsu-07.html#kokugo0187"
+        },
+        {
+          "front": "終助詞「かし・な・そ」",
+          "back": "かし＝念押し／な・そ＝禁止（な〜そ）。例：行くな＝行くな、な行きそ。",
+          "kaisetsu": "kokugo-kaisetsu-07.html#kokugo0188"
+        },
+        {
+          "front": "接続助詞「つつ・ながら」",
+          "back": "〜しながら（同時進行）・〜しては。例：見っつ歩く＝見ながら歩く。",
+          "kaisetsu": "kokugo-kaisetsu-07.html#kokugo0189"
+        },
+        {
+          "front": "形容詞の活用（ク活用・シク活用）",
+          "back": "ク活用：〜く・〜し。シク活用：〜しく・〜し。例：高し／美し。",
+          "kaisetsu": "kokugo-kaisetsu-07.html#kokugo0190"
+        },
+        {
+          "front": "形容動詞の活用（ナリ活用・タリ活用）",
+          "back": "ナリ活用：〜なり。タリ活用：〜たり。例：静かなり／堂々たり。",
+          "kaisetsu": "kokugo-kaisetsu-07.html#kokugo0191"
+        },
+        {
+          "front": "動詞の活用（四段・上一段など）",
+          "back": "四段・上一段・下一段・上二段・下二段・カ変・サ変・ナ変・ラ変の9種。例：書く（四段）、見る（上一段）。",
+          "kaisetsu": "kokugo-kaisetsu-07.html#kokugo0192"
+        },
+        {
+          "front": "尊敬語「たまふ・おはします」",
+          "back": "たまふ＝〜なさる。おはします＝いらっしゃる。例：見たまふ＝ご覧になる。",
+          "kaisetsu": "kokugo-kaisetsu-07.html#kokugo0193"
+        },
+        {
+          "front": "謙譲語「申す・参る・侍り」",
+          "back": "申す＝申し上げる。参る＝参上する。侍り＝お仕えする。例：宮へ参る。",
+          "kaisetsu": "kokugo-kaisetsu-07.html#kokugo0194"
+        },
+        {
+          "front": "丁寧語「侍り・候ふ」",
+          "back": "聞き手への丁寧さを示す語。例：〜に侍り＝〜でございます。",
+          "kaisetsu": "kokugo-kaisetsu-07.html#kokugo0195"
+        },
+        {
+          "front": "漢文の語順（返読）",
+          "back": "漢文は原則「主語＋述語＋目的語」の語順で、日本語と異なるため返って読む。例：読書＝書を読む。",
+          "kaisetsu": "kokugo-kaisetsu-07.html#kokugo0196"
+        },
+        {
+          "front": "書き下し文",
+          "back": "漢文を返り点・送り仮名に従って日本語の文に書き直したもの。例：書を読む。",
+          "kaisetsu": "kokugo-kaisetsu-07.html#kokugo0197"
+        },
+        {
+          "front": "送り仮名（漢文）",
+          "back": "漢字の読みを助けるために付ける仮名。例：読（む）・不（ず）。",
+          "kaisetsu": "kokugo-kaisetsu-07.html#kokugo0198"
+        },
+        {
+          "front": "返り点「一・二点」",
+          "back": "二点の字から一点の字へ返って読む印。例：読二書一＝書を読む。",
+          "kaisetsu": "kokugo-kaisetsu-07.html#kokugo0199"
+        },
+        {
+          "front": "返り点「上・下点」",
+          "back": "下点から上点へ大きく返って読む印。一・二点より外側の返り。例：欲レ見二山上之月一。",
+          "kaisetsu": "kokugo-kaisetsu-07.html#kokugo0200"
+        },
+        {
+          "front": "再読文字「未」",
+          "back": "未（いま）だ〜ず＝まだ〜ない。例：未レ見＝いまだ見ず。",
+          "kaisetsu": "kokugo-kaisetsu-07.html#kokugo0201"
+        },
+        {
+          "front": "否定「不」と「非」の使い分け",
+          "back": "不は動詞・形容詞の打消、非は名詞の打消に使う。例：不レ知＝知らず、非レ夢＝夢にあらず。",
+          "kaisetsu": "kokugo-kaisetsu-07.html#kokugo0202"
+        },
+        {
+          "front": "再読文字「宜」",
+          "back": "宜（よろ）しく〜べし＝〜するのがよい。例：宜レ学＝よろしく学ぶべし。",
+          "kaisetsu": "kokugo-kaisetsu-07.html#kokugo0203"
+        },
+        {
+          "front": "再読文字「猶」",
+          "back": "猶（な）ほ〜ごとし＝ちょうど〜のようだ。例：猶レ夢＝なほ夢のごとし。",
+          "kaisetsu": "kokugo-kaisetsu-07.html#kokugo0204"
+        },
+        {
+          "front": "部分否定（不尽・不必）",
+          "back": "全部ではない、という否定。例：不必＝必ずしも〜ない。",
+          "kaisetsu": "kokugo-kaisetsu-07.html#kokugo0205"
+        },
+        {
+          "front": "二重否定（無不・非不）",
+          "back": "否定を重ねて強い肯定を表す形。例：無不＝〜でないものはない（すべて〜）。",
+          "kaisetsu": "kokugo-kaisetsu-07.html#kokugo0206"
+        },
+        {
+          "front": "反語形「豈〜哉」",
+          "back": "豈（あに）〜哉（や）＝どうして〜だろうか（いや、〜ない）。例：豈非レ夢哉。",
+          "kaisetsu": "kokugo-kaisetsu-07.html#kokugo0207"
+        },
+        {
+          "front": "仮定形「若〜則」",
+          "back": "若（も）し〜則（すなは）ち〜＝もし〜ならば、〜。例：若レ雨則不レ行。",
+          "kaisetsu": "kokugo-kaisetsu-07.html#kokugo0208"
+        },
+        {
+          "front": "比較形「莫如」",
+          "back": "莫如（〜に如くは莫し）＝〜に及ぶものはない（〜が一番よい）。例：莫如レ学＝学ぶに如くは莫し。",
+          "kaisetsu": "kokugo-kaisetsu-07.html#kokugo0209"
+        },
+        {
+          "front": "使役形「使〜」",
+          "back": "使（し）む＝〜させる。例：使レ人レ読＝人をして読ましむ。",
+          "kaisetsu": "kokugo-kaisetsu-07.html#kokugo0210"
+        },
+        {
+          "front": "受身形「見〜於」",
+          "back": "見（〜ら）る／〜於〜＝〜に〜される。例：見レ笑於人＝人に笑はる。",
+          "kaisetsu": "kokugo-kaisetsu-08.html#kokugo0211"
+        },
+        {
+          "front": "限定形「耳・而已」",
+          "back": "耳・而已（のみ）＝〜だけである。例：唯学耳＝唯だ学ぶのみ。",
+          "kaisetsu": "kokugo-kaisetsu-08.html#kokugo0212"
+        },
+        {
+          "front": "漢文の主語の省略",
+          "back": "漢文では主語が省略されることが多く、文脈から補う。例：読書＝（彼は）書を読む。",
+          "kaisetsu": "kokugo-kaisetsu-08.html#kokugo0213"
+        },
+        {
+          "front": "漢詩の押韻と対句",
+          "back": "押韻＝句末の音をそろえる。対句＝形と意味を対応させる句の対。例：絶句の偶数句末で押韻。",
+          "kaisetsu": "kokugo-kaisetsu-08.html#kokugo0214"
+        },
+        {
+          "front": "漢文頻出語「故・則・乃」",
+          "back": "故＝ゆえに。則＝すなわち・〜ならば。乃＝すなわち・そこで。例：故知＝ゆえに知る。",
+          "kaisetsu": "kokugo-kaisetsu-08.html#kokugo0215"
+        },
+        {
+          "front": "掛詞",
+          "back": "一つの言葉に二つの意味を重ねる和歌の技法。例：「松」に「待つ」を掛ける。",
+          "kaisetsu": "kokugo-kaisetsu-08.html#kokugo0216"
+        },
+        {
+          "front": "枕詞",
+          "back": "特定の言葉の前に置かれる、決まった修飾の言葉。例：「あしびきの山」「たらちねの母」。",
+          "kaisetsu": "kokugo-kaisetsu-08.html#kokugo0217"
+        },
+        {
+          "front": "序詞",
+          "back": "ある言葉を導くために前に置かれる、比喩的な表現。例：「春霞たなびく山の〜」。",
+          "kaisetsu": "kokugo-kaisetsu-08.html#kokugo0218"
+        },
+        {
+          "front": "縁語",
+          "back": "意味の上で関連する言葉を散らして使う技法。例：「波」に「寄る・返す」を縁語として置く。",
+          "kaisetsu": "kokugo-kaisetsu-08.html#kokugo0219"
+        },
+        {
+          "front": "本歌取り",
+          "back": "有名な古歌の表現を取り入れて新しい歌を作る技法。例：新古今和歌集に多い。",
+          "kaisetsu": "kokugo-kaisetsu-08.html#kokugo0220"
+        },
+        {
+          "front": "擬人法",
+          "back": "人間でないものを人間のように表す技法。例：風がささやく。",
+          "kaisetsu": "kokugo-kaisetsu-08.html#kokugo0221"
+        },
+        {
+          "front": "擬態語と擬音語",
+          "back": "擬音語＝音をまねた語（ドンドン）。擬態語＝様子を表す語（キラキラ）。例：雨がザーザー降る。",
+          "kaisetsu": "kokugo-kaisetsu-08.html#kokugo0222"
+        },
+        {
+          "front": "倒置法",
+          "back": "語順を入れ替えて強調する技法。例：「美しい、花が」ではなく「花が、美しい」。",
+          "kaisetsu": "kokugo-kaisetsu-08.html#kokugo0223"
+        },
+        {
+          "front": "反復法",
+          "back": "同じ言葉や表現を繰り返す技法。例：「行こう、行こう」と繰り返す。",
+          "kaisetsu": "kokugo-kaisetsu-08.html#kokugo0224"
+        },
+        {
+          "front": "対句法（国語表現）",
+          "back": "形の似た表現を並べて対比・強調する技法。例：「山は高く、海は深い」。",
+          "kaisetsu": "kokugo-kaisetsu-08.html#kokugo0225"
+        },
+        {
+          "front": "体言止め",
+          "back": "文を体言（名詞）で終える技法。例：「静かな夜。遠くの鐘の音。」",
+          "kaisetsu": "kokugo-kaisetsu-08.html#kokugo0226"
+        },
+        {
+          "front": "余韻と省略（俳句・短歌）",
+          "back": "言い切らずに省略し、読者に想像させる表現。例：情景だけ示して感情を言わない。",
+          "kaisetsu": "kokugo-kaisetsu-08.html#kokugo0227"
+        },
+        {
+          "front": "季語と切れ字",
+          "back": "季語＝季節を示す言葉。切れ字＝や・かな・けりなど句を切る言葉。例：「古池や蛙飛び込む水の音」。",
+          "kaisetsu": "kokugo-kaisetsu-08.html#kokugo0228"
+        },
+        {
+          "front": "韻文と散文",
+          "back": "韻文＝リズムや韻を持つ文（詩・歌）。散文＝日常の文の形（小説・評論）。例：短歌は韻文、随筆は散文。",
+          "kaisetsu": "kokugo-kaisetsu-08.html#kokugo0229"
+        },
+        {
+          "front": "物語文学と日記文学",
+          "back": "物語＝虚構の話（竹取・源氏）。日記文学＝体験を仮名で記した文学（土佐日記・蜻蛉日記）。",
+          "kaisetsu": "kokugo-kaisetsu-08.html#kokugo0230"
+        },
+        {
+          "front": "説話文学",
+          "back": "短い話を集めた文学。例：今昔物語集・宇治拾遺物語。",
+          "kaisetsu": "kokugo-kaisetsu-08.html#kokugo0231"
+        },
+        {
+          "front": "軍記物語",
+          "back": "合戦を中心に描く物語。例：平家物語・太平記。",
+          "kaisetsu": "kokugo-kaisetsu-08.html#kokugo0232"
+        },
+        {
+          "front": "随筆（古典）",
+          "back": "思うままに書き記した文章。例：枕草子・方丈記・徒然草（三大随筆）。",
+          "kaisetsu": "kokugo-kaisetsu-08.html#kokugo0233"
+        },
+        {
+          "front": "俳諧と俳句",
+          "back": "俳諧＝連句を中心とする文芸。俳句＝五・七・五の独立した短詩。例：松尾芭蕉が俳諧を芸術に高めた。",
+          "kaisetsu": "kokugo-kaisetsu-08.html#kokugo0234"
+        },
+        {
+          "front": "近代小説の写実主義",
+          "back": "現実をありのままに描こうとする立場。例：坪内逍遙『小説神髄』、二葉亭四迷『浮雲』。",
+          "kaisetsu": "kokugo-kaisetsu-08.html#kokugo0235"
+        },
+        {
+          "front": "自然主義文学（日本）",
+          "back": "人間の本能や暗い面をありのままに描く文学。例：田山花袋『蒲団』、島崎藤村『破戒』。",
+          "kaisetsu": "kokugo-kaisetsu-08.html#kokugo0236"
+        },
+        {
+          "front": "白樺派",
+          "back": "理想主義・人道主義を掲げた文学派。例：武者小路実篤、志賀直哉。",
+          "kaisetsu": "kokugo-kaisetsu-08.html#kokugo0237"
+        },
+        {
+          "front": "新感覚派",
+          "back": "感覚的な表現や新しい文体を追求した文学派。例：横光利一、川端康成。",
+          "kaisetsu": "kokugo-kaisetsu-08.html#kokugo0238"
+        },
+        {
+          "front": "プロレタリア文学",
+          "back": "労働者や農民の立場から社会を描く文学。例：小林多喜二『蟹工船』。",
+          "kaisetsu": "kokugo-kaisetsu-08.html#kokugo0239"
+        },
+        {
+          "front": "私小説",
+          "back": "作者自身の体験を素材にした小説。例：田山花袋『蒲団』に始まる流れ。",
+          "kaisetsu": "kokugo-kaisetsu-08.html#kokugo0240"
         }
       ]
     },
@@ -16774,6 +17374,606 @@ window.JUKEN_WORDBOOK_DATA = {
           "front": "文字について解く",
           "back": "等式を変形して、求めたい文字を主語にすること。例：v=v₀+at を t について解くと t=(v-v₀)/a。理科の公式計算でも使う。",
           "kaisetsu": "sugaku-kaisetsu-04.html#sugaku0120"
+        },
+        {
+          "front": "3次式の展開公式",
+          "back": "(a+b)³=a³+3a²b+3ab²+b³、(a-b)³=a³-3a²b+3ab²-b³。例：(x+2)³=x³+6x²+12x+8。",
+          "kaisetsu": "sugaku-kaisetsu-05.html#sugaku0121"
+        },
+        {
+          "front": "3次式の因数分解公式",
+          "back": "a³+b³=(a+b)(a²-ab+b²)、a³-b³=(a-b)(a²+ab+b²)。例：x³-8=(x-2)(x²+2x+4)。",
+          "kaisetsu": "sugaku-kaisetsu-05.html#sugaku0122"
+        },
+        {
+          "front": "絶対値を含む方程式",
+          "back": "|x|=a（a>0）の解はx=±a。例：|x-2|=3の解はx=5,-1。",
+          "kaisetsu": "sugaku-kaisetsu-05.html#sugaku0123"
+        },
+        {
+          "front": "絶対値を含む不等式",
+          "back": "|x|<a（a>0）⇔-a<x<a。|x|>a⇔x<-aまたはx>a。例：|x-1|≦2⇔-1≦x≦3。",
+          "kaisetsu": "sugaku-kaisetsu-05.html#sugaku0124"
+        },
+        {
+          "front": "2次関数の決定（3条件）",
+          "back": "一般形y=ax²+bx+cに3点を代入してa,b,cを決める。頂点が分かればy=a(x-p)²+qを使う。",
+          "kaisetsu": "sugaku-kaisetsu-05.html#sugaku0125"
+        },
+        {
+          "front": "2次関数の最大・最小と軸の位置",
+          "back": "定義域内で軸が入るかで最大・最小の場所が変わる。例：y=(x-2)²（0≦x≦3）は最小0（x=2）、最大4（x=0）。",
+          "kaisetsu": "sugaku-kaisetsu-05.html#sugaku0126"
+        },
+        {
+          "front": "2次方程式の解の存在範囲",
+          "back": "解が範囲内にある条件は、判別式・軸の位置・端点の符号の3つで絞る。",
+          "kaisetsu": "sugaku-kaisetsu-05.html#sugaku0127"
+        },
+        {
+          "front": "判別式とグラフの共有点",
+          "back": "D>0：2点で交わる。D=0：接する。D<0：交わらない。例：y=x²-2x+1はD=0でx軸に接する。",
+          "kaisetsu": "sugaku-kaisetsu-05.html#sugaku0128"
+        },
+        {
+          "front": "解と係数の関係の応用（対称式）",
+          "back": "α+β、αβからα²+β²=(α+β)²-2αβなどが求まる。例：α+β=3,αβ=2ならα²+β²=5。",
+          "kaisetsu": "sugaku-kaisetsu-05.html#sugaku0129"
+        },
+        {
+          "front": "集合の要素の個数（包除原理）",
+          "back": "n(A∪B)=n(A)+n(B)-n(A∩B)。例：n(A)=10,n(B)=8,n(A∩B)=3ならn(A∪B)=15。",
+          "kaisetsu": "sugaku-kaisetsu-05.html#sugaku0130"
+        },
+        {
+          "front": "命題の真偽と反例",
+          "back": "「すべての〜」の命題は、反例を1つ挙げれば偽と示せる。例：「すべての素数は奇数」は2が反例。",
+          "kaisetsu": "sugaku-kaisetsu-05.html#sugaku0131"
+        },
+        {
+          "front": "三角比の符号（鈍角）",
+          "back": "90°<θ<180°ではsinθ>0、cosθ<0、tanθ<0。例：sin120°=√3/2、cos120°=-1/2。",
+          "kaisetsu": "sugaku-kaisetsu-05.html#sugaku0132"
+        },
+        {
+          "front": "sin²θ+cos²θ=1 の活用",
+          "back": "sinθとcosθの一方から他方を求める。例：sinθ=3/5（鋭角）ならcosθ=4/5。",
+          "kaisetsu": "sugaku-kaisetsu-05.html#sugaku0133"
+        },
+        {
+          "front": "余弦定理と角の大きさ",
+          "back": "cosA=(b²+c²-a²)/(2bc)。例：3辺が2,3,4なら最大角のcosは負で鈍角。",
+          "kaisetsu": "sugaku-kaisetsu-05.html#sugaku0134"
+        },
+        {
+          "front": "正弦定理と外接円の直径",
+          "back": "a/sinA=2R（Rは外接円の半径）。例：a=6,A=30°なら2R=12、R=6。",
+          "kaisetsu": "sugaku-kaisetsu-05.html#sugaku0135"
+        },
+        {
+          "front": "三角比を用いた面積の使い分け",
+          "back": "S=(1/2)ab sinC。2辺とその間の角が分かるとき使う。例：a=4,b=5,C=30°ならS=5。",
+          "kaisetsu": "sugaku-kaisetsu-05.html#sugaku0136"
+        },
+        {
+          "front": "空間図形への三角比の応用",
+          "back": "空間図形は、注目する平面を取り出して平面図形として考える。例：直方体の対角線は三平方の定理を2回使う。",
+          "kaisetsu": "sugaku-kaisetsu-05.html#sugaku0137"
+        },
+        {
+          "front": "データの散らばりと外れ値",
+          "back": "外れ値は平均値や標準偏差を大きく動かす。中央値や四分位数は影響を受けにくい。",
+          "kaisetsu": "sugaku-kaisetsu-05.html#sugaku0138"
+        },
+        {
+          "front": "ヒストグラムと度数分布表",
+          "back": "階級ごとに度数を数え、棒の高さで表す。分布の形（山の位置・広がり）を読む。",
+          "kaisetsu": "sugaku-kaisetsu-05.html#sugaku0139"
+        },
+        {
+          "front": "散布図の読み取り",
+          "back": "2変数の関係を点で表す図。右上がりなら正の相関、右下がりなら負の相関。",
+          "kaisetsu": "sugaku-kaisetsu-05.html#sugaku0140"
+        },
+        {
+          "front": "標準偏差の性質（定数倍・平行移動）",
+          "back": "全データにaを足しても標準偏差は変わらない。a倍すると標準偏差は|a|倍。例：偏差値の計算で使う。",
+          "kaisetsu": "sugaku-kaisetsu-05.html#sugaku0141"
+        },
+        {
+          "front": "場合の数の数え上げ（樹形図）",
+          "back": "もれなく重複なく数えるために、樹形図や表で整理する。例：コイン3枚の表裏は2³=8通り。",
+          "kaisetsu": "sugaku-kaisetsu-05.html#sugaku0142"
+        },
+        {
+          "front": "同じものを含む順列",
+          "back": "n!/(p!q!r!…)で数える。例：A,A,Bの並べ方は3!/2!=3通り。",
+          "kaisetsu": "sugaku-kaisetsu-05.html#sugaku0143"
+        },
+        {
+          "front": "組分け（区別しないグループ）",
+          "back": "区別のないグループに分けるときは、グループの入れ替え分で割る。例：6人を3人ずつ2組に分ける方法は10通り。",
+          "kaisetsu": "sugaku-kaisetsu-05.html#sugaku0144"
+        },
+        {
+          "front": "確率の加法定理",
+          "back": "P(A∪B)=P(A)+P(B)-P(A∩B)。例：P(A)=0.5,P(B)=0.4,P(A∩B)=0.2ならP(A∪B)=0.7。",
+          "kaisetsu": "sugaku-kaisetsu-05.html#sugaku0145"
+        },
+        {
+          "front": "排反事象",
+          "back": "同時には起こらない事象。例：さいころで「1が出る」と「2が出る」は排反。",
+          "kaisetsu": "sugaku-kaisetsu-05.html#sugaku0146"
+        },
+        {
+          "front": "独立事象の確率",
+          "back": "P(A∩B)=P(A)P(B)なら独立。例：コインとさいころは互いに影響しない。",
+          "kaisetsu": "sugaku-kaisetsu-05.html#sugaku0147"
+        },
+        {
+          "front": "条件付き確率と乗法定理",
+          "back": "P_A(B)=P(A∩B)/P(A)。乗法定理：P(A∩B)=P(A)P_A(B)。例：袋から玉を戻さずに引く問題で使う。",
+          "kaisetsu": "sugaku-kaisetsu-05.html#sugaku0148"
+        },
+        {
+          "front": "ベイズの考え方（原因の確率）",
+          "back": "結果が分かったとき、原因がどれだったかを条件付き確率で求める。例：検査が陽性のとき実際に病気である確率。",
+          "kaisetsu": "sugaku-kaisetsu-05.html#sugaku0149"
+        },
+        {
+          "front": "期待値の計算手順",
+          "back": "期待値＝（値×その確率）の総和。例：さいころの目の期待値は3.5。",
+          "kaisetsu": "sugaku-kaisetsu-05.html#sugaku0150"
+        },
+        {
+          "front": "最大公約数と最小公倍数",
+          "back": "素因数分解で指数の小さい方・大きい方を取る。例：12と18の最大公約数は6、最小公倍数は36。",
+          "kaisetsu": "sugaku-kaisetsu-06.html#sugaku0151"
+        },
+        {
+          "front": "整数の割り算と余りの分類",
+          "back": "整数は、割る数で分類すると余りで場合分けできる。例：3で割った余りは0,1,2のいずれか。",
+          "kaisetsu": "sugaku-kaisetsu-06.html#sugaku0152"
+        },
+        {
+          "front": "合同式の性質（和・積・累乗）",
+          "back": "a≡b (mod m)なら、和・積・累乗でも合同が保たれる。例：2⁵=32≡2 (mod 10)で一の位が分かる。",
+          "kaisetsu": "sugaku-kaisetsu-06.html#sugaku0153"
+        },
+        {
+          "front": "一次不定方程式の一般解",
+          "back": "ax+by=cの解は、1つの解から(x,y)=(x₀+bt', y₀-at')の形で表せる（a,bが互いに素な場合）。",
+          "kaisetsu": "sugaku-kaisetsu-06.html#sugaku0154"
+        },
+        {
+          "front": "n進法の変換",
+          "back": "n進法の数は、各桁にnの累乗を掛けて10進法に直す。例：1011(2)=8+0+2+1=11。",
+          "kaisetsu": "sugaku-kaisetsu-06.html#sugaku0155"
+        },
+        {
+          "front": "三角形の辺と角の大小関係",
+          "back": "大きい辺の対角は大きく、小さい辺の対角は小さい。例：最大辺の対角が最大角。",
+          "kaisetsu": "sugaku-kaisetsu-06.html#sugaku0156"
+        },
+        {
+          "front": "円周角と中心角",
+          "back": "円周角は、同じ弧に対する中心角の半分。例：中心角80°なら円周角は40°。",
+          "kaisetsu": "sugaku-kaisetsu-06.html#sugaku0157"
+        },
+        {
+          "front": "内接四角形の対角",
+          "back": "円に内接する四角形の対角の和は180°。例：∠A+∠C=180°。",
+          "kaisetsu": "sugaku-kaisetsu-06.html#sugaku0158"
+        },
+        {
+          "front": "接線と半径の垂直",
+          "back": "円の接線は、接点を通る半径に垂直。例：接点での半径と接線のなす角は90°。",
+          "kaisetsu": "sugaku-kaisetsu-06.html#sugaku0159"
+        },
+        {
+          "front": "三角形の重心の性質",
+          "back": "重心は中線を2:1に分ける。例：頂点から重心までの距離は中線の2/3。",
+          "kaisetsu": "sugaku-kaisetsu-06.html#sugaku0160"
+        },
+        {
+          "front": "中線定理（パップスの定理）",
+          "back": "AB²+AC²=2(AM²+BM²)（MはBCの中点）。例：辺の長さから中線の長さを求める。",
+          "kaisetsu": "sugaku-kaisetsu-06.html#sugaku0161"
+        },
+        {
+          "front": "角の二等分線定理",
+          "back": "角の二等分線は対辺を、隣り合う2辺の比に分ける。例：AB:AC=2:3なら対辺も2:3に分かれる。",
+          "kaisetsu": "sugaku-kaisetsu-06.html#sugaku0162"
+        },
+        {
+          "front": "座標平面での2点間の距離",
+          "back": "距離=√((x₂-x₁)²+(y₂-y₁)²)。例：(1,2)と(4,6)の距離は5。",
+          "kaisetsu": "sugaku-kaisetsu-06.html#sugaku0163"
+        },
+        {
+          "front": "中点の座標",
+          "back": "中点=((x₁+x₂)/2,(y₁+y₂)/2)。例：(1,3)と(5,7)の中点は(3,5)。",
+          "kaisetsu": "sugaku-kaisetsu-06.html#sugaku0164"
+        },
+        {
+          "front": "直線の傾きと切片",
+          "back": "y=mx+nのmが傾き、nがy切片。例：y=2x+3は傾き2、切片3。",
+          "kaisetsu": "sugaku-kaisetsu-06.html#sugaku0165"
+        },
+        {
+          "front": "2直線の交点",
+          "back": "連立方程式を解いて求める。例：y=x+1とy=-x+3の交点は(1,2)。",
+          "kaisetsu": "sugaku-kaisetsu-06.html#sugaku0166"
+        },
+        {
+          "front": "円と直線の位置関係",
+          "back": "中心と直線の距離dと半径rを比べる。d<r：2点、d=r：接する、d>r：交わらない。",
+          "kaisetsu": "sugaku-kaisetsu-06.html#sugaku0167"
+        },
+        {
+          "front": "2円の位置関係",
+          "back": "中心間の距離dと半径r₁,r₂の関係で決まる。例：d=r₁+r₂なら外接する。",
+          "kaisetsu": "sugaku-kaisetsu-06.html#sugaku0168"
+        },
+        {
+          "front": "不等式の表す領域（直線）",
+          "back": "直線の上側・下側のどちらか。例：y>x+1は直線y=x+1の上側。",
+          "kaisetsu": "sugaku-kaisetsu-06.html#sugaku0169"
+        },
+        {
+          "front": "連立不等式の領域",
+          "back": "各不等式の領域の共通部分。例：三角形の内部は3つの不等式で表せる。",
+          "kaisetsu": "sugaku-kaisetsu-06.html#sugaku0170"
+        },
+        {
+          "front": "弧度法",
+          "back": "180°=πラジアン。例：90°=π/2、60°=π/3。",
+          "kaisetsu": "sugaku-kaisetsu-06.html#sugaku0171"
+        },
+        {
+          "front": "扇形の弧の長さと面積",
+          "back": "弧の長さl=rθ、面積S=(1/2)r²θ=(1/2)rl（θはラジアン）。例：r=2,θ=π/3ならl=2π/3。",
+          "kaisetsu": "sugaku-kaisetsu-06.html#sugaku0172"
+        },
+        {
+          "front": "三角関数の相互関係（tan）",
+          "back": "tanθ=sinθ/cosθ、1+tan²θ=1/cos²θ。例：cosθ=1/2なら1+tan²θ=4。",
+          "kaisetsu": "sugaku-kaisetsu-06.html#sugaku0173"
+        },
+        {
+          "front": "加法定理（sin・cos）",
+          "back": "sin(α+β)=sinαcosβ+cosαsinβ、cos(α+β)=cosαcosβ-sinαsinβ。例：sin75°=sin(45°+30°)。",
+          "kaisetsu": "sugaku-kaisetsu-06.html#sugaku0174"
+        },
+        {
+          "front": "加法定理（tan）",
+          "back": "tan(α+β)=(tanα+tanβ)/(1-tanαtanβ)。例：tan75°=2+√3。",
+          "kaisetsu": "sugaku-kaisetsu-06.html#sugaku0175"
+        },
+        {
+          "front": "2倍角の公式（cosの3通り）",
+          "back": "cos2θ=cos²θ-sin²θ=2cos²θ-1=1-2sin²θ。例：cosθが分かれば2cos²θ-1を使う。",
+          "kaisetsu": "sugaku-kaisetsu-06.html#sugaku0176"
+        },
+        {
+          "front": "半角の公式",
+          "back": "sin²(θ/2)=(1-cosθ)/2、cos²(θ/2)=(1+cosθ)/2。例：cosθ=1/2ならcos²(θ/2)=3/4。",
+          "kaisetsu": "sugaku-kaisetsu-06.html#sugaku0177"
+        },
+        {
+          "front": "三角関数の合成の手順",
+          "back": "a sinθ+b cosθ=R sin(θ+α)。R=√(a²+b²)。例：sinθ+√3cosθ=2sin(θ+π/3)。",
+          "kaisetsu": "sugaku-kaisetsu-06.html#sugaku0178"
+        },
+        {
+          "front": "三角方程式の解の個数",
+          "back": "グラフと直線y=kの共有点の個数で数える。例：sinθ=k（0≦θ<2π）は|k|<1で2個。",
+          "kaisetsu": "sugaku-kaisetsu-06.html#sugaku0179"
+        },
+        {
+          "front": "指数関数の単調性",
+          "back": "y=aˣはa>1で増加、0<a<1で減少。例：2ˣは増加、(1/2)ˣは減少。",
+          "kaisetsu": "sugaku-kaisetsu-06.html#sugaku0180"
+        },
+        {
+          "front": "指数方程式・不等式",
+          "back": "底をそろえて指数を比べる。例：2ˣ=8ならx=3。2ˣ>8ならx>3。",
+          "kaisetsu": "sugaku-kaisetsu-07.html#sugaku0181"
+        },
+        {
+          "front": "対数方程式・不等式",
+          "back": "真数条件を確認し、底をそろえて真数を比べる。例：log₂x=3ならx=8。",
+          "kaisetsu": "sugaku-kaisetsu-07.html#sugaku0182"
+        },
+        {
+          "front": "対数の置換（t=log x）",
+          "back": "(log x)²を含む式はt=log xと置いて2次方程式に直す。例：(log₂x)²-3log₂x+2=0。",
+          "kaisetsu": "sugaku-kaisetsu-07.html#sugaku0183"
+        },
+        {
+          "front": "常用対数と小数部分",
+          "back": "log₁₀Nの整数部分で桁数が、小数部分で最高位の数字が分かる。例：log₁₀2≈0.3010。",
+          "kaisetsu": "sugaku-kaisetsu-07.html#sugaku0184"
+        },
+        {
+          "front": "多項式の割り算",
+          "back": "筆算の形で割る。例：(x³-1)÷(x-1)=x²+x+1。",
+          "kaisetsu": "sugaku-kaisetsu-07.html#sugaku0185"
+        },
+        {
+          "front": "3次方程式の解と因数分解",
+          "back": "x=αが解なら(x-α)で割り切れる。例：x³-6x²+11x-6=(x-1)(x-2)(x-3)。",
+          "kaisetsu": "sugaku-kaisetsu-07.html#sugaku0186"
+        },
+        {
+          "front": "複素数の計算とiの累乗",
+          "back": "i²=-1。iの累乗は周期4。例：i³=-i、i⁴=1、i⁵=i。",
+          "kaisetsu": "sugaku-kaisetsu-07.html#sugaku0187"
+        },
+        {
+          "front": "2次方程式の複素数解",
+          "back": "判別式D<0なら解は複素数。例：x²+2x+5=0の解はx=-1±2i。",
+          "kaisetsu": "sugaku-kaisetsu-07.html#sugaku0188"
+        },
+        {
+          "front": "解と係数の関係（複素数解）",
+          "back": "複素数解でも和と積の関係は成り立つ。例：解-1±2iの和は-2、積は5。",
+          "kaisetsu": "sugaku-kaisetsu-07.html#sugaku0189"
+        },
+        {
+          "front": "平均変化率",
+          "back": "平均変化率=(f(b)-f(a))/(b-a)。例：f(x)=x²、1から3までの平均変化率は4。",
+          "kaisetsu": "sugaku-kaisetsu-07.html#sugaku0190"
+        },
+        {
+          "front": "微分係数の定義（極限）",
+          "back": "f'(a)=lim[h→0](f(a+h)-f(a))/h。例：f(x)=x²ならf'(a)=2a。",
+          "kaisetsu": "sugaku-kaisetsu-07.html#sugaku0191"
+        },
+        {
+          "front": "導関数の計算（多項式）",
+          "back": "(xⁿ)'=nxⁿ⁻¹。例：(x³-2x)'=3x²-2。",
+          "kaisetsu": "sugaku-kaisetsu-07.html#sugaku0192"
+        },
+        {
+          "front": "接線と法線の方程式",
+          "back": "接線：y-f(a)=f'(a)(x-a)。法線は接線に垂直で傾きは-1/f'(a)。",
+          "kaisetsu": "sugaku-kaisetsu-07.html#sugaku0193"
+        },
+        {
+          "front": "増減表の作り方",
+          "back": "f'(x)=0となるxで区切り、f'の符号とfの増減を表にする。",
+          "kaisetsu": "sugaku-kaisetsu-07.html#sugaku0194"
+        },
+        {
+          "front": "極大・極小の判定",
+          "back": "f'の符号が+から-に変われば極大、-から+なら極小。例：f(x)=x³-3xはx=-1で極大、x=1で極小。",
+          "kaisetsu": "sugaku-kaisetsu-07.html#sugaku0195"
+        },
+        {
+          "front": "3次関数の最大・最小（閉区間）",
+          "back": "端点と極値の候補を比べて決める。例：f(x)=x³-3x（-2≦x≦2）の最大は2、最小は-2。",
+          "kaisetsu": "sugaku-kaisetsu-07.html#sugaku0196"
+        },
+        {
+          "front": "方程式 f(x)=k の実数解",
+          "back": "y=f(x)のグラフと直線y=kの共有点の個数で数える。例：3次関数はkの値で1個・2個・3個に変わる。",
+          "kaisetsu": "sugaku-kaisetsu-07.html#sugaku0197"
+        },
+        {
+          "front": "不定積分の計算（多項式）",
+          "back": "∫xⁿdx=xⁿ⁺¹/(n+1)+C。例：∫(3x²-2)dx=x³-2x+C。",
+          "kaisetsu": "sugaku-kaisetsu-07.html#sugaku0198"
+        },
+        {
+          "front": "定積分の計算（基本定理）",
+          "back": "∫[a,b]f(x)dx=F(b)-F(a)（Fは原始関数）。例：∫[0,1]2x dx=1。",
+          "kaisetsu": "sugaku-kaisetsu-07.html#sugaku0199"
+        },
+        {
+          "front": "定積分と面積（x軸との間）",
+          "back": "面積は∫|f(x)|dx。x軸より下の部分は符号が負になるので注意。例：y=x²-1とx軸で囲まれた面積は4/3。",
+          "kaisetsu": "sugaku-kaisetsu-07.html#sugaku0200"
+        },
+        {
+          "front": "絶対値を含む定積分",
+          "back": "絶対値の中身の符号で区間を分けて積分する。例：∫[-1,1]|x|dx=1。",
+          "kaisetsu": "sugaku-kaisetsu-07.html#sugaku0201"
+        },
+        {
+          "front": "速度と位置（積分）",
+          "back": "位置の変化量=∫速度dt。例：速度v(t)=2tなら0から3までの移動距離は9。",
+          "kaisetsu": "sugaku-kaisetsu-07.html#sugaku0202"
+        },
+        {
+          "front": "等差数列の和の公式",
+          "back": "S_n=n(a₁+a_n)/2。例：1から100までの和は5050。",
+          "kaisetsu": "sugaku-kaisetsu-07.html#sugaku0203"
+        },
+        {
+          "front": "等比数列の和の公式",
+          "back": "S_n=a₁(1-rⁿ)/(1-r)（r≠1）。例：1+2+4+8=15。",
+          "kaisetsu": "sugaku-kaisetsu-07.html#sugaku0204"
+        },
+        {
+          "front": "数列の和から一般項（n=1の確認）",
+          "back": "a_n=S_n-S_{n-1}（n≧2）。n=1は別に確認する。",
+          "kaisetsu": "sugaku-kaisetsu-07.html#sugaku0205"
+        },
+        {
+          "front": "階差数列",
+          "back": "隣り合う項の差の数列。a_n=a₁+Σ（階差）で一般項が求まる。例：階差が等差数列なら2次式になる。",
+          "kaisetsu": "sugaku-kaisetsu-07.html#sugaku0206"
+        },
+        {
+          "front": "Σk・Σk²・Σk³ の公式",
+          "back": "Σk=n(n+1)/2、Σk²=n(n+1)(2n+1)/6、Σk³={n(n+1)/2}²。例：1²+2²+3²=14。",
+          "kaisetsu": "sugaku-kaisetsu-07.html#sugaku0207"
+        },
+        {
+          "front": "Σの性質（定数倍・和）",
+          "back": "Σ(ak+b)=aΣk+bn。例：Σ[k=1,n](2k+1)=n(n+1)+n=n²+2n。",
+          "kaisetsu": "sugaku-kaisetsu-07.html#sugaku0208"
+        },
+        {
+          "front": "部分分数分解と数列の和",
+          "back": "1/(k(k+1))=1/k-1/(k+1)と分解すると、和が打ち消し合う。例：Σ1/(k(k+1))=n/(n+1)。",
+          "kaisetsu": "sugaku-kaisetsu-07.html#sugaku0209"
+        },
+        {
+          "front": "漸化式 a_{n+1}=p a_n+q の解法",
+          "back": "特性方程式α=pα+qの解αを用いて、a_{n+1}-α=p(a_n-α)と変形する。",
+          "kaisetsu": "sugaku-kaisetsu-07.html#sugaku0210"
+        },
+        {
+          "front": "漸化式と階差型",
+          "back": "a_{n+1}-a_n=f(n)の形は、階差の和を取って一般項を求める。",
+          "kaisetsu": "sugaku-kaisetsu-08.html#sugaku0211"
+        },
+        {
+          "front": "数学的帰納法の手順",
+          "back": "①n=1で成り立つことを示す。②n=kで成り立つと仮定し、n=k+1でも成り立つことを示す。",
+          "kaisetsu": "sugaku-kaisetsu-08.html#sugaku0212"
+        },
+        {
+          "front": "ベクトルの成分表示",
+          "back": "ベクトルは成分(x,y)で表し、和・差・定数倍は成分ごとに行う。例：(1,2)+(3,-1)=(4,1)。",
+          "kaisetsu": "sugaku-kaisetsu-08.html#sugaku0213"
+        },
+        {
+          "front": "ベクトルの大きさと単位ベクトル",
+          "back": "大きさ|a|=√(x²+y²)。単位ベクトルはa/|a|。例：(3,4)の単位ベクトルは(3/5,4/5)。",
+          "kaisetsu": "sugaku-kaisetsu-08.html#sugaku0214"
+        },
+        {
+          "front": "ベクトルの平行条件",
+          "back": "aとbが平行⇔b=ka（kは実数）。成分ではx₁y₂-x₂y₁=0。例：(2,4)と(1,2)は平行。",
+          "kaisetsu": "sugaku-kaisetsu-08.html#sugaku0215"
+        },
+        {
+          "front": "ベクトルの垂直条件",
+          "back": "a⊥b⇔a・b=0。例：(1,2)と(2,-1)は内積0で垂直。",
+          "kaisetsu": "sugaku-kaisetsu-08.html#sugaku0216"
+        },
+        {
+          "front": "内積と角の大きさ",
+          "back": "cosθ=(a・b)/(|a||b|)。例：内積が0ならθ=90°。",
+          "kaisetsu": "sugaku-kaisetsu-08.html#sugaku0217"
+        },
+        {
+          "front": "位置ベクトルと重心",
+          "back": "重心の位置ベクトル=(a+b+c)/3。例：3頂点の位置ベクトルの平均。",
+          "kaisetsu": "sugaku-kaisetsu-08.html#sugaku0218"
+        },
+        {
+          "front": "直線上の点のベクトル表示",
+          "back": "直線上の点はp=(1-t)a+tbと表せる。係数の和は1。例：t=1/2で中点。",
+          "kaisetsu": "sugaku-kaisetsu-08.html#sugaku0219"
+        },
+        {
+          "front": "平面上の点の存在範囲（ベクトル）",
+          "back": "p=sa+tb、s+t=1、s,t≧0なら線分上。s+t≦1、s,t≧0なら三角形の内部。",
+          "kaisetsu": "sugaku-kaisetsu-08.html#sugaku0220"
+        },
+        {
+          "front": "空間ベクトルの成分と内積",
+          "back": "空間では成分(x,y,z)。内積はx₁x₂+y₁y₂+z₁z₂。例：(1,2,2)の大きさは3。",
+          "kaisetsu": "sugaku-kaisetsu-08.html#sugaku0221"
+        },
+        {
+          "front": "空間における直線と平面",
+          "back": "平面上の点はp=a+sb+tcと表せる。直線と平面の垂直は、平面内の2方向と垂直なこと。",
+          "kaisetsu": "sugaku-kaisetsu-08.html#sugaku0222"
+        },
+        {
+          "front": "球面の方程式",
+          "back": "(x-a)²+(y-b)²+(z-c)²=r²。例：中心(0,0,0)、半径3ならx²+y²+z²=9。",
+          "kaisetsu": "sugaku-kaisetsu-08.html#sugaku0223"
+        },
+        {
+          "front": "複素数平面と絶対値",
+          "back": "複素数z=a+biの絶対値|z|=√(a²+b²)。例：|3+4i|=5。",
+          "kaisetsu": "sugaku-kaisetsu-08.html#sugaku0224"
+        },
+        {
+          "front": "複素数の積と回転",
+          "back": "複素数の積は、絶対値の積と偏角の和になる。例：iを掛けると90°回転する。",
+          "kaisetsu": "sugaku-kaisetsu-08.html#sugaku0225"
+        },
+        {
+          "front": "ド・モアブルの定理の活用",
+          "back": "(cosθ+i sinθ)ⁿ=cos nθ+i sin nθ。例：(cos30°+i sin30°)⁶=cos180°+i sin180°=-1。",
+          "kaisetsu": "sugaku-kaisetsu-08.html#sugaku0226"
+        },
+        {
+          "front": "1のn乗根",
+          "back": "zⁿ=1の解は、単位円上に等間隔に並ぶn個の点。例：1の3乗根は1、(-1±√3i)/2。",
+          "kaisetsu": "sugaku-kaisetsu-08.html#sugaku0227"
+        },
+        {
+          "front": "楕円の方程式と焦点",
+          "back": "x²/a²+y²/b²=1（a>b>0）。焦点は(±√(a²-b²),0)。例：x²/25+y²/9=1の焦点は(±4,0)。",
+          "kaisetsu": "sugaku-kaisetsu-08.html#sugaku0228"
+        },
+        {
+          "front": "双曲線の方程式と漸近線",
+          "back": "x²/a²-y²/b²=1。漸近線はy=±(b/a)x。例：x²/9-y²/16=1の漸近線はy=±(4/3)x。",
+          "kaisetsu": "sugaku-kaisetsu-08.html#sugaku0229"
+        },
+        {
+          "front": "放物線の方程式と準線",
+          "back": "y²=4px。焦点(p,0)、準線x=-p。例：y²=8xの焦点は(2,0)、準線はx=-2。",
+          "kaisetsu": "sugaku-kaisetsu-08.html#sugaku0230"
+        },
+        {
+          "front": "2次曲線の平行移動",
+          "back": "xをx-p、yをy-qに置き換えると、グラフは(p,q)だけ平行移動する。例：(x-1)²/9+(y-2)²/4=1は中心(1,2)の楕円。",
+          "kaisetsu": "sugaku-kaisetsu-08.html#sugaku0231"
+        },
+        {
+          "front": "極座標のグラフ（円・直線）",
+          "back": "r=定数は円。θ=定数は原点を通る直線。例：r=2cosθは中心(1,0)、半径1の円。",
+          "kaisetsu": "sugaku-kaisetsu-08.html#sugaku0232"
+        },
+        {
+          "front": "二項分布の期待値・分散",
+          "back": "B(n,p)の期待値はnp、分散はnp(1-p)。例：n=10,p=0.5なら期待値5、分散2.5。",
+          "kaisetsu": "sugaku-kaisetsu-08.html#sugaku0233"
+        },
+        {
+          "front": "正規分布の対称性",
+          "back": "正規分布は平均を中心に左右対称。平均±標準偏差の範囲に約68%が入る。",
+          "kaisetsu": "sugaku-kaisetsu-08.html#sugaku0234"
+        },
+        {
+          "front": "標本調査と無作為抽出",
+          "back": "母集団から偏りなく標本を取り出す方法。例：乱数表を使って抽出する。",
+          "kaisetsu": "sugaku-kaisetsu-08.html#sugaku0235"
+        },
+        {
+          "front": "母平均の信頼区間（95%）",
+          "back": "標本平均±1.96×(σ/√n)で母平均を推定する。例：区間が広いほど推定は不確か。",
+          "kaisetsu": "sugaku-kaisetsu-08.html#sugaku0236"
+        },
+        {
+          "front": "仮説検定と有意水準",
+          "back": "有意水準は、帰無仮説が正しいのに棄却してしまう確率の上限。例：5%水準で検定する。",
+          "kaisetsu": "sugaku-kaisetsu-08.html#sugaku0237"
+        },
+        {
+          "front": "確率変数の和の期待値",
+          "back": "E(X+Y)=E(X)+E(Y)。独立でなくても成り立つ。例：さいころ2個の目の和の期待値は7。",
+          "kaisetsu": "sugaku-kaisetsu-08.html#sugaku0238"
+        },
+        {
+          "front": "独立な確率変数の分散",
+          "back": "X,Yが独立ならV(X+Y)=V(X)+V(Y)。例：さいころ2個の和の分散は2倍になる。",
+          "kaisetsu": "sugaku-kaisetsu-08.html#sugaku0239"
+        },
+        {
+          "front": "二項係数と二項定理",
+          "back": "(a+b)ⁿ=Σ nCk aⁿ⁻ᵏbᵏ。例：(a+b)³=a³+3a²b+3ab²+b³。",
+          "kaisetsu": "sugaku-kaisetsu-08.html#sugaku0240"
         }
       ]
     },
@@ -17501,6 +18701,606 @@ window.JUKEN_WORDBOOK_DATA = {
           "front": "台風",
           "back": "台風は熱帯の海上で発生する強い低気圧で、暖かい海水からエネルギーを得る。日本付近では偏西風の影響で進路が東寄りに変わることが多い。",
           "kaisetsu": "rika-kaisetsu-04.html#rika0120"
+        },
+        {
+          "front": "v-tグラフと変位",
+          "back": "【物理】v-tグラフの傾きは加速度、グラフと時間軸で囲まれた面積は変位。例：速さが0から6m/sまで3秒で直線的に増えると変位は9m。",
+          "kaisetsu": "rika-kaisetsu-05.html#rika0121"
+        },
+        {
+          "front": "斜方投射",
+          "back": "【物理】初速度を水平成分と鉛直成分に分け、水平方向は等速、鉛直方向は等加速度運動として扱う。例：斜めに投げたボールは放物線を描く。",
+          "kaisetsu": "rika-kaisetsu-05.html#rika0122"
+        },
+        {
+          "front": "力の合成と分解",
+          "back": "【物理】力はベクトルで、平行四辺形の法則で合成し、座標軸方向の成分に分解できる。例：斜面上の重力は斜面方向と垂直方向に分ける。",
+          "kaisetsu": "rika-kaisetsu-05.html#rika0123"
+        },
+        {
+          "front": "慣性の法則",
+          "back": "【物理】物体に働く合力が0なら、静止した物体は静止し続け、動く物体は等速直線運動を続ける。例：急ブレーキで体が前に傾く。",
+          "kaisetsu": "rika-kaisetsu-05.html#rika0124"
+        },
+        {
+          "front": "斜面上の運動",
+          "back": "【物理】傾角θのなめらかな斜面では加速度は g sinθ、垂直抗力は mg cosθ。例：θ=30°なら加速度は約4.9m/s²（g=9.8）。",
+          "kaisetsu": "rika-kaisetsu-05.html#rika0125"
+        },
+        {
+          "front": "力積と運動量変化",
+          "back": "【物理】力積 FΔt は運動量の変化 Δ(mv) に等しい。例：同じ運動量変化でも、時間を長くすれば平均の力は小さくなる。",
+          "kaisetsu": "rika-kaisetsu-05.html#rika0126"
+        },
+        {
+          "front": "反発係数",
+          "back": "【物理】衝突前後の相対速度の比 e。弾性衝突で e=1、完全非弾性衝突で e=0。例：eが小さいほど跳ね返りが弱い。",
+          "kaisetsu": "rika-kaisetsu-05.html#rika0127"
+        },
+        {
+          "front": "弾性力による位置エネルギー",
+          "back": "【物理】ばねの弾性エネルギーは (1/2)kx²。例：k=200N/m、x=0.1mなら1J。",
+          "kaisetsu": "rika-kaisetsu-05.html#rika0128"
+        },
+        {
+          "front": "静水圧とパスカルの原理",
+          "back": "【物理】深さhの水圧は ρgh。密閉した流体に加えた圧力はそのまま全体に伝わる。例：油圧ジャッキは小さな力で重い物を持ち上げる。",
+          "kaisetsu": "rika-kaisetsu-05.html#rika0129"
+        },
+        {
+          "front": "気体分子運動と圧力",
+          "back": "【物理】気体の圧力は分子が壁に衝突して与える力積の平均から生じる。温度が高いほど分子の平均運動エネルギーは大きい。例：温めると圧力が上がる。",
+          "kaisetsu": "rika-kaisetsu-05.html#rika0130"
+        },
+        {
+          "front": "熱容量と熱平衡",
+          "back": "【物理】熱容量は物体の温度を1K上げるのに必要な熱量。接触した物体は熱が移動して同じ温度（熱平衡）に近づく。例：熱い湯に冷たい金属を入れると中間の温度になる。",
+          "kaisetsu": "rika-kaisetsu-05.html#rika0131"
+        },
+        {
+          "front": "潜熱と状態変化",
+          "back": "【物理】融解・蒸発では温度が一定のまま状態が変わり、その熱を潜熱という。例：0℃の氷が水になるとき温度は上がらない。",
+          "kaisetsu": "rika-kaisetsu-05.html#rika0132"
+        },
+        {
+          "front": "等温変化と断熱変化",
+          "back": "【物理】等温変化では温度一定で pV が一定。断熱変化では熱の出入りがなく、圧縮で温度が上がる。例：自転車の空気入れが熱くなる。",
+          "kaisetsu": "rika-kaisetsu-05.html#rika0133"
+        },
+        {
+          "front": "熱機関と熱効率",
+          "back": "【物理】熱効率は取り出した仕事÷吸収した熱。高温熱源から熱を受け取り、一部を仕事に変え、残りを低温側へ捨てる。例：発電所でも排熱が出る。",
+          "kaisetsu": "rika-kaisetsu-05.html#rika0134"
+        },
+        {
+          "front": "開管・閉管の共鳴",
+          "back": "【物理】気柱の共鳴では、開管は両端が腹、閉管は閉端が節・開端が腹になる定常波ができる。例：管楽器の長さで音の高さが変わる。",
+          "kaisetsu": "rika-kaisetsu-05.html#rika0135"
+        },
+        {
+          "front": "うなり",
+          "back": "【物理】振動数がわずかに違う2つの音を重ねると、音の強さが周期的に変化する。うなりの回数は振動数の差。例：440Hzと442Hzで毎秒2回うなる。",
+          "kaisetsu": "rika-kaisetsu-05.html#rika0136"
+        },
+        {
+          "front": "ヤングの実験（光の干渉）",
+          "back": "【物理】2つのスリットを通った光が干渉し、明暗の縞模様ができる。縞の間隔は波長が長いほど広い。例：赤い光は青い光より縞間隔が広い。",
+          "kaisetsu": "rika-kaisetsu-05.html#rika0137"
+        },
+        {
+          "front": "回折格子",
+          "back": "【物理】多数の等間隔の溝で光を回折・干渉させ、波長ごとに分かれたスペクトルを得る。例：光の波長測定に使われる。",
+          "kaisetsu": "rika-kaisetsu-05.html#rika0138"
+        },
+        {
+          "front": "レンズの公式と倍率",
+          "back": "【物理】凸レンズでは 1/a+1/b=1/f（a:物体距離、b:像距離、f:焦点距離）。倍率は b/a。例：カメラや眼の水晶体。",
+          "kaisetsu": "rika-kaisetsu-05.html#rika0139"
+        },
+        {
+          "front": "抵抗の直列・並列接続",
+          "back": "【物理】直列では合成抵抗は和、電流は共通。並列では合成抵抗の逆数が和、電圧は共通。例：並列に増やすと全体の抵抗は小さくなる。",
+          "kaisetsu": "rika-kaisetsu-05.html#rika0140"
+        },
+        {
+          "front": "キルヒホッフの法則",
+          "back": "【物理】回路の分岐点では電流の出入りが等しく、一周すると電圧の変化の和は0。例：複雑な回路の電流を求める。",
+          "kaisetsu": "rika-kaisetsu-05.html#rika0141"
+        },
+        {
+          "front": "交流と実効値",
+          "back": "【物理】交流は電圧・電流の向きと大きさが周期的に変わる。実効値は同じ電力を出す直流の値で、最大値÷√2。例：家庭用100Vは実効値。",
+          "kaisetsu": "rika-kaisetsu-05.html#rika0142"
+        },
+        {
+          "front": "変圧器と送電",
+          "back": "【物理】変圧器は電磁誘導で交流電圧を変え、巻き数比が電圧比になる。例：高電圧で送電すると電流が小さく、送電線の損失が減る。",
+          "kaisetsu": "rika-kaisetsu-05.html#rika0143"
+        },
+        {
+          "front": "磁束密度と磁場",
+          "back": "【物理】磁束密度Bは磁場の強さを表し、電流や動く電荷に力を及ぼす。単位はテスラ（T）。例：モーターは磁場中のコイルに働く力で回る。",
+          "kaisetsu": "rika-kaisetsu-05.html#rika0144"
+        },
+        {
+          "front": "電磁波の種類",
+          "back": "【物理】電波・赤外線・可視光・紫外線・X線・ガンマ線は波長の違う電磁波で、真空中では光速で進む。例：波長が短いほどエネルギーが大きい。",
+          "kaisetsu": "rika-kaisetsu-05.html#rika0145"
+        },
+        {
+          "front": "核分裂と核融合",
+          "back": "【物理】核分裂は重い原子核が割れる反応、核融合は軽い原子核が合体する反応。どちらも質量欠損に対応するエネルギーを放出する。例：太陽は核融合で光る。",
+          "kaisetsu": "rika-kaisetsu-05.html#rika0146"
+        },
+        {
+          "front": "ボーア模型と水素原子スペクトル",
+          "back": "【物理】電子は決まったエネルギー準位にあり、準位間を移るとき光を放出・吸収する。例：水素の輝線スペクトル。",
+          "kaisetsu": "rika-kaisetsu-05.html#rika0147"
+        },
+        {
+          "front": "ド・ブロイ波（物質波）",
+          "back": "【物理】電子などの粒子も波の性質をもち、波長は λ=h/p（pは運動量）。例：電子線回折が観測される。",
+          "kaisetsu": "rika-kaisetsu-05.html#rika0148"
+        },
+        {
+          "front": "重心",
+          "back": "【物理】物体の各部分の重さの中心として働く点。重心を通る鉛直線が支持面の外に出ると倒れる。例：やじろべえは重心が低く安定する。",
+          "kaisetsu": "rika-kaisetsu-05.html#rika0149"
+        },
+        {
+          "front": "単振動と等速円運動",
+          "back": "【物理】等速円運動を直径上に投影すると単振動になる。単振動の加速度は変位に比例し向きが反対。例：ばね振り子の運動。",
+          "kaisetsu": "rika-kaisetsu-05.html#rika0150"
+        },
+        {
+          "front": "アボガドロ定数",
+          "back": "【化学】1molあたりの粒子数で約6.0×10²³個/mol。例：水1molには水分子が約6.0×10²³個ある。",
+          "kaisetsu": "rika-kaisetsu-06.html#rika0151"
+        },
+        {
+          "front": "原子量・分子量・式量",
+          "back": "【化学】原子量は原子の相対質量、分子量は分子を構成する原子量の和、式量はイオン結晶などの組成式から求める値。例：水H₂Oの分子量は18。",
+          "kaisetsu": "rika-kaisetsu-06.html#rika0152"
+        },
+        {
+          "front": "電子殻",
+          "back": "【化学】電子は原子核の周りのK殻・L殻・M殻などに入る。各殻の最大収容数は2n²個。例：ナトリウムの電子配置は2,8,1。",
+          "kaisetsu": "rika-kaisetsu-06.html#rika0153"
+        },
+        {
+          "front": "電気陰性度",
+          "back": "【化学】共有結合で原子が電子を引き寄せる強さの尺度。フッ素が最大で、周期表の右上ほど大きい傾向がある。例：H-ClではCl側が負に帯電する。",
+          "kaisetsu": "rika-kaisetsu-06.html#rika0154"
+        },
+        {
+          "front": "配位結合",
+          "back": "【化学】一方の原子が電子対を両方提供してできる共有結合。例：アンモニウムイオンNH₄⁺や錯イオンで見られる。",
+          "kaisetsu": "rika-kaisetsu-06.html#rika0155"
+        },
+        {
+          "front": "同素体",
+          "back": "【化学】同じ元素からなる単体で、構造や性質が異なるもの。例：ダイヤモンドとグラファイト、酸素O₂とオゾンO₃。",
+          "kaisetsu": "rika-kaisetsu-06.html#rika0156"
+        },
+        {
+          "front": "イオン化傾向",
+          "back": "【化学】金属が水溶液中で電子を失ってイオンになりやすい順序。例：亜鉛は銅イオンを含む溶液から銅を析出させる。",
+          "kaisetsu": "rika-kaisetsu-06.html#rika0157"
+        },
+        {
+          "front": "金属の腐食と防食",
+          "back": "【化学】金属が酸素や水と反応してさびる現象。防食には塗装・めっき・合金化などがある。例：ステンレス鋼は表面の酸化皮膜で守られる。",
+          "kaisetsu": "rika-kaisetsu-06.html#rika0158"
+        },
+        {
+          "front": "状態図と三重点",
+          "back": "【化学】温度と圧力で物質が固体・液体・気体のどれになるかを示す図。三重点では三態が共存する。例：ドライアイスは常圧で昇華する。",
+          "kaisetsu": "rika-kaisetsu-06.html#rika0159"
+        },
+        {
+          "front": "蒸気圧降下と沸点上昇",
+          "back": "【化学】不揮発性溶質を溶かすと溶液の蒸気圧が下がり、沸点が上がる。例：食塩水は純水より少し高い温度で沸騰する。",
+          "kaisetsu": "rika-kaisetsu-06.html#rika0160"
+        },
+        {
+          "front": "凝固点降下と浸透圧",
+          "back": "【化学】溶質を溶かすと凝固点が下がり、半透膜を通して溶媒が移動する浸透が起こる。例：道路の凍結防止に塩がまかれる。",
+          "kaisetsu": "rika-kaisetsu-06.html#rika0161"
+        },
+        {
+          "front": "分圧の法則",
+          "back": "【化学】混合気体の全圧は各成分気体の分圧の和に等しい。例：空気の圧力は窒素や酸素などの分圧の合計。",
+          "kaisetsu": "rika-kaisetsu-06.html#rika0162"
+        },
+        {
+          "front": "固体の溶解度と再結晶",
+          "back": "【化学】溶解度は溶媒100gに溶ける溶質の最大質量。温度で溶解度が変わることを利用して純物質を取り出すのが再結晶。例：硝酸カリウムは冷却で結晶が析出する。",
+          "kaisetsu": "rika-kaisetsu-06.html#rika0163"
+        },
+        {
+          "front": "酸・塩基の定義（ブレンステッド）",
+          "back": "【化学】酸は水素イオンH⁺を与える物質、塩基はH⁺を受け取る物質。例：NH₃はH⁺を受け取るので塩基。",
+          "kaisetsu": "rika-kaisetsu-06.html#rika0164"
+        },
+        {
+          "front": "塩の加水分解",
+          "back": "【化学】弱酸と強塩基の塩は水溶液が塩基性、強酸と弱塩基の塩は酸性になる。例：酢酸ナトリウム水溶液は塩基性。",
+          "kaisetsu": "rika-kaisetsu-06.html#rika0165"
+        },
+        {
+          "front": "指示薬と変色域",
+          "back": "【化学】pHによって色が変わる物質で、変色するpH範囲が決まっている。例：フェノールフタレインは塩基性で赤色になる。",
+          "kaisetsu": "rika-kaisetsu-06.html#rika0166"
+        },
+        {
+          "front": "酸化剤と還元剤",
+          "back": "【化学】酸化剤は相手を酸化し自分は還元される物質、還元剤は相手を還元し自分は酸化される物質。例：過マンガン酸カリウムは強い酸化剤。",
+          "kaisetsu": "rika-kaisetsu-06.html#rika0167"
+        },
+        {
+          "front": "ダニエル電池",
+          "back": "【化学】亜鉛板と銅板をそれぞれの硫酸塩水溶液に入れた電池。亜鉛が酸化され、銅イオンが還元される。例：素焼き板で溶液を仕切る。",
+          "kaisetsu": "rika-kaisetsu-06.html#rika0168"
+        },
+        {
+          "front": "沈殿反応とイオンの検出",
+          "back": "【化学】イオン同士が結びついて水に溶けにくい塩を作ると沈殿する。例：塩化物イオンに銀イオンを加えると白色の塩化銀が沈殿する。",
+          "kaisetsu": "rika-kaisetsu-06.html#rika0169"
+        },
+        {
+          "front": "結合エネルギー",
+          "back": "【化学】気体分子の結合1molを切断するのに必要なエネルギー。反応熱は結合の切断と生成の差から見積もれる。例：水素の燃焼熱の計算。",
+          "kaisetsu": "rika-kaisetsu-06.html#rika0170"
+        },
+        {
+          "front": "平衡定数",
+          "back": "【化学】可逆反応が平衡に達したとき、生成物と反応物の濃度の比で表される定数K。温度で変わる。例：Kが大きいほど生成物側に偏る。",
+          "kaisetsu": "rika-kaisetsu-06.html#rika0171"
+        },
+        {
+          "front": "活性化エネルギーと触媒",
+          "back": "【化学】反応が起こるために必要な最小のエネルギー。触媒は活性化エネルギーを下げて反応を速くする。例：酵素は生体内の触媒。",
+          "kaisetsu": "rika-kaisetsu-06.html#rika0172"
+        },
+        {
+          "front": "アルカン・アルケン・アルキン",
+          "back": "【化学】炭化水素のうち、単結合のみがアルカン、二重結合をもつのがアルケン、三重結合をもつのがアルキン。例：メタン・エチレン・アセチレン。",
+          "kaisetsu": "rika-kaisetsu-06.html#rika0173"
+        },
+        {
+          "front": "アルデヒドとケトン",
+          "back": "【化学】どちらもカルボニル基C=Oをもつ。アルデヒドは還元性を示し、ケトンは示しにくい。例：アセトアルデヒドとアセトン。",
+          "kaisetsu": "rika-kaisetsu-06.html#rika0174"
+        },
+        {
+          "front": "糖類（単糖・二糖・多糖）",
+          "back": "【化学】グルコースなどの単糖が結合して二糖・多糖になる。例：デンプンとセルロースはどちらもグルコースがつながった多糖。",
+          "kaisetsu": "rika-kaisetsu-06.html#rika0175"
+        },
+        {
+          "front": "アミノ酸とタンパク質",
+          "back": "【化学】アミノ酸がペプチド結合で多数つながったものがタンパク質。例：酵素や筋肉の主成分。",
+          "kaisetsu": "rika-kaisetsu-06.html#rika0176"
+        },
+        {
+          "front": "付加重合と縮合重合",
+          "back": "【化学】二重結合が開いてつながるのが付加重合、小分子が取れてつながるのが縮合重合。例：ポリエチレンは付加、ナイロンは縮合。",
+          "kaisetsu": "rika-kaisetsu-06.html#rika0177"
+        },
+        {
+          "front": "ハロゲンの性質",
+          "back": "【化学】フッ素・塩素・臭素・ヨウ素など17族の元素。単体は二原子分子で、酸化力が強い。例：塩素は水道水の殺菌に使われる。",
+          "kaisetsu": "rika-kaisetsu-06.html#rika0178"
+        },
+        {
+          "front": "アルカリ金属とアルカリ土類金属",
+          "back": "【化学】1族のアルカリ金属と2族のアルカリ土類金属は反応性が高く、炎色反応を示す。例：ナトリウムは水と激しく反応する。",
+          "kaisetsu": "rika-kaisetsu-06.html#rika0179"
+        },
+        {
+          "front": "両性元素と両性酸化物",
+          "back": "【化学】酸にも塩基にも反応する元素・化合物。例：アルミニウムや亜鉛の酸化物・水酸化物。",
+          "kaisetsu": "rika-kaisetsu-06.html#rika0180"
+        },
+        {
+          "front": "原核細胞と真核細胞",
+          "back": "【生物】原核細胞は核膜をもたずDNAが細胞質にある。真核細胞は核膜で囲まれた核をもつ。例：大腸菌は原核、ヒトの細胞は真核。",
+          "kaisetsu": "rika-kaisetsu-07.html#rika0181"
+        },
+        {
+          "front": "浸透と原形質分離",
+          "back": "【生物】半透膜を通して水が濃度の低い側から高い側へ移動するのが浸透。植物細胞を濃い溶液に入れると原形質分離が起こる。例：塩をかけた野菜から水が出る。",
+          "kaisetsu": "rika-kaisetsu-07.html#rika0182"
+        },
+        {
+          "front": "フィードバック調節（代謝）",
+          "back": "【生物】代謝経路の最終産物が、初期の酵素の働きを抑える調節。例：必要な物質が十分できると合成が止まる。",
+          "kaisetsu": "rika-kaisetsu-07.html#rika0183"
+        },
+        {
+          "front": "光合成の明反応とカルビン回路",
+          "back": "【生物】明反応で光エネルギーからATPとNADPHを作り、カルビン回路で二酸化炭素から糖を作る。例：葉緑体のチラコイドとストロマで起こる。",
+          "kaisetsu": "rika-kaisetsu-07.html#rika0184"
+        },
+        {
+          "front": "呼吸の三段階",
+          "back": "【生物】解糖系・クエン酸回路・電子伝達系の順に進み、グルコースから多くのATPを作る。例：酸素を使う好気呼吸。",
+          "kaisetsu": "rika-kaisetsu-07.html#rika0185"
+        },
+        {
+          "front": "窒素同化",
+          "back": "【生物】植物が硝酸イオンやアンモニウムイオンを取り込み、アミノ酸など有機窒素化合物を作ること。例：肥料の窒素がタンパク質の材料になる。",
+          "kaisetsu": "rika-kaisetsu-07.html#rika0186"
+        },
+        {
+          "front": "遺伝暗号とコドン",
+          "back": "【生物】mRNAの塩基3個の並び（コドン）が1個のアミノ酸を指定する。例：AUGはメチオニンで開始コドンでもある。",
+          "kaisetsu": "rika-kaisetsu-07.html#rika0187"
+        },
+        {
+          "front": "遺伝子突然変異",
+          "back": "【生物】DNAの塩基配列が変わること。置換・欠失・挿入などがある。例：1塩基の変化でアミノ酸が変わり、タンパク質の働きが変わることがある。",
+          "kaisetsu": "rika-kaisetsu-07.html#rika0188"
+        },
+        {
+          "front": "伴性遺伝",
+          "back": "【生物】性染色体上の遺伝子による遺伝。例：色覚異常や血友病はX染色体上の遺伝子と関係し、男性に現れやすい。",
+          "kaisetsu": "rika-kaisetsu-07.html#rika0189"
+        },
+        {
+          "front": "ハーディー・ワインベルグの法則",
+          "back": "【生物】十分大きな集団で交配が自由に行われ、選択などがなければ遺伝子頻度は世代を経ても変わらない。例：遺伝子型頻度はp²、2pq、q²になる。",
+          "kaisetsu": "rika-kaisetsu-07.html#rika0190"
+        },
+        {
+          "front": "種分化と生殖的隔離",
+          "back": "【生物】集団が分かれて交配できなくなり、別の種になること。例：地理的に隔離された集団がそれぞれ適応して分かれる。",
+          "kaisetsu": "rika-kaisetsu-07.html#rika0191"
+        },
+        {
+          "front": "相同器官と相似器官",
+          "back": "【生物】相同器官は起源が同じで形や働きが違うもの、相似器官は起源が違うのに働きや形が似たもの。例：ヒトの腕とコウモリの翼は相同。",
+          "kaisetsu": "rika-kaisetsu-07.html#rika0192"
+        },
+        {
+          "front": "分子系統と系統樹",
+          "back": "【生物】DNAやタンパク質の配列の違いから生物の類縁関係を推定し、樹状に表したもの。例：配列が似ているほど近縁と考えられる。",
+          "kaisetsu": "rika-kaisetsu-07.html#rika0193"
+        },
+        {
+          "front": "体液と循環系",
+          "back": "【生物】血液・リンパ液・組織液が体液。ヒトは心臓から出た血液が血管を通って戻る閉鎖血管系をもつ。例：動脈・静脈・毛細血管。",
+          "kaisetsu": "rika-kaisetsu-07.html#rika0194"
+        },
+        {
+          "front": "血液凝固",
+          "back": "【生物】傷口で血小板が集まり、フィブリンが網を作って血球を絡めて固まる。例：かさぶたができる。",
+          "kaisetsu": "rika-kaisetsu-07.html#rika0195"
+        },
+        {
+          "front": "肝臓の働き",
+          "back": "【生物】栄養素の貯蔵・変換、胆汁の生成、有害物質の解毒などを行う。例：グルコースをグリコーゲンとして貯える。",
+          "kaisetsu": "rika-kaisetsu-07.html#rika0196"
+        },
+        {
+          "front": "血糖調節と内分泌系",
+          "back": "【生物】血糖値が上がるとインスリン、下がるとグルカゴンなどが分泌されて調節される。例：すい臓のランゲルハンス島が関わる。",
+          "kaisetsu": "rika-kaisetsu-07.html#rika0197"
+        },
+        {
+          "front": "自律神経系",
+          "back": "【生物】交感神経は活動時に、副交感神経は休息・消化時に優位になる。例：緊張すると心拍が上がり、食事後は消化が進む。",
+          "kaisetsu": "rika-kaisetsu-07.html#rika0198"
+        },
+        {
+          "front": "眼の構造と視覚",
+          "back": "【生物】水晶体で光を屈折させ、網膜に像を結ぶ。網膜の視細胞が光を受け取る。例：明るい所では瞳孔が小さくなる。",
+          "kaisetsu": "rika-kaisetsu-07.html#rika0199"
+        },
+        {
+          "front": "フィトクロムと光周性",
+          "back": "【生物】植物が光の色や昼の長さを感じる仕組みに関わる色素タンパク質。例：短日植物は夜が長くなると花芽を形成する。",
+          "kaisetsu": "rika-kaisetsu-07.html#rika0200"
+        },
+        {
+          "front": "屈性と傾性",
+          "back": "【生物】屈性は刺激の方向に応じて曲がる反応、傾性は刺激の方向によらない反応。例：茎が光へ曲がるのは光屈性、オジギソウの葉が閉じるのは傾性。",
+          "kaisetsu": "rika-kaisetsu-07.html#rika0201"
+        },
+        {
+          "front": "気孔の開閉と蒸散",
+          "back": "【生物】孔辺細胞の膨圧変化で気孔が開閉し、水蒸気が出る蒸散が起こる。例：昼間に気孔が開き、光合成の二酸化炭素を取り込む。",
+          "kaisetsu": "rika-kaisetsu-07.html#rika0202"
+        },
+        {
+          "front": "食物連鎖と栄養段階",
+          "back": "【生物】生産者から消費者へ食べる・食べられる関係でつながる流れ。例：植物→バッタ→カエル→ヘビ。",
+          "kaisetsu": "rika-kaisetsu-07.html#rika0203"
+        },
+        {
+          "front": "遷移（一次遷移・二次遷移）",
+          "back": "【生物】植物群落が時間とともに移り変わること。裸地から始まる一次遷移と、森林伐採後などの二次遷移がある。例：草原から低木林、森林へ進む。",
+          "kaisetsu": "rika-kaisetsu-07.html#rika0204"
+        },
+        {
+          "front": "バイオームと植生",
+          "back": "【生物】気候に対応した生物のまとまり。気温と降水量で熱帯多雨林・砂漠・ツンドラなどが決まる。例：日本は主に温帯の照葉樹林や落葉広葉樹林。",
+          "kaisetsu": "rika-kaisetsu-07.html#rika0205"
+        },
+        {
+          "front": "個体群の成長と環境収容力",
+          "back": "【生物】個体数は初め指数的に増えるが、資源の限界で増加が緩やかになり上限に近づく。例：培養した微生物の増殖曲線。",
+          "kaisetsu": "rika-kaisetsu-07.html#rika0206"
+        },
+        {
+          "front": "標識再捕法とコドラート法",
+          "back": "【生物】個体数推定の方法。標識再捕法は捕獲・標識・再捕獲の割合から推定し、コドラート法は区画内の数を数える。例：池の魚の数の推定。",
+          "kaisetsu": "rika-kaisetsu-07.html#rika0207"
+        },
+        {
+          "front": "ウイルスと細菌の違い",
+          "back": "【生物】細菌は細胞をもち自力で増殖できる。ウイルスは細胞をもたず、宿主細胞の中で増殖する。例：大腸菌は細菌、インフルエンザウイルスはウイルス。",
+          "kaisetsu": "rika-kaisetsu-07.html#rika0208"
+        },
+        {
+          "front": "遺伝子組換えとゲノム編集",
+          "back": "【生物】遺伝子組換えは外部の遺伝子を導入する技術、ゲノム編集は狙ったDNA配列を切断・改変する技術。例：害虫に強い作物の開発。",
+          "kaisetsu": "rika-kaisetsu-07.html#rika0209"
+        },
+        {
+          "front": "受精と卵割",
+          "back": "【生物】精子と卵が融合して受精卵となり、細胞分裂を繰り返す初期発生が卵割。例：カエルの卵は卵黄の分布で割れ方が偏る。",
+          "kaisetsu": "rika-kaisetsu-07.html#rika0210"
+        },
+        {
+          "front": "地球の自転と公転",
+          "back": "【地学】地球は約1日で自転し、約1年で太陽の周りを公転する。地軸の傾きが四季を生む。例：昼夜の交代は自転による。",
+          "kaisetsu": "rika-kaisetsu-08.html#rika0211"
+        },
+        {
+          "front": "重力異常とアイソスタシー",
+          "back": "【地学】地下の密度分布の違いで重力が標準値からずれるのが重力異常。地殻がマントルに浮いて釣り合う考えがアイソスタシー。例：高い山脈の下には地殻の根がある。",
+          "kaisetsu": "rika-kaisetsu-08.html#rika0212"
+        },
+        {
+          "front": "地磁気",
+          "back": "【地学】地球がもつ磁場で、方位磁針が北を指す原因。過去に地磁気の向きが逆転したことが岩石に記録されている。例：海底の磁気縞模様。",
+          "kaisetsu": "rika-kaisetsu-08.html#rika0213"
+        },
+        {
+          "front": "震源決定と走時曲線",
+          "back": "【地学】P波とS波の到達時刻の差（初期微動継続時間）から震源までの距離を求める。例：差が大きいほど震源は遠い。",
+          "kaisetsu": "rika-kaisetsu-08.html#rika0214"
+        },
+        {
+          "front": "断層の種類",
+          "back": "【地学】引っ張る力でできる正断層、押す力でできる逆断層、水平にずれる横ずれ断層がある。例：活断層は将来も動く可能性がある。",
+          "kaisetsu": "rika-kaisetsu-08.html#rika0215"
+        },
+        {
+          "front": "褶曲と造山運動",
+          "back": "【地学】地層が押されて波打つように曲がるのが褶曲。山脈ができる一連の動きが造山運動。例：ヒマラヤ山脈は大陸同士の衝突で形成中。",
+          "kaisetsu": "rika-kaisetsu-08.html#rika0216"
+        },
+        {
+          "front": "風化・侵食・運搬・堆積",
+          "back": "【地学】岩石が砕かれ・溶かされる風化、水や風で削られる侵食、運ばれて積もる堆積の一連の作用。例：河川が山を削り平野に土砂を積もらせる。",
+          "kaisetsu": "rika-kaisetsu-08.html#rika0217"
+        },
+        {
+          "front": "堆積岩の種類",
+          "back": "【地学】れき岩・砂岩・泥岩は粒の大きさで分け、石灰岩やチャートは生物・化学的作用でできる。例：石灰岩はサンゴなどの遺骸が集まってできる。",
+          "kaisetsu": "rika-kaisetsu-08.html#rika0218"
+        },
+        {
+          "front": "火成岩の組織",
+          "back": "【地学】マグマがゆっくり冷えた深成岩は等粒状組織、急に冷えた火山岩は斑状組織を示す。例：花こう岩と安山岩。",
+          "kaisetsu": "rika-kaisetsu-08.html#rika0219"
+        },
+        {
+          "front": "火山の形と噴火様式",
+          "back": "【地学】粘性の低いマグマは広がる盾状火山、粘性の高いマグマは急な形や溶岩ドームを作る。例：ハワイの火山と日本の火山。",
+          "kaisetsu": "rika-kaisetsu-08.html#rika0220"
+        },
+        {
+          "front": "地層の走向・傾斜",
+          "back": "【地学】走向は地層面と水平面の交線の向き、傾斜は地層面が水平から傾く角度と向き。例：地質図から地下の構造を読み取る。",
+          "kaisetsu": "rika-kaisetsu-08.html#rika0221"
+        },
+        {
+          "front": "示準化石と示相化石",
+          "back": "【地学】示準化石は地層の年代を示し、示相化石は堆積した環境を示す。例：アンモナイトは中生代の示準化石、サンゴは暖かい浅海の示相化石。",
+          "kaisetsu": "rika-kaisetsu-08.html#rika0222"
+        },
+        {
+          "front": "大量絶滅と地質境界",
+          "back": "【地学】多くの生物が短期間に絶滅する現象で、地質年代の境界の目印になる。例：約6600万年前の恐竜の絶滅。",
+          "kaisetsu": "rika-kaisetsu-08.html#rika0223"
+        },
+        {
+          "front": "海嶺とトランスフォーム断層",
+          "back": "【地学】海嶺はプレートが生まれる場所で、トランスフォーム断層はプレートが水平にずれ違う境界。例：大西洋中央海嶺。",
+          "kaisetsu": "rika-kaisetsu-08.html#rika0224"
+        },
+        {
+          "front": "ホットスポット",
+          "back": "【地学】マントル深部から熱い物質が上昇し、プレートの動きによらず火山活動が起こる場所。例：ハワイ諸島の火山列。",
+          "kaisetsu": "rika-kaisetsu-08.html#rika0225"
+        },
+        {
+          "front": "大気の組成と気圧",
+          "back": "【地学】大気は主に窒素と酸素からなり、気圧は上空の空気の重さで決まる。例：標高が高いほど気圧は低い。",
+          "kaisetsu": "rika-kaisetsu-08.html#rika0226"
+        },
+        {
+          "front": "大気の安定度と断熱変化",
+          "back": "【地学】上昇する空気は膨張して冷え、周囲より軽ければさらに上昇する。例：積乱雲の発達。",
+          "kaisetsu": "rika-kaisetsu-08.html#rika0227"
+        },
+        {
+          "front": "暖かい雨と冷たい雨",
+          "back": "【地学】暖かい雨は雲の中で水滴が合体して降り、冷たい雨は氷晶が成長して溶けて降る。例：日本の雨の多くは冷たい雨の過程。",
+          "kaisetsu": "rika-kaisetsu-08.html#rika0228"
+        },
+        {
+          "front": "温帯低気圧と熱帯低気圧",
+          "back": "【地学】温帯低気圧は前線を伴い温度差をエネルギー源とし、熱帯低気圧は暖かい海面からの水蒸気をエネルギー源とする。例：台風は熱帯低気圧。",
+          "kaisetsu": "rika-kaisetsu-08.html#rika0229"
+        },
+        {
+          "front": "日本の四季の天気",
+          "back": "【地学】春と秋は移動性高気圧、梅雨は停滞前線、夏は太平洋高気圧、冬は西高東低の気圧配置が特徴。例：冬の日本海側の雪。",
+          "kaisetsu": "rika-kaisetsu-08.html#rika0230"
+        },
+        {
+          "front": "海水の温度躍層と塩分",
+          "back": "【地学】海面付近の混合層の下で温度が急に下がる層が温度躍層。塩分は海水1kg中の塩類の質量。例：深層水は低温で安定している。",
+          "kaisetsu": "rika-kaisetsu-08.html#rika0231"
+        },
+        {
+          "front": "風成循環と海流",
+          "back": "【地学】風が海面を引っ張り、コリオリの力を受けて大きな循環を作る。例：黒潮は日本の南岸を流れる暖流。",
+          "kaisetsu": "rika-kaisetsu-08.html#rika0232"
+        },
+        {
+          "front": "オゾン層と紫外線",
+          "back": "【地学】成層圏のオゾン層は太陽の紫外線を吸収し、地上の生物を守る。例：フロンによるオゾン層破壊が問題になった。",
+          "kaisetsu": "rika-kaisetsu-08.html#rika0233"
+        },
+        {
+          "front": "太陽の構造と核融合",
+          "back": "【地学】太陽の中心部で水素がヘリウムになる核融合が起こり、エネルギーが放射される。例：黒点は周囲より温度が低い部分。",
+          "kaisetsu": "rika-kaisetsu-08.html#rika0234"
+        },
+        {
+          "front": "星の色と表面温度",
+          "back": "【地学】青白い星は表面温度が高く、赤い星は低い。例：ベテルギウスは赤く、リゲルは青白い。",
+          "kaisetsu": "rika-kaisetsu-08.html#rika0235"
+        },
+        {
+          "front": "年周視差とパーセク",
+          "back": "【地学】地球の公転による星の見かけの位置のずれが年周視差。視差が1秒角になる距離が1パーセク。例：近い星ほど視差が大きい。",
+          "kaisetsu": "rika-kaisetsu-08.html#rika0236"
+        },
+        {
+          "front": "銀河系と銀河の種類",
+          "back": "【地学】太陽系は銀河系（天の川銀河）の円盤部にある。銀河には渦巻銀河・楕円銀河・不規則銀河などがある。例：アンドロメダ銀河は渦巻銀河。",
+          "kaisetsu": "rika-kaisetsu-08.html#rika0237"
+        },
+        {
+          "front": "中性子星とブラックホール",
+          "back": "【地学】重い星の最期に、超新星爆発の後に残る高密度の天体。例：中性子星は高速で回転してパルスを出すことがある。",
+          "kaisetsu": "rika-kaisetsu-08.html#rika0238"
+        },
+        {
+          "front": "太陽系の形成",
+          "back": "【地学】ガスと塵の雲が重力で収縮し、中心に太陽、周りの円盤から惑星ができたと考えられている。例：微惑星が集まって原始惑星になった。",
+          "kaisetsu": "rika-kaisetsu-08.html#rika0239"
+        },
+        {
+          "front": "天球と恒星の日周運動",
+          "back": "【地学】星は天球上を1日で1周するように見え、北極星付近を中心に回る。例：北の空の星は反時計回りに動く。",
+          "kaisetsu": "rika-kaisetsu-08.html#rika0240"
         }
       ]
     },
@@ -18228,6 +20028,606 @@ window.JUKEN_WORDBOOK_DATA = {
           "front": "企業の社会的責任（CSR）",
           "back": "企業が利益だけでなく、環境や地域社会への配慮など社会的な責任を果たすべきだという考え方。",
           "kaisetsu": "shakai-kaisetsu-04.html#shakai0120"
+        },
+        {
+          "front": "リモートセンシング",
+          "back": "【地理】人工衛星や航空機から地表を観測する技術。例：土地利用の変化や災害の被災範囲を調べる。",
+          "kaisetsu": "shakai-kaisetsu-05.html#shakai0121"
+        },
+        {
+          "front": "沖積平野と洪積台地",
+          "back": "【地理】沖積平野は河川の堆積でできた低平な土地、洪積台地は古い堆積面が隆起した台地。例：関東平野の低地と武蔵野台地。",
+          "kaisetsu": "shakai-kaisetsu-05.html#shakai0122"
+        },
+        {
+          "front": "河岸段丘と海岸段丘",
+          "back": "【地理】河川や海岸沿いに階段状に残る平坦面。土地の隆起や海面低下でできる。例：段丘面は水はけがよく果樹園に使われる。",
+          "kaisetsu": "shakai-kaisetsu-05.html#shakai0123"
+        },
+        {
+          "front": "リアス海岸とフィヨルド",
+          "back": "【地理】リアス海岸は山地が沈水してできた入り組んだ海岸、フィヨルドは氷河の谷が沈水した深い入り江。例：三陸海岸とノルウェーの海岸。",
+          "kaisetsu": "shakai-kaisetsu-05.html#shakai0124"
+        },
+        {
+          "front": "乾燥地形（ワジ・オアシス）",
+          "back": "【地理】ワジは普段は涸れているが雨のときに水が流れる谷、オアシスは砂漠で水が得られる場所。例：オアシスに集落や農地が発達する。",
+          "kaisetsu": "shakai-kaisetsu-05.html#shakai0125"
+        },
+        {
+          "front": "氷河地形",
+          "back": "【地理】氷河が削ってできるU字谷やカール、運んだ土砂がたまるモレーンなどの地形。例：アルプスのU字谷。",
+          "kaisetsu": "shakai-kaisetsu-05.html#shakai0126"
+        },
+        {
+          "front": "火山地形とカルデラ",
+          "back": "【地理】カルデラは噴火で山頂部が陥没してできた大きな凹地。例：阿蘇山や屈斜路湖。",
+          "kaisetsu": "shakai-kaisetsu-05.html#shakai0127"
+        },
+        {
+          "front": "ハイサーグラフ",
+          "back": "【地理】月ごとの気温と降水量を一つのグラフに表したもの。例：地中海性気候では夏に降水量が少なく気温が高い。",
+          "kaisetsu": "shakai-kaisetsu-05.html#shakai0128"
+        },
+        {
+          "front": "気温の年較差と大陸度",
+          "back": "【地理】最暖月と最寒月の平均気温の差が年較差。内陸ほど大きく、海洋に近いほど小さい。例：シベリア内陸は年較差が非常に大きい。",
+          "kaisetsu": "shakai-kaisetsu-05.html#shakai0129"
+        },
+        {
+          "front": "熱帯雨林気候とサバナ気候",
+          "back": "【地理】熱帯雨林気候は一年中高温多雨、サバナ気候は雨季と乾季がはっきりする。例：アマゾンとアフリカのサバナ。",
+          "kaisetsu": "shakai-kaisetsu-05.html#shakai0130"
+        },
+        {
+          "front": "ステップ気候と砂漠気候",
+          "back": "【地理】どちらも乾燥帯で、ステップは短い草原、砂漠は降水が極めて少ない。例：中央アジアのステップとサハラ砂漠。",
+          "kaisetsu": "shakai-kaisetsu-05.html#shakai0131"
+        },
+        {
+          "front": "地中海性気候と西岸海洋性気候",
+          "back": "【地理】地中海性気候は夏乾燥・冬多雨、西岸海洋性気候は一年を通して降水があり気温の年較差が小さい。例：ローマとロンドン。",
+          "kaisetsu": "shakai-kaisetsu-05.html#shakai0132"
+        },
+        {
+          "front": "冷帯気候とツンドラ気候",
+          "back": "【地理】冷帯は冬が厳しく針葉樹林が広がり、ツンドラは最暖月でも10℃未満で樹木が育たない。例：シベリアと北極海沿岸。",
+          "kaisetsu": "shakai-kaisetsu-05.html#shakai0133"
+        },
+        {
+          "front": "土壌（ラトソル・チェルノーゼム）",
+          "back": "【地理】ラトソルは熱帯の赤い土壌で養分が乏しく、チェルノーゼムは草原の黒い肥沃な土壌。例：ウクライナの小麦地帯。",
+          "kaisetsu": "shakai-kaisetsu-05.html#shakai0134"
+        },
+        {
+          "front": "焼畑農業とプランテーション農業",
+          "back": "【地理】焼畑は森林を焼いて短期間耕作し移動する農業、プランテーションは熱帯で単一作物を大規模に栽培する農業。例：バナナや天然ゴムの農園。",
+          "kaisetsu": "shakai-kaisetsu-05.html#shakai0135"
+        },
+        {
+          "front": "地中海式農業と混合農業",
+          "back": "【地理】地中海式農業は夏乾燥に強い樹木作物と冬の穀物を組み合わせ、混合農業は穀物栽培と家畜飼育を組み合わせる。例：ヨーロッパの農業。",
+          "kaisetsu": "shakai-kaisetsu-05.html#shakai0136"
+        },
+        {
+          "front": "酪農と園芸農業",
+          "back": "【地理】酪農は乳牛を飼い乳製品を生産し、園芸農業は野菜・果物・花などを集約的に栽培する。例：都市近郊の野菜栽培。",
+          "kaisetsu": "shakai-kaisetsu-05.html#shakai0137"
+        },
+        {
+          "front": "漁場と湧昇流",
+          "back": "【地理】深層の栄養塩に富む水が湧き上がる海域はプランクトンが多く好漁場になる。例：ペルー沖や親潮と黒潮の潮目。",
+          "kaisetsu": "shakai-kaisetsu-05.html#shakai0138"
+        },
+        {
+          "front": "鉱産資源とエネルギー資源",
+          "back": "【地理】鉄鉱石・石炭・石油などの資源は分布が偏り、貿易の対象になる。例：石油は中東に埋蔵が集中する。",
+          "kaisetsu": "shakai-kaisetsu-05.html#shakai0139"
+        },
+        {
+          "front": "日本の工業地帯・工業地域",
+          "back": "【地理】太平洋ベルトに工業が集中し、近年は内陸や地方への分散も進む。例：京浜・中京・阪神・北九州工業地帯。",
+          "kaisetsu": "shakai-kaisetsu-05.html#shakai0140"
+        },
+        {
+          "front": "情報通信産業の立地",
+          "back": "【地理】ソフトウェアや情報サービスは人材や研究機関の集まる都市に集積しやすい。例：シリコンバレー型の産業集積。",
+          "kaisetsu": "shakai-kaisetsu-05.html#shakai0141"
+        },
+        {
+          "front": "交通・通信の発達と距離の摩擦",
+          "back": "【地理】交通や通信が発達すると、距離による不利（距離の摩擦）が小さくなる。例：航空輸送で遠隔地の生鮮品が運べる。",
+          "kaisetsu": "shakai-kaisetsu-05.html#shakai0142"
+        },
+        {
+          "front": "国際分業（垂直・水平）",
+          "back": "【地理】垂直的分業は原料国と工業国の分業、水平的分業は工業国同士が部品や製品を分担する分業。例：自動車部品の国際調達。",
+          "kaisetsu": "shakai-kaisetsu-05.html#shakai0143"
+        },
+        {
+          "front": "人口分布の偏り",
+          "back": "【地理】人口は平野や沿岸、都市に集中し、山地や乾燥地域では少ない。例：日本の人口は太平洋側の平野に集中する。",
+          "kaisetsu": "shakai-kaisetsu-05.html#shakai0144"
+        },
+        {
+          "front": "少子高齢化と人口減少",
+          "back": "【地理】出生率の低下と寿命の延びで高齢者の割合が増え、総人口が減る社会。例：日本の社会保障や労働力への影響が課題。",
+          "kaisetsu": "shakai-kaisetsu-05.html#shakai0145"
+        },
+        {
+          "front": "過疎と過密",
+          "back": "【地理】過疎は人口減少で地域の維持が難しくなること、過密は人口集中で生活環境が悪化すること。例：山村の過疎と大都市の住宅問題。",
+          "kaisetsu": "shakai-kaisetsu-05.html#shakai0146"
+        },
+        {
+          "front": "世界都市とメガシティ",
+          "back": "【地理】世界都市は金融や企業の本社が集まる国際的な中心都市、メガシティは人口が1000万人を超える大都市。例：東京・ニューヨーク・ロンドン。",
+          "kaisetsu": "shakai-kaisetsu-05.html#shakai0147"
+        },
+        {
+          "front": "民族・言語・宗教の分布",
+          "back": "【地理】民族や言語、宗教は歴史や移動を通じて分布し、国境と一致しないことも多い。例：多民族国家では言語政策が課題になる。",
+          "kaisetsu": "shakai-kaisetsu-05.html#shakai0148"
+        },
+        {
+          "front": "領海・接続水域・公海",
+          "back": "【地理】領海は沿岸から12海里までで沿岸国の主権が及び、公海はどの国の主権にも属さない。例：排他的経済水域は200海里まで。",
+          "kaisetsu": "shakai-kaisetsu-05.html#shakai0149"
+        },
+        {
+          "front": "砂漠化と森林破壊",
+          "back": "【地理】乾燥地域で土地が荒廃する砂漠化と、熱帯林などの森林減少が地球環境問題になっている。例：過放牧や過耕作が砂漠化を進める。",
+          "kaisetsu": "shakai-kaisetsu-05.html#shakai0150"
+        },
+        {
+          "front": "古墳時代とヤマト政権",
+          "back": "【日本史】3世紀後半から前方後円墳が築かれ、近畿を中心とするヤマト政権が各地の豪族を従えていった。例：大仙陵古墳などの巨大古墳。",
+          "kaisetsu": "shakai-kaisetsu-06.html#shakai0151"
+        },
+        {
+          "front": "冠位十二階と十七条憲法",
+          "back": "【日本史】推古朝で聖徳太子らが制定したとされる制度と憲法。冠位十二階は家柄でなく能力で位を与える仕組み。例：仏教や儒教の考えが取り入れられた。",
+          "kaisetsu": "shakai-kaisetsu-06.html#shakai0152"
+        },
+        {
+          "front": "平城京と天平文化",
+          "back": "【日本史】710年に遷都された奈良の都で、唐の影響を受けた国際色豊かな天平文化が栄えた。例：東大寺の大仏や正倉院の宝物。",
+          "kaisetsu": "shakai-kaisetsu-06.html#shakai0153"
+        },
+        {
+          "front": "国風文化",
+          "back": "【日本史】平安時代に唐風文化を消化して生まれた日本独自の文化。例：仮名文字の発達、『源氏物語』や『枕草子』。",
+          "kaisetsu": "shakai-kaisetsu-06.html#shakai0154"
+        },
+        {
+          "front": "武士の成長と源平合戦",
+          "back": "【日本史】地方で武装した武士が力をつけ、12世紀末に源氏と平氏が戦い、源頼朝が鎌倉幕府を開いた。例：壇ノ浦の戦い。",
+          "kaisetsu": "shakai-kaisetsu-06.html#shakai0155"
+        },
+        {
+          "front": "室町幕府と守護大名",
+          "back": "【日本史】足利尊氏が開いた幕府で、守護が国内の支配を強めて守護大名化した。例：三管領や四職が幕政を支えた。",
+          "kaisetsu": "shakai-kaisetsu-06.html#shakai0156"
+        },
+        {
+          "front": "北山文化と東山文化",
+          "back": "【日本史】室町時代の文化で、北山文化は金閣に代表される華やかさ、東山文化は銀閣に代表される侘び・簡素さが特徴。例：水墨画や茶の湯の発展。",
+          "kaisetsu": "shakai-kaisetsu-06.html#shakai0157"
+        },
+        {
+          "front": "楽市楽座と城下町",
+          "back": "【日本史】戦国大名や織田信長が市場の特権を廃して自由な取引を認めた政策。城の周りに商工業者を集めたのが城下町。例：安土の城下町。",
+          "kaisetsu": "shakai-kaisetsu-06.html#shakai0158"
+        },
+        {
+          "front": "南蛮貿易とキリスト教伝来",
+          "back": "【日本史】16世紀にポルトガル人・スペイン人が来航し、鉄砲やキリスト教が伝わった。例：種子島への鉄砲伝来。",
+          "kaisetsu": "shakai-kaisetsu-06.html#shakai0159"
+        },
+        {
+          "front": "江戸時代の村と五人組",
+          "back": "【日本史】村は年貢を共同で納める村請制で運営され、五人組は相互監視と連帯責任の仕組み。例：村役人が自治を担った。",
+          "kaisetsu": "shakai-kaisetsu-06.html#shakai0160"
+        },
+        {
+          "front": "新田開発と農業技術",
+          "back": "【日本史】江戸時代に灌漑や干拓で耕地が拡大し、農具や肥料の改良で生産力が上がった。例：備中鍬や千歯扱きの普及。",
+          "kaisetsu": "shakai-kaisetsu-06.html#shakai0161"
+        },
+        {
+          "front": "元禄文化と化政文化",
+          "back": "【日本史】元禄文化は上方中心の華やかな町人文化、化政文化は江戸中心で庶民に広がった文化。例：井原西鶴、松尾芭蕉、葛飾北斎。",
+          "kaisetsu": "shakai-kaisetsu-06.html#shakai0162"
+        },
+        {
+          "front": "国学と蘭学",
+          "back": "【日本史】国学は日本の古典を研究して日本固有の精神を探る学問、蘭学はオランダを通じて西洋の学問を学ぶもの。例：本居宣長と杉田玄白。",
+          "kaisetsu": "shakai-kaisetsu-06.html#shakai0163"
+        },
+        {
+          "front": "尊王攘夷と倒幕運動",
+          "back": "【日本史】開国後、天皇を尊び外国を排斥する尊王攘夷論が高まり、やがて倒幕運動へ発展した。例：薩長同盟の成立。",
+          "kaisetsu": "shakai-kaisetsu-06.html#shakai0164"
+        },
+        {
+          "front": "版籍奉還と廃藩置県",
+          "back": "【日本史】版籍奉還で藩主が土地と人民を朝廷に返し、廃藩置県で藩を廃止して県を置いた。例：中央集権国家の成立。",
+          "kaisetsu": "shakai-kaisetsu-06.html#shakai0165"
+        },
+        {
+          "front": "条約改正",
+          "back": "【日本史】幕末に結ばれた不平等条約の改正は明治政府の大きな課題で、治外法権の撤廃と関税自主権の回復が段階的に実現した。例：陸奥宗光と小村寿太郎の外交。",
+          "kaisetsu": "shakai-kaisetsu-06.html#shakai0166"
+        },
+        {
+          "front": "韓国併合と植民地支配",
+          "back": "【日本史】1910年に日本が韓国を併合し、植民地支配を行った。例：朝鮮総督府の設置。",
+          "kaisetsu": "shakai-kaisetsu-06.html#shakai0167"
+        },
+        {
+          "front": "米騒動と普選運動",
+          "back": "【日本史】1918年の米価高騰で全国に米騒動が広がり、普通選挙を求める運動も高まった。例：原敬の政党内閣の成立。",
+          "kaisetsu": "shakai-kaisetsu-06.html#shakai0168"
+        },
+        {
+          "front": "昭和恐慌と金解禁",
+          "back": "【日本史】1929年の世界恐慌の影響で日本も不況に陥り、金解禁がデフレを強めた。例：農村の窮乏と娘の身売りが社会問題になった。",
+          "kaisetsu": "shakai-kaisetsu-06.html#shakai0169"
+        },
+        {
+          "front": "満州事変と軍部の台頭",
+          "back": "【日本史】1931年に日本軍が満州を占領し、満州国を建国した。軍部の政治的影響力が強まった。例：五・一五事件と二・二六事件。",
+          "kaisetsu": "shakai-kaisetsu-06.html#shakai0170"
+        },
+        {
+          "front": "国家総動員法と戦時体制",
+          "back": "【日本史】1938年の国家総動員法で、政府が労働力や物資を統制できるようになった。例：配給制や学徒動員。",
+          "kaisetsu": "shakai-kaisetsu-06.html#shakai0171"
+        },
+        {
+          "front": "農地改革と財閥解体",
+          "back": "【日本史】戦後の民主化改革で、地主の土地を小作人に分け与える農地改革と、財閥の解体が行われた。例：自作農の増加。",
+          "kaisetsu": "shakai-kaisetsu-06.html#shakai0172"
+        },
+        {
+          "front": "朝鮮戦争と特需景気",
+          "back": "【日本史】1950年に始まった朝鮮戦争で、日本は米軍向けの物資生産（特需）で景気が回復した。例：警察予備隊の創設。",
+          "kaisetsu": "shakai-kaisetsu-06.html#shakai0173"
+        },
+        {
+          "front": "高度経済成長と公害問題",
+          "back": "【日本史】1950年代後半から日本経済は急成長したが、水俣病などの公害が深刻化した。例：公害対策基本法の制定。",
+          "kaisetsu": "shakai-kaisetsu-06.html#shakai0174"
+        },
+        {
+          "front": "石油危機と安定成長",
+          "back": "【日本史】1973年の石油危機で原油価格が高騰し、日本は高度成長から安定成長へ移行した。例：省エネルギー技術の発展。",
+          "kaisetsu": "shakai-kaisetsu-06.html#shakai0175"
+        },
+        {
+          "front": "プラザ合意と円高",
+          "back": "【日本史】1985年のプラザ合意でドル安・円高が進み、日本は内需拡大と金融緩和で対応した。例：その後のバブル経済への道。",
+          "kaisetsu": "shakai-kaisetsu-06.html#shakai0176"
+        },
+        {
+          "front": "冷戦終結と日本の国際貢献",
+          "back": "【日本史】冷戦終結後、日本はPKOへの参加など国際貢献のあり方が議論された。例：1992年のPKO協力法。",
+          "kaisetsu": "shakai-kaisetsu-06.html#shakai0177"
+        },
+        {
+          "front": "遣唐使と東アジア交流",
+          "back": "【日本史】奈良・平安時代に唐へ使節が送られ、制度や文化が伝えられた。例：阿倍仲麻呂や鑑真の来日。",
+          "kaisetsu": "shakai-kaisetsu-06.html#shakai0178"
+        },
+        {
+          "front": "日明貿易と勘合",
+          "back": "【日本史】室町時代に明と行われた貿易で、正式な船であることを示す勘合が使われた。例：銅銭や生糸の輸入。",
+          "kaisetsu": "shakai-kaisetsu-06.html#shakai0179"
+        },
+        {
+          "front": "近世の対外関係（四つの口）",
+          "back": "【日本史】江戸時代は長崎・対馬・薩摩・松前の四つの窓口で外国と交流した。例：長崎の出島でオランダ・中国と貿易。",
+          "kaisetsu": "shakai-kaisetsu-06.html#shakai0180"
+        },
+        {
+          "front": "インダス文明と黄河文明",
+          "back": "【世界史】インダス文明はモヘンジョダロなどの都市、黄河文明は殷・周の王朝を生んだ。例：甲骨文字は漢字の起源。",
+          "kaisetsu": "shakai-kaisetsu-07.html#shakai0181"
+        },
+        {
+          "front": "アレクサンドロス大王の東方遠征",
+          "back": "【世界史】マケドニアのアレクサンドロスがペルシアを破り、インド北西部まで進んだ。例：ヘレニズム世界の形成。",
+          "kaisetsu": "shakai-kaisetsu-07.html#shakai0182"
+        },
+        {
+          "front": "ローマ法とキリスト教の公認",
+          "back": "【世界史】ローマ法は後のヨーロッパ法の基礎となり、313年にキリスト教が公認された。例：コンスタンティヌス帝のミラノ勅令。",
+          "kaisetsu": "shakai-kaisetsu-07.html#shakai0183"
+        },
+        {
+          "front": "科挙と唐宋変革",
+          "back": "【世界史】科挙は試験で官僚を選ぶ制度で、唐から宋にかけて社会が大きく変化した。例：宋代に商業や都市が発達した。",
+          "kaisetsu": "shakai-kaisetsu-07.html#shakai0184"
+        },
+        {
+          "front": "オスマン帝国",
+          "back": "【世界史】トルコ系のイスラーム帝国で、1453年にコンスタンティノープルを征服した。例：スレイマン1世の時代に最盛期を迎えた。",
+          "kaisetsu": "shakai-kaisetsu-07.html#shakai0185"
+        },
+        {
+          "front": "銀の世界経済と大航海時代",
+          "back": "【世界史】アメリカ大陸の銀がヨーロッパやアジアへ流れ、世界的な交易網が形成された。例：ポトシ銀山の銀。",
+          "kaisetsu": "shakai-kaisetsu-07.html#shakai0186"
+        },
+        {
+          "front": "ウェストファリア条約と主権国家",
+          "back": "【世界史】1648年の条約で三十年戦争が終わり、主権国家が並立する国際秩序の原型ができた。例：領邦の宗教選択権が認められた。",
+          "kaisetsu": "shakai-kaisetsu-07.html#shakai0187"
+        },
+        {
+          "front": "イギリス革命と名誉革命",
+          "back": "【世界史】17世紀のイギリスで国王と議会が対立し、議会主権と立憲君主制が確立した。例：権利章典の制定。",
+          "kaisetsu": "shakai-kaisetsu-07.html#shakai0188"
+        },
+        {
+          "front": "アメリカ合衆国憲法",
+          "back": "【世界史】独立後のアメリカで制定された連邦憲法で、三権分立と連邦制を定めた。例：大統領制の確立。",
+          "kaisetsu": "shakai-kaisetsu-07.html#shakai0189"
+        },
+        {
+          "front": "ナポレオンと大陸封鎖令",
+          "back": "【世界史】ナポレオンはヨーロッパを征服し、イギリスを弱らせるため大陸封鎖令を出した。例：ナポレオン法典の制定。",
+          "kaisetsu": "shakai-kaisetsu-07.html#shakai0190"
+        },
+        {
+          "front": "社会主義思想",
+          "back": "【世界史】産業革命後の労働問題を背景に、資本主義の矛盾を批判する思想が広がった。例：マルクスとエンゲルスの『共産党宣言』。",
+          "kaisetsu": "shakai-kaisetsu-07.html#shakai0191"
+        },
+        {
+          "front": "アヘン戦争と清の衰退",
+          "back": "【世界史】1840年にイギリスが清と戦い、南京条約で香港を割譲させた。例：開港と治外法権の承認。",
+          "kaisetsu": "shakai-kaisetsu-07.html#shakai0192"
+        },
+        {
+          "front": "列強の中国分割と義和団事件",
+          "back": "【世界史】日清戦争後、列強が中国に租借地や勢力圏を設定し、義和団事件で排外運動が起こった。例：北京議定書の締結。",
+          "kaisetsu": "shakai-kaisetsu-07.html#shakai0193"
+        },
+        {
+          "front": "ヴェルサイユ体制",
+          "back": "【世界史】第一次世界大戦後の講和体制で、国際連盟が設立されドイツに重い賠償が課された。例：民族自決の原則。",
+          "kaisetsu": "shakai-kaisetsu-07.html#shakai0194"
+        },
+        {
+          "front": "ニューディール政策",
+          "back": "【世界史】世界恐慌に対してアメリカのローズヴェルト大統領が行った景気回復政策。例：公共事業と農業調整。",
+          "kaisetsu": "shakai-kaisetsu-07.html#shakai0195"
+        },
+        {
+          "front": "ファシズムとナチズム",
+          "back": "【世界史】戦間期にイタリアとドイツで台頭した独裁体制で、民族主義と反共産主義を掲げた。例：ヒトラーの政権獲得。",
+          "kaisetsu": "shakai-kaisetsu-07.html#shakai0196"
+        },
+        {
+          "front": "冷戦の開始と軍事同盟",
+          "back": "【世界史】第二次世界大戦後、アメリカ中心の西側とソ連中心の東側が対立した。例：NATOとワルシャワ条約機構。",
+          "kaisetsu": "shakai-kaisetsu-07.html#shakai0197"
+        },
+        {
+          "front": "中華人民共和国の成立と朝鮮戦争",
+          "back": "【世界史】1949年に中国共産党が中華人民共和国を建国し、1950年に朝鮮戦争が始まった。例：38度線を境とする分断。",
+          "kaisetsu": "shakai-kaisetsu-07.html#shakai0198"
+        },
+        {
+          "front": "ベトナム戦争",
+          "back": "【世界史】南北ベトナムの対立にアメリカが介入した戦争で、1975年に北側が勝利した。例：反戦運動の世界的広がり。",
+          "kaisetsu": "shakai-kaisetsu-07.html#shakai0199"
+        },
+        {
+          "front": "石油危機と南北問題",
+          "back": "【世界史】1973年の石油危機で資源価格が高騰し、先進国と発展途上国の経済格差（南北問題）が注目された。例：資源ナショナリズムの高まり。",
+          "kaisetsu": "shakai-kaisetsu-07.html#shakai0200"
+        },
+        {
+          "front": "冷戦終結とソ連解体",
+          "back": "【世界史】1989年のベルリンの壁崩壊を経て、1991年にソ連が解体し冷戦が終わった。例：東欧諸国の民主化。",
+          "kaisetsu": "shakai-kaisetsu-07.html#shakai0201"
+        },
+        {
+          "front": "グローバル化と地域紛争",
+          "back": "【世界史】経済や情報の結びつきが世界規模で強まる一方、民族や宗教をめぐる紛争も起こっている。例：EUの統合と各地の紛争。",
+          "kaisetsu": "shakai-kaisetsu-07.html#shakai0202"
+        },
+        {
+          "front": "古代インドの宗教",
+          "back": "【世界史】仏教はブッダが開き、ヒンドゥー教はバラモン教を基に発展した。例：アショーカ王の仏教保護。",
+          "kaisetsu": "shakai-kaisetsu-07.html#shakai0203"
+        },
+        {
+          "front": "中世ヨーロッパの都市と大学",
+          "back": "【世界史】商業の発達で自治都市が成長し、ボローニャやパリに大学が生まれた。例：ギルドによる同業者の組織。",
+          "kaisetsu": "shakai-kaisetsu-07.html#shakai0204"
+        },
+        {
+          "front": "対抗宗教改革",
+          "back": "【世界史】カトリック教会が宗教改革に対抗して内部改革と布教を進めた動き。例：イエズス会の設立と海外布教。",
+          "kaisetsu": "shakai-kaisetsu-07.html#shakai0205"
+        },
+        {
+          "front": "人権宣言（フランス革命）",
+          "back": "【世界史】1789年に出された人間と市民の権利の宣言で、自由・平等・国民主権を掲げた。例：近代人権思想の基礎。",
+          "kaisetsu": "shakai-kaisetsu-07.html#shakai0206"
+        },
+        {
+          "front": "奴隷貿易とプランテーション経済",
+          "back": "【世界史】アフリカの人々が奴隷としてアメリカへ運ばれ、砂糖や綿花の農園で労働させられた。例：三角貿易。",
+          "kaisetsu": "shakai-kaisetsu-07.html#shakai0207"
+        },
+        {
+          "front": "アフリカ分割",
+          "back": "【世界史】19世紀後半にヨーロッパ列強がアフリカを植民地として分割した。例：ベルリン会議での原則決定。",
+          "kaisetsu": "shakai-kaisetsu-07.html#shakai0208"
+        },
+        {
+          "front": "モンゴル帝国とユーラシア交流",
+          "back": "【世界史】モンゴル帝国はユーラシアの広い地域を支配し、東西の交流が活発化した。例：マルコ・ポーロの『東方見聞録』。",
+          "kaisetsu": "shakai-kaisetsu-07.html#shakai0209"
+        },
+        {
+          "front": "明治維新とアジアへの影響",
+          "back": "【世界史】日本の近代化はアジア諸国の改革運動に影響を与えた一方、帝国主義的な進出も進んだ。例：朝鮮の開化派や中国の変法運動。",
+          "kaisetsu": "shakai-kaisetsu-07.html#shakai0210"
+        },
+        {
+          "front": "立憲主義と憲法の最高法規性",
+          "back": "【公共】憲法は国家権力を制限して人権を守る最高の法で、憲法に反する法律は無効になる。例：違憲審査で法律が無効とされることがある。",
+          "kaisetsu": "shakai-kaisetsu-08.html#shakai0211"
+        },
+        {
+          "front": "参政権と請願権",
+          "back": "【公共】参政権は選挙や国民投票で政治に参加する権利、請願権は国や地方公共団体に要望を出す権利。例：18歳から選挙権がある。",
+          "kaisetsu": "shakai-kaisetsu-08.html#shakai0212"
+        },
+        {
+          "front": "新しい人権",
+          "back": "【公共】プライバシー権・環境権・知る権利など、社会の変化で主張されるようになった権利。例：個人情報の保護。",
+          "kaisetsu": "shakai-kaisetsu-08.html#shakai0213"
+        },
+        {
+          "front": "表現の自由と知る権利",
+          "back": "【公共】表現の自由は言論・出版などの自由で、民主主義の基盤。知る権利は情報公開を求める権利。例：情報公開法による行政文書の開示。",
+          "kaisetsu": "shakai-kaisetsu-08.html#shakai0214"
+        },
+        {
+          "front": "信教の自由と政教分離",
+          "back": "【公共】信教の自由は宗教を信じる・信じない自由で、国家は特定の宗教と結びついてはならない。例：国や地方公共団体の宗教的活動の禁止。",
+          "kaisetsu": "shakai-kaisetsu-08.html#shakai0215"
+        },
+        {
+          "front": "生存権と教育を受ける権利",
+          "back": "【公共】生存権は健康で文化的な最低限度の生活を営む権利、教育を受ける権利は能力に応じて教育を受ける権利。例：生活保護や義務教育の無償。",
+          "kaisetsu": "shakai-kaisetsu-08.html#shakai0216"
+        },
+        {
+          "front": "国会の地位と二院制",
+          "back": "【公共】国会は国権の最高機関で唯一の立法機関。衆議院と参議院の二院制をとる。例：予算や条約の承認で衆議院が優越する。",
+          "kaisetsu": "shakai-kaisetsu-08.html#shakai0217"
+        },
+        {
+          "front": "議院内閣制",
+          "back": "【公共】内閣が国会の信任に基づいて存立し、国会に対して連帯責任を負う制度。例：衆議院の内閣不信任決議。",
+          "kaisetsu": "shakai-kaisetsu-08.html#shakai0218"
+        },
+        {
+          "front": "三審制と裁判の種類",
+          "back": "【公共】裁判は原則として三回まで審理を受けられる。民事裁判と刑事裁判、行政裁判がある。例：地方裁判所から高等裁判所、最高裁判所へ上訴する。",
+          "kaisetsu": "shakai-kaisetsu-08.html#shakai0219"
+        },
+        {
+          "front": "司法権の独立",
+          "back": "【公共】裁判官は憲法と法律にのみ拘束され、外部の圧力を受けずに裁判を行う。例：裁判官の身分保障。",
+          "kaisetsu": "shakai-kaisetsu-08.html#shakai0220"
+        },
+        {
+          "front": "地方自治の本旨と条例",
+          "back": "【公共】地方自治は住民自治と団体自治からなり、地方公共団体は条例を制定できる。例：地域の実情に応じた環境条例。",
+          "kaisetsu": "shakai-kaisetsu-08.html#shakai0221"
+        },
+        {
+          "front": "住民投票と直接請求権",
+          "back": "【公共】住民は条例の制定改廃や首長の解職などを直接請求できる。例：一定数の署名で住民投票が行われる。",
+          "kaisetsu": "shakai-kaisetsu-08.html#shakai0222"
+        },
+        {
+          "front": "選挙の原則",
+          "back": "【公共】普通・平等・直接・秘密の四原則で選挙が行われる。例：一人一票で秘密投票。",
+          "kaisetsu": "shakai-kaisetsu-08.html#shakai0223"
+        },
+        {
+          "front": "一票の格差",
+          "back": "【公共】選挙区ごとの議員一人あたり人口の差で、一票の価値の不平等が問題になる。例：最高裁判所が違憲状態と判断したことがある。",
+          "kaisetsu": "shakai-kaisetsu-08.html#shakai0224"
+        },
+        {
+          "front": "メディアと世論",
+          "back": "【公共】マスメディアやSNSは世論形成に影響し、権力監視の役割も担う。例：選挙報道や世論調査。",
+          "kaisetsu": "shakai-kaisetsu-08.html#shakai0225"
+        },
+        {
+          "front": "公共財とフリーライダー",
+          "back": "【公共】公共財は多くの人が同時に利用でき、対価を払わない人を排除しにくい財。例：国防や灯台、公園。",
+          "kaisetsu": "shakai-kaisetsu-08.html#shakai0226"
+        },
+        {
+          "front": "景気循環と有効需要",
+          "back": "【公共】景気は好況と不況を繰り返し、有効需要の大きさが生産や雇用を決める。例：不況時に公共投資で需要を増やす。",
+          "kaisetsu": "shakai-kaisetsu-08.html#shakai0227"
+        },
+        {
+          "front": "財政の機能",
+          "back": "【公共】財政には資源配分・所得再分配・景気調整の三つの機能がある。例：累進課税と社会保障による再分配。",
+          "kaisetsu": "shakai-kaisetsu-08.html#shakai0228"
+        },
+        {
+          "front": "国債と財政健全化",
+          "back": "【公共】国債は政府の借金で、将来の税収で償還される。例：財政赤字の拡大が課題になっている。",
+          "kaisetsu": "shakai-kaisetsu-08.html#shakai0229"
+        },
+        {
+          "front": "租税原則と累進課税",
+          "back": "【公共】税は公平・中立・簡素が原則とされ、所得税は所得が多いほど税率が高い累進課税。例：消費税は間接税。",
+          "kaisetsu": "shakai-kaisetsu-08.html#shakai0230"
+        },
+        {
+          "front": "非正規雇用と労働問題",
+          "back": "【公共】パート・派遣などの非正規雇用が増え、賃金格差や雇用の不安定さが課題になっている。例：同一労働同一賃金の議論。",
+          "kaisetsu": "shakai-kaisetsu-08.html#shakai0231"
+        },
+        {
+          "front": "消費者保護とクーリング・オフ",
+          "back": "【公共】訪問販売などでは一定期間内に無条件で契約を解除できるクーリング・オフ制度がある。例：特定商取引法による規制。",
+          "kaisetsu": "shakai-kaisetsu-08.html#shakai0232"
+        },
+        {
+          "front": "環境政策（環境税・排出量取引）",
+          "back": "【公共】環境税は汚染に課税し、排出量取引は排出枠を売買させる仕組み。例：炭素税やキャップ・アンド・トレード。",
+          "kaisetsu": "shakai-kaisetsu-08.html#shakai0233"
+        },
+        {
+          "front": "自由貿易協定（FTA・EPA）",
+          "back": "【公共】FTAは関税などを撤廃する協定、EPAは貿易に加えて投資や人の移動なども含む協定。例：日本とEUのEPA。",
+          "kaisetsu": "shakai-kaisetsu-08.html#shakai0234"
+        },
+        {
+          "front": "国際収支と経常収支",
+          "back": "【公共】国際収支は外国との取引の記録で、経常収支は貿易・サービス・所得収支などの合計。例：日本の経常収支は黒字基調が続いてきた。",
+          "kaisetsu": "shakai-kaisetsu-08.html#shakai0235"
+        },
+        {
+          "front": "ソクラテス・プラトン・アリストテレス",
+          "back": "【公共・倫理】古代ギリシアの哲学者で、ソクラテスは対話で真理を探り、プラトンはイデア論、アリストテレスは現実の観察を重視した。例：「無知の知」。",
+          "kaisetsu": "shakai-kaisetsu-08.html#shakai0236"
+        },
+        {
+          "front": "仏教思想（四諦・八正道）",
+          "back": "【公共・倫理】仏教は苦の原因とその克服を説く。四諦は苦・集・滅・道、八正道は悟りへの実践方法。例：中道の考え方。",
+          "kaisetsu": "shakai-kaisetsu-08.html#shakai0237"
+        },
+        {
+          "front": "儒教と朱子学・陽明学",
+          "back": "【公共・倫理】儒教は仁や礼を重んじる思想で、朱子学は理と気を説き、陽明学は知行合一を主張した。例：江戸時代の幕府は朱子学を官学とした。",
+          "kaisetsu": "shakai-kaisetsu-08.html#shakai0238"
+        },
+        {
+          "front": "実存主義",
+          "back": "【公共・倫理】人間は自由であり、自分の選択に責任を負うとする思想。例：サルトルの「実存は本質に先立つ」。",
+          "kaisetsu": "shakai-kaisetsu-08.html#shakai0239"
+        },
+        {
+          "front": "生命倫理と自己決定権",
+          "back": "【公共・倫理】医療や生命科学の進歩に伴う倫理問題で、患者の自己決定権が重視される。例：インフォームド・コンセント。",
+          "kaisetsu": "shakai-kaisetsu-08.html#shakai0240"
         }
       ]
     },
@@ -18955,6 +21355,606 @@ window.JUKEN_WORDBOOK_DATA = {
           "front": "情報システムの信頼性",
           "back": "システムが止まらず正しく動く度合い。例：稼働率は、稼働時間÷（稼働時間＋故障時間）で表される。重要なシステムでは予備機を用意する。",
           "kaisetsu": "joho-kaisetsu-04.html#joho0120"
+        },
+        {
+          "front": "問題解決のプロセス",
+          "back": "問題の発見→明確化→解決策の検討→実行→評価の順に進める。例：遅刻が多い原因を調べ、対策を試して効果を確かめる。",
+          "kaisetsu": "joho-kaisetsu-05.html#joho0121"
+        },
+        {
+          "front": "ブレインストーミングとKJ法",
+          "back": "ブレインストーミングは批判せず案を多く出し、KJ法は似た意見をグループ化して整理する。例：行事の企画案を出し、分類して課題を見つける。",
+          "kaisetsu": "joho-kaisetsu-05.html#joho0122"
+        },
+        {
+          "front": "メディアの種類と特性",
+          "back": "メディアは情報を伝える手段で、文字・音声・画像・動画など特性が異なる。例：手順は動画、数値の比較は表が伝わりやすい。",
+          "kaisetsu": "joho-kaisetsu-05.html#joho0123"
+        },
+        {
+          "front": "マスメディアとソーシャルメディア",
+          "back": "マスメディアは一方向に大勢へ伝え、ソーシャルメディアは利用者同士が発信・交流できる。例：テレビ放送とSNS投稿。",
+          "kaisetsu": "joho-kaisetsu-05.html#joho0124"
+        },
+        {
+          "front": "双方向性と即時性（ネットコミュニケーション）",
+          "back": "双方向性は送受信の両方ができること、即時性はほぼ同時に届くこと。例：ビデオ通話やチャット。",
+          "kaisetsu": "joho-kaisetsu-05.html#joho0125"
+        },
+        {
+          "front": "情報発信における責任",
+          "back": "発信した情報は他人の権利や安全に影響するため、正確さと影響を確認する責任がある。例：出典を示し、個人が特定される写真は許可を得る。",
+          "kaisetsu": "joho-kaisetsu-05.html#joho0126"
+        },
+        {
+          "front": "誹謗中傷・名誉毀損",
+          "back": "根拠なく他人を傷つける発言や、社会的評価を下げる事実の公表は責任を問われ得る。例：SNSで虚偽の噂を広める。",
+          "kaisetsu": "joho-kaisetsu-05.html#joho0127"
+        },
+        {
+          "front": "デジタルタトゥー",
+          "back": "ネットに公開した情報は複製・保存され、後から完全には消しにくい。例：削除した写真が別の場所に残る。",
+          "kaisetsu": "joho-kaisetsu-05.html#joho0128"
+        },
+        {
+          "front": "匿名性のメリットとリスク",
+          "back": "匿名性は自由な発言や相談をしやすくするが、無責任な発言やなりすましの温床にもなる。例：悩み相談と匿名の悪口。",
+          "kaisetsu": "joho-kaisetsu-05.html#joho0129"
+        },
+        {
+          "front": "エコーチェンバー",
+          "back": "似た意見の人同士で交流し、自分の考えが反響して強まる現象。例：同じ主張の投稿ばかり見て異論に触れない。",
+          "kaisetsu": "joho-kaisetsu-05.html#joho0130"
+        },
+        {
+          "front": "フィルターバブル",
+          "back": "検索・推薦の仕組みが利用者の好みに合う情報ばかりを表示し、視野が狭くなる状態。例：見た動画に似た動画ばかり勧められる。",
+          "kaisetsu": "joho-kaisetsu-05.html#joho0131"
+        },
+        {
+          "front": "確証バイアス",
+          "back": "自分の考えに合う情報ばかり集め、合わない情報を軽視する傾向。例：賛成意見の記事だけ読む。",
+          "kaisetsu": "joho-kaisetsu-05.html#joho0132"
+        },
+        {
+          "front": "一次情報と二次情報",
+          "back": "一次情報は調査・体験などで直接得た情報、二次情報はそれを引用・要約した情報。例：実験データと、その解説記事。",
+          "kaisetsu": "joho-kaisetsu-05.html#joho0133"
+        },
+        {
+          "front": "情報の信頼性の確かめ方",
+          "back": "発信者・日付・根拠・出典を確認し、複数の独立した情報源で照合する。例：公式発表と報道を比べる。",
+          "kaisetsu": "joho-kaisetsu-05.html#joho0134"
+        },
+        {
+          "front": "引用の条件",
+          "back": "公表された著作物を、公正な慣行と正当な範囲で、出典を明示して引用できる。例：論文で必要な一文を「」で示す。",
+          "kaisetsu": "joho-kaisetsu-05.html#joho0135"
+        },
+        {
+          "front": "著作権侵害と私的利用の例外",
+          "back": "著作物を無断で複製・公開すると侵害になるが、家庭内など私的使用の複製には例外がある。例：自分で見るために録画する。",
+          "kaisetsu": "joho-kaisetsu-05.html#joho0136"
+        },
+        {
+          "front": "パブリックドメイン",
+          "back": "著作権の保護期間が満了するなどして、誰でも自由に利用できる状態。例：古い文学作品の原文。",
+          "kaisetsu": "joho-kaisetsu-05.html#joho0137"
+        },
+        {
+          "front": "特許権・実用新案権",
+          "back": "特許権は高度な発明、実用新案権は物品の形状などの考案を保護する。例：新しい機械の仕組みと、便利な道具の形。",
+          "kaisetsu": "joho-kaisetsu-05.html#joho0138"
+        },
+        {
+          "front": "商標権・意匠権",
+          "back": "商標権は商品・サービスの目印、意匠権は物品のデザインを保護する。例：ロゴマークと椅子の形。",
+          "kaisetsu": "joho-kaisetsu-05.html#joho0139"
+        },
+        {
+          "front": "営業秘密と不正競争",
+          "back": "秘密として管理され、有用で公知でない情報は営業秘密として保護される。例：未公開の製造方法や顧客名簿。",
+          "kaisetsu": "joho-kaisetsu-05.html#joho0140"
+        },
+        {
+          "front": "要配慮個人情報",
+          "back": "病歴など、扱いに特に配慮が必要な個人情報で、取得には原則本人の同意がいる。例：健康診断の結果。",
+          "kaisetsu": "joho-kaisetsu-05.html#joho0141"
+        },
+        {
+          "front": "匿名加工情報",
+          "back": "特定の個人を識別できないよう加工し、復元できないようにした情報。例：氏名を除き、年齢を年代に置き換えた購買データ。",
+          "kaisetsu": "joho-kaisetsu-05.html#joho0142"
+        },
+        {
+          "front": "オプトイン方式とオプトアウト方式",
+          "back": "オプトインは事前に同意を得る方式、オプトアウトは拒否の意思表示で止める方式。例：メール配信の申込みと配信停止。",
+          "kaisetsu": "joho-kaisetsu-05.html#joho0143"
+        },
+        {
+          "front": "Cookieと行動ターゲティング広告",
+          "back": "Cookieはサイトがブラウザに保存する小さなデータで、閲覧傾向から広告を選ぶのに使われる。例：見た商品の広告が表示される。",
+          "kaisetsu": "joho-kaisetsu-05.html#joho0144"
+        },
+        {
+          "front": "マイナンバー制度と情報連携",
+          "back": "マイナンバーは社会保障・税・災害対策の手続きで個人を識別する12桁の番号。例：行政機関同士が必要な情報を照会する。",
+          "kaisetsu": "joho-kaisetsu-05.html#joho0145"
+        },
+        {
+          "front": "電子政府とオンライン行政手続き",
+          "back": "行政手続きをインターネットで申請・確認できる仕組み。例：証明書のオンライン申請や税の電子申告。",
+          "kaisetsu": "joho-kaisetsu-05.html#joho0146"
+        },
+        {
+          "front": "テレワークと遠隔授業の情報技術",
+          "back": "ネットワークと端末を使い、離れた場所で仕事や授業を行う形態。例：ビデオ会議とクラウド上の共同編集。",
+          "kaisetsu": "joho-kaisetsu-05.html#joho0147"
+        },
+        {
+          "front": "Society 5.0",
+          "back": "サイバー空間と現実空間を融合し、経済発展と社会課題の解決を両立する社会像。例：センサーデータで交通や医療を最適化する。",
+          "kaisetsu": "joho-kaisetsu-05.html#joho0148"
+        },
+        {
+          "front": "スマートシティとデータ利活用",
+          "back": "都市のデータを集めて分析し、交通・防災・エネルギーなどを改善する取り組み。例：混雑データでバスの運行を調整する。",
+          "kaisetsu": "joho-kaisetsu-05.html#joho0149"
+        },
+        {
+          "front": "AIの倫理と説明責任",
+          "back": "AIの判断には偏りや誤りがあり得るため、根拠の説明と人による確認が必要。例：採用や融資の判定を人間が最終確認する。",
+          "kaisetsu": "joho-kaisetsu-05.html#joho0150"
+        },
+        {
+          "front": "情報量の単位換算",
+          "back": "8ビット＝1バイト。同じ接頭辞なら8Mビット＝1Mバイト。例：16Mビットは2Mバイト。",
+          "kaisetsu": "joho-kaisetsu-06.html#joho0151"
+        },
+        {
+          "front": "nビットで表せる組み合わせの数",
+          "back": "nビットでは2のn乗通りを表せる。例：10ビットでは1024通り。",
+          "kaisetsu": "joho-kaisetsu-06.html#joho0152"
+        },
+        {
+          "front": "2進数の加算",
+          "back": "各桁で1＋1＝10となり、上の桁へ繰り上がる。例：1011＋0110＝10001。",
+          "kaisetsu": "joho-kaisetsu-06.html#joho0153"
+        },
+        {
+          "front": "2進小数の10進変換",
+          "back": "小数点以下は1/2、1/4、1/8…の位の和で求める。例：0.101は0.5＋0.125＝0.625。",
+          "kaisetsu": "joho-kaisetsu-06.html#joho0154"
+        },
+        {
+          "front": "16進数と2進数の相互変換",
+          "back": "16進数1桁は2進数4桁に対応する。例：A3は10100011。",
+          "kaisetsu": "joho-kaisetsu-06.html#joho0155"
+        },
+        {
+          "front": "UTF-8と文字のバイト数",
+          "back": "UTF-8は文字により1〜4バイトで表す可変長方式。例：半角英数字は1バイト、多くの日本語は3バイト。",
+          "kaisetsu": "joho-kaisetsu-06.html#joho0156"
+        },
+        {
+          "front": "色深度と階調数",
+          "back": "色深度は1画素の色を表すビット数で、階調数は2の累乗になる。例：RGB各8ビットで約1677万色。",
+          "kaisetsu": "joho-kaisetsu-06.html#joho0157"
+        },
+        {
+          "front": "画像データ量の計算",
+          "back": "横画素数×縦画素数×1画素のビット数÷8でバイト数を求める。例：800×600、24ビットで144万バイト。",
+          "kaisetsu": "joho-kaisetsu-06.html#joho0158"
+        },
+        {
+          "front": "音声データ量の計算",
+          "back": "標本化周波数×量子化ビット数×チャンネル数×秒数÷8。例：44.1kHz、16ビット、ステレオ10秒で176.4万バイト。",
+          "kaisetsu": "joho-kaisetsu-06.html#joho0159"
+        },
+        {
+          "front": "動画データ量の計算",
+          "back": "1枚の画像量×フレームレート×秒数で見積もる。例：1920×1080、24ビット、30fpsの1秒は約1億8662万バイト。",
+          "kaisetsu": "joho-kaisetsu-06.html#joho0160"
+        },
+        {
+          "front": "可逆圧縮と非可逆圧縮",
+          "back": "可逆圧縮は元に完全に戻せ、非可逆圧縮は一部情報を捨てて小さくする。例：ZIPは可逆、JPEGやMP3は非可逆。",
+          "kaisetsu": "joho-kaisetsu-06.html#joho0161"
+        },
+        {
+          "front": "圧縮率の計算",
+          "back": "圧縮率＝圧縮後の量÷圧縮前の量。例：10MBが2MBになれば20％。",
+          "kaisetsu": "joho-kaisetsu-06.html#joho0162"
+        },
+        {
+          "front": "ランレングス符号化",
+          "back": "同じ記号の連続を「記号＋回数」で表す圧縮方法。例：AAAABBBCCはA4B3C2。",
+          "kaisetsu": "joho-kaisetsu-06.html#joho0163"
+        },
+        {
+          "front": "ハフマン符号化",
+          "back": "よく現れる記号に短い符号、まれな記号に長い符号を割り当てる。例：頻出する文字を2ビットで表す。",
+          "kaisetsu": "joho-kaisetsu-06.html#joho0164"
+        },
+        {
+          "front": "パリティビットによる誤り検出",
+          "back": "1の個数が偶数（または奇数）になるよう1ビット加え、誤りを検出する。例：1011には偶数パリティで1を加える。",
+          "kaisetsu": "joho-kaisetsu-06.html#joho0165"
+        },
+        {
+          "front": "量子化誤差",
+          "back": "連続した値を有限の段階に丸めることで生じる誤差。例：音の大きさを256段階で表すときのずれ。",
+          "kaisetsu": "joho-kaisetsu-06.html#joho0166"
+        },
+        {
+          "front": "標本化定理",
+          "back": "元の信号の最高周波数の2倍より高い周波数で標本化すれば再現できる。例：20kHzの音には40kHz超が必要。",
+          "kaisetsu": "joho-kaisetsu-06.html#joho0167"
+        },
+        {
+          "front": "データの尺度（名義・順序・間隔・比例）",
+          "back": "名義は分類、順序は順位、間隔は差、比例は差と比に意味がある尺度。例：血液型、順位、温度、身長。",
+          "kaisetsu": "joho-kaisetsu-06.html#joho0168"
+        },
+        {
+          "front": "度数分布表と相対度数",
+          "back": "度数分布表は階級ごとの個数、相対度数は全体に占める割合。例：40人中10人は相対度数0.25。",
+          "kaisetsu": "joho-kaisetsu-06.html#joho0169"
+        },
+        {
+          "front": "箱ひげ図の読み取り",
+          "back": "最小値・第1四分位数・中央値・第3四分位数・最大値で分布を表す。例：箱の長さで中央半分の散らばりを見る。",
+          "kaisetsu": "joho-kaisetsu-06.html#joho0170"
+        },
+        {
+          "front": "四分位数と四分位範囲",
+          "back": "データを小さい順に分け、第3四分位数−第1四分位数が四分位範囲。例：2,4,6,8,10,12,14では12−4＝8。",
+          "kaisetsu": "joho-kaisetsu-06.html#joho0171"
+        },
+        {
+          "front": "標準偏差の計算",
+          "back": "分散の平方根で、平均からの散らばりの大きさを表す。例：2,4,4,4,5,5,7,9の標準偏差は2。",
+          "kaisetsu": "joho-kaisetsu-06.html#joho0172"
+        },
+        {
+          "front": "相関係数",
+          "back": "2変数の直線的な関係の強さと向きを−1から1で表す。例：0.8は強い正の相関、−0.8は強い負の相関。",
+          "kaisetsu": "joho-kaisetsu-06.html#joho0173"
+        },
+        {
+          "front": "クロス集計表",
+          "back": "2つの項目を掛け合わせて人数や割合を表す表。例：学年×部活動の所属状況。",
+          "kaisetsu": "joho-kaisetsu-06.html#joho0174"
+        },
+        {
+          "front": "移動平均",
+          "back": "一定期間の平均をずらしながら求め、細かい変動をならして傾向を見る。例：3日移動平均で気温の推移を見る。",
+          "kaisetsu": "joho-kaisetsu-06.html#joho0175"
+        },
+        {
+          "front": "グラフの使い分け",
+          "back": "推移は折れ線、比較は棒、割合は円や帯、分布はヒストグラム、関係は散布図。例：月別売上は折れ線グラフ。",
+          "kaisetsu": "joho-kaisetsu-06.html#joho0176"
+        },
+        {
+          "front": "データの前処理（クリーニング）",
+          "back": "分析前に欠損・重複・表記ゆれ・異常な値を整える作業。例：「東京」と「東京都」を統一する。",
+          "kaisetsu": "joho-kaisetsu-06.html#joho0177"
+        },
+        {
+          "front": "表計算の相対参照と絶対参照",
+          "back": "相対参照はコピーで参照先がずれ、絶対参照は$で固定される。例：$A$1はコピーしても変わらない。",
+          "kaisetsu": "joho-kaisetsu-06.html#joho0178"
+        },
+        {
+          "front": "データベースの検索条件（AND・OR・NOT）",
+          "back": "ANDは両方、ORはどちらか、NOTは当てはまらないものを選ぶ。例：「東京 AND 学生」は両条件を満たす人。",
+          "kaisetsu": "joho-kaisetsu-06.html#joho0179"
+        },
+        {
+          "front": "テキストマイニング",
+          "back": "文章を単語などに分け、頻度や共起から傾向を読み取る分析。例：アンケートの自由記述で多い言葉を調べる。",
+          "kaisetsu": "joho-kaisetsu-06.html#joho0180"
+        },
+        {
+          "front": "コンピュータの五大装置",
+          "back": "入力・出力・記憶・演算・制御の5つの装置からなる。例：キーボードは入力、CPUは演算と制御を担う。",
+          "kaisetsu": "joho-kaisetsu-07.html#joho0181"
+        },
+        {
+          "front": "記憶階層",
+          "back": "レジスタ、キャッシュ、主記憶、補助記憶の順に高速・小容量から低速・大容量へ並ぶ。例：よく使うデータをキャッシュに置く。",
+          "kaisetsu": "joho-kaisetsu-07.html#joho0182"
+        },
+        {
+          "front": "SSDとHDD",
+          "back": "SSDは半導体メモリで高速・衝撃に強く、HDDは磁気ディスクで大容量が安い傾向。例：起動用にSSD、保存用にHDD。",
+          "kaisetsu": "joho-kaisetsu-07.html#joho0183"
+        },
+        {
+          "front": "基本ソフトウェアと応用ソフトウェア",
+          "back": "基本ソフトウェアはOSなど土台、応用ソフトウェアは目的別のアプリ。例：OSの上で表計算ソフトを使う。",
+          "kaisetsu": "joho-kaisetsu-07.html#joho0184"
+        },
+        {
+          "front": "ファイルの階層構造とパス",
+          "back": "フォルダの中にフォルダを作る木構造で、場所はパスで示す。例：文書/学校/レポート.docx。",
+          "kaisetsu": "joho-kaisetsu-07.html#joho0185"
+        },
+        {
+          "front": "絶対パスと相対パス",
+          "back": "絶対パスは最上位から、相対パスは現在地から場所を示す。例：/home/user/a.txt と ../a.txt。",
+          "kaisetsu": "joho-kaisetsu-07.html#joho0186"
+        },
+        {
+          "front": "セキュリティ更新プログラム（パッチ）",
+          "back": "ソフトウェアの脆弱性を修正する更新で、速やかな適用が重要。例：OSやブラウザの自動更新。",
+          "kaisetsu": "joho-kaisetsu-07.html#joho0187"
+        },
+        {
+          "front": "論理回路と半加算器",
+          "back": "半加算器は2つの1ビットを加え、和はXOR、繰り上がりはANDで得る。例：1＋1は和0、繰り上がり1。",
+          "kaisetsu": "joho-kaisetsu-07.html#joho0188"
+        },
+        {
+          "front": "ネットワークトポロジ",
+          "back": "機器の接続形態で、スター型・バス型・リング型などがある。例：中心のスイッチに各端末をつなぐスター型。",
+          "kaisetsu": "joho-kaisetsu-07.html#joho0189"
+        },
+        {
+          "front": "スイッチとルータの役割の違い",
+          "back": "スイッチは主にLAN内でMACアドレスにより転送し、ルータは異なるネットワーク間をIPアドレスで中継する。例：家庭内はスイッチ、外へはルータ。",
+          "kaisetsu": "joho-kaisetsu-07.html#joho0190"
+        },
+        {
+          "front": "グローバルIPアドレスとプライベートIPアドレス",
+          "back": "グローバルはインターネットで一意、プライベートは組織内だけで使うアドレス。例：家庭内端末には192.168で始まるアドレス。",
+          "kaisetsu": "joho-kaisetsu-07.html#joho0191"
+        },
+        {
+          "front": "サブネットマスク",
+          "back": "IPアドレスのうちネットワーク部とホスト部を分ける値。例：/24では先頭24ビットがネットワーク部。",
+          "kaisetsu": "joho-kaisetsu-07.html#joho0192"
+        },
+        {
+          "front": "NAT",
+          "back": "プライベートIPアドレスとグローバルIPアドレスを変換する仕組み。例：家庭の複数端末が1つの回線を共有する。",
+          "kaisetsu": "joho-kaisetsu-07.html#joho0193"
+        },
+        {
+          "front": "ポート番号",
+          "back": "同じIPアドレスの機器で、通信するアプリケーションを区別する番号。例：HTTPは80、HTTPSは443。",
+          "kaisetsu": "joho-kaisetsu-07.html#joho0194"
+        },
+        {
+          "front": "TCPとUDP",
+          "back": "TCPは確認・再送で確実に届け、UDPは確認を省いて速さや即時性を優先する。例：WebはTCP、ライブ配信はUDPが使われることがある。",
+          "kaisetsu": "joho-kaisetsu-07.html#joho0195"
+        },
+        {
+          "front": "プロトコルの階層化",
+          "back": "通信の役割を層に分け、各層が決められた仕事を担う考え方。例：アプリ、転送、ネットワークの各層。",
+          "kaisetsu": "joho-kaisetsu-07.html#joho0196"
+        },
+        {
+          "front": "電子メールのプロトコル（SMTP・POP・IMAP）",
+          "back": "SMTPは送信、POPは受信して取り込む、IMAPはサーバ上で管理して同期する。例：複数端末ではIMAPが便利。",
+          "kaisetsu": "joho-kaisetsu-07.html#joho0197"
+        },
+        {
+          "front": "Webページ表示の仕組み",
+          "back": "ブラウザがサーバへ要求し、HTML・CSS・JavaScriptなどを受け取って表示する。例：リンクをクリックしてページが開く。",
+          "kaisetsu": "joho-kaisetsu-07.html#joho0198"
+        },
+        {
+          "front": "検索エンジンの仕組み",
+          "back": "クローラがページを集め、索引を作り、検索語に合う順に表示する。例：キーワードで関連ページが並ぶ。",
+          "kaisetsu": "joho-kaisetsu-07.html#joho0199"
+        },
+        {
+          "front": "ファイアウォール",
+          "back": "通信の宛先やポートなどの条件で、許可・遮断を判断する仕組み。例：外部からの不要な接続を防ぐ。",
+          "kaisetsu": "joho-kaisetsu-07.html#joho0200"
+        },
+        {
+          "front": "ランサムウェア",
+          "back": "データを暗号化して使えなくし、復旧と引き換えに金銭を要求するマルウェア。例：業務ファイルが開けなくなる。",
+          "kaisetsu": "joho-kaisetsu-07.html#joho0201"
+        },
+        {
+          "front": "共通鍵暗号方式",
+          "back": "暗号化と復号に同じ鍵を使う方式で、高速だが鍵の受け渡しが課題。例：大量データの暗号化に使う。",
+          "kaisetsu": "joho-kaisetsu-07.html#joho0202"
+        },
+        {
+          "front": "ハッシュ関数",
+          "back": "データから固定長の値を計算し、少しの変化でも値が大きく変わる。例：ファイルの改ざん検知に使う。",
+          "kaisetsu": "joho-kaisetsu-07.html#joho0203"
+        },
+        {
+          "front": "電子証明書と認証局",
+          "back": "認証局が公開鍵の持ち主を確認し、電子証明書で保証する。例：HTTPSのサーバ証明書。",
+          "kaisetsu": "joho-kaisetsu-07.html#joho0204"
+        },
+        {
+          "front": "生体認証",
+          "back": "指紋・顔など身体の特徴で本人確認する方式。例：スマートフォンの指紋認証。",
+          "kaisetsu": "joho-kaisetsu-07.html#joho0205"
+        },
+        {
+          "front": "ワンタイムパスワード",
+          "back": "短時間だけ有効な使い捨てのパスワード。例：アプリに表示される6桁のコード。",
+          "kaisetsu": "joho-kaisetsu-07.html#joho0206"
+        },
+        {
+          "front": "多層防御",
+          "back": "複数の対策を重ね、1つ破られても被害を防ぐ考え方。例：更新、認証、ファイアウォール、バックアップの併用。",
+          "kaisetsu": "joho-kaisetsu-07.html#joho0207"
+        },
+        {
+          "front": "冗長化とRAID",
+          "back": "予備を用意して故障に備えるのが冗長化、複数ディスクで信頼性や速度を高めるのがRAID。例：RAID1は同じデータを2台に書く。",
+          "kaisetsu": "joho-kaisetsu-07.html#joho0208"
+        },
+        {
+          "front": "稼働率の計算",
+          "back": "直列は稼働率の積、並列は1−（故障率の積）。例：0.9同士で直列0.81、並列0.99。",
+          "kaisetsu": "joho-kaisetsu-07.html#joho0209"
+        },
+        {
+          "front": "MTBFとMTTR",
+          "back": "MTBFは平均故障間隔、MTTRは平均修復時間。例：MTBF990時間、MTTR10時間で稼働率0.99。",
+          "kaisetsu": "joho-kaisetsu-07.html#joho0210"
+        },
+        {
+          "front": "順次・分岐・反復",
+          "back": "プログラムの基本構造で、上から順に実行、条件で分ける、繰り返す、の3つ。例：合計を求めて、条件で表示を変える。",
+          "kaisetsu": "joho-kaisetsu-08.html#joho0211"
+        },
+        {
+          "front": "共通テスト用プログラム表記（疑似言語）",
+          "back": "特定の言語ではなく、問題文の定義に従って読む日本語に近い表記。例：表示、条件分岐、繰り返しの指示。",
+          "kaisetsu": "joho-kaisetsu-08.html#joho0212"
+        },
+        {
+          "front": "カウンタ変数と初期化",
+          "back": "回数を数える変数を0から始め、条件を満たすたびに1増やす。例：合格者数を数える。",
+          "kaisetsu": "joho-kaisetsu-08.html#joho0213"
+        },
+        {
+          "front": "累積変数で合計を求める",
+          "back": "合計用の変数を0にし、値を1つずつ加えていく。例：得点の合計から平均を求める。",
+          "kaisetsu": "joho-kaisetsu-08.html#joho0214"
+        },
+        {
+          "front": "最大値・最小値を求める手順",
+          "back": "最初の値を仮の最大値とし、残りと比較して大きいものに更新する。例：最高得点を求める。",
+          "kaisetsu": "joho-kaisetsu-08.html#joho0215"
+        },
+        {
+          "front": "変数の値の交換",
+          "back": "一時変数を使って2つの変数の値を入れ替える。例：temp＝a、a＝b、b＝temp。",
+          "kaisetsu": "joho-kaisetsu-08.html#joho0216"
+        },
+        {
+          "front": "比較演算子と条件式",
+          "back": "等しい、等しくない、大きい、小さいなどを判定し、真か偽を返す。例：x≧60で合格を判定する。",
+          "kaisetsu": "joho-kaisetsu-08.html#joho0217"
+        },
+        {
+          "front": "論理演算子による複合条件",
+          "back": "ANDは両方、ORはどちらか、NOTは否定で条件を組み合わせる。例：60点以上かつ欠席なし。",
+          "kaisetsu": "joho-kaisetsu-08.html#joho0218"
+        },
+        {
+          "front": "for文とwhile文の使い分け",
+          "back": "回数が決まっていればfor、条件で続ける場合はwhileが向く。例：10回繰り返す、合計が100未満の間繰り返す。",
+          "kaisetsu": "joho-kaisetsu-08.html#joho0219"
+        },
+        {
+          "front": "無限ループと終了条件",
+          "back": "条件がいつまでも真で終わらない繰り返しが無限ループ。例：カウンタを増やし忘れる。",
+          "kaisetsu": "joho-kaisetsu-08.html#joho0220"
+        },
+        {
+          "front": "二重ループ",
+          "back": "繰り返しの中に繰り返しを入れる構造。例：表の全ての行と列を処理する。",
+          "kaisetsu": "joho-kaisetsu-08.html#joho0221"
+        },
+        {
+          "front": "配列の添字と要素数",
+          "back": "添字は要素の位置、要素数は入っている個数。例：要素数5で添字0〜4。",
+          "kaisetsu": "joho-kaisetsu-08.html#joho0222"
+        },
+        {
+          "front": "2次元配列",
+          "back": "行と列でデータを表す配列。例：生徒ごとの教科別得点を表す。",
+          "kaisetsu": "joho-kaisetsu-08.html#joho0223"
+        },
+        {
+          "front": "文字列の連結と長さ",
+          "back": "文字列同士をつなぐのが連結、文字数が長さ。例：「情報」＋「I」で「情報I」、長さは3。",
+          "kaisetsu": "joho-kaisetsu-08.html#joho0224"
+        },
+        {
+          "front": "乱数を使ったプログラム",
+          "back": "乱数で予測しにくい値を作り、ゲームやシミュレーションに使う。例：サイコロの目を1〜6で出す。",
+          "kaisetsu": "joho-kaisetsu-08.html#joho0225"
+        },
+        {
+          "front": "線形探索の比較回数",
+          "back": "先頭から順に探し、最悪でn回、平均は約（n＋1）÷2回。例：100件では最悪100回、平均50.5回。",
+          "kaisetsu": "joho-kaisetsu-08.html#joho0226"
+        },
+        {
+          "front": "二分探索の最大比較回数",
+          "back": "範囲を半分ずつ絞るため、1000件でも最大10回程度。例：2の10乗＝1024。",
+          "kaisetsu": "joho-kaisetsu-08.html#joho0227"
+        },
+        {
+          "front": "選択ソートの手順",
+          "back": "未整列部分から最小値を選び、先頭と交換していく。例：全体の最小値を1番目へ置く。",
+          "kaisetsu": "joho-kaisetsu-08.html#joho0228"
+        },
+        {
+          "front": "バブルソートの比較回数",
+          "back": "隣同士を比べて交換し、早期終了なしではn（n−1）÷2回比較する。例：10件で45回。",
+          "kaisetsu": "joho-kaisetsu-08.html#joho0229"
+        },
+        {
+          "front": "挿入ソートの手順",
+          "back": "整列済み部分の適切な位置へ、次の要素を挿入していく。例：トランプを手札の順序に差し込む。",
+          "kaisetsu": "joho-kaisetsu-08.html#joho0230"
+        },
+        {
+          "front": "計算量の増え方の比較",
+          "back": "log nは緩やか、nは比例、nの2乗は急激に増える。例：n＝1000で約10、1000、100万。",
+          "kaisetsu": "joho-kaisetsu-08.html#joho0231"
+        },
+        {
+          "front": "再帰呼び出しの追跡",
+          "back": "関数が自分を呼び、終了条件で戻りながら結果を組み立てる。例：4の階乗は4×3×2×1＝24。",
+          "kaisetsu": "joho-kaisetsu-08.html#joho0232"
+        },
+        {
+          "front": "物理モデルと数学モデル",
+          "back": "物理モデルは実物や模型、数学モデルは式や数値で表す。例：風洞模型と、落下の式。",
+          "kaisetsu": "joho-kaisetsu-08.html#joho0233"
+        },
+        {
+          "front": "モデルの検証と妥当性",
+          "back": "モデルの結果を実測や既知の値と比べ、目的に合うか確かめる。例：予測した混雑と実際の人数を比べる。",
+          "kaisetsu": "joho-kaisetsu-08.html#joho0234"
+        },
+        {
+          "front": "モンテカルロ法",
+          "back": "乱数を多数回使って、確率や近似値を推定する方法。例：サイコロを何度も振る代わりに乱数で試す。",
+          "kaisetsu": "joho-kaisetsu-08.html#joho0235"
+        },
+        {
+          "front": "乱数で円周率を推定するシミュレーション",
+          "back": "正方形に点を打ち、円内に入る割合×4で円周率を推定する。例：1000点中785点が円内なら3.14。",
+          "kaisetsu": "joho-kaisetsu-08.html#joho0236"
+        },
+        {
+          "front": "待ち行列モデル",
+          "back": "到着とサービスの速さの関係で、待ち時間や列の長さを考える。例：レジの台数と待ち時間。",
+          "kaisetsu": "joho-kaisetsu-08.html#joho0237"
+        },
+        {
+          "front": "SIRモデル（感染症の広がり）",
+          "back": "人を感受性・感染・回復の3群に分け、移り変わりを表す。例：感染者が増えると感受性者が減る。",
+          "kaisetsu": "joho-kaisetsu-08.html#joho0238"
+        },
+        {
+          "front": "パラメータと感度分析",
+          "back": "条件の値を変えて、結果がどれだけ変わるか調べる。例：感染率を変えて流行の山を比べる。",
+          "kaisetsu": "joho-kaisetsu-08.html#joho0239"
+        },
+        {
+          "front": "最適化の考え方（制約条件と目的関数）",
+          "back": "制約を満たす中で、目的関数の値を最大・最小にする解を探す。例：予算内で満足度が最大の買い物。",
+          "kaisetsu": "joho-kaisetsu-08.html#joho0240"
         }
       ]
     },
