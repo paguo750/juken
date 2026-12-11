@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>科目別教材｜資料読解・文章読解｜ぱぐおと受験</title>
+<meta name="description" content="英語読解、国語の短文読解、地理の資料読解、歴史の流れ、公共の比較、数学の解法選択、理科の実験分析、情報のトレース、外国語の文脈選択を、四択と解説で練習できます。素材はすべて自作。無料・登録不要。">
+<link rel="canonical" href="https://juken.pug-o.jp/wordbook/material/">
+<link rel="stylesheet" href="../../style.css?v=20261211a">
+<style>
+.mat-wrap{max-width:760px;margin:0 auto;padding:16px 16px 64px}
+.mat-lead{color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chip{border:2px solid var(--border);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 14px;font-size:.92rem;font-weight:700;cursor:pointer}
+.chip[aria-pressed="true"]{background:#155e86;color:#fff;border-color:#155e86}
+.mat-list{display:grid;gap:10px}
+.mat-item{display:block;width:100%;text-align:left;background:var(--surface);color:var(--ink);border:1px solid var(--border);border-radius:12px;padding:13px 15px;cursor:pointer;font-size:1rem}
+.mat-item .meta{display:block;color:var(--muted);font-size:.82rem;margin-top:3px}
+.done-badge{display:inline-block;background:#1e7a46;color:#fff;border-radius:999px;padding:0 9px;font-size:.75rem;font-weight:800;margin-left:8px;vertical-align:2px}
+.stim{background:var(--surface);color:var(--ink);border:1px solid var(--border);border-radius:12px;padding:16px;margin:14px 0;white-space:pre-wrap;overflow-x:auto}
+.stim.code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.95rem;line-height:1.7}
+.stim table{white-space:normal}
+.qbox{background:var(--surface);color:var(--ink);border:1px solid var(--border);border-radius:12px;padding:16px;margin:14px 0}
+.qbox h3{margin-top:0;white-space:pre-wrap}
+.choice{display:block;width:100%;text-align:left;background:var(--bg);color:var(--ink);border:2px solid var(--border);border-radius:10px;padding:12px 14px;margin:8px 0;font-size:1rem;cursor:pointer}
+.choice.correct{border-color:#1e7a46;background:#e6f4ec;color:#143d27}
+.choice.wrong{border-color:#c0392b;background:#fdecea;color:#5b1a12}
+.choice[disabled]{cursor:default;opacity:.92}
+.kaisetsu{display:none;border-left:4px solid var(--accent);background:var(--bg);color:var(--ink);border-radius:6px;padding:10px 14px;margin-top:10px}
+.kaisetsu.show{display:block}
+.btn{display:inline-block;background:#155e86;color:#fff;border:none;border-radius:999px;padding:11px 22px;font-size:1rem;font-weight:700;cursor:pointer;text-decoration:none}
+.btn.sub{background:var(--surface);color:var(--accent-deep);border:2px solid var(--accent)}
+.result{background:var(--surface);color:var(--ink);border:2px solid var(--accent);border-radius:12px;padding:16px;margin:16px 0}
+.refrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+.small{font-size:.88rem;color:var(--muted)}
+@media (prefers-color-scheme:dark){
+ .choice.correct{background:#173527;color:#d8f3e3}
+ .choice.wrong{background:#3d1d18;color:#f6d9d4}
+ .chip[aria-pressed="true"]{background:#155e86;color:#fff}
+}
+</style>
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="../../">ぱぐおと受験<small>大学入学への総合教材</small></a>
+<nav class="site-nav"><a href="../../">トップ</a><a href="../">単語カード</a><a href="../../guide/">大学入学手引き</a><a href="../../university/">大学紹介</a></nav>
+</div></header>
+<main class="mat-wrap">
+<p class="breadcrumb"><a href="../../">トップ</a> ＞ <a href="../">単語カード</a> ＞ 科目別教材</p>
+<div id="list-view">
+<h1>科目別教材</h1>
+<p class="mat-lead">資料・文章・表・コードを読んで四択に答える教材です（全170本）。素材はすべて自作で、答えた直後に解説が出ます。間違えたら、関連カードを自作単語帳に入れて復習に戻れます。</p>
+<div class="chips" id="chips" role="group" aria-label="科目で絞り込む"></div>
+<div class="mat-list" id="mat-list"></div>
+<p class="small">得点はこの演習の結果として表示します。学習の目安として使ってください。</p>
+</div>
+<div id="play-view" hidden>
+<button class="btn sub" id="back-btn" type="button">← 教材一覧へ戻る</button>
+<h1 id="play-title"></h1>
+<p class="small" id="play-meta"></p>
+<div class="stim" id="stimulus"></div>
+<div id="questions"></div>
+<div class="result" id="result" hidden></div>
+</div>
+</main>
+<footer class="site-footer"><div class="footer-inner">
+<p><a href="../../">ぱぐおと受験</a>｜<a href="../">単語カード</a>｜<a href="../../about/">運営者情報</a>｜<a href="../../privacy/">プライバシーポリシー</a></p>
+</div></footer>
+<script src="materials-data.js"></script>
+<script>
+(function(){
+"use strict";
+var MATS = window.JUKEN_MATERIALS || [];
+var KEY = "paguo-juken-wordbook-v1";
+var PROG_KEY = "paguo-juken-material-v1";
+function loadProg(){ try { return JSON.parse(localStorage.getItem(PROG_KEY) || "{}"); } catch(e){ return {}; } }
+function saveProg(p){ try { localStorage.setItem(PROG_KEY, JSON.stringify(p)); } catch(e){} }
+var prog = loadProg(); if (!prog.done) prog.done = {};
+var filter = "all";
+var listLimit = 30;
+var chipsEl = document.getElementById("chips");
+var listEl = document.getElementById("mat-list");
+var subjects = [];
+MATS.forEach(function(x){ if (subjects.indexOf(x.subjectName) < 0) subjects.push(x.subjectName); });
+function makeChip(label, value){
+  var b = document.createElement("button");
+  b.type = "button"; b.className = "chip"; b.textContent = label;
+  b.setAttribute("aria-pressed", filter === value ? "true" : "false");
+  b.addEventListener("click", function(){ filter = value; listLimit = 30; renderChips(); renderList(); });
+  return b;
+}
+function renderChips(){
+  chipsEl.textContent = "";
+  chipsEl.appendChild(makeChip("すべて", "all"));
+  subjects.forEach(function(s){ chipsEl.appendChild(makeChip(s, s)); });
+}
+function renderList(){
+  listEl.textContent = "";
+  var items = MATS.filter(function(x){ return filter === "all" || x.subjectName === filter; });
+  items.slice(0, listLimit).forEach(function(x){
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "mat-item";
+    var t = document.createElement("span"); t.textContent = x.title; b.appendChild(t);
+    if (prog.done[x.id]) {
+      var badge = document.createElement("span");
+      badge.className = "done-badge";
+      badge.textContent = "済 " + prog.done[x.id].score + "/" + x.questions.length;
+      b.appendChild(badge);
+    }
+    var meta = document.createElement("span"); meta.className = "meta";
+    meta.textContent = x.subjectName + "・" + x.field + "｜設問" + x.questions.length +
+      "問｜目安 " + Math.round(x.timeSec / 60) + "分";
+    b.appendChild(meta);
+    b.addEventListener("click", function(){ openMaterial(x); });
+    listEl.appendChild(b);
+  });
+  if (items.length > listLimit) {
+    var more = document.createElement("button");
+    more.type = "button"; more.className = "btn sub";
+    more.textContent = "もっと見る（残り" + (items.length - listLimit) + "本）";
+    more.addEventListener("click", function(){ listLimit += 30; renderList(); });
+    listEl.appendChild(more);
+  }
+}
+function addToWordbook(ref, btn){
+  try {
+    var wb = JSON.parse(localStorage.getItem(KEY) || "{}");
+    if (!Array.isArray(wb.marks)) wb.marks = [];
+    if (!Array.isArray(wb.books) || !wb.books.length) {
+      wb.books = [{ id: "main", name: "メイン", marks: wb.marks.slice() }];
+      wb.activeBookId = "main";
+    }
+    var active = null;
+    wb.books.forEach(function(bk){ if (bk.id === wb.activeBookId) active = bk; });
+    if (!active) { active = wb.books[0]; wb.activeBookId = active.id; }
+    if (!Array.isArray(active.marks)) active.marks = [];
+    [wb.marks, active.marks].forEach(function(arr){
+      if (arr.indexOf(ref) < 0) arr.push(ref);
+    });
+    localStorage.setItem(KEY, JSON.stringify(wb));
+    btn.textContent = "自作単語帳に入れました";
+    btn.disabled = true;
+  } catch(e) {
+    btn.textContent = "追加できませんでした（単語カード画面から追加してください）";
+  }
+}
+function openMaterial(x){
+  document.getElementById("list-view").hidden = true;
+  var play = document.getElementById("play-view");
+  play.hidden = false;
+  window.scrollTo(0, 0);
+  document.getElementById("play-title").textContent = x.title;
+  document.getElementById("play-meta").textContent =
+    x.subjectName + "・" + x.field + "｜設問" + x.questions.length + "問｜目安 " +
+    Math.round(x.timeSec / 60) + "分";
+  var stim = document.getElementById("stimulus");
+  stim.className = "stim" + (x.stimulus.kind === "code" ? " code" : "");
+  stim.textContent = "";
+  var p = document.createElement("div");
+  p.textContent = x.stimulus.text;
+  stim.appendChild(p);
+  if (x.stimulus.table) {
+    var table = document.createElement("table");
+    var thead = document.createElement("thead");
+    var htr = document.createElement("tr");
+    x.stimulus.table.head.forEach(function(h){
+      var th = document.createElement("th"); th.textContent = h; htr.appendChild(th);
+    });
+    thead.appendChild(htr); table.appendChild(thead);
+    var tbody = document.createElement("tbody");
+    x.stimulus.table.rows.forEach(function(row){
+      var tr = document.createElement("tr");
+      row.forEach(function(cell){
+        var td = document.createElement("td"); td.textContent = cell; tr.appendChild(td);
+      });
+      tbody.appendChild(tr);
+    });
+    table.appendChild(tbody);
+    stim.appendChild(table);
+  }
+  var qwrap = document.getElementById("questions");
+  qwrap.textContent = "";
+  var result = document.getElementById("result");
+  result.hidden = true; result.textContent = "";
+  var answered = 0, score = 0, wrong = [];
+  x.questions.forEach(function(q, qi){
+    var box = document.createElement("section"); box.className = "qbox";
+    var h = document.createElement("h3");
+    h.textContent = "問" + (qi + 1) + "　" + q.q;
+    box.appendChild(h);
+    var expl = document.createElement("div"); expl.className = "kaisetsu";
+    var btns = [];
+    q.choices.forEach(function(choice, ci){
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "choice";
+      b.textContent = "アイウエ"[ci] + "　" + choice;
+      b.addEventListener("click", function(){
+        btns.forEach(function(bb){ bb.disabled = true; });
+        btns[q.answer].classList.add("correct");
+        var ok = ci === q.answer;
+        if (ok) { score++; } else { b.classList.add("wrong"); wrong.push(qi); }
+        expl.textContent = (ok ? "正解。" : "不正解。正解は「" + q.choices[q.answer] + "」。") + q.kaisetsu;
+        expl.classList.add("show");
+        answered++;
+        if (answered === x.questions.length) showResult(x, score, wrong);
+      });
+      btns.push(b); box.appendChild(b);
+    });
+    box.appendChild(expl);
+    qwrap.appendChild(box);
+  });
+}
+function showResult(x, score, wrong){
+  prog.done[x.id] = { score: score, at: new Date().toISOString().slice(0, 10) };
+  saveProg(prog);
+  var result = document.getElementById("result");
+  result.hidden = false; result.textContent = "";
+  var h = document.createElement("h2");
+  h.textContent = "結果：" + x.questions.length + "問中 " + score + "問正解";
+  result.appendChild(h);
+  var msg = document.createElement("p");
+  msg.textContent = wrong.length
+    ? "間違えた設問の解説を読み直して、関連カードで復習しましょう。"
+    : "全問正解です。解説で根拠を確認しておきましょう。";
+  result.appendChild(msg);
+  x.cardRefs.forEach(function(r){
+    var row = document.createElement("div"); row.className = "refrow";
+    var label = document.createElement("span");
+    label.textContent = r.label + "（" + r.front + "）";
+    row.appendChild(label);
+    var add = document.createElement("button");
+    add.type = "button"; add.className = "btn"; add.textContent = "自作単語帳に入れる";
+    add.addEventListener("click", function(){ addToWordbook(r.ref, add); });
+    row.appendChild(add);
+    var link = document.createElement("a");
+    link.className = "btn sub"; link.textContent = "カードを開く";
+    link.href = "../?set=" + encodeURIComponent(r.set);
+    row.appendChild(link);
+    result.appendChild(row);
+  });
+  var again = document.createElement("button");
+  again.type = "button"; again.className = "btn sub"; again.textContent = "教材一覧へ戻る";
+  again.addEventListener("click", backToList);
+  result.appendChild(again);
+}
+function backToList(){
+  document.getElementById("play-view").hidden = true;
+  document.getElementById("list-view").hidden = false;
+  renderList();
+  window.scrollTo(0, 0);
+}
+document.getElementById("back-btn").addEventListener("click", backToList);
+renderChips();
+renderList();
+})();
+</script>
+</body>
+</html>
