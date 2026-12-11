@@ -31,7 +31,10 @@
         marks: 0, marksMax: 0,  // 自作単語帳の★追加数（現在数と到達した最大数。ミッション判定は marksMax）
         streak: 0, lastStudyDay: "",
         daily: {},        // 日別学習ログ "Y-M-D" -> {cards,learned,kaisetsu,complete,coins,seconds}（2026-12-11追加、直近60日）
-        goalCards: 20     // 今日の学習目標（カード枚数、2026-12-11追加）
+        goalCards: 20,    // 今日の学習目標（カード枚数、2026-12-11追加）
+        goalWeekly: 140,  // 週間目標（カード枚数、2026-12-11第2段階）
+        cardsTotal: 0,    // めくったカード累計（当日重複除く、2026-12-11第2段階）
+        rewardsClaimed: {} // 目標達成報酬の受取記録（2026-12-11第2段階）
       }
     };
   }
@@ -102,6 +105,7 @@
       S.completeKeys.push(opts.key);
     }
     // 統計は上限到達後も数える（ミッションは学習行動そのものを見る）
+    if (kind === "flip") S.stats.cardsTotal = (S.stats.cardsTotal || 0) + 1;
     if (kind === "learned") { S.stats.learned += 1; S.stats.learnedTotal += 1; }
     if (kind === "kaisetsu") { S.stats.kaisetsu += 1; S.stats.kaisetsuTotal += 1; }
     if (kind === "complete") { S.stats.complete += 1; S.stats.completeTotal += 1; }
@@ -115,6 +119,7 @@
     }
     S.coins += paid;
     recordDaily(kind, paid);
+    checkRewards();
     save();
     return paid;
   }
@@ -144,6 +149,128 @@
     if (kind === "kaisetsu") d.kaisetsu += 1;
     if (kind === "complete") d.complete += 1;
     d.coins += paid || 0;
+  }
+
+
+  /* ---- 週間目標・経験値・バッジ・目標達成報酬（2026-12-11 第2段階）----
+     追加フィールドのみ（goalWeekly/cardsTotal/rewardsClaimed）。
+     経験値は既存累計から導出するので旧セーブでもそのまま表示できる。
+     報酬は日次目標+10／週間目標+50コイン、各期間1回だけ（rewardsClaimedで判定）。 */
+  function parseDayStr(str) {
+    var p = String(str || "").split("-");
+    if (p.length !== 3) return null;
+    return new Date(+p[0], +p[1] - 1, +p[2]);
+  }
+  function dayKeyOf(d) { return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate(); }
+  function mondayOf(d) {
+    var m = new Date(d.getFullYear(), d.getMonth(), d.getDate());
+    var dow = (m.getDay() + 6) % 7; // 月曜=0
+    m.setDate(m.getDate() - dow);
+    return m;
+  }
+  function weekInfo() {
+    var daily = (S.stats.daily && typeof S.stats.daily === "object") ? S.stats.daily : {};
+    var mon = mondayOf(new Date());
+    var cards = 0, learned = 0, seconds = 0;
+    for (var i = 0; i < 7; i++) {
+      var d = new Date(mon); d.setDate(d.getDate() + i);
+      var e = daily[dayKeyOf(d)] || {};
+      cards += e.cards || 0; learned += e.learned || 0; seconds += e.seconds || 0;
+    }
+    var goal = S.stats.goalWeekly || 140;
+    return { monday: dayKeyOf(mon), cards: cards, learned: learned, seconds: seconds,
+             goal: goal, pct: Math.min(100, Math.round(cards / goal * 100)),
+             achieved: cards >= goal };
+  }
+  function expInfo() {
+    var st = S.stats;
+    var exp = (st.cardsTotal || 0) + (st.learnedTotal || 0) * 2
+            + (st.completeTotal || 0) * 5 + (st.kaisetsuTotal || 0);
+    var level = Math.floor(Math.sqrt(exp / 50)) + 1;
+    var base = 50 * (level - 1) * (level - 1), next = 50 * level * level;
+    var titles = [[1, "駆け出しの受験生"], [3, "コツコツ勉強家"], [5, "復習の達人"],
+                  [8, "継続マスター"], [12, "知識の探検家"], [16, "共テの挑戦者"], [20, "満点への道標"]];
+    var title = titles[0][1];
+    for (var i = 0; i < titles.length; i++) if (level >= titles[i][0]) title = titles[i][1];
+    return { exp: exp, level: level, title: title, base: base, next: next,
+             pct: Math.min(100, Math.round((exp - base) / (next - base) * 100)) };
+  }
+  function effectiveStreakShared() {
+    var st = S.stats;
+    if (!st.streak || !st.lastStudyDay) return 0;
+    var last = parseDayStr(st.lastStudyDay); if (!last) return 0;
+    var now = new Date(), today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    var diff = Math.round((today - last) / 86400000);
+    return (diff === 0 || diff === 1) ? st.streak : 0;
+  }
+  function badges() {
+    var st = S.stats, eff = effectiveStreakShared(), wk = weekInfo();
+    var claimed = (st.rewardsClaimed && typeof st.rewardsClaimed === "object") ? st.rewardsClaimed : {};
+    var dayGoals = 0, weekGoals = 0;
+    for (var k in claimed) {
+      if (k.indexOf("goal-day-") === 0) dayGoals++;
+      if (k.indexOf("goal-week-") === 0) weekGoals++;
+    }
+    function b(icon, label, got, hint) { return { icon: icon, label: label, got: !!got, hint: hint }; }
+    return [
+      b("🌱", "はじめの一歩", (st.cardsTotal || 0) >= 1 || (st.learnedTotal || 0) >= 1, "カードを1枚勉強する"),
+      b("📚", "カード100枚", (st.cardsTotal || 0) >= 100, "累計100枚めくる"),
+      b("📖", "カード500枚", (st.cardsTotal || 0) >= 500, "累計500枚めくる"),
+      b("🏛️", "カード1,000枚", (st.cardsTotal || 0) >= 1000, "累計1,000枚めくる"),
+      b("✅", "覚えた100枚", (st.learnedTotal || 0) >= 100, "「覚えた」累計100回"),
+      b("🎯", "覚えた500枚", (st.learnedTotal || 0) >= 500, "「覚えた」累計500回"),
+      b("🔥", "3日連続", eff >= 3 || (st.streak || 0) >= 3, "3日連続で勉強する"),
+      b("⭐", "7日連続", eff >= 7 || (st.streak || 0) >= 7, "7日連続で勉強する"),
+      b("👑", "30日連続", eff >= 30 || (st.streak || 0) >= 30, "30日連続で勉強する"),
+      b("🏁", "1周完走10回", (st.completeTotal || 0) >= 10, "セットを10回完走する"),
+      b("🎉", "今日の目標達成", dayGoals >= 1, "今日の目標を達成する"),
+      b("🗓️", "週間目標達成", weekGoals >= 1 || wk.achieved, "週間目標を達成する")
+    ];
+  }
+  var pendingRewards = [];
+  function checkRewards() {
+    rollDay();
+    if (!S.stats.rewardsClaimed || typeof S.stats.rewardsClaimed !== "object") S.stats.rewardsClaimed = {};
+    var claimed = S.stats.rewardsClaimed, granted = [];
+    var daily = (S.stats.daily && typeof S.stats.daily === "object") ? S.stats.daily : {};
+    var todayCards = (daily[todayStr()] || {}).cards || 0;
+    var dayKey = "goal-day-" + todayStr();
+    if (todayCards >= (S.stats.goalCards || 20) && !claimed[dayKey]) {
+      claimed[dayKey] = 10; S.coins += 10;
+      granted.push("🎉 今日の目標達成！ +10コイン");
+    }
+    var wk = weekInfo(), weekKey = "goal-week-" + wk.monday;
+    if (wk.achieved && !claimed[weekKey]) {
+      claimed[weekKey] = 50; S.coins += 50;
+      granted.push("🗓️ 週間目標達成！ +50コイン");
+    }
+    var keys = Object.keys(claimed);
+    if (keys.length > 150) {
+      keys.sort();
+      for (var i = 0; i < keys.length - 150; i++) delete claimed[keys[i]];
+    }
+    if (granted.length) {
+      pendingRewards = pendingRewards.concat(granted);
+      dailyEntry().coins += granted.length === 2 ? 60 : (granted[0].indexOf("週間") >= 0 ? 50 : 10);
+      save();
+    }
+    return granted;
+  }
+  function partnerSummaryData() {
+    rollDay();
+    var daily = (S.stats.daily && typeof S.stats.daily === "object") ? S.stats.daily : {};
+    var totalCards = 0, studyDays = 0;
+    for (var k in daily) {
+      totalCards += daily[k].cards || 0;
+      if ((daily[k].cards || 0) > 0 || (daily[k].learned || 0) > 0) studyDays += 1;
+    }
+    var today = daily[todayStr()] || { cards: 0, learned: 0, coins: 0, seconds: 0 };
+    return { exp: expInfo(), week: weekInfo(), badges: badges(),
+             streak: effectiveStreakShared(), studyDays: studyDays,
+             totalCards: totalCards, cardsTotal: S.stats.cardsTotal || 0,
+             learnedTotal: S.stats.learnedTotal || 0,
+             completeTotal: S.stats.completeTotal || 0,
+             todayCards: today.cards || 0, goalCards: S.stats.goalCards || 20 };
   }
 
   /* ---- GA4 計測（2026-12-11）----
@@ -229,6 +356,14 @@
       if (typeof n !== "number" || n < 1 || n > 500) return;
       S.stats.goalCards = Math.round(n); save();
     },
+    setWeeklyGoal: function (n) {
+      if (typeof n !== "number" || n < 10 || n > 2000) return;
+      S.stats.goalWeekly = Math.round(n); save();
+    },
+    checkRewards: checkRewards,
+    popRewards: function () { var r = pendingRewards; pendingRewards = []; return r; },
+    badges: badges,
+    partnerSummary: partnerSummaryData,
     /* 学習ダッシュボード用集計（今日・累計・過去7日） */
     dashboard: function () {
       rollDay();
@@ -247,9 +382,11 @@
                      cards: e.cards || 0, learned: e.learned || 0,
                      seconds: e.seconds || 0, coins: e.coins || 0 });
       }
+      checkRewards();
       return { today: today, last7: last7, totalCards: totalCards, studyDays: studyDays,
                goalCards: S.stats.goalCards || 20,
-               learnedTotal: S.stats.learnedTotal || 0, streak: S.stats.streak || 0 };
+               learnedTotal: S.stats.learnedTotal || 0, streak: S.stats.streak || 0,
+               week: weekInfo(), exp: expInfo(), badges: badges() };
     },
     track: track,
     trackOnceSession: trackOnceSession,

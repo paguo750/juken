@@ -70,6 +70,26 @@ textarea{width:100%;box-sizing:border-box;border:1px solid #cfdde8;border-radius
 .hero-switch button.sel{border-color:#1d7fb8;background:#e3f0f8;box-shadow:0 0 0 2px #bfe0f2}
 .hero-switch button:focus-visible{outline:3px solid #155e86;outline-offset:2px}
 
+
+/* 学習成果パネル（2026-12-11 第2段階） */
+.study-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center;margin:10px 0}
+@media (max-width:520px){.study-grid{grid-template-columns:repeat(2,1fr)}}
+.study-grid .cell{background:#f2f8fc;color:#1c2b36;border:1px solid #cfdde8;border-radius:12px;padding:10px 4px}
+.study-grid .num{font-size:1.3rem;font-weight:900;color:#155e86;line-height:1.25}
+.study-grid .lab{font-size:.78rem;color:#5a6b78;font-weight:700}
+.study-badges{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.study-badges .badge{background:#f2f8fc;color:#1c2b36;border:1px solid #cfdde8;border-radius:999px;padding:4px 11px;font-size:.82rem;font-weight:700}
+.study-badges .badge.locked{opacity:.45}
+.study-subj{display:flex;align-items:center;gap:8px;font-size:.88rem;margin:5px 0}
+.study-subj .name{flex:0 0 9.5em;font-weight:700}
+.study-subj .meter{flex:1}
+.study-subj .pct{flex:0 0 8em;text-align:right;color:#5a6b78;font-weight:700}
+@media (prefers-color-scheme:dark){
+  .study-grid .cell{background:#22384c;color:#e8f1f7;border-color:#33475a}
+  .study-grid .num{color:#bfe0f2}
+  .study-grid .lab,.study-subj .pct{color:#a7bccb}
+  .study-badges .badge{background:#22384c;color:#e8f1f7;border-color:#33475a}
+}
 @media (prefers-color-scheme:dark){
   .panel{background:#1a242e;color:#e8f1f7;border-color:#33475a}
   .student{background:#22384c;color:#e8f1f7;border-color:#33475a}
@@ -141,6 +161,25 @@ textarea{width:100%;box-sizing:border-box;border:1px solid #cfdde8;border-radius
   <p class="small">コインは<a href="../wordbook/">⭐︎自作単語帳</a>の勉強で貯まります。裏面を開く+1（1カード1日1回）／覚えた初回+2／1周完走+5（勉強分は1日上限50）、解説を見る+1（1日上限10）。単語帳と相棒育成でコイン残高と学習統計を共有しています。</p>
   <p><a class="btn" href="../wordbook/">自作単語帳&amp;共テ満点への道はこちら →</a></p>
   <p class="small" id="earn-status"></p>
+</section>
+
+
+<section class="panel" id="study-panel">
+  <h2>📈 あなたの学習成果</h2>
+  <p class="small">単語カードの勉強が進むほど、経験値とレベルが上がり、相棒の学生も一緒に成長します。主役はあくまで勉強で、相棒育成は息抜きです。模試・本番の点数や合格圏は相棒育成内の目安で、実際の合格可能性を示すものではありません。</p>
+  <p id="study-exp" style="font-weight:800"></p>
+  <div class="meter" aria-hidden="true"><i id="study-exp-bar" style="width:0%"></i></div>
+  <div class="study-grid">
+    <div class="cell"><div class="num" id="study-total-cards">0</div><div class="lab">累計カード</div></div>
+    <div class="cell"><div class="num" id="study-streak">0日</div><div class="lab">連続学習</div></div>
+    <div class="cell"><div class="num" id="study-week">0</div><div class="lab">今週のカード</div></div>
+    <div class="cell"><div class="num" id="study-review">0枚</div><div class="lab">今日の復習</div></div>
+  </div>
+  <p class="small" id="study-goals"></p>
+  <p class="small" id="study-reward" aria-live="polite"></p>
+  <div id="study-subjects"></div>
+  <div class="study-badges" id="study-badges" aria-label="達成バッジ"></div>
+  <p><a class="btn" href="../wordbook/">📚 単語カードで勉強する</a></p>
 </section>
 
 <section class="panel">
@@ -747,12 +786,71 @@ function renderHero(){
 }
 
 // ===== 描画 =====
+/* ---- 学習成果パネル（2026-12-11 第2段階）----
+   shared の集計と単語帳セーブ（読み取り専用）から表示するだけ。
+   コイン・模試・ガチャ・学生育成の仕組みは変更しない。 */
+function escHtml2(t){ return String(t==null?"":t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+function renderStudyPanel(){
+  if (!SH.partnerSummary) return;
+  var granted = SH.checkRewards ? SH.checkRewards() : [];
+  if (granted.length && SH.popRewards) SH.popRewards();
+  var s = SH.partnerSummary();
+  var wb = {};
+  try { wb = JSON.parse(localStorage.getItem("paguo-juken-wordbook-v1") || "{}") || {}; } catch(e) {}
+  var now = new Date(), today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  var due = 0, weak = 0, seen = {};
+  if (wb.srs) Object.keys(wb.srs).forEach(function(ref){
+    var p = String((wb.srs[ref] || {}).due || "").split("-");
+    if (p.length === 3 && new Date(+p[0], +p[1] - 1, +p[2]) <= today) { due++; seen[ref] = true; }
+  });
+  if (wb.status) Object.keys(wb.status).forEach(function(ref){
+    if (wb.status[ref] === "weak") { weak++; if (!seen[ref]) due++; }
+  });
+  document.getElementById("study-exp").textContent =
+    "レベル " + s.exp.level + "「" + s.exp.title + "」／経験値 " + s.exp.exp
+    + " EXP（次のレベルまであと" + (s.exp.next - s.exp.exp) + " EXP）";
+  document.getElementById("study-exp-bar").style.width = s.exp.pct + "%";
+  document.getElementById("study-total-cards").textContent = s.totalCards.toLocaleString();
+  document.getElementById("study-streak").textContent = s.streak + "日";
+  document.getElementById("study-week").textContent = s.week.cards;
+  document.getElementById("study-review").textContent = due + "枚";
+  document.getElementById("study-goals").textContent =
+    "今日の目標 " + s.todayCards + " / " + s.goalCards + "枚"
+    + (s.todayCards >= s.goalCards ? " 🎉達成" : "")
+    + "／週間目標 " + s.week.cards + " / " + s.week.goal + "枚（" + s.week.pct + "%）"
+    + (s.week.achieved ? " 🎉達成" : "")
+    + "／学習した日 " + s.studyDays + "日／「覚えた」累計 " + s.learnedTotal + "回"
+    + (weak ? "／苦手カード " + weak + "枚" : "")
+    + "。目標達成でコイン報酬（今日+10／週間+50）があります。";
+  if (granted.length) document.getElementById("study-reward").textContent = granted.join("／");
+  var subj = wb.subjectStats || {};
+  var names = Object.keys(subj).filter(function(n){ return (subj[n].judged || 0) > 0; })
+    .sort(function(a, b){ return (subj[b].judged || 0) - (subj[a].judged || 0); }).slice(0, 6);
+  var th = [10, 30, 70, 150, 300, 600, 1000];
+  document.getElementById("study-subjects").innerHTML = names.length
+    ? "<p class=\"small\" style=\"font-weight:800\">科目別の成長（判定した枚数でレベルアップ）</p>"
+      + names.map(function(n){
+          var judged = subj[n].judged || 0, correct = subj[n].correct || 0;
+          var lv = 1; th.forEach(function(x){ if (judged >= x) lv++; });
+          var rate = judged ? Math.round(correct / judged * 100) : 0;
+          return '<div class="study-subj"><span class="name">' + escHtml2(n.replace("共通テスト ", ""))
+            + '</span><span class="meter"><i style="width:' + rate + '%"></i></span>'
+            + '<span class="pct">Lv' + lv + "・" + judged + "枚・正答" + rate + "%</span></div>";
+        }).join("")
+    : "<p class=\"small\">単語カードで「覚えた／まだ」を判定すると、科目別の成長がここに表示されます。</p>";
+  document.getElementById("study-badges").innerHTML = s.badges.map(function(b){
+    return '<span class="badge' + (b.got ? "" : " locked") + '" title="' + escHtml2(b.hint) + '">'
+      + b.icon + " " + escHtml2(b.label) + "</span>";
+  }).join("");
+}
+
 function render(){
   renderHero();
   document.getElementById("coins").textContent = SH.coins;
   document.getElementById("tickets").textContent = S.tickets;
   document.getElementById("rare-tickets").textContent = S.rareTickets || 0;
   renderMissions();
+  renderStudyPanel();
   renderZukan();
   document.getElementById("records").textContent =
     "模試 " + S.totalMocks + "回／本番 " + S.totalFinals + "回" +

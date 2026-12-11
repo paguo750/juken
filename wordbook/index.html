@@ -135,6 +135,28 @@ body.fs-lock{overflow:hidden;position:fixed;width:100%}
   .statusbtn{background:#1a242e;color:#bfe0f2;border-color:#33475a}
   .statusbtn[aria-pressed="true"]{background:#155e86;color:#fff}
 }
+
+/* 間隔反復・復習モード・週間目標・経験値（2026-12-11 第2段階） */
+.dash-review{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 2px;font-weight:800}
+.dash-review .btn{padding:10px 18px}
+.dash-exp{margin:8px 0 2px;font-size:.92rem;font-weight:700}
+.dash-badges{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 2px}
+.dash-badges .badge{background:#fff;color:#1c2b36;border:1px solid #cfdde8;border-radius:999px;padding:4px 11px;font-size:.82rem;font-weight:700}
+.dash-badges .badge.locked{opacity:.45}
+.review-banner{background:#fff7e0;color:#1c2b36;border:2px solid #e3b341;border-radius:14px;padding:12px 16px;margin:10px 0;font-weight:800}
+.review-banner .btn{margin-left:8px;padding:8px 16px}
+.review-summary{background:#eef6fb;color:#1c2b36;border:2px solid #1d7fb8;border-radius:14px;padding:14px 16px;margin:10px 0}
+.review-summary h2{border:none;margin:0 0 8px;font-size:1.1rem;color:#155e86}
+.review-summary ul{margin:6px 0;padding-left:1.3em}
+.review-summary li{margin:4px 0}
+.srs-info{text-align:center;font-size:.85rem;color:#5a6b78;font-weight:700;margin:4px 0 0}
+@media (prefers-color-scheme:dark){
+  .dash-badges .badge{background:#1a242e;color:#e8f1f7;border-color:#33475a}
+  .review-banner{background:#2a2415;color:#f5ead0}
+  .review-summary{background:#16222c;color:#e8f1f7;border-color:#33475a}
+  .review-summary h2{color:#bfe0f2}
+  .srs-info{color:#a7bccb}
+}
 @media (prefers-color-scheme:dark){
   .stage{background:#16222c;color:#e8f1f7}
   .fs-note,.count,.small,.game-cta-note{color:#a7bccb}
@@ -212,6 +234,21 @@ body.fs-lock{overflow:hidden;position:fixed;width:100%}
       <option value="30">30枚</option><option value="50">50枚</option><option value="100">100枚</option>
     </select></p>
   <div class="dash-bar" aria-hidden="true"><i id="dash-goal-bar" style="width:0%"></i></div>
+  <p class="dash-goal">週間目標 <span id="dash-weekgoal-text"></span>
+    <select id="dash-weekgoal-sel" aria-label="週間目標枚数を変える">
+      <option value="70">70枚</option><option value="100">100枚</option>
+      <option value="140">140枚</option><option value="200">200枚</option>
+      <option value="300">300枚</option><option value="500">500枚</option>
+    </select></p>
+  <div class="dash-bar" aria-hidden="true"><i id="dash-weekgoal-bar" style="width:0%;background:#e08a1e"></i></div>
+  <div class="dash-review">
+    <span id="dash-review-text">今日の復習 0枚</span>
+    <button type="button" class="btn" id="dash-review-btn">🔁 復習モードを始める</button>
+  </div>
+  <p class="small">間隔反復：覚えたカードは翌日→3日後→7日後→14日後→30日後に復習が出ます。「まだ」のカードは翌日に戻ります。苦手カードと復習期限が来たカードをまとめて復習できます。</p>
+  <p class="dash-exp" id="dash-exp"></p>
+  <div class="dash-bar" aria-hidden="true"><i id="dash-exp-bar" style="width:0%;background:#1e7a46"></i></div>
+  <div class="dash-badges" id="dash-badges" aria-label="達成バッジ"></div>
   <p class="small" id="dash-total"></p>
   <div class="dash-week" id="dash-week" aria-label="過去7日間の学習カード数"></div>
   <details id="dash-subjects-wrap">
@@ -223,11 +260,24 @@ body.fs-lock{overflow:hidden;position:fixed;width:100%}
 <div class="wb-modes">
   <button class="btn sub" id="mode-all" aria-pressed="true">全カード</button>
   <button class="btn sub" id="mode-book" aria-pressed="false">★ 自作単語帳</button>
+  <button class="btn sub" id="mode-review" aria-pressed="false">🔁 復習モード（0枚）</button>
   <select id="set-select" aria-label="セットを選ぶ"></select>
   <button class="btn sub" id="bulk-add">＋ このセットを全部単語帳に追加</button>
   <button class="btn sub" id="bulk-remove">このセットを全部単語帳から外す</button>
 </div>
 
+<div class="review-banner" id="review-banner" style="display:none">
+  🔁 復習モード中（苦手＋復習期限のカード）<span id="review-progress"></span>
+  <button type="button" class="btn sub" id="review-exit">復習を終える</button>
+</div>
+<section class="review-summary" id="review-summary" style="display:none" aria-label="復習の結果">
+  <h2>🔁 復習おつかれさまでした</h2>
+  <div id="review-summary-body"></div>
+  <div class="cmdrow">
+    <button type="button" class="btn" id="review-again">もう一度復習する</button>
+    <button type="button" class="btn sub" id="review-back">通常の学習に戻る</button>
+  </div>
+</section>
 <section class="stage" id="stage">
   <button class="fs-return" id="fs-return">← 元の画面に戻す</button>
   <button class="fs-cta" id="fs-cta">⛶ 全画面表示に切り替える</button>
@@ -257,6 +307,7 @@ body.fs-lock{overflow:hidden;position:fixed;width:100%}
       <button type="button" class="statusbtn weak" data-status="weak" aria-pressed="false">苦手</button>
       <button type="button" class="statusbtn mastered" data-status="mastered" aria-pressed="false">習得済み</button>
     </div>
+    <p class="srs-info" id="srs-info"></p>
     <div class="cmdrow">
       <label class="chk"><input type="checkbox" id="unlearned-chk"> 未習得のみ</label>
       <label class="chk"><input type="checkbox" id="weak-chk"> 苦手のみ</label>
@@ -330,7 +381,7 @@ var KEY = "paguo-juken-wordbook-v1";
 var SH = window.JukenShared;
 var DATA = window.JUKEN_WORDBOOK_DATA;
 function $(id){ return document.getElementById(id); }
-function freshWB(){ return { v:1, marks:[], known:[], rewarded:[], bookmark:{pos:0}, order:[], status:{} }; }
+function freshWB(){ return { v:1, marks:[], known:[], rewarded:[], bookmark:{pos:0}, order:[], status:{}, srs:{}, subjectStats:{} }; }
 var WB = freshWB();
 try {
   var raw = localStorage.getItem(KEY);
@@ -375,6 +426,7 @@ if (autoResumed) {
   if (mode === "all" && savedResume.set && setById[savedResume.set]) currentSet = savedResume.set;
 }
 function saveResume(){
+  if (mode === "review") return; // 復習モードは前回の続きに保存しない
   var ref = curRef(); if (!ref) return;
   WB.bookmark = { pos: pos, set: currentSet, mode: mode, ref: ref };
   saveWB();
@@ -449,6 +501,16 @@ function setCardStatus(ref, st, silent){
   WB.status[ref] = st;
   if (st === "mastered") { if (WB.known.indexOf(ref) < 0) WB.known.push(ref); }
   else WB.known = WB.known.filter(function(r){ return r !== ref; });
+  if (!silent) { // 手動の状態変更も間隔反復に反映する（judge経由はsrsJudgeが処理）
+    if (!WB.srs || typeof WB.srs !== "object") WB.srs = {};
+    if (st === "new") delete WB.srs[ref];
+    else if (st === "weak") {
+      var e0 = WB.srs[ref] || { step: 0, ok: 0, ng: 0 };
+      e0.step = 0; e0.due = todayDayStr(); WB.srs[ref] = e0;
+    } else if (!WB.srs[ref]) {
+      WB.srs[ref] = { step: 0, due: addDaysStr(1), last: "", ok: 0, ng: 0 };
+    }
+  }
   saveWB();
   if (!silent) {
     var names = { new:"未学習", learning:"学習中", weak:"苦手", mastered:"習得済み" };
@@ -511,8 +573,11 @@ function renderDashboard(){
     return '<div class="dash-subject"><span class="name">' + escHtml(name.replace("共通テスト ", ""))
       + '</span><span class="dash-bar"><i style="width:' + p + '%"></i></span>'
       + '<span class="pct">' + done + "/" + total + "（" + p + "%）"
-      + (weak[name] ? " 苦手" + weak[name] : "") + "</span></div>";
+      + (weak[name] ? " 苦手" + weak[name] : "")
+      + (typeof subjectLevel === "function" && subjectLevel(name).judged
+          ? " 成長Lv" + subjectLevel(name).level : "") + "</span></div>";
   }).join("");
+  if (typeof renderPhase2Dash === "function") renderPhase2Dash(d);
 }
 var studyStarted = false;
 setInterval(function(){
@@ -522,12 +587,185 @@ setInterval(function(){
   }
 }, 15000);
 
+
+/* ---- 間隔反復・復習専用モード・科目別成長（2026-12-11 第2段階）----
+   WB.srs / WB.subjectStats は追加フィールド（旧セーブ・旧あいことばは {} 既定）。
+   間隔: 覚えた→翌日→3日→7日→14日→30日と伸び、まだ→翌日に戻る。
+   同じ日に何度「覚えた」を押しても段階は1日1回しか進まない。 */
+if (!WB.srs || typeof WB.srs !== "object") WB.srs = {};
+if (!WB.subjectStats || typeof WB.subjectStats !== "object") WB.subjectStats = {};
+var SRS_INTERVALS = [1, 3, 7, 14, 30];
+function dayStrOf(d){ return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate(); }
+function todayDayStr(){ return dayStrOf(new Date()); }
+function addDaysStr(n){ var d = new Date(); d.setDate(d.getDate() + n); return dayStrOf(d); }
+function parseDayStr2(str){
+  var p = String(str || "").split("-");
+  return p.length === 3 ? new Date(+p[0], +p[1] - 1, +p[2]) : null;
+}
+function srsJudge(ref, known){
+  var t = todayDayStr();
+  var e = WB.srs[ref] || { step: -1, due: t, last: "", ok: 0, ng: 0 };
+  if (known) {
+    if (e.last !== t) {
+      e.step = Math.min((typeof e.step === "number" ? e.step : -1) + 1, SRS_INTERVALS.length - 1);
+      e.due = addDaysStr(SRS_INTERVALS[e.step]);
+      e.ok = (e.ok || 0) + 1;
+    }
+  } else {
+    e.step = 0;
+    e.due = addDaysStr(1);
+    e.ng = (e.ng || 0) + 1;
+  }
+  e.last = t;
+  WB.srs[ref] = e;
+}
+function srsInfoText(ref){
+  var e = WB.srs[ref];
+  if (!e || !e.due) return "";
+  var due = parseDayStr2(e.due); if (!due) return "";
+  var now = new Date(), today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  var diff = Math.round((due - today) / 86400000);
+  var when = diff <= 0 ? "今日が復習日です" : diff === 1 ? "次回復習は明日"
+    : "次回復習は" + (due.getMonth() + 1) + "月" + due.getDate() + "日（" + diff + "日後）";
+  var step = (typeof e.step === "number" && e.step >= 0) ? "／間隔" + SRS_INTERVALS[Math.min(e.step, 4)] + "日" : "";
+  return "🔁 " + when + step;
+}
+function reviewRefs(){
+  var t = todayDayStr(), seen = {}, out = [];
+  Object.keys(WB.srs).forEach(function(ref){
+    var e = WB.srs[ref];
+    if (e && e.due && parseDayStr2(e.due) && parseDayStr2(e.due) <= parseDayStr2(t) && resolve(ref)) {
+      seen[ref] = true; out.push(ref);
+    }
+  });
+  Object.keys(WB.status).forEach(function(ref){
+    if (WB.status[ref] === "weak" && !seen[ref] && resolve(ref)) { seen[ref] = true; out.push(ref); }
+  });
+  out.sort(function(a, b){
+    var da = (WB.srs[a] && WB.srs[a].due) || "9999-1-1";
+    var db = (WB.srs[b] && WB.srs[b].due) || "9999-1-1";
+    var pa = parseDayStr2(da), pb = parseDayStr2(db);
+    return (pa ? pa.getTime() : 0) - (pb ? pb.getTime() : 0);
+  });
+  return out;
+}
+function subjectNameOf(ref){
+  var info = resolve(ref);
+  return info ? (info.set.subject || info.set.title) : "";
+}
+function recordSubject(ref, kind, correct){
+  var name = subjectNameOf(ref); if (!name) return;
+  var s = WB.subjectStats[name] || { judged: 0, correct: 0, views: 0 };
+  if (kind === "view") s.views = (s.views || 0) + 1;
+  if (kind === "judge") { s.judged = (s.judged || 0) + 1; if (correct) s.correct = (s.correct || 0) + 1; }
+  WB.subjectStats[name] = s;
+}
+function subjectLevel(name){
+  var s = WB.subjectStats[name];
+  var judged = s ? (s.judged || 0) : 0;
+  var th = [10, 30, 70, 150, 300, 600, 1000], lv = 1;
+  th.forEach(function(x){ if (judged >= x) lv++; });
+  return { level: lv, judged: judged, correct: s ? (s.correct || 0) : 0 };
+}
+function showRewards(){
+  if (!SH.popRewards) return;
+  var r = SH.popRewards();
+  if (r.length) wbToast(r.join("／"));
+}
+var reviewSession = null, reviewPrevMode = "all";
+function startReview(){
+  var refs = reviewRefs();
+  if (!refs.length) {
+    wbToast("今日の復習はありません。新しいカードを進めましょう");
+    msg("今日の復習はありません（苦手カードも復習期限のカードもありません）。");
+    return;
+  }
+  if (mode !== "review") reviewPrevMode = mode;
+  mode = "review";
+  reviewSession = { refs: refs.slice(0, 100), total: Math.min(refs.length, 100),
+                    remaining: Math.max(0, refs.length - 100), results: {}, finished: false };
+  pos = 0; flipped = false;
+  $("review-summary").style.display = "none";
+  buildQueue(); render();
+  $("stage").scrollIntoView({ behavior: "smooth", block: "start" });
+  SH.track("review_start", { count: reviewSession.total });
+}
+function exitReview(){
+  mode = reviewPrevMode || "all";
+  reviewSession = null;
+  pos = 0; flipped = false;
+  $("review-summary").style.display = "none";
+  buildQueue(); render();
+}
+function finishReview(){
+  if (!reviewSession) { exitReview(); return; }
+  reviewSession.finished = true;
+  var results = reviewSession.results;
+  var judged = Object.keys(results).length;
+  var ok = Object.keys(results).filter(function(r){ return results[r]; }).length;
+  var ngRefs = Object.keys(results).filter(function(r){ return !results[r]; });
+  var pct = judged ? Math.round(ok / judged * 100) : 0;
+  function cardLine(ref){
+    var info = resolve(ref); if (!info) return "";
+    return "<li><strong>" + escHtml(info.card.front) + "</strong> … " + escHtml(info.card.back)
+      + "（" + escHtml(info.set.title) + "）</li>";
+  }
+  var still = reviewRefs();
+  $("review-summary-body").innerHTML =
+    "<p>復習 " + judged + "枚中 <strong>" + ok + "枚</strong>「覚えた」（正答率 " + pct + "%）"
+    + (reviewSession.remaining ? "。今回の上限100枚を超えた分があと" + reviewSession.remaining + "枚あります" : "")
+    + "。</p>"
+    + (ngRefs.length
+        ? "<p><strong>間違えたカード（" + ngRefs.length + "枚）</strong>：明日また復習に出ます。</p><ul>"
+          + ngRefs.slice(0, 20).map(cardLine).join("") + "</ul>"
+          + (ngRefs.length > 20 ? "<p class=\"small\">ほか" + (ngRefs.length - 20) + "枚</p>" : "")
+        : "<p>間違えたカードはありませんでした。よく覚えています。</p>")
+    + "<p><strong>復習が必要なカード</strong>：現在 " + still.length + "枚"
+    + (still.length ? "（苦手・期限到来分）。下のボタンでもう一度復習できます。" : "。今日の復習は完了です。") + "</p>";
+  $("review-summary").style.display = "";
+  queue = []; pos = 0; flipped = false;
+  render();
+  $("review-summary").scrollIntoView({ behavior: "smooth", block: "start" });
+  SH.track("review_complete", { judged: judged, correct: ok });
+}
+function renderPhase2Dash(d){
+  var wk = d.week, exp = d.exp;
+  if (wk) {
+    $("dash-weekgoal-text").textContent = wk.cards + " / " + wk.goal + "枚（" + wk.pct + "%）"
+      + (wk.achieved ? " 🎉 達成！" : "／月曜から日曜");
+    $("dash-weekgoal-bar").style.width = wk.pct + "%";
+    var wsel = $("dash-weekgoal-sel");
+    if (wsel.value !== String(wk.goal)) wsel.value = String(wk.goal);
+  }
+  var refs = reviewRefs();
+  var weakCount = Object.keys(WB.status).filter(function(r){ return WB.status[r] === "weak" && resolve(r); }).length;
+  $("dash-review-text").textContent = "今日の復習 " + refs.length + "枚（苦手 " + weakCount + "枚を含む）";
+  $("mode-review").textContent = "🔁 復習モード（" + refs.length + "枚）";
+  if (exp) {
+    $("dash-exp").textContent = "経験値 " + exp.exp + " EXP／レベル " + exp.level
+      + "「" + exp.title + "」（次のレベルまであと" + (exp.next - exp.exp) + " EXP）";
+    $("dash-exp-bar").style.width = exp.pct + "%";
+  }
+  if (d.badges) {
+    $("dash-badges").innerHTML = d.badges.map(function(b){
+      return '<span class="badge' + (b.got ? "" : " locked") + '" title="' + escHtml(b.hint) + '">'
+        + b.icon + " " + escHtml(b.label) + "</span>";
+    }).join("");
+  }
+  showRewards();
+}
+
 var lastViewedRef = null;
 var queue = [];              // 表示順の参照リスト
 var pos = 0;
 var flipped = false;
 
 function buildQueue(){
+  if (mode === "review") {
+    queue = reviewSession ? reviewSession.refs.slice() : reviewRefs().slice(0, 100);
+    if (pos >= queue.length) pos = Math.max(0, queue.length - 1);
+    return;
+  }
   var refs = [];
   if (mode === "book") {
     refs = WB.marks.filter(function(r){ return resolve(r); });
@@ -573,12 +811,21 @@ function render(){
   renderBookList();
   $("mode-all").setAttribute("aria-pressed", mode === "all" ? "true" : "false");
   $("mode-book").setAttribute("aria-pressed", mode === "book" ? "true" : "false");
+  $("mode-review").setAttribute("aria-pressed", mode === "review" ? "true" : "false");
+  $("review-banner").style.display = mode === "review" ? "" : "none";
+  if (mode === "review" && reviewSession) {
+    var _done = Object.keys(reviewSession.results).length;
+    $("review-progress").textContent = "　" + _done + " / " + reviewSession.total + "枚判定済み";
+  }
+  var _cur = curRef();
+  $("srs-info").textContent = _cur ? srsInfoText(_cur) : "";
   $("mode-book").textContent = "★ 自作単語帳（" + WB.marks.length + "枚）";
   var ref = curRef();
   var cardEl = $("flashcard");
   if (!ref) {
     cardEl.innerHTML = '<div class="empty"><p>' +
-      (mode === "book" ? "自作単語帳はまだ空です。「全カード」に戻って、覚えたいカードの右上「☆ 単語帳に入れる」を押すと、ここに集まります。"
+      (mode === "review" ? "復習はここまでです。結果は上の「復習おつかれさまでした」に表示されています。"
+       : mode === "book" ? "自作単語帳はまだ空です。「全カード」に戻って、覚えたいカードの右上「☆ 単語帳に入れる」を押すと、ここに集まります。"
                        : "このセットは準備中です。") + "</p></div>";
     $("count").textContent = "0 / 0 枚";
     
@@ -686,14 +933,23 @@ function flip(){
     studyStarted = true;
     SH.trackOnceSession("study_start", { set_id: currentSet, mode: mode }, "paguo-juken-ga-study-start");
     saveResume();
+    recordSubject(ref, "view");
     var paid = SH.earn("flip", { key: ref });
     if (paid) msg("裏面を開いて +" + paid + "コイン");
+    showRewards();
   }
   render();
 }
 function move(delta){
   if (!queue.length) return;
   var next = pos + delta;
+  if (mode === "review") {
+    if (next >= queue.length) { finishReview(); return; }
+    if (next < 0) next = 0;
+    pos = next; flipped = false;
+    render();
+    return;
+  }
   if (next >= queue.length) {
     // 1周完走（範囲ごとに1日1回 +5）
     var key = mode === "book" ? "book" : currentSet;
@@ -709,6 +965,9 @@ function move(delta){
 function judge(known){
   var ref = curRef(); if (!ref) return;
   studyStarted = true;
+  srsJudge(ref, known);
+  recordSubject(ref, "judge", known);
+  if (mode === "review" && reviewSession) reviewSession.results[ref] = known;
   setCardStatus(ref, known ? "mastered" : "weak", true);
   if (known) {
     if (WB.known.indexOf(ref) < 0) WB.known.push(ref);
@@ -723,7 +982,8 @@ function judge(known){
     WB.known = WB.known.filter(function(r){ return r !== ref; });
   }
   saveWB();
-  if ($("unlearned-chk").checked || ($("weak-chk") && $("weak-chk").checked)) buildQueue();
+  showRewards();
+  if (mode !== "review" && ($("unlearned-chk").checked || ($("weak-chk") && $("weak-chk").checked))) buildQueue();
   move(1);
 }
 
@@ -738,8 +998,8 @@ DATA.sets.forEach(function(s){
 });
 sel.value = currentSet;
 sel.addEventListener("change", function(){ if (typeof disarmBulk === "function") disarmBulk(); currentSet = sel.value; pos = 0; flipped = false; buildQueue(); saveResume(); render(); });
-$("mode-all").addEventListener("click", function(){ mode = "all"; pos = 0; flipped = false; buildQueue(); saveResume(); render(); });
-$("mode-book").addEventListener("click", function(){ mode = "book"; pos = 0; flipped = false; buildQueue(); saveResume(); render(); });
+$("mode-all").addEventListener("click", function(){ mode = "all"; reviewSession = null; $("review-summary").style.display = "none"; pos = 0; flipped = false; buildQueue(); saveResume(); render(); });
+$("mode-book").addEventListener("click", function(){ mode = "book"; reviewSession = null; $("review-summary").style.display = "none"; pos = 0; flipped = false; buildQueue(); saveResume(); render(); });
 /* 一括追加・解除の確認は confirm() を使わない:
    スマホのアプリ内表示（プレビュー等）では confirm が表示されず
    自動でキャンセル扱いになり、ボタンが無反応になるため。
@@ -823,9 +1083,22 @@ document.querySelectorAll(".statusbtn").forEach(function(b){
   b.addEventListener("click", function(){
     var ref = curRef(); if (!ref) return;
     setCardStatus(ref, b.getAttribute("data-status"));
-    if ($("unlearned-chk").checked || $("weak-chk").checked) buildQueue();
+    if (mode !== "review" && ($("unlearned-chk").checked || $("weak-chk").checked)) buildQueue();
     render();
   });
+});
+$("dash-review-btn").addEventListener("click", startReview);
+$("mode-review").addEventListener("click", startReview);
+$("review-exit").addEventListener("click", function(){
+  if (reviewSession && Object.keys(reviewSession.results).length) finishReview();
+  else exitReview();
+});
+$("review-again").addEventListener("click", startReview);
+$("review-back").addEventListener("click", exitReview);
+$("dash-weekgoal-sel").addEventListener("change", function(){
+  if (SH.setWeeklyGoal) SH.setWeeklyGoal(parseInt(this.value, 10));
+  renderDashboard();
+  wbToast("週間目標を" + this.value + "枚にしました");
 });
 $("dash-goal-sel").addEventListener("change", function(){
   if (SH.setGoal) SH.setGoal(parseInt(this.value, 10));
