@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>⭐︎自作単語帳｜ぱぐおと受験</title>
-<meta name="description" content="受験対策の単語カード7,000枚以上が無料・登録不要。一問一答の単語帳システムで、自分に必要なカードだけ集めて効率よく繰り返し勉強できます。勉強を進めるほど相棒の学生も一緒に成長します。">
+<meta name="description" content="受験対策の単語カード20,000枚以上が無料・登録不要。一問一答の単語帳システムで、自分に必要なカードだけ集めて効率よく繰り返し勉強できます。勉強を進めるほど相棒の学生も一緒に成長します。">
 <link rel="stylesheet" href="../style.css?v=20261211a">
 <style>
 .wb-wrap{max-width:640px;margin:0 auto;padding:16px 16px 56px}
@@ -171,7 +171,7 @@ body.fs-lock{overflow:hidden;position:fixed;width:100%}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ぱぐおと受験">
 <meta property="og:title" content="⭐︎自作単語帳｜ぱぐおと受験">
-<meta property="og:description" content="受験対策の単語カード7,000枚以上が無料・登録不要。一問一答の単語帳システムで、自分に必要なカードだけ集めて効率よく繰り返し勉強できます。勉強を進めるほど相棒の学生も一緒に成長します。">
+<meta property="og:description" content="受験対策の単語カード20,000枚以上が無料・登録不要。一問一答の単語帳システムで、自分に必要なカードだけ集めて効率よく繰り返し勉強できます。勉強を進めるほど相棒の学生も一緒に成長します。">
 <meta property="og:url" content="https://juken.pug-o.jp/wordbook/">
 <meta property="og:image" content="https://juken.pug-o.jp/images/ogp.png?v=20261211d">
 <meta property="og:image:width" content="1200">
@@ -699,6 +699,7 @@ function exitReview(){
 }
 function finishReview(){
   if (!reviewSession) { exitReview(); return; }
+  var alreadyFinished = reviewSession.finished;
   reviewSession.finished = true;
   var results = reviewSession.results;
   var judged = Object.keys(results).length;
@@ -726,7 +727,10 @@ function finishReview(){
   queue = []; pos = 0; flipped = false;
   render();
   $("review-summary").scrollIntoView({ behavior: "smooth", block: "start" });
-  SH.track("review_complete", { judged: judged, correct: ok });
+  if (!alreadyFinished) {
+    SH.track("review_complete", { judged: judged, correct: ok });
+    SH.track("study_complete", { source: "review", total: judged, correct: ok });
+  }
 }
 function renderPhase2Dash(d){
   var wk = d.week, exp = d.exp;
@@ -954,6 +958,9 @@ function move(delta){
     // 1周完走（範囲ごとに1日1回 +5）
     var key = mode === "book" ? "book" : currentSet;
     var paid = SH.earn("complete", { key: key });
+    SH.trackOnceSession("study_complete",
+      { source: "wordbook", set_id: key, mode: mode, total: queue.length },
+      "paguo-juken-ga-study-complete-" + key + "-" + todayDayStr());
     msg(paid ? ("1周完走！ +" + paid + "コイン") : "1周完走しました");
     next = 0;
   }
@@ -962,9 +969,15 @@ function move(delta){
   saveResume();
   render();
 }
+var lastJudgeRef = null, lastJudgeAt = 0;
 function judge(known){
   var ref = curRef(); if (!ref) return;
+  var nowMs = Date.now();
+  if (nowMs - lastJudgeAt < 300) return; // 連打の二重判定防止（判定で次カードへ進むため時間で判定）
+  lastJudgeRef = ref; lastJudgeAt = nowMs;
   studyStarted = true;
+  if (SH.trackAnswer) SH.trackAnswer("wordbook", known,
+    { set_id: currentSet, subject: subjectNameOf(ref), mode: mode });
   srsJudge(ref, known);
   recordSubject(ref, "judge", known);
   if (mode === "review" && reviewSession) reviewSession.results[ref] = known;
@@ -999,7 +1012,9 @@ DATA.sets.forEach(function(s){
 sel.value = currentSet;
 sel.addEventListener("change", function(){ if (typeof disarmBulk === "function") disarmBulk(); currentSet = sel.value; pos = 0; flipped = false; buildQueue(); saveResume(); render(); });
 $("mode-all").addEventListener("click", function(){ mode = "all"; reviewSession = null; $("review-summary").style.display = "none"; pos = 0; flipped = false; buildQueue(); saveResume(); render(); });
-$("mode-book").addEventListener("click", function(){ mode = "book"; reviewSession = null; $("review-summary").style.display = "none"; pos = 0; flipped = false; buildQueue(); saveResume(); render(); });
+$("mode-book").addEventListener("click", function(){ mode = "book"; reviewSession = null; $("review-summary").style.display = "none"; pos = 0; flipped = false; buildQueue(); saveResume(); render();
+  if (WB.marks.length > 0) SH.trackOnceSession("wordbook_use",
+    { count: WB.marks.length, entry: "click" }, "paguo-juken-ga-wordbook-use"); });
 /* 一括追加・解除の確認は confirm() を使わない:
    スマホのアプリ内表示（プレビュー等）では confirm が表示されず
    自動でキャンセル扱いになり、ボタンが無反応になるため。
@@ -1034,6 +1049,8 @@ $("bulk-add").addEventListener("click", function(){
     if (WB.marks.indexOf(ref) < 0) { WB.marks.push(ref); added++; }
   });
   saveWB(); msg(added + "枚を追加しました（合計" + WB.marks.length + "枚）"); wbToast("★ " + added + "枚を単語帳に追加しました（合計" + WB.marks.length + "枚）"); render();
+  if (added > 0) SH.track("wordbook_create",
+    { source: "bulk", set_id: currentSet, count: added, total: WB.marks.length });
 });
 $("bulk-remove").addEventListener("click", function(){
   var set = setById[currentSet]; if (!set || !set.cards.length) { msg("このセットは準備中です"); return; }
@@ -1060,6 +1077,7 @@ $("bulk-remove").addEventListener("click", function(){
   $("wb-status-msg").appendChild(undo);
   render();
 });
+var lastCreateRef = null, lastCreateAt = 0;
 $("star-btn").addEventListener("click", function(ev){
   ev.stopPropagation();
   var ref = curRef(); if (!ref) return;
@@ -1067,6 +1085,11 @@ $("star-btn").addEventListener("click", function(ev){
   if (WB.marks.indexOf(ref) >= 0) { WB.marks = WB.marks.filter(function(r){ return r !== ref; }); added = false; }
   else { WB.marks.push(ref); added = true; }
   saveWB(); render();
+  if (added && !(ref === lastCreateRef && Date.now() - lastCreateAt < 1000)) {
+    lastCreateRef = ref; lastCreateAt = Date.now();
+    SH.track("wordbook_create",
+      { source: "star", set_id: currentSet, count: 1, total: WB.marks.length });
+  }
   wbToast(added ? "★ 単語帳に追加しました（合計" + WB.marks.length + "枚）"
                 : "単語帳から外しました（合計" + WB.marks.length + "枚）");
 });
@@ -1163,6 +1186,8 @@ else if (autoResumed) { var _ai = queue.indexOf(savedResume.ref); if (_ai >= 0) 
 render();
 renderResumeBanner();
 SH.trackOnceSession("wordbook_open", { set_id: currentSet, mode: mode, resumed: autoResumed ? 1 : 0 }, "paguo-juken-ga-wordbook-open");
+if (mode === "book" && WB.marks.length > 0) SH.trackOnceSession("wordbook_use",
+  { count: WB.marks.length, entry: "resume" }, "paguo-juken-ga-wordbook-use");
 document.getElementById("seek").addEventListener("input",function(){ if(!queue.length)return; pos=Math.min(queue.length-1,Math.max(0,parseInt(this.value,10)-1)); flipped=false; saveResume(); render(); });
 </script>
 </body>
