@@ -31,6 +31,14 @@
 .starbtn{position:absolute;top:10px;right:10px;background:#fff;color:#155e86;border:2px solid #1d7fb8;
   border-radius:999px;padding:6px 12px;font-size:.82rem;font-weight:700;cursor:pointer;z-index:2}
 .starbtn[aria-pressed="true"]{background:#155e86;color:#fff}
+.starbtn{padding:10px 16px;font-size:.95rem;box-shadow:0 2px 8px rgba(21,94,134,.25)}
+.wb-guide{background:#eef6fb;color:#1c2b36;border:2px solid #1d7fb8;border-radius:14px;padding:12px 16px;margin:12px 0}
+.wb-guide b{color:#155e86}
+.wb-guide ol{margin:6px 0 0;padding-left:1.4em}
+.wb-guide li{margin:3px 0}
+.wb-toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%) translateY(16px);background:#155e86;color:#fff;font-weight:800;border-radius:999px;padding:12px 22px;box-shadow:0 6px 20px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:999;max-width:92vw;text-align:center}
+.wb-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
 .arrowbtn{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:64px;border-radius:12px;
   background:#fff;color:#155e86;border:2px solid #1d7fb8;font-size:1.4rem;cursor:pointer;z-index:2}
 .arrowbtn.prev{left:4px}.arrowbtn.next{right:4px}
@@ -135,6 +143,9 @@ body.fs-lock{overflow:hidden;position:fixed;width:100%}
 <div class="wb-wrap">
 <p class="breadcrumb"><a href="../">トップ</a> ＞ <a href="about/">⭐︎自作単語帳</a> ＞ 学習する</p>
 <h1>⭐︎自作単語帳</h1>
+<section class="wb-guide" aria-label="カードの集め方">
+<b>カードの集め方：</b>覚えたいカードの右上「<b>☆ 単語帳に入れる</b>」を押すだけ（★に変われば追加完了）。「<b>★ 自作単語帳</b>」で集めたカードだけ復習できます。まとめて入れるなら「＋ このセットを全部単語帳に追加」。
+</section>
 
 <!-- 基本の形：入ったら1番上に学習画面 -->
 <div class="wb-status">
@@ -152,7 +163,7 @@ body.fs-lock{overflow:hidden;position:fixed;width:100%}
   <button class="btn sub" id="mode-all" aria-pressed="true">全カード</button>
   <button class="btn sub" id="mode-book" aria-pressed="false">★ 自作単語帳</button>
   <select id="set-select" aria-label="セットを選ぶ"></select>
-  <button class="btn sub" id="bulk-add">このセットを全部単語帳に追加</button>
+  <button class="btn sub" id="bulk-add">＋ このセットを全部単語帳に追加</button>
   <button class="btn sub" id="bulk-remove">このセットを全部単語帳から外す</button>
 </div>
 
@@ -161,7 +172,7 @@ body.fs-lock{overflow:hidden;position:fixed;width:100%}
   <button class="fs-cta" id="fs-cta">⛶ 全画面表示に切り替える</button>
   <p class="fs-note">全画面表示がおすすめです。集中して勉強できます</p>
   <div class="cardbox">
-    <button class="starbtn" id="star-btn" aria-pressed="false">☆（自作単語帳に入れる）</button>
+    <button class="starbtn" id="star-btn" aria-pressed="false">☆ 単語帳に入れる</button>
     <button class="arrowbtn prev" id="prev-btn" aria-label="前のカードへ">‹</button>
     <div class="flashcard" id="flashcard" role="button" tabindex="0" aria-label="カード。タップで表裏が切り替わります"></div>
     <button class="arrowbtn next" id="next-btn" aria-label="次のカードへ">›</button>
@@ -398,11 +409,12 @@ function render(){
   renderBookList();
   $("mode-all").setAttribute("aria-pressed", mode === "all" ? "true" : "false");
   $("mode-book").setAttribute("aria-pressed", mode === "book" ? "true" : "false");
+  $("mode-book").textContent = "★ 自作単語帳（" + WB.marks.length + "枚）";
   var ref = curRef();
   var cardEl = $("flashcard");
   if (!ref) {
     cardEl.innerHTML = '<div class="empty"><p>' +
-      (mode === "book" ? "自作単語帳はまだ空です。カード右上の☆で集めてください。"
+      (mode === "book" ? "自作単語帳はまだ空です。「全カード」に戻って、覚えたいカードの右上「☆ 単語帳に入れる」を押すと、ここに集まります。"
                        : "このセットは準備中です。") + "</p></div>";
     $("count").textContent = "0 / 0 枚";
     
@@ -421,7 +433,7 @@ function render(){
   var marked = WB.marks.indexOf(ref) >= 0;
   var star = $("star-btn");
   star.setAttribute("aria-pressed", marked ? "true" : "false");
-  star.textContent = marked ? "★（自作単語帳から外す）" : "☆（自作単語帳に入れる）";
+  star.textContent = marked ? "★ 入っています（外す）" : "☆ 単語帳に入れる";
   if (!flipped) {
     cardEl.innerHTML = '<p class="setname">' + item.set.title + '</p>'
       + '<p class="front">' + sideHtml(item.card, !document.getElementById('reverse-chk').checked) + '</p>'
@@ -440,11 +452,20 @@ function render(){
   else { kb.textContent = "解説はこちら（準備中）"; kb.disabled = true; }
 }
 function msg(t){ $("wb-status-msg").textContent = t; }
+var wbToastTimer = null;
+function wbToast(text){
+  var t = document.getElementById("wb-toast");
+  if (!t) { t = document.createElement("div"); t.id = "wb-toast"; t.className = "wb-toast"; t.setAttribute("aria-live","polite"); document.body.appendChild(t); }
+  t.textContent = text; t.classList.add("show");
+  clearTimeout(wbToastTimer);
+  wbToastTimer = setTimeout(function(){ t.classList.remove("show"); }, 2200);
+}
+
 var openBookGroups = {};
 function renderBookList(){
   var refs = WB.marks.filter(function(r){ return resolve(r); });
   $("book-list-summary").textContent = refs.length === 0
-    ? "まだカードが入っていません。カード右上の☆で集めてください。"
+    ? "まだカードが入っていません。上のカードの右上「☆ 単語帳に入れる」を押すか、「＋ このセットを全部単語帳に追加」でまとめて入れてください。"
     : "全" + refs.length + "枚。科目・セットごとに分かれています。見たい分類のボタンを押すと開きます。";
   var wrap = $("book-list"); wrap.innerHTML = "";
   var groups = [], byGroup = {};
@@ -560,7 +581,7 @@ function paintBulkButtons(){
   var add = $("bulk-add"), rem = $("bulk-remove");
   if (!add || !rem) return;
   add.textContent = (bulkArm && bulkArm.kind === "add")
-    ? "もう一度押すと" + bulkArm.count + "枚を追加" : "このセットを全部単語帳に追加";
+    ? "もう一度押すと" + bulkArm.count + "枚を追加" : "＋ このセットを全部単語帳に追加";
   rem.textContent = (bulkArm && bulkArm.kind === "remove")
     ? "もう一度押すと" + bulkArm.count + "枚を外す" : "このセットを全部単語帳から外す";
 }
@@ -584,7 +605,7 @@ $("bulk-add").addEventListener("click", function(){
     var ref = currentSet + ":" + c.n;
     if (WB.marks.indexOf(ref) < 0) { WB.marks.push(ref); added++; }
   });
-  saveWB(); msg(added + "枚を追加しました（合計" + WB.marks.length + "枚）"); render();
+  saveWB(); msg(added + "枚を追加しました（合計" + WB.marks.length + "枚）"); wbToast("★ " + added + "枚を単語帳に追加しました（合計" + WB.marks.length + "枚）"); render();
 });
 $("bulk-remove").addEventListener("click", function(){
   var set = setById[currentSet]; if (!set || !set.cards.length) { msg("このセットは準備中です"); return; }
@@ -614,9 +635,12 @@ $("bulk-remove").addEventListener("click", function(){
 $("star-btn").addEventListener("click", function(ev){
   ev.stopPropagation();
   var ref = curRef(); if (!ref) return;
-  if (WB.marks.indexOf(ref) >= 0) WB.marks = WB.marks.filter(function(r){ return r !== ref; });
-  else WB.marks.push(ref);
+  var added;
+  if (WB.marks.indexOf(ref) >= 0) { WB.marks = WB.marks.filter(function(r){ return r !== ref; }); added = false; }
+  else { WB.marks.push(ref); added = true; }
   saveWB(); render();
+  wbToast(added ? "★ 単語帳に追加しました（合計" + WB.marks.length + "枚）"
+                : "単語帳から外しました（合計" + WB.marks.length + "枚）");
 });
 $("flashcard").addEventListener("click", flip);
 $("flashcard").addEventListener("keydown", function(e){ if (e.key === "Enter" || e.key === " ") { e.preventDefault(); flip(); } });
