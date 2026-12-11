@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>実戦演習（四択・穴埋め・制限時間）｜ぱぐおと受験</title>
-<meta name="description" content="受験対策の単語カード30,000枚以上から、四択・穴埋め・制限時間付きの実戦演習が無料・登録不要でできます。科目を選んで出題し、間違えたカードだけの復習と科目別の弱点確認までできます。">
+<title>実戦演習・模擬問題（四択・穴埋め・本番時間）｜ぱぐおと受験</title>
+<meta name="description" content="受験対策の単語カード30,000枚以上から、四択・穴埋め・制限時間付きの実戦演習と、共通テスト本番時間に合わせた模擬問題・総合演習が無料・登録不要でできます。間違えたカードの復習と大問・分野別の弱点確認までできます。">
 <link rel="stylesheet" href="../../style.css?v=20261211a">
 <style>
 .pr-wrap{max-width:640px;margin:0 auto;padding:16px 16px 56px}
@@ -61,6 +61,17 @@
 .wrong-item.ans{font-size:.92rem;color:var(--muted)}
 .hist-item{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;border-bottom:1px solid var(--border);padding:8px 0;font-size:.95rem}
 .hidden{display:none!important}
+.mock-select{font-size:1rem;padding:10px;border-radius:10px;border:1px solid var(--border);background:var(--surface);color:var(--ink);max-width:100%}
+.blueprint{background:#f2f8fc;color:#1c2b36;border:1px solid #b9d9ec;border-radius:12px;padding:12px 14px;margin:10px 0;line-height:1.8}
+.blueprint ul{margin:4px 0;padding-left:1.3em}
+.qnav{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.qnav button{min-width:42px;padding:8px 4px;border-radius:10px;border:2px solid var(--border);background:var(--surface);color:var(--ink);font-weight:700;cursor:pointer}
+.qnav button.answered{background:#eef6fb;color:#1c2b36;border-color:#1d7fb8}
+.qnav button.marked{box-shadow:inset 0 -4px 0 #e8a13a}
+.qnav button.current{outline:3px solid #155e86;outline-offset:1px}
+.choicebtn.selected{background:#eef6fb;color:#1c2b36;border-color:#1d7fb8}
+.markbtn[aria-pressed="true"]{background:#fdf3e0;color:#6b4a08;border-color:#e8a13a}
+.mock-meta{text-align:center;font-weight:700;line-height:1.8}
 @media (prefers-color-scheme:dark){
 .modecard:has(input:checked),.setchip:has(input:checked){background:#1d3042;color:#e8f1f7}
 .modecard:has(input:checked) small{color:#a7bccb}
@@ -72,14 +83,18 @@
 .feedback.ok{background:#173d24;color:#c9f2d4}
 .feedback.ng{background:#4a1d1d;color:#ffd7d7}
 .feedback a{color:#8fd0f5}
+.blueprint{background:#1a242e;color:#e8f1f7;border-color:#2c4a5e}
+.qnav button.answered{background:#1d3042;color:#e8f1f7}
+.choicebtn.selected{background:#1d3042;color:#e8f1f7}
+.markbtn[aria-pressed="true"]{background:#4a3a14;color:#ffe1a8}
 }
 </style>
 <meta name="theme-color" content="#155e86">
 <link rel="canonical" href="https://juken.pug-o.jp/wordbook/practice/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ぱぐおと受験">
-<meta property="og:title" content="実戦演習（四択・穴埋め・制限時間）｜ぱぐおと受験">
-<meta property="og:description" content="受験対策の単語カード30,000枚以上から、四択・穴埋め・制限時間付きの実戦演習が無料・登録不要でできます。間違えたカードだけの復習と科目別の弱点確認までできます。">
+<meta property="og:title" content="実戦演習・模擬問題（四択・穴埋め・本番時間）｜ぱぐおと受験">
+<meta property="og:description" content="受験対策の単語カード30,000枚以上から、四択・穴埋めの実戦演習と本番時間の模擬問題・総合演習が無料・登録不要でできます。間違えたカードの復習と弱点確認までできます。">
 <meta property="og:url" content="https://juken.pug-o.jp/wordbook/practice/">
 <meta property="og:image" content="https://juken.pug-o.jp/images/ogp.png?v=20261211d">
 <meta property="og:image:width" content="1200">
@@ -109,8 +124,8 @@ gtag('config', 'G-669BYPTSKL');
 <main>
 <div class="pr-wrap">
 <p class="breadcrumb"><a href="../../">トップ</a> ＞ <a href="../">⭐︎自作単語帳</a> ＞ 実戦演習</p>
-<h1>実戦演習</h1>
-<p class="lead">単語カード30,000枚以上の中から、科目を選んで四択・穴埋め・制限時間付きで試せます。覚えたつもりを、答えて確かめるための演習です。無料・登録不要で、記録はこの端末の中だけに残ります。</p>
+<h1>実戦演習・模擬問題</h1>
+<p class="lead">単語カード30,000枚以上の中から、科目を選んで四択・穴埋め・制限時間付きで試せます。模擬問題は共通テストの本番時間に合わせた制限時間（短縮版は半分）で、見直しマークや大問・分野別の結果まで確認できます。無料・登録不要で、記録はこの端末の中だけに残ります。</p>
 
 <section id="setup" aria-label="演習の設定">
 <div class="pr-panel">
@@ -119,10 +134,12 @@ gtag('config', 'G-669BYPTSKL');
 <label class="modecard"><input type="radio" name="mode" value="choice" checked><b>四択</b><small>用語を見て、意味・説明を4つから選ぶ</small></label>
 <label class="modecard"><input type="radio" name="mode" value="cloze"><b>穴埋め</b><small>例文や説明の空欄に入る用語を4つから選ぶ</small></label>
 <label class="modecard"><input type="radio" name="mode" value="jissen"><b>実戦（制限時間）</b><small>四択と穴埋めの混合。1問ごとに制限時間つき</small></label>
+<label class="modecard"><input type="radio" name="mode" value="mock"><b>模擬問題</b><small>1科目を本番時間（または半分の短縮版）で通して解く。見直しマーク・自動提出つき</small></label>
+<label class="modecard"><input type="radio" name="mode" value="composite"><b>総合演習</b><small>受験科目を横断して出題。科目ごとに大問として結果が見える</small></label>
 </div>
 </div>
 
-<div class="pr-panel">
+<div class="pr-panel" id="set-panel">
 <h2>2. 科目を選ぶ</h2>
 <div class="pr-row">
 <button type="button" class="btn sub" id="sets-all">全て選択</button>
@@ -133,7 +150,7 @@ gtag('config', 'G-669BYPTSKL');
 <p class="pr-note">発展範囲のカードと、2027年度の出題範囲外のカードは、既定では出題しません。</p>
 </div>
 
-<div class="pr-panel">
+<div class="pr-panel" id="count-panel">
 <h2>3. 出題のしかた</h2>
 <div class="pr-row">
 <label for="q-count">問題数</label>
@@ -146,14 +163,39 @@ gtag('config', 'G-669BYPTSKL');
 <label><input type="radio" name="source" value="weak-first"> 苦手優先</label>
 <label><input type="radio" name="source" value="weak-only"> 苦手だけ</label>
 </div>
-<p class="pr-note" id="weak-info">「苦手」は、⭐︎自作単語帳で「まだ」と判定したカードと、苦手に設定したカードです（記録は読み取るだけで、単語帳側は変更しません）。</p>
+<p class="pr-note" id="weak-info">「苦手」は、⭐︎自作単語帳で「まだ」と判定したカードと、苦手に設定したカードです（この画面では読み取るだけです。単語帳へ追加するのは結果画面でボタンを押したときだけです）。</p>
 <button type="button" class="startbtn" id="start-btn">演習をはじめる</button>
 <p class="pr-msg" id="setup-msg" aria-live="polite"></p>
+</div>
+
+<div class="pr-panel hidden" id="mock-panel">
+<h2 id="mock-panel-title">2. 模擬問題の設定</h2>
+<div id="mock-single">
+<div class="pr-row">
+<label for="mock-subject">科目</label>
+<select id="mock-subject" class="mock-select"></select>
+</div>
+<div id="mock-special"></div>
+</div>
+<div id="mock-multi" class="hidden">
+<p class="pr-note">受験科目を選んでください（2〜10科目）。⭐︎自作単語帳で受験科目を設定している場合は、その科目が最初から選ばれています。</p>
+<div class="setlist" id="composite-subjects"></div>
+</div>
+<div class="radio-line" role="radiogroup" aria-label="制限時間">
+<label><input type="radio" name="mock-variant" value="full" checked> 本番時間</label>
+<label><input type="radio" name="mock-variant" value="half"> 短縮版（時間・問題数とも半分）</label>
+</div>
+<div class="blueprint" id="mock-blueprint" aria-live="polite"></div>
+<p class="pr-note">出題は単語カードからの四択です。本番の文章・資料問題そのものの再現ではなく、知識の定着と時間配分を確かめるための演習です。英語はリーディング相当の80分で、リスニングは含みません。</p>
+<button type="button" class="startbtn" id="mock-start-btn">模擬問題をはじめる</button>
+<p class="pr-msg" id="mock-msg" aria-live="polite"></p>
 </div>
 
 <div class="pr-panel" id="history-panel">
 <h2>直近の記録</h2>
 <div id="history-list"><p class="pr-note">まだ記録がありません。演習を終えると、ここに直近20回まで残ります。</p></div>
+<h3>模擬問題・総合演習の記録</h3>
+<div id="mock-history-list"><p class="pr-note">まだ記録がありません。模擬問題を終えると、ここに直近20回まで残ります。</p></div>
 </div>
 </section>
 
@@ -164,8 +206,12 @@ gtag('config', 'G-669BYPTSKL');
 <div class="q-text" id="q-text"></div>
 <div class="choices" id="choices"></div>
 <div class="feedback hidden" id="feedback" aria-live="polite"></div>
+<div class="qnav hidden" id="qnav" aria-label="設問一覧"></div>
 <div class="pr-row">
+<button type="button" class="btn sub hidden" id="prev-btn">前の問題へ</button>
+<button type="button" class="btn sub markbtn hidden" id="mark-btn" aria-pressed="false">見直しマーク</button>
 <button type="button" class="btn hidden" id="next-btn">次の問題へ</button>
+<button type="button" class="btn hidden" id="submit-btn">提出する</button>
 <button type="button" class="btn sub" id="quit-btn">演習を終える</button>
 </div>
 </section>
@@ -175,14 +221,18 @@ gtag('config', 'G-669BYPTSKL');
 <h2>結果</h2>
 <p class="score-big" id="score-big"></p>
 <p id="score-sub" style="text-align:center"></p>
+<p class="mock-meta hidden" id="mock-meta"></p>
 <p class="pr-note">この正答率は、単語カードの定着度を確かめるためのものです。共通テスト本番の得点や合否を予測するものではありません。本番では文章や資料を読んで答える問題が中心になるため、ここで間違えたカードを単語帳と解説で復習するのが近道です。</p>
 <div class="pr-row">
 <button type="button" class="btn" id="retry-wrong-btn">間違えたカードだけ復習する</button>
+<button type="button" class="btn sub" id="add-wrong-btn">間違えたカードを単語帳に追加</button>
 <button type="button" class="btn sub" id="back-setup-btn">設定に戻る</button>
 </div>
+<p class="pr-note" id="add-wrong-msg" aria-live="polite"></p>
 </div>
 <div class="pr-panel">
-<h2>科目別の内訳（弱点の目安）</h2>
+<h2>内訳（弱点の目安）</h2>
+<div id="by-section"></div>
 <div id="by-subject"></div>
 <div id="by-field"></div>
 </div>
@@ -196,7 +246,8 @@ gtag('config', 'G-669BYPTSKL');
 <h2>使い方と出題のしくみ</h2>
 <p>四択は、用語の意味・説明を同じ科目のカードから自動で集めた選択肢で問います。説明が長すぎて選択肢にしにくいカードや、計算・グラフ読み取り中心のカードは四択の対象から外しています。穴埋めは、例文の中に用語がそのまま現れるカードを優先し、例文が使えない科目では説明文を手がかりに空欄の用語を選ぶ形にしています。無理な自動生成はせず、出題に適したカードだけを使います。</p>
 <p>実戦モードは四択と穴埋めの混合で、1問ごとに制限時間が付きます。時間切れは不正解として記録されます。結果画面では科目別の正答率と間違えたカードの一覧が見られ、そのまま間違えたカードだけをもう一度解けます。</p>
-<p>単語カードそのものの学習は <a href="../">⭐︎自作単語帳</a> で、○×形式の確認は <a href="../../drill/">実践ドリル</a> でできます。演習の記録はこの端末のブラウザ内にだけ保存され、単語帳の学習記録は変更しません。</p>
+<p>模擬問題は、科目ごとの本番時間（国語90分、英語リーディングと外国語筆記80分、数学①②各70分、地歴公民・理科・情報は1科目60分。大学入試センター公表の令和9年度時間割に基づきます）を制限時間とし、短縮版では時間・問題数とも半分になります。大問構成と分野配分は科目ごとの設計（ブループリント）に沿って単語カードから四択を自動生成し、単元が偏らないよう配分します。数学Ⅱ・B・Cは選択分野3つ、理科基礎は2分野、地理総合・歴史総合・公共は2つの出題範囲を選べます。総合演習は受験科目を横断し、1科目10問（短縮版は5問）で、制限時間は本番時間に比例して配分します。解答中は設問の行き来と見直しマークができ、時間切れで自動提出されます。結果の得点は1問1点の「この演習の得点」で、本番の得点を予測するものではありません。間違えた設問のカードは、その場で復習したり、⭐︎自作単語帳へ追加したりできます。</p>
+<p>単語カードそのものの学習は <a href="../">⭐︎自作単語帳</a> で、○×形式の確認は <a href="../../drill/">実践ドリル</a> でできます。演習と模擬問題の記録はこの端末のブラウザ内にだけ保存されます。単語帳の学習記録を変更するのは、結果画面で「単語帳に追加」を押したときだけです。</p>
 </section>
 </div>
 </main>
@@ -217,11 +268,14 @@ gtag('config', 'G-669BYPTSKL');
 
 <script src="../../shared.js"></script>
 <script src="../wordbook-data.js?v=20261212c"></script>
+<script src="../books.js"></script>
 <script>
 "use strict";
-/* 実戦演習（四択・穴埋め・制限時間）
-既存キー paguo-juken-wordbook-v1 は読み取りのみ（苦手判定）。
-結果は新規キー paguo-juken-practice-v1 に直近20回だけ保存する。 */
+/* 実戦演習（四択・穴埋め・制限時間）＋模擬問題・総合演習
+既存キー paguo-juken-wordbook-v1 は苦手・受験科目の読み取りと、
+結果画面で「単語帳に追加」を押したときだけ marks/books へ追加する。
+実戦演習の結果は paguo-juken-practice-v1、模擬問題・総合演習の結果は
+新規キー paguo-juken-mock-v1 に、それぞれ直近20回だけ保存する。 */
 /*LOGIC-START*/
 var PracticeLogic = (function(){
 function norm(s){ return String(s == null? "": s).replace(/[\s　]+/g, "").replace(/[。、・，,.；;：:「」『』（）()\[\]!！?？~〜\-ー]/g, "").toLowerCase();}
@@ -415,9 +469,234 @@ questions.push(q);
 }
 return questions;
 }
+
+/* ===== 模擬問題・総合演習（第4段階） =====
+制限時間は大学入試センター公表の令和9年度時間割（本番時間）。
+短縮版は時間・問題数とも半分。大問/分野配分はブループリントで定義し、
+単語カードから四択を自動生成する。得点は1問1点の演習内得点のみ。 */
+function genericSections(n){
+var out = [];
+for (var i = 0; i < n; i++) out.push({ name: "第" + (i + 1) + "問", share: 1});
+return out;
+}
+var MOCK_SUBJECTS = [
+{ id: "kokugo", name: "国語", sets: ["kyotsu-kokugo"], fullMinutes: 90, fullQuestions: 60, sections: genericSections(5)},
+{ id: "chiri", name: "地理総合・地理探究", sets: ["kyotsu-chiri"], fullMinutes: 60, fullQuestions: 40, sections: genericSections(5)},
+{ id: "nihonshi", name: "歴史総合・日本史探究", sets: ["kyotsu-nihonshi"], fullMinutes: 60, fullQuestions: 40, sections: genericSections(5)},
+{ id: "sekaishi", name: "歴史総合・世界史探究", sets: ["kyotsu-sekaishi"], fullMinutes: 60, fullQuestions: 40, sections: genericSections(5)},
+{ id: "rinri", name: "公共・倫理", sets: ["kyotsu-rinri"], fullMinutes: 60, fullQuestions: 40, sections: genericSections(5)},
+{ id: "seikei", name: "公共・政治経済", sets: ["kyotsu-seikei"], fullMinutes: 60, fullQuestions: 40, sections: genericSections(5)},
+{ id: "chireki", name: "地理総合・歴史総合・公共", sets: ["kyotsu-chireki-koumin"], fullMinutes: 60, fullQuestions: 40,
+choose: { count: 2, label: "出題範囲を2つ選ぶ（本番と同じ）", options: [
+{ id: "chiri-sogo", name: "地理総合", share: 1, prefixes: ["地理"]},
+{ id: "rekishi-sogo", name: "歴史総合", share: 1, prefixes: ["日本史", "世界史"]},
+{ id: "koumin", name: "公共", share: 1, prefixes: ["公共・倫理", "公共・政治経済", "公共", "公民", "倫理"]}]}},
+{ id: "sugaku1", name: "数学Ⅰ", sets: ["kyotsu-sugaku1"], fullMinutes: 70, fullQuestions: 50, sections: genericSections(5)},
+{ id: "sugaku1a", name: "数学Ⅰ・数学A", sets: ["kyotsu-sugaku1a"], fullMinutes: 70, fullQuestions: 50, sections: [
+{ name: "数学Ⅰ", share: 50, fields: ["数学Ⅰ"]},
+{ name: "数学A・場合の数と確率", share: 25, fields: ["数学A・場合の数と確率", "数学A・場合の数と確率/図形の性質"]},
+{ name: "数学A・図形の性質", share: 25, fields: ["数学A・図形の性質"]}]},
+{ id: "sugaku2bc", name: "数学Ⅱ・数学B・数学C", sets: ["kyotsu-sugaku2bc"], fullMinutes: 70, fullQuestions: 50,
+baseSections: [ { name: "数学Ⅱ（必答）", share: 55, fields: ["数学Ⅱ（必答）"]}],
+choose: { count: 3, label: "数学B・Cの選択分野を3つ選ぶ（本番と同じ）", options: [
+{ id: "suretsu", name: "数列", share: 15, fields: ["数列"]},
+{ id: "tokei", name: "統計的な推測", share: 15, fields: ["統計的な推測"]},
+{ id: "vector", name: "ベクトル", share: 15, fields: ["ベクトル"]},
+{ id: "kyokusen", name: "平面上の曲線と複素数平面", share: 15, fields: ["平面上の曲線と複素数平面"]}]}},
+{ id: "rikakiso", name: "理科基礎", sets: ["kyotsu-butsuri-kiso", "kyotsu-kagaku-kiso", "kyotsu-seibutsu-kiso", "kyotsu-chigaku-kiso"],
+fullMinutes: 60, fullQuestions: 40,
+choose: { count: 2, label: "基礎分野を2つ選ぶ（本番と同じ）", options: [
+{ id: "butsuri-kiso", name: "物理基礎", share: 1, sets: ["kyotsu-butsuri-kiso"]},
+{ id: "kagaku-kiso", name: "化学基礎", share: 1, sets: ["kyotsu-kagaku-kiso"]},
+{ id: "seibutsu-kiso", name: "生物基礎", share: 1, sets: ["kyotsu-seibutsu-kiso"]},
+{ id: "chigaku-kiso", name: "地学基礎", share: 1, sets: ["kyotsu-chigaku-kiso"]}]}},
+{ id: "butsuri", name: "物理", sets: ["kyotsu-butsuri"], fullMinutes: 60, fullQuestions: 40, sections: genericSections(5)},
+{ id: "kagaku", name: "化学", sets: ["kyotsu-kagaku"], fullMinutes: 60, fullQuestions: 40, sections: genericSections(5)},
+{ id: "seibutsu", name: "生物", sets: ["kyotsu-seibutsu"], fullMinutes: 60, fullQuestions: 40, sections: genericSections(5)},
+{ id: "chigaku", name: "地学", sets: ["kyotsu-chigaku"], fullMinutes: 60, fullQuestions: 40, sections: genericSections(5)},
+{ id: "eigo", name: "英語（リーディング）", sets: ["kyotsu-eigo-s", "kyotsu-eigo-a", "kyotsu-eigo-b", "kyotsu-eigo-c", "kyotsu-eigo-hojo", "kyotsu-eigo-theme", "kyotsu-eigo-jukugo"],
+fullMinutes: 80, fullQuestions: 60, sections: [
+{ name: "英単語Sランク", share: 25, sets: ["kyotsu-eigo-s"]},
+{ name: "英単語Aランク", share: 25, sets: ["kyotsu-eigo-a"]},
+{ name: "英単語Bランク", share: 15, sets: ["kyotsu-eigo-b"]},
+{ name: "英単語Cランク", share: 10, sets: ["kyotsu-eigo-c"]},
+{ name: "熟語・文法", share: 20, sets: ["kyotsu-eigo-jukugo"]},
+{ name: "補助・テーマ", share: 5, sets: ["kyotsu-eigo-hojo", "kyotsu-eigo-theme"]}]},
+{ id: "doitsugo", name: "ドイツ語（筆記）", sets: ["kyotsu-doitsugo"], fullMinutes: 80, fullQuestions: 60, sections: genericSections(5)},
+{ id: "furansugo", name: "フランス語（筆記）", sets: ["kyotsu-furansugo"], fullMinutes: 80, fullQuestions: 60, sections: genericSections(5)},
+{ id: "chugokugo", name: "中国語（筆記）", sets: ["kyotsu-chugokugo"], fullMinutes: 80, fullQuestions: 60, sections: genericSections(5)},
+{ id: "kankokugo", name: "韓国語（筆記）", sets: ["kyotsu-kankokugo"], fullMinutes: 80, fullQuestions: 60, sections: genericSections(5)},
+{ id: "joho", name: "情報Ⅰ", sets: ["kyotsu-joho"], fullMinutes: 60, fullQuestions: 40, sections: genericSections(5)}
+];
+var mockSubjectById = {};
+MOCK_SUBJECTS.forEach(function(m){ mockSubjectById[m.id] = m;});
+/* variant: full（本番時間）/ half（時間・問題数とも半分） */
+function mockPlan(subject, variant, chosenIds){
+var half = variant === "half";
+var sections = (subject.baseSections || []).concat(subject.sections || []);
+if (subject.choose){
+var chosen = subject.choose.options.filter(function(o){
+return!chosenIds || chosenIds.indexOf(o.id) >= 0;
+});
+sections = sections.concat(chosen);
+}
+var totalQuestions = half? Math.ceil(subject.fullQuestions / 2): subject.fullQuestions;
+var counts = allocateCounts(sections.map(function(x){ return x.share;}), totalQuestions);
+return { subjectId: subject.id, subjectName: subject.name, variant: half? "half": "full",
+limitSec: (half? subject.fullMinutes / 2: subject.fullMinutes) * 60,
+totalQuestions: totalQuestions,
+sections: sections.map(function(x, i){
+var c = {}; for (var k in x) c[k] = x[k]; c.count = counts[i]; return c;
+})};
+}
+/* 最大剰余法で配分（合計は必ず total） */
+function allocateCounts(shares, total){
+var sum = shares.reduce(function(a, b){ return a + b;}, 0) || 1;
+var raw = shares.map(function(x){ return x / sum * total;});
+var counts = raw.map(function(x){ return Math.floor(x);});
+var rest = total - counts.reduce(function(a, b){ return a + b;}, 0);
+var order = raw.map(function(x, i){ return { i: i, frac: x - Math.floor(x)};})
+.sort(function(a, b){ return b.frac - a.frac || a.i - b.i;});
+for (var k = 0; k < rest; k++) counts[order[k % order.length].i]++;
+return counts;
+}
+var SET_FIELD_LABEL = { "kyotsu-eigo-s": "英単語Sランク", "kyotsu-eigo-a": "英単語Aランク",
+"kyotsu-eigo-b": "英単語Bランク", "kyotsu-eigo-c": "英単語Cランク",
+"kyotsu-eigo-hojo": "補助・テーマ", "kyotsu-eigo-theme": "補助・テーマ",
+"kyotsu-eigo-jukugo": "熟語・文法"};
+function fieldLabel(set, card){
+if (card.field) return card.field;
+if (SET_FIELD_LABEL[set.id]) return SET_FIELD_LABEL[set.id];
+var b = String(card.back || ""); var m = (b.charAt(0) === "【" && b.indexOf("】") > 1) ? [null, b.slice(1, b.indexOf("】"))] : null;
+if (m) return m[1];
+return set.subject || set.title;
+}
+function sectionMatches(section, set, card){
+if (section.sets && section.sets.indexOf(set.id) < 0) return false;
+if (section.fields && section.fields.indexOf(card.field || "") < 0) return false;
+if (section.prefixes){
+var b = String(card.back || ""); var m = (b.charAt(0) === "【" && b.indexOf("】") > 1) ? [null, b.slice(1, b.indexOf("】"))] : null;
+if (!m || section.prefixes.indexOf(m[1]) < 0) return false;
+}
+return true;
+}
+/* 解説ページ（単元クラスタ）が偏らないよう、ページ単位でラウンドロビンに並べる */
+function stratifiedOrder(pool, rng){
+var byPage = {}, pages = [];
+pool.forEach(function(p){
+var page = p.card.kaisetsu? p.card.kaisetsu.split("#")[0]: p.set.id;
+if (!byPage[page]){ byPage[page] = []; pages.push(page);}
+byPage[page].push(p);
+});
+pages = shuffle(pages, rng);
+pages.forEach(function(pg){ byPage[pg] = shuffle(byPage[pg], rng);});
+var out = [], round = 0, added = true;
+while (added){
+added = false;
+for (var i = 0; i < pages.length; i++){
+var list = byPage[pages[i]];
+if (round < list.length){ out.push(list[round]); added = true;}
+}
+round++;
+}
+return out;
+}
+/* ブループリントに沿って四択を生成。setsById: id -> set。
+opts: {rng, chosenIds}。作れない設問は同科目プールから補い、総数を保つ */
+function buildMock(setsById, subjectId, variant, opts){
+opts = opts || {};
+var rng = opts.rng || Math.random;
+var subject = mockSubjectById[subjectId];
+if (!subject) return null;
+var plan = mockPlan(subject, variant, opts.chosenIds);
+var sets = subject.sets.map(function(id){ return setsById[id];}).filter(Boolean);
+var pool = buildPool(sets, "choice");
+var usedRef = {}, usedFront = {}, questions = [];
+function take(candidates, count, sectionName){
+var ordered = stratifiedOrder(candidates, rng), got = 0;
+for (var i = 0; i < ordered.length && got < count; i++){
+var e = ordered[i], nf = norm(e.card.front);
+if (usedRef[e.ref] || usedFront[nf]) continue;
+var q = makeQuestion(e.set, e.card, "choice", rng);
+if (!q) continue;
+usedRef[e.ref] = 1; usedFront[nf] = 1;
+q.section = sectionName;
+q.fieldLabel = fieldLabel(e.set, e.card);
+questions.push(q); got++;
+}
+return got;
+}
+plan.sections.forEach(function(section){
+var candidates = pool.filter(function(p){ return sectionMatches(section, p.set, p.card);});
+var got = take(candidates, section.count, section.name);
+if (got < section.count) take(pool, section.count - got, section.name);
+});
+return { kind: "mock", subjectId: subject.id, subjectName: subject.name,
+variant: plan.variant, limitSec: plan.limitSec,
+blueprint: plan.sections.map(function(x){ return { name: x.name, count: x.count};}),
+questions: questions};
+}
+/* 総合演習: 受験科目横断。1科目10問（短縮版5問）、制限時間は本番時間に比例配分。
+科目が大問になる。選択分野のある科目は全分野から分散出題する */
+function buildComposite(setsById, subjectIds, variant, opts){
+opts = opts || {};
+var rng = opts.rng || Math.random;
+var half = variant === "half";
+var perSubject = half? 5: 10;
+var questions = [], blueprint = [], limitSec = 0, names = [];
+(subjectIds || []).forEach(function(id){
+var subject = mockSubjectById[id];
+if (!subject) return;
+var sets = subject.sets.map(function(x){ return setsById[x];}).filter(Boolean);
+var pool = buildPool(sets, "choice");
+var usedRef = {}, usedFront = {}, got = 0;
+var ordered = stratifiedOrder(pool, rng);
+for (var i = 0; i < ordered.length && got < perSubject; i++){
+var e = ordered[i], nf = norm(e.card.front);
+if (usedRef[e.ref] || usedFront[nf]) continue;
+var q = makeQuestion(e.set, e.card, "choice", rng);
+if (!q) continue;
+usedRef[e.ref] = 1; usedFront[nf] = 1;
+q.section = subject.name;
+q.fieldLabel = fieldLabel(e.set, e.card);
+questions.push(q); got++;
+}
+if (got){
+names.push(subject.name);
+blueprint.push({ name: subject.name, count: got});
+limitSec += Math.round(subject.fullMinutes * 60 * perSubject / subject.fullQuestions);
+}
+});
+return { kind: "composite", subjectId: null, subjectName: "総合演習（" + names.join("・") + "）",
+subjectIds: (subjectIds || []).slice(), variant: half? "half": "full",
+limitSec: limitSec, blueprint: blueprint, questions: questions};
+}
+/* 採点。answers: 選択肢index配列（-1=未回答）。得点は1問1点の演習内得点 */
+function scoreMock(questions, answers){
+var correct = 0, wrongRefs = [], bySection = {}, byField = {}, sectionOrder = [], fieldOrder = [];
+function bump(map, order, name, ok){
+if (!name) return;
+if (!map[name]){ map[name] = { name: name, total: 0, correct: 0}; order.push(name);}
+map[name].total++; if (ok) map[name].correct++;
+}
+questions.forEach(function(q, i){
+var ok = answers[i] === q.answerIndex;
+if (ok) correct++; else wrongRefs.push(q.ref);
+bump(bySection, sectionOrder, q.section, ok);
+bump(byField, fieldOrder, q.fieldLabel || q.field, ok);
+});
+return { total: questions.length, correct: correct,
+rate: questions.length? Math.round(correct / questions.length * 100): 0,
+wrongRefs: wrongRefs,
+bySection: sectionOrder.map(function(k){ return bySection[k];}),
+byField: fieldOrder.map(function(k){ return byField[k];})};
+}
 return { norm: norm, coreText: coreText, firstSentence: firstSentence, examplePart: examplePart,
 baseEligible: baseEligible, choiceEligible: choiceEligible, clozeType: clozeType,
-buildPool: buildPool, buildSession: buildSession, makeQuestion: makeQuestion};
+buildPool: buildPool, buildSession: buildSession, makeQuestion: makeQuestion,
+MOCK_SUBJECTS: MOCK_SUBJECTS, mockSubjectById: mockSubjectById, mockPlan: mockPlan,
+allocateCounts: allocateCounts, fieldLabel: fieldLabel, buildMock: buildMock,
+buildComposite: buildComposite, scoreMock: scoreMock};
 })();
 /*LOGIC-END*/
 if (typeof window!== "undefined") window.JukenPracticeLogic = PracticeLogic;
@@ -425,7 +704,8 @@ if (typeof window!== "undefined") window.JukenPracticeLogic = PracticeLogic;
 (function(){
 var DATA = window.JUKEN_WORDBOOK_DATA || { sets: []};
 var WB_KEY = "paguo-juken-wordbook-v1"; /* 読み取りのみ */
-var PR_KEY = "paguo-juken-practice-v1"; /* 結果保存（直近20回） */
+var PR_KEY = "paguo-juken-practice-v1"; /* 実戦演習の結果保存（直近20回） */
+var MOCK_KEY = "paguo-juken-mock-v1"; /* 模擬問題・総合演習の結果保存（直近20回） */
 var L = PracticeLogic;
 function $(id){ return document.getElementById(id);}
 function esc(s){ return String(s == null? "": s).replace(/[&<>"']/g, function(c){ return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c];});}
@@ -507,6 +787,11 @@ extra = "／苦手カード " + n + "枚";
 }
 $("sets-count").textContent = sets.length + "セット選択中・出題できるカード約" + pool.length + "枚" + extra;
 $("q-seconds").disabled = currentMode()!== "jissen";
+var isMockMode = currentMode() === "mock" || currentMode() === "composite";
+$("set-panel").classList.toggle("hidden", isMockMode);
+$("count-panel").classList.toggle("hidden", isMockMode);
+$("mock-panel").classList.toggle("hidden",!isMockMode);
+if (isMockMode) renderMockSetup();
 }
 $("sets-all").addEventListener("click", function(){
 document.querySelectorAll(".set-cb").forEach(function(cb){ cb.checked = true;});
@@ -521,7 +806,7 @@ r.addEventListener("change", updateSetsCount);
 });
 
 /* 記録の表示・保存 */
-var MODE_LABEL = { choice: "四択", cloze: "穴埋め", jissen: "実戦", review: "間違い復習"};
+var MODE_LABEL = { choice: "四択", cloze: "穴埋め", jissen: "実戦", review: "間違い復習", mock: "模擬問題", composite: "総合演習"};
 function loadHistory(){
 try {
 var d = JSON.parse(localStorage.getItem(PR_KEY) || "{}") || {};
@@ -555,10 +840,180 @@ html += "<details><summary>もっと見る（" + h.length + "回分）</summary>
 el.innerHTML = html;
 }
 
+
+/* 模擬問題・総合演習の記録（新規キー、直近20回） */
+function loadMockHistory(){
+try {
+var d = JSON.parse(localStorage.getItem(MOCK_KEY) || "{}") || {};
+return Array.isArray(d.history)? d.history: [];
+} catch(e){ return [];}
+}
+function saveMockHistory(entry){
+var h = loadMockHistory();
+h.unshift(entry);
+h = h.slice(0, 20);
+try { localStorage.setItem(MOCK_KEY, JSON.stringify({ v: 1, history: h}));} catch(e){}
+renderMockHistory();
+}
+function fmtDuration(sec){
+sec = Math.max(0, Math.round(sec));
+var m = Math.floor(sec / 60), ss = sec % 60;
+return m + "分" + ("0" + ss).slice(-2) + "秒";
+}
+function renderMockHistory(){
+var h = loadMockHistory(), el = $("mock-history-list");
+if (!h.length){
+el.innerHTML = '<p class="pr-note">まだ記録がありません。模擬問題を終えると、ここに直近20回まで残ります。</p>';
+return;
+}
+function item(e){
+var d = new Date(e.at);
+var when = (d.getMonth() + 1) + "/" + d.getDate() + " " + d.getHours() + ":" + ("0" + d.getMinutes()).slice(-2);
+var rate = e.total? Math.round(e.correct / e.total * 100): 0;
+return '<div class="hist-item"><span>' + esc(when) + "・" + esc(MODE_LABEL[e.kind] || e.kind) + "・" +
+esc(e.subjectName || "") + "（" + (e.variant === "half"? "短縮版": "本番時間") + "）</span><span><b>この演習の得点 " +
+e.correct + " / " + e.total + "点（" + rate + "%）</b>・所要" + esc(fmtDuration(e.usedSec || 0)) + "</span></div>";
+}
+var html = h.slice(0, 3).map(item).join("");
+if (h.length > 3){
+html += "<details><summary>もっと見る（" + h.length + "回分）</summary>" + h.slice(3).map(item).join("") + "</details>";
+}
+el.innerHTML = html;
+}
+
+/* 模擬問題・総合演習の設定UI */
+function examSubjectIds(){
+try {
+var wb = JSON.parse(localStorage.getItem(WB_KEY) || "{}") || {};
+if (Array.isArray(wb.examSubjects)) return wb.examSubjects.filter(function(id){ return!!L.mockSubjectById[id];});
+} catch(e){}
+return [];
+}
+var mockSubjectSel = $("mock-subject");
+L.MOCK_SUBJECTS.forEach(function(m){
+var opt = document.createElement("option");
+opt.value = m.id;
+opt.textContent = m.name + "（本番" + m.fullMinutes + "分・" + m.fullQuestions + "問）";
+mockSubjectSel.appendChild(opt);
+});
+var compositeBox = $("composite-subjects");
+var defaultComposite = examSubjectIds();
+if (!defaultComposite.length) defaultComposite = ["kokugo", "eigo", "sugaku1a"];
+L.MOCK_SUBJECTS.forEach(function(m){
+var lab = document.createElement("label");
+lab.className = "setchip";
+var cb = document.createElement("input");
+cb.type = "checkbox"; cb.value = m.id; cb.className = "composite-cb";
+cb.checked = defaultComposite.indexOf(m.id) >= 0;
+cb.addEventListener("change", renderMockSetup);
+lab.appendChild(cb);
+lab.appendChild(document.createTextNode(m.name));
+compositeBox.appendChild(lab);
+});
+function mockVariant(){
+var r = document.querySelector('input[name="mock-variant"]:checked');
+return r? r.value: "full";
+}
+function chosenSpecialIds(){
+return Array.prototype.slice.call(document.querySelectorAll(".special-cb:checked"))
+.map(function(cb){ return cb.value;});
+}
+function renderSpecial(subject){
+var box = $("mock-special");
+box.innerHTML = "";
+if (!subject.choose) return;
+var p = document.createElement("p");
+p.className = "pr-note";
+p.textContent = subject.choose.label;
+box.appendChild(p);
+var list = document.createElement("div");
+list.className = "setlist";
+subject.choose.options.forEach(function(o, i){
+var lab = document.createElement("label");
+lab.className = "setchip";
+var cb = document.createElement("input");
+cb.type = "checkbox"; cb.value = o.id; cb.className = "special-cb";
+cb.checked = i < subject.choose.count;
+cb.addEventListener("change", renderMockBlueprint);
+lab.appendChild(cb);
+lab.appendChild(document.createTextNode(o.name));
+list.appendChild(lab);
+});
+box.appendChild(list);
+}
+function renderMockSetup(){
+var isComposite = currentMode() === "composite";
+$("mock-panel-title").textContent = isComposite? "2. 総合演習の設定": "2. 模擬問題の設定";
+$("mock-single").classList.toggle("hidden", isComposite);
+$("mock-multi").classList.toggle("hidden",!isComposite);
+$("mock-start-btn").textContent = isComposite? "総合演習をはじめる": "模擬問題をはじめる";
+if (!isComposite) renderSpecial(L.mockSubjectById[mockSubjectSel.value]);
+renderMockBlueprint();
+}
+function renderMockBlueprint(){
+var el = $("mock-blueprint"), variant = mockVariant();
+if (currentMode() === "composite"){
+var ids = Array.prototype.slice.call(document.querySelectorAll(".composite-cb:checked"))
+.map(function(cb){ return cb.value;});
+if (!ids.length){ el.innerHTML = "科目を2つ以上選んでください。"; return;}
+var built = { limitSec: 0 };
+var per = variant === "half"? 5: 10;
+var rows = ids.map(function(id){
+var m = L.mockSubjectById[id];
+built.limitSec += Math.round(m.fullMinutes * 60 * per / m.fullQuestions);
+return "<li>" + esc(m.name) + "：" + per + "問</li>";
+}).join("");
+el.innerHTML = "<b>総合演習</b>（" + (variant === "half"? "短縮版": "本番時間に比例配分") +
+"）<br>制限時間 <b>" + fmtDuration(built.limitSec) + "</b>・全" + (ids.length * per) +
+"問（1問1点）<ul>" + rows + "</ul>選択分野のある科目は全分野から分散出題します。";
+return;
+}
+var subject = L.mockSubjectById[mockSubjectSel.value];
+if (!subject) return;
+var plan = L.mockPlan(subject, variant, chosenSpecialIds());
+var rows2 = plan.sections.map(function(x){
+return "<li>" + esc(x.name) + "：" + x.count + "問</li>";
+}).join("");
+var generic = plan.sections.length && plan.sections[0].name.indexOf("第") === 0;
+el.innerHTML = "<b>" + esc(subject.name) + "</b>（" + (variant === "half"? "短縮版": "本番時間") +
+"）<br>制限時間 <b>" + fmtDuration(plan.limitSec) + "</b>・全" + plan.totalQuestions +
+"問（1問1点）<ul>" + rows2 + "</ul>" +
+(generic? "大問は単元が偏らないよう配分した演習上の区切りです。": "大問・分野配分はこの設計に沿って出題します。");
+}
+mockSubjectSel.addEventListener("change", renderMockSetup);
+document.querySelectorAll('input[name="mock-variant"]').forEach(function(r){
+r.addEventListener("change", renderMockBlueprint);
+});
+$("mock-start-btn").addEventListener("click", function(){
+var msg = $("mock-msg");
+msg.textContent = "";
+var variant = mockVariant(), built = null;
+if (currentMode() === "composite"){
+var ids = Array.prototype.slice.call(document.querySelectorAll(".composite-cb:checked"))
+.map(function(cb){ return cb.value;});
+if (ids.length < 2){ msg.textContent = "総合演習は科目を2つ以上選んでください。"; return;}
+if (ids.length > 10){ msg.textContent = "総合演習は10科目までにしてください。"; return;}
+built = L.buildComposite(setById, ids, variant, {});
+} else {
+var subject = L.mockSubjectById[mockSubjectSel.value];
+var chosen = chosenSpecialIds();
+if (subject.choose && chosen.length!== subject.choose.count){
+msg.textContent = subject.choose.label + "（現在" + chosen.length + "つ選択中）。";
+return;
+}
+built = L.buildMock(setById, subject.id, variant, { chosenIds: chosen });
+}
+if (!built ||!built.questions.length){
+msg.textContent = "出題できるカードがありませんでした。設定を変えてみてください。";
+return;
+}
+startMockSession(built);
+});
+
 /* セッション進行 */
 var session = null;
 function startSession(questions, mode, seconds){
-session = { questions: questions, mode: mode, seconds: seconds, index: 0,
+session = { type: "practice", questions: questions, mode: mode, seconds: seconds, index: 0,
 answers: [], timerId: null, deadline: 0, quitArmed: false};
 $("setup").classList.add("hidden");
 $("result").classList.add("hidden");
@@ -566,11 +1021,37 @@ $("quiz").classList.remove("hidden");
 showQuestion();
 window.scrollTo(0, 0);
 }
+function startMockSession(built){
+session = { type: "mock", built: built, questions: built.questions, mode: built.kind,
+seconds: 0, index: 0, answers: [], selected: built.questions.map(function(){ return -1;}),
+marked: {}, timerId: null, startedAt: Date.now(),
+deadline: Date.now() + built.limitSec * 1000, limitSec: built.limitSec,
+quitArmed: false, submitArmed: false, submitted: false};
+$("setup").classList.add("hidden");
+$("result").classList.add("hidden");
+$("quiz").classList.remove("hidden");
+showQuestion();
+window.scrollTo(0, 0);
+session.timerId = setInterval(function(){
+if (!session || session.type!== "mock" || session.submitted) return;
+var left = session.deadline - Date.now();
+if (left <= 0){ submitMock(true); return;}
+$("q-timer").textContent = "残り " + fmtDuration(Math.ceil(left / 1000));
+$("timerfill").style.width = (left / (session.limitSec * 1000) * 100) + "%";
+$("timerbar").classList.toggle("low", left <= 60000);
+}, 250);
+}
 function stopTimer(){
 if (session && session.timerId){ clearInterval(session.timerId); session.timerId = null;}
 }
 function showQuestion(){
+if (session && session.type === "mock"){ showMockQuestion(); return;}
 stopTimer();
+$("qnav").classList.add("hidden");
+$("prev-btn").classList.add("hidden");
+$("mark-btn").classList.add("hidden");
+$("submit-btn").classList.add("hidden");
+$("next-btn").disabled = false;
 var q = session.questions[session.index];
 session.answered = false;
 session.quitArmed = false;
@@ -611,6 +1092,91 @@ $("q-timer").textContent = "残り " + Math.ceil(left / 1000) + "秒";
 }, 100);
 }
 }
+
+function showMockQuestion(){
+var q = session.questions[session.index];
+session.quitArmed = false;
+session.submitArmed = false;
+$("quit-btn").textContent = "中断する";
+$("submit-btn").textContent = "提出する";
+$("q-progress").textContent = (session.index + 1) + " / " + session.questions.length + "問";
+$("q-subject").textContent = session.built.subjectName + "・" + (q.section || "") +
+(q.fieldLabel && q.fieldLabel!== q.section? "・" + q.fieldLabel: "");
+var qt = $("q-text");
+qt.className = "q-text" + (q.prompt.length > 40? " long": "");
+qt.innerHTML = esc(q.prompt) + (q.ipa? '<span class="q-ipa">' + esc(q.ipa) + "</span>": "");
+var box = $("choices");
+box.innerHTML = "";
+var marks = ["ア", "イ", "ウ", "エ"];
+q.choices.forEach(function(text, i){
+var b = document.createElement("button");
+b.type = "button";
+b.className = "choicebtn" + (session.selected[session.index] === i? " selected": "");
+b.setAttribute("aria-pressed", session.selected[session.index] === i? "true": "false");
+b.innerHTML = '<span class="mark">' + marks[i] + "</span>" + esc(text);
+b.addEventListener("click", function(){
+session.selected[session.index] = i;
+showMockQuestion();
+});
+box.appendChild(b);
+});
+$("feedback").className = "feedback hidden";
+$("timerbar").classList.remove("hidden");
+var left = Math.max(0, session.deadline - Date.now());
+$("q-timer").textContent = "残り " + fmtDuration(Math.ceil(left / 1000));
+$("timerfill").style.width = (left / (session.limitSec * 1000) * 100) + "%";
+var nav = $("qnav");
+nav.classList.remove("hidden");
+nav.innerHTML = "";
+session.questions.forEach(function(_, i){
+var b = document.createElement("button");
+b.type = "button";
+b.textContent = (i + 1) + (session.marked[i]? "★": "");
+b.className = (session.selected[i] >= 0? "answered": "") +
+(session.marked[i]? " marked": "") + (i === session.index? " current": "");
+b.setAttribute("aria-label", (i + 1) + "問目へ" + (session.marked[i]? "（見直しマーク）": ""));
+b.addEventListener("click", function(){ session.index = i; showMockQuestion(); });
+nav.appendChild(b);
+});
+var prev = $("prev-btn"), next = $("next-btn"), mark = $("mark-btn");
+prev.classList.remove("hidden");
+prev.disabled = session.index === 0;
+next.classList.remove("hidden");
+next.disabled = session.index >= session.questions.length - 1;
+next.textContent = "次の問題へ";
+mark.classList.remove("hidden");
+mark.setAttribute("aria-pressed", session.marked[session.index]? "true": "false");
+mark.textContent = session.marked[session.index]? "★ 見直しマーク中": "見直しマーク";
+$("submit-btn").classList.remove("hidden");
+}
+function submitMock(timedOut){
+if (!session || session.type!== "mock" || session.submitted) return;
+session.submitted = true;
+stopTimer();
+session.usedSec = Math.min(session.limitSec, Math.round((Date.now() - session.startedAt) / 1000));
+session.timedOut =!!timedOut;
+showResult();
+}
+$("prev-btn").addEventListener("click", function(){
+if (!session || session.type!== "mock") return;
+if (session.index > 0){ session.index--; showMockQuestion(); }
+});
+$("mark-btn").addEventListener("click", function(){
+if (!session || session.type!== "mock") return;
+session.marked[session.index] =!session.marked[session.index];
+showMockQuestion();
+});
+$("submit-btn").addEventListener("click", function(){
+if (!session || session.type!== "mock") return;
+var unanswered = session.selected.filter(function(x){ return x < 0;}).length;
+var marked = Object.keys(session.marked).filter(function(k){ return session.marked[k];}).length;
+if (!session.submitArmed && (unanswered || marked)){
+session.submitArmed = true;
+$("submit-btn").textContent = "未回答" + unanswered + "問・見直し" + marked + "問。もう一度押すと提出";
+return;
+}
+submitMock(false);
+});
 function answer(choiceIndex, timedOut){
 if (!session || session.answered) return;
 session.answered = true;
@@ -638,12 +1204,25 @@ next.focus();
 }
 $("next-btn").addEventListener("click", function(){
 if (!session) return;
+if (session.type === "mock"){
+if (session.index < session.questions.length - 1){ session.index++; showMockQuestion(); }
+return;
+}
 session.index++;
 if (session.index >= session.questions.length) showResult();
 else showQuestion();
 });
 $("quit-btn").addEventListener("click", function(){
 if (!session) return;
+if (session.type === "mock"){
+if (!session.quitArmed){
+session.quitArmed = true;
+$("quit-btn").textContent = "もう一度押すと、提出せず中断";
+return;
+}
+backToSetup();
+return;
+}
 if (!session.quitArmed && session.answers.length < session.questions.length){
 session.quitArmed = true;
 $("quit-btn").textContent = "もう一度押すと、ここまでの結果で終了";
@@ -685,7 +1264,11 @@ return '<div class="bar-row"><span>' + esc(r.name) + "</span><span><b>" + r.corr
 }).join("");
 }
 function showResult(){
+if (session && session.type === "mock"){ showMockResult(); return;}
 stopTimer();
+$("by-section").innerHTML = "";
+$("mock-meta").classList.add("hidden");
+$("add-wrong-msg").textContent = "";
 var answers = session.answers;
 var total = answers.length;
 var correct = answers.filter(function(a){ return a.correct;}).length;
@@ -719,6 +1302,7 @@ wl.innerHTML = shown.map(wrongItem).join("") +
 (rest.length? "<details><summary>もっと見る（残り" + rest.length + "枚）</summary>" + rest.map(wrongItem).join("") + "</details>": "");
 }
 var retryBtn = $("retry-wrong-btn");
+$("add-wrong-btn").disabled =!wrong.length;
 retryBtn.disabled =!wrong.length;
 retryBtn.textContent = wrong.length? "間違えた" + wrong.length + "枚だけ復習する": "間違えたカードはありません";
 var bySubject = {};
@@ -731,6 +1315,94 @@ wrongRefs: wrong.map(function(a){ return a.q.ref;})});
 session.lastWrongRefs = wrong.map(function(a){ return a.q.ref;});
 window.scrollTo(0, 0);
 }
+
+function wrongListHtml(wrong){
+if (!wrong.length) return "<p>間違えたカードはありません。この調子で次の科目にも挑戦してみてください。</p>";
+function wrongItem(a){
+var q = a.q;
+var yours = a.timedOut? "時間切れ": (a.choiceIndex >= 0? q.choices[a.choiceIndex]: "未回答");
+return '<div class="wrong-item"><b>' + esc(q.front) + "</b>" + (q.ipa? " " + esc(q.ipa): "") +
+"：" + esc(q.back) +
+'<div class="ans">' + esc(q.section || q.subject) + "／あなたの答え：" + esc(yours) +
+(q.kaisetsu? ' ／ <a href="../' + esc(q.kaisetsu) + '" target="_blank" rel="noopener">解説はこちら</a>': "") +
+"</div></div>";
+}
+var shown = wrong.slice(0, 3), rest = wrong.slice(3);
+return shown.map(wrongItem).join("") +
+(rest.length? "<details><summary>もっと見る（残り" + rest.length + "枚）</summary>" + rest.map(wrongItem).join("") + "</details>": "");
+}
+function showMockResult(){
+stopTimer();
+var built = session.built;
+var score = L.scoreMock(session.questions, session.selected);
+var wrong = session.questions.map(function(q, i){
+return { q: q, choiceIndex: session.selected[i], correct: session.selected[i] === q.answerIndex,
+timedOut: session.timedOut && session.selected[i] < 0 };
+}).filter(function(a){ return!a.correct;});
+var unanswered = session.selected.filter(function(x){ return x < 0;}).length;
+$("quiz").classList.add("hidden");
+$("result").classList.remove("hidden");
+$("score-big").textContent = "この演習の得点 " + score.correct + " / " + score.total + "点";
+$("score-sub").textContent = (MODE_LABEL[built.kind] || built.kind) + "・" + built.subjectName +
+"（" + (built.variant === "half"? "短縮版": "本番時間") + "）・正答率" + score.rate + "%";
+var meta = $("mock-meta");
+meta.classList.remove("hidden");
+meta.textContent = "所要時間 " + fmtDuration(session.usedSec || 0) + "／制限時間 " +
+fmtDuration(session.limitSec) + (session.timedOut? "・時間切れで自動提出": "") +
+(unanswered? "・未回答" + unanswered + "問": "");
+$("add-wrong-msg").textContent = "";
+$("by-section").innerHTML = "<h3>" + (built.kind === "composite"? "科目（大問）別": "大問別") +
+"の正答率</h3>" + barsHtml(score.bySection);
+$("by-subject").innerHTML = "";
+var fields = score.byField.filter(function(r){ return r.total >= 2;})
+.sort(function(a, b){ return (a.correct / a.total) - (b.correct / b.total);});
+var sectionNames = {};
+score.bySection.forEach(function(r){ sectionNames[r.name] = 1; });
+fields = fields.filter(function(r){ return!sectionNames[r.name];});
+$("by-field").innerHTML = fields.length > 1
+? "<h3>分野別の正答率（弱い順）</h3>" + barsHtml(fields): "";
+$("wrong-list").innerHTML = wrongListHtml(wrong);
+var retryBtn = $("retry-wrong-btn");
+retryBtn.disabled =!wrong.length;
+retryBtn.textContent = wrong.length? "間違えた" + wrong.length + "枚だけ復習する": "間違えたカードはありません";
+$("add-wrong-btn").disabled =!wrong.length;
+session.lastWrongRefs = score.wrongRefs;
+saveMockHistory({ at: Date.now(), kind: built.kind, subjectId: built.subjectId,
+subjectIds: built.subjectIds || null, subjectName: built.subjectName, variant: built.variant,
+limitSec: session.limitSec, usedSec: session.usedSec || 0, timedOut:!!session.timedOut,
+total: score.total, correct: score.correct,
+bySection: score.bySection, byField: score.byField, wrongRefs: score.wrongRefs });
+window.scrollTo(0, 0);
+}
+/* 間違えたカードを⭐︎自作単語帳（使用中の単語帳）へ追加。押したときだけ書き込む */
+$("add-wrong-btn").addEventListener("click", function(){
+var msg = $("add-wrong-msg");
+if (!session ||!session.lastWrongRefs ||!session.lastWrongRefs.length) return;
+try {
+var wb = JSON.parse(localStorage.getItem(WB_KEY) || "{}") || {};
+var added;
+if (window.JukenBooks){
+wb = window.JukenBooks.migrate(wb);
+var active = window.JukenBooks.activeBook(wb);
+added = window.JukenBooks.addRefs(wb, active.id, session.lastWrongRefs);
+} else {
+if (!Array.isArray(wb.marks)) wb.marks = [];
+var have = {};
+wb.marks.forEach(function(r){ have[r] = 1; });
+added = 0;
+session.lastWrongRefs.forEach(function(r){
+if (!have[r]){ have[r] = 1; wb.marks.push(r); added++; }
+});
+}
+localStorage.setItem(WB_KEY, JSON.stringify(wb));
+msg.textContent = added
+? "間違えたカード" + added + "枚を⭐︎自作単語帳に追加しました。単語帳で復習できます。"
+: "間違えたカードは、すでに⭐︎自作単語帳に入っています。";
+$("add-wrong-btn").disabled = true;
+} catch(e){
+msg.textContent = "単語帳へ追加できませんでした。ブラウザの保存設定を確認してください。";
+}
+});
 $("retry-wrong-btn").addEventListener("click", function(){
 if (!session ||!session.lastWrongRefs ||!session.lastWrongRefs.length) return;
 var refs = session.lastWrongRefs;
@@ -763,6 +1435,7 @@ startSession(questions, mode, seconds);
 
 updateSetsCount();
 renderHistory();
+renderMockHistory();
 })();
 </script>
 </body>
