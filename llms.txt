@@ -15,5 +15,4 @@
 - [共テ満点への道](https://juken.pug-o.jp/game/): 勉強の息抜きの相棒育成。勉強を進めるほど相棒の学生も一緒に成長し、共通テスト本番に挑む
 - [大学編入ガイド](https://juken.pug-o.jp/hennyu/): 編入の条件・単位認定の仕組み
 - [総合型選抜ガイド](https://juken.pug-o.jp/sogogata/): 総合型選抜と他の選抜方式の違い
-- [英語4コマ](https://juken.pug-o.jp/english/): 4コマ漫画で英語学習
 - [運営者情報](https://juken.pug-o.jp/about/): サイト概要
