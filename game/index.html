@@ -355,6 +355,27 @@ try {
 } catch(e) {}
 if (!S.bonusGiven) { SH.addCoins(100); S.bonusGiven = true; } // 初回ボーナス（本番1回分）
 function save(){ try { localStorage.setItem(SAVE_KEY, JSON.stringify(S)); } catch(e) {} }
+/* GA4 common funnel (2026-12-11): this game previously sent no GA4 events at all
+   (page_view only). Meta uses its own key; jukenSlotGameV1 is not touched. */
+function ga(name, params){ try { if (typeof window.gtag === "function") {
+  var o = { game_id: "juken_slot" }; if (params) for (var k in params) o[k] = params[k];
+  window.gtag("event", name, o); } } catch(e) {} }
+function gaOnceSession(key){ try { if (sessionStorage.getItem(key)) return false;
+  sessionStorage.setItem(key, "1"); } catch(e) {} return true; }
+function gaSaveDoneAuto(){ if (gaOnceSession("jukenSaveDone")) ga("save_done", { method: "auto" }); }
+function gaFunnelInit(){
+  var meta = {};
+  try { meta = JSON.parse(localStorage.getItem("jukenSlotGameMetaV1") || "{}") || {}; } catch(e) { meta = {}; }
+  var d = new Date(), td = d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
+  if (meta.last && meta.last < td) {
+    var days = Math.round((Date.parse(td) - Date.parse(meta.last)) / 86400000);
+    if (days >= 1) ga("return_visit", { days_since: Math.min(days, 365) });
+  }
+  if (meta.last !== td) { meta.last = td;
+    try { localStorage.setItem("jukenSlotGameMetaV1", JSON.stringify(meta)); } catch(e) {} }
+  if (gaOnceSession("jukenStart")) ga("game_start", { trigger: "session" });
+  setTimeout(function(){ if (gaOnceSession("jukenPlay5")) ga("play_5min", {}); }, 5 * 60 * 1000);
+}
 function studentDef(id){ return STUDENTS.find(s=>s.id===id); }
 function cur(){ return S.owned[S.selected]; }
 function curDef(){ return studentDef(S.selected); }
@@ -441,6 +462,7 @@ function drawGacha(rare){
     msg = "レア度" + def.rarity + "「" + def.name + "」が仲間になりました！";
   }
   document.getElementById("gacha-result").innerHTML = window.JukenStudents.svg(def,120) + (rare ? "🌟レアガチャ：" : "") + msg;
+  ga("juken_gacha_" + (rare ? "rare" : "normal"), {}); gaSaveDoneAuto();
   save(); render();
 }
 
@@ -459,7 +481,7 @@ function autoMockRun(){
   const floor = S.reserveFinal ? FINAL_COST : 0;
   let n = 0;
   while (SH.coins - MOCK_COST >= floor && doMock()) n++;
-  if (n > 0) flash("自動模試を" + n + "回受けました");
+  if (n > 0) { flash("自動模試を" + n + "回受けました"); ga("juken_mock", { auto: 1, count: n }); gaSaveDoneAuto(); }
 }
 function afterCoinGain(){ autoMockRun(); save(); render(); }
 
@@ -512,6 +534,7 @@ function doFinal(){
         document.getElementById("band").textContent = bandOf(total) + "／" + def.name + "は本番記録図鑑に収められました。画像カードを保存・シェアできます。次は別の学生を育てて挑みましょう。";
         checkMissions();
         spinning = false;
+        ga("juken_final", {}); gaSaveDoneAuto();
         save(); render();
       }
     }, 700 + i*450);
@@ -803,6 +826,7 @@ function exportCode(){
   const json = JSON.stringify({ game: S, shared: SH.snapshot() });
   const b64 = btoa(unescape(encodeURIComponent(json)));
   document.getElementById("aikotoba").value = "JSLT1-" + b64;
+  if (gaOnceSession("jukenSaveCode")) ga("save_done", { method: "aikotoba" });
 }
 function importCode(){
   const v = document.getElementById("aikotoba").value.trim();
@@ -817,6 +841,7 @@ function importCode(){
       delete S.coins; delete S.stats;
     }
     save(); render();
+    ga("save_done", { method: "import" });
     alert("読み込みました");
   } catch(e){ alert("読み込めませんでした"); }
 }
@@ -824,7 +849,7 @@ function importCode(){
 // ===== イベント =====
 document.getElementById("gacha-btn").addEventListener("click", ()=>drawGacha(false));
 document.getElementById("rare-gacha-btn").addEventListener("click", ()=>drawGacha(true));
-document.getElementById("mock-btn").addEventListener("click", ()=>{ if (doMock()){ save(); render(); } });
+document.getElementById("mock-btn").addEventListener("click", ()=>{ if (doMock()){ ga("juken_mock", { auto: 0 }); gaSaveDoneAuto(); save(); render(); } });
 document.getElementById("final-btn").addEventListener("click", doFinal);
 document.getElementById("course-bun").addEventListener("click", ()=>{ S.course="bun"; save(); render(); });
 document.getElementById("course-ri").addEventListener("click", ()=>{ S.course="ri"; save(); render(); });
@@ -834,6 +859,7 @@ document.getElementById("export-btn").addEventListener("click", exportCode);
 document.getElementById("import-btn").addEventListener("click", importCode);
 
 checkMissions();
+gaFunnelInit();
 autoMockRun();
 save();
 render();
