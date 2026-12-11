@@ -15,7 +15,7 @@ var SUBJECTS = [
   { id:"sugaku1",   name:"数学Ⅰ",                   kyouka:"数学",     sets:["kyotsu-sugaku1"] },
   { id:"sugaku1a",  name:"数学Ⅰ・数学A",           kyouka:"数学",     sets:["kyotsu-sugaku1a"] },
   { id:"sugaku2bc", name:"数学Ⅱ・数学B・数学C",    kyouka:"数学",     sets:["kyotsu-sugaku2bc"] },
-  { id:"rikakiso",  name:"理科基礎",                kyouka:"理科",     sets:["kyotsu-rika-kiso"] },
+  { id:"rikakiso",  name:"理科基礎（4分野から2分野選択）", kyouka:"理科", sets:["kyotsu-butsuri-kiso","kyotsu-kagaku-kiso","kyotsu-seibutsu-kiso","kyotsu-chigaku-kiso"] },
   { id:"butsuri",   name:"物理",                    kyouka:"理科",     sets:["kyotsu-butsuri"] },
   { id:"kagaku",    name:"化学",                    kyouka:"理科",     sets:["kyotsu-kagaku"] },
   { id:"seibutsu",  name:"生物",                    kyouka:"理科",     sets:["kyotsu-seibutsu"] },
