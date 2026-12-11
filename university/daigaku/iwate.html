@@ -52,6 +52,58 @@
 <h2>入試方式の概要</h2>
 <p>一般選抜は共通テスト＋個別学力検査。総合型・学校推薦型選抜も実施。</p>
 <p>出願資格・科目・日程は年度で変わります。必ず大学公式サイトの募集要項で最新情報を確認してください。</p>
+<style>
+.uni-tools{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.uni-tools button,.uni-tools a.btn{display:inline-block;padding:10px 16px;border-radius:999px;border:2px solid #155e86;background:#e9f4fb;color:#123c57;font-weight:700;font-size:.95rem;cursor:pointer;text-decoration:none}
+.uni-tools button[aria-pressed="true"]{background:#155e86;color:#ffffff}
+.tag-chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.tag-chips span{background:#e9f4fb;color:#123c57;border:1px solid #b9d6ea;border-radius:999px;padding:2px 10px;font-size:.85rem}
+@media (prefers-color-scheme:dark){.uni-tools button,.uni-tools a.btn{background:#1d3042;color:#e8f1f7;border-color:#4db2e8}.uni-tools button[aria-pressed="true"]{background:#155e86;color:#ffffff}.tag-chips span{background:#1d3042;color:#e8f1f7;border-color:#33475a}}
+</style>
+<h2>入試・学費・奨学金の整理</h2>
+<p>入試科目・配点・共通テスト得点率の目安は、確認できた大学から順次追加しています。この大学は未掲載のため公式サイトで確認してください。偏差値の出典・対象年度（河合塾Kei-Net 2027年度入試・2026年11月現在の予想値）はページ末尾の出典注記をご覧ください。</p>
+
+<table><tr><th>対象年度</th><td>2027年度入試（偏差値・入試科目・配点）／学費は2026年度の金額例</td></tr><tr><th>共通テスト得点率の目安</th><td>公式サイトで確認（共通テスト得点率の目安は未掲載）</td></tr><tr><th>共通テスト配点</th><td>公式サイトで確認（共通テストの利用科目・配点は学部・方式別）</td></tr><tr><th>個別試験配点</th><td>公式サイトで確認（個別試験の科目・配点は学部・方式別）</td></tr><tr><th>一般選抜の入試科目</th><td>公式サイトで確認（入試科目は学部・方式別）</td></tr><tr><th>総合型選抜</th><td>あり（学部・方式により実施）</td></tr><tr><th>学校推薦型選抜</th><td>あり（学部・方式により実施）</td></tr><tr><th>入学金・授業料</th><td>入学金282,000円、授業料年535,800円（文部科学省が定める国立大学の標準額。授業料は標準額の120％まで大学ごとに改定できるため、改定した大学では金額が異なります。必ず公式サイトで確認してください）</td></tr><tr><th>奨学金制度</th><td>まず日本学生支援機構の奨学金（給付型・貸与型）と国の修学支援新制度（授業料等減免）を確認してください。大学独自の奨学金・授業料免除の有無と条件は公式サイトで確認</td></tr><tr><th>主な就職先・進路</th><td>公式サイトの就職・進路情報で確認（主な就職先・進学先は学部ごとに異なります）</td></tr><tr><th>最終更新日</th><td>2026年12月11日</td></tr></table>
+<div class="uni-tools">
+<label>学部を選んで登録：<select data-fav-faculty-for="iwate" aria-label="志望学部"><option value="獣医学部">獣医学部</option><option value="人文社会科学部">人文社会科学部</option><option value="農学部">農学部</option><option value="理工学部">理工学部</option><option value="教育学部">教育学部</option></select></label>
+<button type="button" data-fav-slug="iwate" aria-pressed="false">☆ 志望校リストに登録</button>
+<a class="btn" href="/university/daigaku/hikaku.html?add=iwate#hikaku">この大学を比較に追加</a>
+<a class="btn" href="/university/daigaku/hikaku.html#shibou">志望校リストを見る（<span id="shibou-count">確認中</span>）</a>
+</div>
+<p>志望校リストはこの端末のブラウザ内にだけ保存され、登録は不要です（あいことばには含まれません）。大学比較・入試科目検索は<a href="/university/daigaku/hikaku.html">大学比較・入試科目検索・志望校リスト</a>から使えます。</p>
+
+<script>
+(function(){
+var KEY="paguo-juken-shibou-v1";
+function load(){try{var v=JSON.parse(localStorage.getItem(KEY)||"[]");return Array.isArray(v)?v:[]}catch(e){return[]}}
+function save(v){try{localStorage.setItem(KEY,JSON.stringify(v))}catch(e){}}
+function sync(){
+  var favs=load();
+  document.querySelectorAll("[data-fav-slug]").forEach(function(b){
+    var sel=document.querySelector("[data-fav-faculty-for='"+b.getAttribute("data-fav-slug")+"']");
+    var fac=sel?sel.value:(b.getAttribute("data-fav-faculty")||"");
+    var on=favs.some(function(f){return f.slug===b.getAttribute("data-fav-slug")&&f.faculty===fac});
+    b.textContent=on?"★ 志望校リスト登録済み（タップで外す）":"☆ 志望校リストに登録";
+    b.setAttribute("aria-pressed",on?"true":"false");
+  });
+  var c=document.getElementById("shibou-count");
+  if(c)c.textContent=favs.length?("登録中："+favs.length+"件"):"まだ登録がありません";
+}
+document.addEventListener("click",function(e){
+  var b=e.target.closest("[data-fav-slug]");if(!b)return;
+  var slug=b.getAttribute("data-fav-slug");
+  var sel=document.querySelector("[data-fav-faculty-for='"+slug+"']");
+  var fac=sel?sel.value:(b.getAttribute("data-fav-faculty")||"");
+  var favs=load();
+  var i=favs.findIndex(function(f){return f.slug===slug&&f.faculty===fac});
+  if(i>=0)favs.splice(i,1);else favs.push({slug:slug,faculty:fac,added:new Date().toISOString().slice(0,10)});
+  save(favs);sync();
+  if(window.gtag)gtag("event","university_favorite",{university:slug,faculty:fac,action:i>=0?"remove":"add"});
+});
+document.addEventListener("change",function(e){if(e.target.hasAttribute("data-fav-faculty-for"))sync()});
+sync();
+})();
+</script>
 
 <h2>学部系統から比べる</h2>
 <ul><li><a href="/university/law.html">法・政治学系の偏差値ランキングと進路</a></li><li><a href="/university/economics.html">経済・経営・商学系の偏差値ランキングと進路</a></li><li><a href="/university/medical.html">医・歯・薬・保健系の偏差値ランキングと進路</a></li><li><a href="/university/education.html">教育系の偏差値ランキングと進路</a></li><li><a href="/university/engineering.html">工学系の偏差値ランキングと進路</a></li><li><a href="/university/humanities.html">文・人文学系の偏差値ランキングと進路</a></li><li><a href="/university/social.html">社会・国際系の偏差値ランキングと進路</a></li><li><a href="/university/science.html">理学系の偏差値ランキングと進路</a></li><li><a href="/university/agriculture.html">農学系の偏差値ランキングと進路</a></li><li><a href="/university/life-science.html">生活科学系の偏差値ランキングと進路</a></li><li><a href="/university/arts-sports.html">芸術・スポーツ科学系の偏差値ランキングと進路</a></li><li><a href="/university/interdisciplinary.html">総合・環境・情報・人間学系の偏差値ランキングと進路</a></li></ul>
@@ -66,7 +118,7 @@
 <li>実践ドリル（一問一答・○×）：<a href="/drill/kokugo.html">国語</a>／<a href="/drill/sugaku.html">数学</a>／<a href="/drill/rika.html">理科</a>／<a href="/drill/shakai.html">社会</a>／<a href="/drill/joho.html">情報</a></li>
 <li><a href="/guide/kyotsu-junbi.html">共通テスト対策の進め方</a>／<a href="/game/">相棒育成「共テ満点への道」</a>（勉強で貯まるコインで模試に挑戦）</li>
 </ul></section>
-<aside class="source-note"><p>偏差値の目安の出典：<a href="https://www.keinet.ne.jp/exam/ranking/" target="_blank" rel="noopener">河合塾 Kei-Net「2027年度入試 入試難易予想ランキング表（学部学科ランク）」</a>（2027年度入試・2026年11月現在の予想値）。学部内の学科ごとのボーダー偏差値（合格可能性50%の目安となる偏差値帯の下限値）を、学部単位の幅として整理しています。</p><p>偏差値は入試難易度の目安であり、大学・学部の教育内容や社会的な位置づけを示すものではありません。学科・入試方式で異なるため、最新の情報は河合塾 Kei-Net と各大学の募集要項で確認してください。学部・キャンパス等の事実は各大学公式サイトで確認しています。</p><p>出典を確認した日・最終更新：2026年12月11日</p></aside>
+<aside class="source-note"><p>偏差値の目安の出典：<a href="https://www.keinet.ne.jp/exam/ranking/" target="_blank" rel="noopener">河合塾 Kei-Net「2027年度入試 入試難易予想ランキング表（学部学科ランク）」</a>（2027年度入試・2026年11月現在の予想値）。学部内の学科ごとのボーダー偏差値（合格可能性50%の目安となる偏差値帯の下限値）を、学部単位の幅として整理しています。</p><p>偏差値は入試難易度の目安であり、大学・学部の教育内容や社会的な位置づけを示すものではありません。学科・入試方式で異なるため、最新の情報は河合塾 Kei-Net と各大学の募集要項で確認してください。学部・キャンパス等の事実は各大学公式サイトで確認しています。</p><p>入試科目・配点・学費・奨学金は、大学公式サイト・募集要項等で確認できた範囲のみを掲載し、確認できない項目は「公式サイトで確認」と明記しています（対象年度：2027年度入試、学費は2026年度の金額例。国立大学の学費は文部科学省の標準額で、大学により授業料改定があります）。</p><p>出典を確認した日・最終更新：2026年12月11日</p></aside>
 </div><!-- pug-adsense-slot -->
 <div class="pug-ad-slot" style="margin:36px auto 8px;max-width:100%;text-align:center;clear:both">
 <div style="font-size:11px;letter-spacing:.12em;opacity:.55;margin-bottom:6px">広告</div>
