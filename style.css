@@ -230,3 +230,48 @@ body.has-switchbar{padding-bottom:148px}
   .pillar-mini-title{color:#8fd0f5}
   .pillar-mini-desc{color:#a7bccb}
 }
+
+/* top mobile 20261211e（モバイル縦長圧縮・内容は削らない） */
+.top-fields{max-width:880px;margin:0 auto;padding:0 16px}
+.top-omake h2{font-size:1rem;color:#5a6b78;border-bottom:0;margin-bottom:4px}
+.top-omake p{font-size:.88rem;color:#5a6b78;margin:4px 0}
+details.top-more{margin:0 0 4px}
+details.top-more>summary{cursor:pointer;font-weight:900;color:#155e86;padding:10px 4px;list-style:none}
+details.top-more>summary::-webkit-details-marker{display:none}
+details.top-more>summary::after{content:" ▾"}
+details.top-more[open]>summary::after{content:" ▴"}
+@media (prefers-color-scheme:dark){
+  .top-omake h2,.top-omake p{color:#a7bccb}
+  details.top-more>summary{color:#8fd0f5}
+}
+@media (max-width:759px){
+  body.top-page{line-height:1.65}
+  body.top-page .wrap{padding:12px 14px 24px}
+  body.top-page .top-fields{padding:0 14px}
+  body.top-page .hero-4p{padding:8px 0 0}
+  body.top-page .kicker{font-size:.72rem;margin:0 0 2px}
+  body.top-page .hero-copy{font-size:1.32rem;line-height:1.35;margin:2px 0 8px}
+  body.top-page .hero-lead{font-size:.95rem;line-height:1.65;margin:0 0 14px}
+  body.top-page .pillar-main{gap:10px;margin:0 0 10px}
+  body.top-page .pillar-card{padding:14px 16px;gap:6px;border-radius:16px}
+  body.top-page .pillar-title{font-size:1.28rem}
+  body.top-page .pillar-desc{font-size:.88rem;line-height:1.6}
+  body.top-page .pillar-cta{padding:8px 16px;font-size:.92rem}
+  body.top-page .pillar-sub{grid-template-columns:1fr 1fr;gap:10px}
+  body.top-page .pillar-mini{padding:12px 12px;border-radius:14px}
+  body.top-page .pillar-mini-title{font-size:.98rem}
+  body.top-page .pillar-mini-desc{font-size:.8rem;line-height:1.55}
+  body.top-page h2{font-size:1.12rem;margin:24px 0 8px;padding-bottom:4px}
+  body.top-page section p{margin:8px 0}
+  body.top-page .card-grid{gap:10px;margin:10px 0}
+  body.top-page .card{padding:12px 14px;border-radius:12px}
+  body.top-page .card h3{font-size:.98rem;margin:4px 0}
+  body.top-page .card p{font-size:.88rem;line-height:1.6;margin:4px 0}
+  body.top-page ul{padding-left:1.2em;margin:8px 0}
+  body.top-page li{margin:4px 0}
+  body.top-page .main-duo{margin:10px auto;padding:0 14px}
+  body.top-page .main-duo-grid{grid-template-columns:1fr 1fr;gap:10px}
+  body.top-page .main-duo a{padding:14px 6px;font-size:1rem;border-radius:14px}
+  body.top-page .main-duo a small{font-size:.76rem}
+  body.top-page .footer-inner{padding:16px 14px}
+}
