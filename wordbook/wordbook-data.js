@@ -20962,6 +20962,1294 @@ window.JUKEN_WORDBOOK_DATA = {
           "ipa": "/ɡɪv aʊt/",
           "back": "配る、尽きる、発表する",
           "kaisetsu": "eigoy-kaisetsu-11.html#eigoy0326"
+        },
+        {
+          "n": 707,
+          "front": "a significant increase in",
+          "ipa": "/ə sɪɡˈnɪfɪkənt ˈɪnkris ɪn/",
+          "back": "〜の著しい増加",
+          "kaisetsu": "eigoz-kaisetsu-01.html#eigoz0001"
+        },
+        {
+          "n": 708,
+          "front": "a sharp decline in",
+          "ipa": "/ə ʃɑrp dɪˈklaɪn ɪn/",
+          "back": "〜の急激な減少",
+          "kaisetsu": "eigoz-kaisetsu-01.html#eigoz0002"
+        },
+        {
+          "n": 709,
+          "front": "remain stable",
+          "ipa": "/rɪˈmeɪn ˈsteɪbəl/",
+          "back": "安定したままである",
+          "kaisetsu": "eigoz-kaisetsu-01.html#eigoz0003"
+        },
+        {
+          "n": 710,
+          "front": "level off",
+          "ipa": "/ˈlɛvəl ɔf/",
+          "back": "横ばいになる、落ち着く",
+          "kaisetsu": "eigoz-kaisetsu-01.html#eigoz0004"
+        },
+        {
+          "n": 711,
+          "front": "peak at",
+          "ipa": "/pik æt/",
+          "back": "〜で最高点に達する",
+          "kaisetsu": "eigoz-kaisetsu-01.html#eigoz0005"
+        },
+        {
+          "n": 712,
+          "front": "bottom out",
+          "ipa": "/ˈbɑtəm aʊt/",
+          "back": "底を打つ",
+          "kaisetsu": "eigoz-kaisetsu-01.html#eigoz0006"
+        },
+        {
+          "n": 713,
+          "front": "fluctuate between",
+          "ipa": "/ˈflʌktʃueɪt bɪˈtwin/",
+          "back": "〜の間で変動する",
+          "kaisetsu": "eigoz-kaisetsu-01.html#eigoz0007"
+        },
+        {
+          "n": 714,
+          "front": "compared with",
+          "ipa": "/kəmˈpɛrd wɪð/",
+          "back": "〜と比べて",
+          "kaisetsu": "eigoz-kaisetsu-01.html#eigoz0008"
+        },
+        {
+          "n": 715,
+          "front": "in comparison with",
+          "ipa": "/ɪn kəmˈpærəsən wɪð/",
+          "back": "〜と比較して",
+          "kaisetsu": "eigoz-kaisetsu-01.html#eigoz0009"
+        },
+        {
+          "n": 716,
+          "front": "roughly speaking",
+          "ipa": "/ˈrʌfli ˈspikɪŋ/",
+          "back": "大ざっぱに言えば",
+          "kaisetsu": "eigoz-kaisetsu-01.html#eigoz0010"
+        },
+        {
+          "n": 717,
+          "front": "just over",
+          "ipa": "/dʒʌst ˈoʊvɚ/",
+          "back": "〜をわずかに超える",
+          "kaisetsu": "eigoz-kaisetsu-01.html#eigoz0011"
+        },
+        {
+          "n": 718,
+          "front": "just under",
+          "ipa": "/dʒʌst ˈʌndɚ/",
+          "back": "〜をわずかに下回る",
+          "kaisetsu": "eigoz-kaisetsu-01.html#eigoz0012"
+        },
+        {
+          "n": 719,
+          "front": "more than double",
+          "ipa": "/mɔr ðæn ˈdʌbəl/",
+          "back": "2倍を超える",
+          "kaisetsu": "eigoz-kaisetsu-01.html#eigoz0013"
+        },
+        {
+          "n": 720,
+          "front": "half as many as",
+          "ipa": "/hæf æz ˈmɛni æz/",
+          "back": "〜の半分の数",
+          "kaisetsu": "eigoz-kaisetsu-01.html#eigoz0014"
+        },
+        {
+          "n": 721,
+          "front": "twice as many as",
+          "ipa": "/twaɪs æz ˈmɛni æz/",
+          "back": "〜の2倍の数",
+          "kaisetsu": "eigoz-kaisetsu-01.html#eigoz0015"
+        },
+        {
+          "n": 722,
+          "front": "the majority of",
+          "ipa": "/ðə məˈdʒɔrəti əv/",
+          "back": "〜の大多数",
+          "kaisetsu": "eigoz-kaisetsu-01.html#eigoz0016"
+        },
+        {
+          "n": 723,
+          "front": "a minority of",
+          "ipa": "/ə məˈnɔrəti əv/",
+          "back": "〜の少数",
+          "kaisetsu": "eigoz-kaisetsu-01.html#eigoz0017"
+        },
+        {
+          "n": 724,
+          "front": "one in five",
+          "ipa": "/wʌn ɪn faɪv/",
+          "back": "5人に1人",
+          "kaisetsu": "eigoz-kaisetsu-01.html#eigoz0018"
+        },
+        {
+          "n": 725,
+          "front": "per capita",
+          "ipa": "/pɚ ˈkæpɪtə/",
+          "back": "1人当たり",
+          "kaisetsu": "eigoz-kaisetsu-01.html#eigoz0019"
+        },
+        {
+          "n": 726,
+          "front": "on a daily basis",
+          "ipa": "/ɑn ə ˈdeɪli ˈbeɪsɪs/",
+          "back": "毎日、日ごとに",
+          "kaisetsu": "eigoz-kaisetsu-01.html#eigoz0020"
+        },
+        {
+          "n": 727,
+          "front": "year by year",
+          "ipa": "/jɪr baɪ jɪr/",
+          "back": "年々、年ごとに",
+          "kaisetsu": "eigoz-kaisetsu-01.html#eigoz0021"
+        },
+        {
+          "n": 728,
+          "front": "over time",
+          "ipa": "/ˈoʊvɚ taɪm/",
+          "back": "時間とともに、やがて",
+          "kaisetsu": "eigoz-kaisetsu-01.html#eigoz0022"
+        },
+        {
+          "n": 729,
+          "front": "in recent years",
+          "ipa": "/ɪn ˈrisənt jɪrz/",
+          "back": "近年",
+          "kaisetsu": "eigoz-kaisetsu-01.html#eigoz0023"
+        },
+        {
+          "n": 730,
+          "front": "in the past decade",
+          "ipa": "/ɪn ðə pæst ˈdɛkeɪd/",
+          "back": "過去10年間に",
+          "kaisetsu": "eigoz-kaisetsu-01.html#eigoz0024"
+        },
+        {
+          "n": 731,
+          "front": "account for a large share of",
+          "ipa": "/əˈkaʊnt fɔr ə lɑrdʒ ʃɛr əv/",
+          "back": "〜の大きな割合を占める",
+          "kaisetsu": "eigoz-kaisetsu-01.html#eigoz0025"
+        },
+        {
+          "n": 732,
+          "front": "make up a small proportion of",
+          "ipa": "/meɪk ʌp ə smɔl prəˈpɔrʃən əv/",
+          "back": "〜の小さな割合を占める",
+          "kaisetsu": "eigoz-kaisetsu-01.html#eigoz0026"
+        },
+        {
+          "n": 733,
+          "front": "the number of people who",
+          "ipa": "/ðə ˈnʌmbɚ əv ˈpipəl hu/",
+          "back": "〜する人の数",
+          "kaisetsu": "eigoz-kaisetsu-01.html#eigoz0027"
+        },
+        {
+          "n": 734,
+          "front": "the percentage of students who",
+          "ipa": "/ðə pɚˈsɛntɪdʒ əv ˈstudənts hu/",
+          "back": "〜する学生の割合",
+          "kaisetsu": "eigoz-kaisetsu-01.html#eigoz0028"
+        },
+        {
+          "n": 735,
+          "front": "tend to increase",
+          "ipa": "/tɛnd tu ˈɪnkris/",
+          "back": "増える傾向がある",
+          "kaisetsu": "eigoz-kaisetsu-01.html#eigoz0029"
+        },
+        {
+          "n": 736,
+          "front": "tend to decrease",
+          "ipa": "/tɛnd tu dɪˈkris/",
+          "back": "減る傾向がある",
+          "kaisetsu": "eigoz-kaisetsu-01.html#eigoz0030"
+        },
+        {
+          "n": 737,
+          "front": "show a downward trend",
+          "ipa": "/ʃoʊ ə ˈdaʊnwɚd trɛnd/",
+          "back": "下降傾向を示す",
+          "kaisetsu": "eigoz-kaisetsu-02.html#eigoz0031"
+        },
+        {
+          "n": 738,
+          "front": "show an upward trend",
+          "ipa": "/ʃoʊ ən ˈʌpwɚd trɛnd/",
+          "back": "上昇傾向を示す",
+          "kaisetsu": "eigoz-kaisetsu-02.html#eigoz0032"
+        },
+        {
+          "n": 739,
+          "front": "reach a peak",
+          "ipa": "/ritʃ ə pik/",
+          "back": "最高点に達する",
+          "kaisetsu": "eigoz-kaisetsu-02.html#eigoz0033"
+        },
+        {
+          "n": 740,
+          "front": "fall to a low",
+          "ipa": "/fɔl tu ə loʊ/",
+          "back": "最低水準まで下がる",
+          "kaisetsu": "eigoz-kaisetsu-02.html#eigoz0034"
+        },
+        {
+          "n": 741,
+          "front": "rise steadily",
+          "ipa": "/raɪz ˈstɛdəli/",
+          "back": "着実に上昇する",
+          "kaisetsu": "eigoz-kaisetsu-02.html#eigoz0035"
+        },
+        {
+          "n": 742,
+          "front": "drop sharply",
+          "ipa": "/drɑp ˈʃɑrpli/",
+          "back": "急激に下がる",
+          "kaisetsu": "eigoz-kaisetsu-02.html#eigoz0036"
+        },
+        {
+          "n": 743,
+          "front": "stay the same",
+          "ipa": "/steɪ ðə seɪm/",
+          "back": "同じままである",
+          "kaisetsu": "eigoz-kaisetsu-02.html#eigoz0037"
+        },
+        {
+          "n": 744,
+          "front": "almost the same as",
+          "ipa": "/ˈɔlmoʊst ðə seɪm æz/",
+          "back": "〜とほぼ同じ",
+          "kaisetsu": "eigoz-kaisetsu-02.html#eigoz0038"
+        },
+        {
+          "n": 745,
+          "front": "slightly higher than",
+          "ipa": "/ˈslaɪtli ˈhaɪɚ ðæn/",
+          "back": "〜よりわずかに高い",
+          "kaisetsu": "eigoz-kaisetsu-02.html#eigoz0039"
+        },
+        {
+          "n": 746,
+          "front": "much lower than",
+          "ipa": "/mʌtʃ ˈloʊɚ ðæn/",
+          "back": "〜よりずっと低い",
+          "kaisetsu": "eigoz-kaisetsu-02.html#eigoz0040"
+        },
+        {
+          "n": 747,
+          "front": "the highest figure",
+          "ipa": "/ðə ˈhaɪəst ˈfɪɡjɚ/",
+          "back": "最も高い数値",
+          "kaisetsu": "eigoz-kaisetsu-02.html#eigoz0041"
+        },
+        {
+          "n": 748,
+          "front": "the lowest point",
+          "ipa": "/ðə ˈloʊəst pɔɪnt/",
+          "back": "最も低い点",
+          "kaisetsu": "eigoz-kaisetsu-02.html#eigoz0042"
+        },
+        {
+          "n": 749,
+          "front": "as shown in the graph",
+          "ipa": "/æz ʃoʊn ɪn ðə ɡræf/",
+          "back": "グラフに示されているように",
+          "kaisetsu": "eigoz-kaisetsu-02.html#eigoz0043"
+        },
+        {
+          "n": 750,
+          "front": "according to the survey",
+          "ipa": "/əˈkɔrdɪŋ tu ðə ˈsɝveɪ/",
+          "back": "調査によると",
+          "kaisetsu": "eigoz-kaisetsu-02.html#eigoz0044"
+        },
+        {
+          "n": 751,
+          "front": "based on the data",
+          "ipa": "/beɪst ɑn ðə ˈdeɪtə/",
+          "back": "データに基づいて",
+          "kaisetsu": "eigoz-kaisetsu-02.html#eigoz0045"
+        },
+        {
+          "n": 752,
+          "front": "the results indicate that",
+          "ipa": "/ðə rɪˈzʌlts ˈɪndəkeɪt ðæt/",
+          "back": "結果は〜を示している",
+          "kaisetsu": "eigoz-kaisetsu-02.html#eigoz0046"
+        },
+        {
+          "n": 753,
+          "front": "it can be seen that",
+          "ipa": "/ɪt kæn bi sin ðæt/",
+          "back": "〜であることが分かる",
+          "kaisetsu": "eigoz-kaisetsu-02.html#eigoz0047"
+        },
+        {
+          "n": 754,
+          "front": "I am writing to",
+          "ipa": "/aɪ æm ˈraɪtɪŋ tu/",
+          "back": "〜するために手紙・メールを書いている",
+          "kaisetsu": "eigoz-kaisetsu-02.html#eigoz0048"
+        },
+        {
+          "n": 755,
+          "front": "thank you for your reply",
+          "ipa": "/θæŋk ju fɔr jʊr rɪˈplaɪ/",
+          "back": "返信ありがとうございます",
+          "kaisetsu": "eigoz-kaisetsu-02.html#eigoz0049"
+        },
+        {
+          "n": 756,
+          "front": "please let me know",
+          "ipa": "/pliz lɛt mi noʊ/",
+          "back": "教えてください、お知らせください",
+          "kaisetsu": "eigoz-kaisetsu-02.html#eigoz0050"
+        },
+        {
+          "n": 757,
+          "front": "please find attached",
+          "ipa": "/pliz faɪnd əˈtætʃt/",
+          "back": "添付をご覧ください",
+          "kaisetsu": "eigoz-kaisetsu-02.html#eigoz0051"
+        },
+        {
+          "n": 758,
+          "front": "as requested",
+          "ipa": "/æz rɪˈkwɛstɪd/",
+          "back": "ご要望のとおり",
+          "kaisetsu": "eigoz-kaisetsu-02.html#eigoz0052"
+        },
+        {
+          "n": 759,
+          "front": "for your reference",
+          "ipa": "/fɔr jʊr ˈrɛfərəns/",
+          "back": "ご参考までに",
+          "kaisetsu": "eigoz-kaisetsu-02.html#eigoz0053"
+        },
+        {
+          "n": 760,
+          "front": "at your convenience",
+          "ipa": "/æt jʊr kənˈvinjəns/",
+          "back": "ご都合のよいときに",
+          "kaisetsu": "eigoz-kaisetsu-02.html#eigoz0054"
+        },
+        {
+          "n": 761,
+          "front": "no later than",
+          "ipa": "/noʊ ˈleɪtɚ ðæn/",
+          "back": "遅くとも〜までに",
+          "kaisetsu": "eigoz-kaisetsu-02.html#eigoz0055"
+        },
+        {
+          "n": 762,
+          "front": "in response to",
+          "ipa": "/ɪn rɪˈspɑns tu/",
+          "back": "〜に応えて、〜を受けて",
+          "kaisetsu": "eigoz-kaisetsu-02.html#eigoz0056"
+        },
+        {
+          "n": 763,
+          "front": "with reference to",
+          "ipa": "/wɪð ˈrɛfərəns tu/",
+          "back": "〜に関して",
+          "kaisetsu": "eigoz-kaisetsu-02.html#eigoz0057"
+        },
+        {
+          "n": 764,
+          "front": "make a reservation",
+          "ipa": "/meɪk ə ˌrɛzɚˈveɪʃən/",
+          "back": "予約する",
+          "kaisetsu": "eigoz-kaisetsu-02.html#eigoz0058"
+        },
+        {
+          "n": 765,
+          "front": "check in at the hotel",
+          "ipa": "/tʃɛk ɪn æt ðə hoʊˈtɛl/",
+          "back": "ホテルにチェックインする",
+          "kaisetsu": "eigoz-kaisetsu-02.html#eigoz0059"
+        },
+        {
+          "n": 766,
+          "front": "check out of the hotel",
+          "ipa": "/tʃɛk aʊt əv ðə hoʊˈtɛl/",
+          "back": "ホテルをチェックアウトする",
+          "kaisetsu": "eigoz-kaisetsu-02.html#eigoz0060"
+        },
+        {
+          "n": 767,
+          "front": "opening hours",
+          "ipa": "/ˈoʊpənɪŋ aʊɚz/",
+          "back": "営業時間",
+          "kaisetsu": "eigoz-kaisetsu-03.html#eigoz0061"
+        },
+        {
+          "n": 768,
+          "front": "admission fee",
+          "ipa": "/ədˈmɪʃən fi/",
+          "back": "入場料",
+          "kaisetsu": "eigoz-kaisetsu-03.html#eigoz0062"
+        },
+        {
+          "n": 769,
+          "front": "free of charge",
+          "ipa": "/fri əv tʃɑrdʒ/",
+          "back": "無料で",
+          "kaisetsu": "eigoz-kaisetsu-03.html#eigoz0063"
+        },
+        {
+          "n": 770,
+          "front": "refund policy",
+          "ipa": "/ˈrifʌnd ˈpɑləsi/",
+          "back": "返金方針",
+          "kaisetsu": "eigoz-kaisetsu-03.html#eigoz0064"
+        },
+        {
+          "n": 771,
+          "front": "terms and conditions",
+          "ipa": "/tɝmz ənd kənˈdɪʃənz/",
+          "back": "利用規約、条件",
+          "kaisetsu": "eigoz-kaisetsu-03.html#eigoz0065"
+        },
+        {
+          "n": 772,
+          "front": "privacy policy",
+          "ipa": "/ˈpraɪvəsi ˈpɑləsi/",
+          "back": "プライバシーポリシー",
+          "kaisetsu": "eigoz-kaisetsu-03.html#eigoz0066"
+        },
+        {
+          "n": 773,
+          "front": "customer service",
+          "ipa": "/ˈkʌstəmɚ ˈsɝvəs/",
+          "back": "顧客対応、カスタマーサービス",
+          "kaisetsu": "eigoz-kaisetsu-03.html#eigoz0067"
+        },
+        {
+          "n": 774,
+          "front": "out of stock",
+          "ipa": "/aʊt əv stɑk/",
+          "back": "在庫切れで",
+          "kaisetsu": "eigoz-kaisetsu-03.html#eigoz0068"
+        },
+        {
+          "n": 775,
+          "front": "sold out",
+          "ipa": "/soʊld aʊt/",
+          "back": "売り切れた",
+          "kaisetsu": "eigoz-kaisetsu-03.html#eigoz0069"
+        },
+        {
+          "n": 776,
+          "front": "while supplies last",
+          "ipa": "/waɪl səˈplaɪz læst/",
+          "back": "在庫がなくなるまで",
+          "kaisetsu": "eigoz-kaisetsu-03.html#eigoz0070"
+        },
+        {
+          "n": 777,
+          "front": "first come first served",
+          "ipa": "/fɝst kʌm fɝst sɝvd/",
+          "back": "先着順",
+          "kaisetsu": "eigoz-kaisetsu-03.html#eigoz0071"
+        },
+        {
+          "n": 778,
+          "front": "sign up for",
+          "ipa": "/saɪn ʌp fɔr/",
+          "back": "〜に申し込む、登録する",
+          "kaisetsu": "eigoz-kaisetsu-03.html#eigoz0072"
+        },
+        {
+          "n": 779,
+          "front": "register for",
+          "ipa": "/ˈrɛdʒɪstɚ fɔr/",
+          "back": "〜に登録する、申し込む",
+          "kaisetsu": "eigoz-kaisetsu-03.html#eigoz0073"
+        },
+        {
+          "n": 780,
+          "front": "apply for",
+          "ipa": "/əˈplaɪ fɔr/",
+          "back": "〜に応募する、申請する",
+          "kaisetsu": "eigoz-kaisetsu-03.html#eigoz0074"
+        },
+        {
+          "n": 781,
+          "front": "apply to",
+          "ipa": "/əˈplaɪ tu/",
+          "back": "〜に申請する、〜に当てはまる",
+          "kaisetsu": "eigoz-kaisetsu-03.html#eigoz0075"
+        },
+        {
+          "n": 782,
+          "front": "enroll in",
+          "ipa": "/ɪnˈroʊl ɪn/",
+          "back": "〜に入学する、登録する",
+          "kaisetsu": "eigoz-kaisetsu-03.html#eigoz0076"
+        },
+        {
+          "n": 783,
+          "front": "graduate from",
+          "ipa": "/ˈɡrædʒueɪt frʌm/",
+          "back": "〜を卒業する",
+          "kaisetsu": "eigoz-kaisetsu-03.html#eigoz0077"
+        },
+        {
+          "n": 784,
+          "front": "major in",
+          "ipa": "/ˈmeɪdʒɚ ɪn/",
+          "back": "〜を専攻する",
+          "kaisetsu": "eigoz-kaisetsu-03.html#eigoz0078"
+        },
+        {
+          "n": 785,
+          "front": "be eligible for",
+          "ipa": "/bi ˈɛlɪdʒəbəl fɔr/",
+          "back": "〜の資格がある",
+          "kaisetsu": "eigoz-kaisetsu-03.html#eigoz0079"
+        },
+        {
+          "n": 786,
+          "front": "be entitled to",
+          "ipa": "/bi ɪnˈtaɪtəld tu/",
+          "back": "〜する権利がある",
+          "kaisetsu": "eigoz-kaisetsu-03.html#eigoz0080"
+        },
+        {
+          "n": 787,
+          "front": "be subject to",
+          "ipa": "/bi ˈsʌbdʒɪkt tu/",
+          "back": "〜の対象である、〜を受ける",
+          "kaisetsu": "eigoz-kaisetsu-03.html#eigoz0081"
+        },
+        {
+          "n": 788,
+          "front": "be exempt from",
+          "ipa": "/bi ɪɡˈzɛmpt frʌm/",
+          "back": "〜を免除されている",
+          "kaisetsu": "eigoz-kaisetsu-03.html#eigoz0082"
+        },
+        {
+          "n": 789,
+          "front": "be prohibited from",
+          "ipa": "/bi proʊˈhɪbətɪd frʌm/",
+          "back": "〜を禁止されている",
+          "kaisetsu": "eigoz-kaisetsu-03.html#eigoz0083"
+        },
+        {
+          "n": 790,
+          "front": "be allowed to",
+          "ipa": "/bi əˈlaʊd tu/",
+          "back": "〜することが許されている",
+          "kaisetsu": "eigoz-kaisetsu-03.html#eigoz0084"
+        },
+        {
+          "n": 791,
+          "front": "be permitted to",
+          "ipa": "/bi pɚˈmɪtɪd tu/",
+          "back": "〜することが許可されている",
+          "kaisetsu": "eigoz-kaisetsu-03.html#eigoz0085"
+        },
+        {
+          "n": 792,
+          "front": "be required to",
+          "ipa": "/bi rɪˈkwaɪɚd tu/",
+          "back": "〜しなければならない",
+          "kaisetsu": "eigoz-kaisetsu-03.html#eigoz0086"
+        },
+        {
+          "n": 793,
+          "front": "be expected to",
+          "ipa": "/bi ɪkˈspɛktɪd tu/",
+          "back": "〜すると予想される、求められる",
+          "kaisetsu": "eigoz-kaisetsu-03.html#eigoz0087"
+        },
+        {
+          "n": 794,
+          "front": "be encouraged to",
+          "ipa": "/bi ɪnˈkɝɪdʒd tu/",
+          "back": "〜するよう勧められる",
+          "kaisetsu": "eigoz-kaisetsu-03.html#eigoz0088"
+        },
+        {
+          "n": 795,
+          "front": "make an appointment",
+          "ipa": "/meɪk ən əˈpɔɪntmənt/",
+          "back": "予約・約束をする",
+          "kaisetsu": "eigoz-kaisetsu-03.html#eigoz0089"
+        },
+        {
+          "n": 796,
+          "front": "make a presentation",
+          "ipa": "/meɪk ə ˌprɛzənˈteɪʃən/",
+          "back": "発表をする",
+          "kaisetsu": "eigoz-kaisetsu-03.html#eigoz0090"
+        },
+        {
+          "n": 797,
+          "front": "make a suggestion",
+          "ipa": "/meɪk ə səɡˈdʒɛstʃən/",
+          "back": "提案する",
+          "kaisetsu": "eigoz-kaisetsu-04.html#eigoz0091"
+        },
+        {
+          "n": 798,
+          "front": "make a complaint",
+          "ipa": "/meɪk ə kəmˈpleɪnt/",
+          "back": "苦情を言う",
+          "kaisetsu": "eigoz-kaisetsu-04.html#eigoz0092"
+        },
+        {
+          "n": 799,
+          "front": "take notes",
+          "ipa": "/teɪk noʊts/",
+          "back": "メモを取る、ノートを取る",
+          "kaisetsu": "eigoz-kaisetsu-04.html#eigoz0093"
+        },
+        {
+          "n": 800,
+          "front": "take a break",
+          "ipa": "/teɪk ə breɪk/",
+          "back": "休憩する",
+          "kaisetsu": "eigoz-kaisetsu-04.html#eigoz0094"
+        },
+        {
+          "n": 801,
+          "front": "take action",
+          "ipa": "/teɪk ˈækʃən/",
+          "back": "行動を起こす、措置を取る",
+          "kaisetsu": "eigoz-kaisetsu-04.html#eigoz0095"
+        },
+        {
+          "n": 802,
+          "front": "take measures",
+          "ipa": "/teɪk ˈmɛʒɚz/",
+          "back": "対策を講じる",
+          "kaisetsu": "eigoz-kaisetsu-04.html#eigoz0096"
+        },
+        {
+          "n": 803,
+          "front": "take turns",
+          "ipa": "/teɪk tɝnz/",
+          "back": "交代でする",
+          "kaisetsu": "eigoz-kaisetsu-04.html#eigoz0097"
+        },
+        {
+          "n": 804,
+          "front": "take pride in",
+          "ipa": "/teɪk praɪd ɪn/",
+          "back": "〜を誇りに思う",
+          "kaisetsu": "eigoz-kaisetsu-04.html#eigoz0098"
+        },
+        {
+          "n": 805,
+          "front": "have access to",
+          "ipa": "/hæv ˈæksɛs tu/",
+          "back": "〜を利用できる、近づける",
+          "kaisetsu": "eigoz-kaisetsu-04.html#eigoz0099"
+        },
+        {
+          "n": 806,
+          "front": "have a right to",
+          "ipa": "/hæv ə raɪt tu/",
+          "back": "〜する権利がある",
+          "kaisetsu": "eigoz-kaisetsu-04.html#eigoz0100"
+        },
+        {
+          "n": 807,
+          "front": "do research",
+          "ipa": "/du rɪˈsɝtʃ/",
+          "back": "研究をする",
+          "kaisetsu": "eigoz-kaisetsu-04.html#eigoz0101"
+        },
+        {
+          "n": 808,
+          "front": "do an experiment",
+          "ipa": "/du ən ɪkˈspɛrəmənt/",
+          "back": "実験をする",
+          "kaisetsu": "eigoz-kaisetsu-04.html#eigoz0102"
+        },
+        {
+          "n": 809,
+          "front": "do a survey",
+          "ipa": "/du ə ˈsɝveɪ/",
+          "back": "調査をする",
+          "kaisetsu": "eigoz-kaisetsu-04.html#eigoz0103"
+        },
+        {
+          "n": 810,
+          "front": "it is widely believed that",
+          "ipa": "/ɪt ɪz ˈwaɪdli bɪˈlivd ðæt/",
+          "back": "〜と広く信じられている",
+          "kaisetsu": "eigoz-kaisetsu-04.html#eigoz0104"
+        },
+        {
+          "n": 811,
+          "front": "research suggests that",
+          "ipa": "/rɪˈsɝtʃ səɡˈdʒɛsts ðæt/",
+          "back": "研究は〜を示唆している",
+          "kaisetsu": "eigoz-kaisetsu-04.html#eigoz0105"
+        },
+        {
+          "n": 812,
+          "front": "evidence indicates that",
+          "ipa": "/ˈɛvədəns ˈɪndəkeɪts ðæt/",
+          "back": "証拠は〜を示している",
+          "kaisetsu": "eigoz-kaisetsu-04.html#eigoz0106"
+        },
+        {
+          "n": 813,
+          "front": "previous studies show that",
+          "ipa": "/ˈpriviəs ˈstʌdiz ʃoʊ ðæt/",
+          "back": "先行研究は〜を示している",
+          "kaisetsu": "eigoz-kaisetsu-04.html#eigoz0107"
+        },
+        {
+          "n": 814,
+          "front": "further research is needed",
+          "ipa": "/ˈfɝðɚ rɪˈsɝtʃ ɪz ˈnidɪd/",
+          "back": "さらなる研究が必要だ",
+          "kaisetsu": "eigoz-kaisetsu-04.html#eigoz0108"
+        },
+        {
+          "n": 815,
+          "front": "the purpose of this study is to",
+          "ipa": "/ðə ˈpɝpəs əv ðɪs ˈstʌdi ɪz tu/",
+          "back": "この研究の目的は〜することだ",
+          "kaisetsu": "eigoz-kaisetsu-04.html#eigoz0109"
+        },
+        {
+          "n": 816,
+          "front": "in my opinion",
+          "ipa": "/ɪn maɪ əˈpɪnjən/",
+          "back": "私の意見では",
+          "kaisetsu": "eigoz-kaisetsu-04.html#eigoz0110"
+        },
+        {
+          "n": 817,
+          "front": "from my point of view",
+          "ipa": "/frʌm maɪ pɔɪnt əv vju/",
+          "back": "私の観点からは",
+          "kaisetsu": "eigoz-kaisetsu-04.html#eigoz0111"
+        },
+        {
+          "n": 818,
+          "front": "some people argue that",
+          "ipa": "/sʌm ˈpipəl ˈɑrɡju ðæt/",
+          "back": "〜と主張する人もいる",
+          "kaisetsu": "eigoz-kaisetsu-04.html#eigoz0112"
+        },
+        {
+          "n": 819,
+          "front": "others claim that",
+          "ipa": "/ˈʌðɚz kleɪm ðæt/",
+          "back": "〜と主張する人もいる",
+          "kaisetsu": "eigoz-kaisetsu-04.html#eigoz0113"
+        },
+        {
+          "n": 820,
+          "front": "the advantages outweigh the disadvantages",
+          "ipa": "/ðə ədˈvæntɪdʒɪz aʊtˈweɪ ðə ˌdɪsədˈvæntɪdʒɪz/",
+          "back": "利点が欠点を上回る",
+          "kaisetsu": "eigoz-kaisetsu-04.html#eigoz0114"
+        },
+        {
+          "n": 821,
+          "front": "pros and cons",
+          "ipa": "/proʊz ənd kɑnz/",
+          "back": "長所と短所、賛否両論",
+          "kaisetsu": "eigoz-kaisetsu-04.html#eigoz0115"
+        },
+        {
+          "n": 822,
+          "front": "take into consideration",
+          "ipa": "/teɪk ˈɪntu kənˌsɪdəˈreɪʃən/",
+          "back": "考慮に入れる",
+          "kaisetsu": "eigoz-kaisetsu-04.html#eigoz0116"
+        },
+        {
+          "n": 823,
+          "front": "make a difference",
+          "ipa": "/meɪk ə ˈdɪfərəns/",
+          "back": "違いを生む、重要である",
+          "kaisetsu": "eigoz-kaisetsu-04.html#eigoz0117"
+        },
+        {
+          "n": 824,
+          "front": "play a role in",
+          "ipa": "/pleɪ ə roʊl ɪn/",
+          "back": "〜において役割を果たす",
+          "kaisetsu": "eigoz-kaisetsu-04.html#eigoz0118"
+        },
+        {
+          "n": 825,
+          "front": "have an impact on",
+          "ipa": "/hæv ən ˈɪmpækt ɑn/",
+          "back": "〜に影響を与える",
+          "kaisetsu": "eigoz-kaisetsu-04.html#eigoz0119"
+        },
+        {
+          "n": 826,
+          "front": "lead to",
+          "ipa": "/lid tu/",
+          "back": "〜につながる、〜を引き起こす",
+          "kaisetsu": "eigoz-kaisetsu-04.html#eigoz0120"
+        },
+        {
+          "n": 827,
+          "front": "result in",
+          "ipa": "/rɪˈzʌlt ɪn/",
+          "back": "〜という結果になる",
+          "kaisetsu": "eigoz-kaisetsu-05.html#eigoz0121"
+        },
+        {
+          "n": 828,
+          "front": "result from",
+          "ipa": "/rɪˈzʌlt frʌm/",
+          "back": "〜から生じる、〜が原因である",
+          "kaisetsu": "eigoz-kaisetsu-05.html#eigoz0122"
+        },
+        {
+          "n": 829,
+          "front": "be caused by",
+          "ipa": "/bi kɔzd baɪ/",
+          "back": "〜によって引き起こされる",
+          "kaisetsu": "eigoz-kaisetsu-05.html#eigoz0123"
+        },
+        {
+          "n": 830,
+          "front": "contribute to",
+          "ipa": "/kənˈtrɪbjut tu/",
+          "back": "〜に貢献する、〜の一因となる",
+          "kaisetsu": "eigoz-kaisetsu-05.html#eigoz0124"
+        },
+        {
+          "n": 831,
+          "front": "be associated with",
+          "ipa": "/bi əˈsoʊʃieɪtɪd wɪð/",
+          "back": "〜と関連している",
+          "kaisetsu": "eigoz-kaisetsu-05.html#eigoz0125"
+        },
+        {
+          "n": 832,
+          "front": "be related to",
+          "ipa": "/bi rɪˈleɪtɪd tu/",
+          "back": "〜と関係している",
+          "kaisetsu": "eigoz-kaisetsu-05.html#eigoz0126"
+        },
+        {
+          "n": 833,
+          "front": "be linked to",
+          "ipa": "/bi lɪŋkt tu/",
+          "back": "〜と結びついている",
+          "kaisetsu": "eigoz-kaisetsu-05.html#eigoz0127"
+        },
+        {
+          "n": 834,
+          "front": "be involved in",
+          "ipa": "/bi ɪnˈvɑlvd ɪn/",
+          "back": "〜に関わっている",
+          "kaisetsu": "eigoz-kaisetsu-05.html#eigoz0128"
+        },
+        {
+          "n": 835,
+          "front": "be engaged in",
+          "ipa": "/bi ɪnˈɡeɪdʒd ɪn/",
+          "back": "〜に従事している",
+          "kaisetsu": "eigoz-kaisetsu-05.html#eigoz0129"
+        },
+        {
+          "n": 836,
+          "front": "on the one hand",
+          "ipa": "/ɑn ðə wʌn hænd/",
+          "back": "一方では",
+          "kaisetsu": "eigoz-kaisetsu-05.html#eigoz0130"
+        },
+        {
+          "n": 837,
+          "front": "last but not least",
+          "ipa": "/læst bʌt nɑt list/",
+          "back": "最後に、しかし重要なことに",
+          "kaisetsu": "eigoz-kaisetsu-05.html#eigoz0131"
+        },
+        {
+          "n": 838,
+          "front": "to sum up",
+          "ipa": "/tu sʌm ʌp/",
+          "back": "要約すると",
+          "kaisetsu": "eigoz-kaisetsu-05.html#eigoz0132"
+        },
+        {
+          "n": 839,
+          "front": "it is important to note that",
+          "ipa": "/ɪt ɪz ɪmˈpɔrtənt tu noʊt ðæt/",
+          "back": "〜に注意することが重要だ",
+          "kaisetsu": "eigoz-kaisetsu-05.html#eigoz0133"
+        },
+        {
+          "n": 840,
+          "front": "for this reason",
+          "ipa": "/fɔr ðɪs ˈrizən/",
+          "back": "この理由で",
+          "kaisetsu": "eigoz-kaisetsu-05.html#eigoz0134"
+        },
+        {
+          "n": 841,
+          "front": "as a consequence",
+          "ipa": "/æz ə ˈkɑnsəkwɛns/",
+          "back": "その結果として",
+          "kaisetsu": "eigoz-kaisetsu-05.html#eigoz0135"
+        },
+        {
+          "n": 842,
+          "front": "due to the fact that",
+          "ipa": "/du tu ðə fækt ðæt/",
+          "back": "〜という事実のために",
+          "kaisetsu": "eigoz-kaisetsu-05.html#eigoz0136"
+        },
+        {
+          "n": 843,
+          "front": "in spite of the fact that",
+          "ipa": "/ɪn spaɪt əv ðə fækt ðæt/",
+          "back": "〜という事実にもかかわらず",
+          "kaisetsu": "eigoz-kaisetsu-05.html#eigoz0137"
+        },
+        {
+          "n": 844,
+          "front": "in order to achieve",
+          "ipa": "/ɪn ˈɔrdɚ tu əˈtʃiv/",
+          "back": "達成するために",
+          "kaisetsu": "eigoz-kaisetsu-05.html#eigoz0138"
+        },
+        {
+          "n": 845,
+          "front": "from the perspective of",
+          "ipa": "/frʌm ðə pɚˈspɛktɪv əv/",
+          "back": "〜の観点から",
+          "kaisetsu": "eigoz-kaisetsu-05.html#eigoz0139"
+        },
+        {
+          "n": 846,
+          "front": "in the long term",
+          "ipa": "/ɪn ðə lɔŋ tɝm/",
+          "back": "長期的には",
+          "kaisetsu": "eigoz-kaisetsu-05.html#eigoz0140"
+        },
+        {
+          "n": 847,
+          "front": "in the short term",
+          "ipa": "/ɪn ðə ʃɔrt tɝm/",
+          "back": "短期的には",
+          "kaisetsu": "eigoz-kaisetsu-05.html#eigoz0141"
+        },
+        {
+          "n": 848,
+          "front": "get in touch with",
+          "ipa": "/ɡɛt ɪn tʌtʃ wɪð/",
+          "back": "〜と連絡を取る",
+          "kaisetsu": "eigoz-kaisetsu-05.html#eigoz0142"
+        },
+        {
+          "n": 849,
+          "front": "keep in touch with",
+          "ipa": "/kip ɪn tʌtʃ wɪð/",
+          "back": "〜と連絡を取り続ける",
+          "kaisetsu": "eigoz-kaisetsu-05.html#eigoz0143"
+        },
+        {
+          "n": 850,
+          "front": "lose touch with",
+          "ipa": "/luz tʌtʃ wɪð/",
+          "back": "〜と連絡が途絶える",
+          "kaisetsu": "eigoz-kaisetsu-05.html#eigoz0144"
+        },
+        {
+          "n": 851,
+          "front": "hang up the phone",
+          "ipa": "/hæŋ ʌp ðə foʊn/",
+          "back": "電話を切る",
+          "kaisetsu": "eigoz-kaisetsu-05.html#eigoz0145"
+        },
+        {
+          "n": 852,
+          "front": "put through to",
+          "ipa": "/pʊt θru tu/",
+          "back": "電話を〜につなぐ",
+          "kaisetsu": "eigoz-kaisetsu-05.html#eigoz0146"
+        },
+        {
+          "n": 853,
+          "front": "speak up",
+          "ipa": "/spik ʌp/",
+          "back": "大きな声で話す、意見を述べる",
+          "kaisetsu": "eigoz-kaisetsu-05.html#eigoz0147"
+        },
+        {
+          "n": 854,
+          "front": "talk over",
+          "ipa": "/tɔk ˈoʊvɚ/",
+          "back": "話し合う、相談する",
+          "kaisetsu": "eigoz-kaisetsu-05.html#eigoz0148"
+        },
+        {
+          "n": 855,
+          "front": "think over",
+          "ipa": "/θɪŋk ˈoʊvɚ/",
+          "back": "よく考える、検討する",
+          "kaisetsu": "eigoz-kaisetsu-05.html#eigoz0149"
+        },
+        {
+          "n": 856,
+          "front": "think through",
+          "ipa": "/θɪŋk θru/",
+          "back": "徹底的に考える",
+          "kaisetsu": "eigoz-kaisetsu-05.html#eigoz0150"
+        },
+        {
+          "n": 857,
+          "front": "work out a plan",
+          "ipa": "/wɝk aʊt ə plæn/",
+          "back": "計画を立てる、解決策を見つける",
+          "kaisetsu": "eigoz-kaisetsu-06.html#eigoz0151"
+        },
+        {
+          "n": 858,
+          "front": "work on a project",
+          "ipa": "/wɝk ɑn ə ˈprɑdʒɛkt/",
+          "back": "課題・事業に取り組む",
+          "kaisetsu": "eigoz-kaisetsu-06.html#eigoz0152"
+        },
+        {
+          "n": 859,
+          "front": "come up against",
+          "ipa": "/kʌm ʌp əˈɡɛnst/",
+          "back": "〜に直面する",
+          "kaisetsu": "eigoz-kaisetsu-06.html#eigoz0153"
+        },
+        {
+          "n": 860,
+          "front": "face up to",
+          "ipa": "/feɪs ʌp tu/",
+          "back": "〜に正面から向き合う",
+          "kaisetsu": "eigoz-kaisetsu-06.html#eigoz0154"
+        },
+        {
+          "n": 861,
+          "front": "live up to",
+          "ipa": "/lɪv ʌp tu/",
+          "back": "〜に応える、期待に沿う",
+          "kaisetsu": "eigoz-kaisetsu-06.html#eigoz0155"
+        },
+        {
+          "n": 862,
+          "front": "look back on",
+          "ipa": "/lʊk bæk ɑn/",
+          "back": "〜を振り返る",
+          "kaisetsu": "eigoz-kaisetsu-06.html#eigoz0156"
+        },
+        {
+          "n": 863,
+          "front": "look out for",
+          "ipa": "/lʊk aʊt fɔr/",
+          "back": "〜に気をつける、〜の世話をする",
+          "kaisetsu": "eigoz-kaisetsu-06.html#eigoz0157"
+        },
+        {
+          "n": 864,
+          "front": "watch out for",
+          "ipa": "/wɑtʃ aʊt fɔr/",
+          "back": "〜に注意する",
+          "kaisetsu": "eigoz-kaisetsu-06.html#eigoz0158"
+        },
+        {
+          "n": 865,
+          "front": "stand up for",
+          "ipa": "/stænd ʌp fɔr/",
+          "back": "〜を擁護する、立ち上がる",
+          "kaisetsu": "eigoz-kaisetsu-06.html#eigoz0159"
+        },
+        {
+          "n": 866,
+          "front": "speak out against",
+          "ipa": "/spik aʊt əˈɡɛnst/",
+          "back": "〜に公に反対を述べる",
+          "kaisetsu": "eigoz-kaisetsu-06.html#eigoz0160"
+        },
+        {
+          "n": 867,
+          "front": "vote for",
+          "ipa": "/voʊt fɔr/",
+          "back": "〜に賛成票を投じる",
+          "kaisetsu": "eigoz-kaisetsu-06.html#eigoz0161"
+        },
+        {
+          "n": 868,
+          "front": "vote against",
+          "ipa": "/voʊt əˈɡɛnst/",
+          "back": "〜に反対票を投じる",
+          "kaisetsu": "eigoz-kaisetsu-06.html#eigoz0162"
+        },
+        {
+          "n": 869,
+          "front": "campaign for",
+          "ipa": "/kæmˈpeɪn fɔr/",
+          "back": "〜のために運動する",
+          "kaisetsu": "eigoz-kaisetsu-06.html#eigoz0163"
+        },
+        {
+          "n": 870,
+          "front": "protest against",
+          "ipa": "/prəˈtɛst əˈɡɛnst/",
+          "back": "〜に抗議する",
+          "kaisetsu": "eigoz-kaisetsu-06.html#eigoz0164"
+        },
+        {
+          "n": 871,
+          "front": "specialize in",
+          "ipa": "/ˈspɛʃəlaɪz ɪn/",
+          "back": "〜を専門とする",
+          "kaisetsu": "eigoz-kaisetsu-06.html#eigoz0165"
+        },
+        {
+          "n": 872,
+          "front": "be qualified for",
+          "ipa": "/bi ˈkwɑləfaɪd fɔr/",
+          "back": "〜の資格がある",
+          "kaisetsu": "eigoz-kaisetsu-06.html#eigoz0166"
+        },
+        {
+          "n": 873,
+          "front": "make an excuse",
+          "ipa": "/meɪk ən ɪkˈskjus/",
+          "back": "言い訳をする",
+          "kaisetsu": "eigoz-kaisetsu-06.html#eigoz0167"
+        },
+        {
+          "n": 874,
+          "front": "make a promise",
+          "ipa": "/meɪk ə ˈprɑməs/",
+          "back": "約束する",
+          "kaisetsu": "eigoz-kaisetsu-06.html#eigoz0168"
+        },
+        {
+          "n": 875,
+          "front": "take a chance",
+          "ipa": "/teɪk ə tʃæns/",
+          "back": "思い切ってやってみる、賭ける",
+          "kaisetsu": "eigoz-kaisetsu-06.html#eigoz0169"
+        },
+        {
+          "n": 876,
+          "front": "take a risk",
+          "ipa": "/teɪk ə rɪsk/",
+          "back": "危険を冒す",
+          "kaisetsu": "eigoz-kaisetsu-06.html#eigoz0170"
+        },
+        {
+          "n": 877,
+          "front": "have an opportunity",
+          "ipa": "/hæv ən ˌɑpɚˈtunəti/",
+          "back": "機会がある",
+          "kaisetsu": "eigoz-kaisetsu-06.html#eigoz0171"
+        },
+        {
+          "n": 878,
+          "front": "pay a visit to",
+          "ipa": "/peɪ ə ˈvɪzɪt tu/",
+          "back": "〜を訪れる",
+          "kaisetsu": "eigoz-kaisetsu-06.html#eigoz0172"
+        },
+        {
+          "n": 879,
+          "front": "pay a fine",
+          "ipa": "/peɪ ə faɪn/",
+          "back": "罰金を払う",
+          "kaisetsu": "eigoz-kaisetsu-06.html#eigoz0173"
+        },
+        {
+          "n": 880,
+          "front": "do one's best",
+          "ipa": "/du wʌnz bɛst/",
+          "back": "最善を尽くす",
+          "kaisetsu": "eigoz-kaisetsu-06.html#eigoz0174"
+        },
+        {
+          "n": 881,
+          "front": "do harm to",
+          "ipa": "/du hɑrm tu/",
+          "back": "〜に害を与える",
+          "kaisetsu": "eigoz-kaisetsu-06.html#eigoz0175"
+        },
+        {
+          "n": 882,
+          "front": "keep a record of",
+          "ipa": "/kip ə ˈrɛkɚd əv/",
+          "back": "〜の記録をつける",
+          "kaisetsu": "eigoz-kaisetsu-06.html#eigoz0176"
+        },
+        {
+          "n": 883,
+          "front": "keep track of",
+          "ipa": "/kip træk əv/",
+          "back": "〜を把握し続ける",
+          "kaisetsu": "eigoz-kaisetsu-06.html#eigoz0177"
+        },
+        {
+          "n": 884,
+          "front": "lose track of",
+          "ipa": "/luz træk əv/",
+          "back": "〜を見失う、把握できなくなる",
+          "kaisetsu": "eigoz-kaisetsu-06.html#eigoz0178"
+        },
+        {
+          "n": 885,
+          "front": "make sure that",
+          "ipa": "/meɪk ʃʊr ðæt/",
+          "back": "〜であることを確かめる",
+          "kaisetsu": "eigoz-kaisetsu-06.html#eigoz0179"
+        },
+        {
+          "n": 886,
+          "front": "make certain that",
+          "ipa": "/meɪk ˈsɝtən ðæt/",
+          "back": "〜であることを確かめる",
+          "kaisetsu": "eigoz-kaisetsu-06.html#eigoz0180"
+        },
+        {
+          "n": 887,
+          "front": "be confident that",
+          "ipa": "/bi ˈkɑnfədənt ðæt/",
+          "back": "〜だと確信している",
+          "kaisetsu": "eigoz-kaisetsu-07.html#eigoz0181"
+        },
+        {
+          "n": 888,
+          "front": "be aware that",
+          "ipa": "/bi əˈwɛr ðæt/",
+          "back": "〜だと気づいている",
+          "kaisetsu": "eigoz-kaisetsu-07.html#eigoz0182"
+        },
+        {
+          "n": 889,
+          "front": "be conscious of",
+          "ipa": "/bi ˈkɑnʃəs əv/",
+          "back": "〜を意識している",
+          "kaisetsu": "eigoz-kaisetsu-07.html#eigoz0183"
+        },
+        {
+          "n": 890,
+          "front": "look forward to hearing from you",
+          "ipa": "/lʊk ˈfɔrwɚd tu ˈhɪrɪŋ frʌm ju/",
+          "back": "あなたからの連絡を楽しみにしている",
+          "kaisetsu": "eigoz-kaisetsu-07.html#eigoz0184"
         }
       ]
     },
@@ -30905,6 +32193,1122 @@ window.JUKEN_WORDBOOK_DATA = {
           "front": "ご都合",
           "back": "相手の都合を敬って言う語。",
           "kaisetsu": "kokugoy-kaisetsu-15.html#kokugoy0436"
+        },
+        {
+          "n": 1657,
+          "front": "含意",
+          "back": "言葉や文章が、表に出さずに含んでいる意味。",
+          "kaisetsu": "kokugoz-kaisetsu-01.html#kokugoz0001"
+        },
+        {
+          "n": 1658,
+          "front": "含蓄",
+          "back": "言葉に深い意味が込められていること。",
+          "kaisetsu": "kokugoz-kaisetsu-01.html#kokugoz0002"
+        },
+        {
+          "n": 1659,
+          "front": "示唆",
+          "back": "それとなく示して、考えさせること。",
+          "kaisetsu": "kokugoz-kaisetsu-01.html#kokugoz0003"
+        },
+        {
+          "n": 1660,
+          "front": "明示",
+          "back": "はっきりと示すこと。",
+          "kaisetsu": "kokugoz-kaisetsu-01.html#kokugoz0004"
+        },
+        {
+          "n": 1661,
+          "front": "必要条件",
+          "back": "それがなければ成り立たない条件。",
+          "kaisetsu": "kokugoz-kaisetsu-01.html#kokugoz0005"
+        },
+        {
+          "n": 1662,
+          "front": "十分条件",
+          "back": "それを満たせば必ず成り立つ条件。",
+          "kaisetsu": "kokugoz-kaisetsu-01.html#kokugoz0006"
+        },
+        {
+          "n": 1663,
+          "front": "対偶",
+          "back": "「PならばQ」に対する「QでないならばPでない」。",
+          "kaisetsu": "kokugoz-kaisetsu-01.html#kokugoz0007"
+        },
+        {
+          "n": 1664,
+          "front": "両立",
+          "back": "二つのことが同時に成り立つこと。",
+          "kaisetsu": "kokugoz-kaisetsu-01.html#kokugoz0008"
+        },
+        {
+          "n": 1665,
+          "front": "ジレンマ",
+          "back": "どちらを選んでも困る板挟みの状態。",
+          "kaisetsu": "kokugoz-kaisetsu-01.html#kokugoz0009"
+        },
+        {
+          "n": 1666,
+          "front": "トレードオフ",
+          "back": "一方を得ると他方を失う関係。",
+          "kaisetsu": "kokugoz-kaisetsu-01.html#kokugoz0010"
+        },
+        {
+          "n": 1667,
+          "front": "機会費用",
+          "back": "ある選択をしたために諦めた、別の選択の利益。",
+          "kaisetsu": "kokugoz-kaisetsu-01.html#kokugoz0011"
+        },
+        {
+          "n": 1668,
+          "front": "サンクコスト",
+          "back": "すでに払って取り戻せない費用。",
+          "kaisetsu": "kokugoz-kaisetsu-01.html#kokugoz0012"
+        },
+        {
+          "n": 1669,
+          "front": "インセンティブ",
+          "back": "行動を促す動機づけや報酬。",
+          "kaisetsu": "kokugoz-kaisetsu-01.html#kokugoz0013"
+        },
+        {
+          "n": 1670,
+          "front": "情報の非対称性",
+          "back": "取引の当事者間で、持つ情報に差があること。",
+          "kaisetsu": "kokugoz-kaisetsu-01.html#kokugoz0014"
+        },
+        {
+          "n": 1671,
+          "front": "モラルハザード",
+          "back": "保険や保証があるために、注意が緩むこと。",
+          "kaisetsu": "kokugoz-kaisetsu-01.html#kokugoz0015"
+        },
+        {
+          "n": 1672,
+          "front": "公共財",
+          "back": "みんなで使え、使う人を排除しにくい財やサービス。",
+          "kaisetsu": "kokugoz-kaisetsu-01.html#kokugoz0016"
+        },
+        {
+          "n": 1673,
+          "front": "外部性",
+          "back": "取引の当事者以外に及ぶ影響。",
+          "kaisetsu": "kokugoz-kaisetsu-01.html#kokugoz0017"
+        },
+        {
+          "n": 1674,
+          "front": "フレーミング効果",
+          "back": "同じ内容でも、提示の仕方で判断が変わること。",
+          "kaisetsu": "kokugoz-kaisetsu-01.html#kokugoz0018"
+        },
+        {
+          "n": 1675,
+          "front": "アンカリング",
+          "back": "最初に示された数字に判断が引きずられること。",
+          "kaisetsu": "kokugoz-kaisetsu-01.html#kokugoz0019"
+        },
+        {
+          "n": 1676,
+          "front": "ナッジ",
+          "back": "選択の自由を残しながら、望ましい行動へそっと促す工夫。",
+          "kaisetsu": "kokugoz-kaisetsu-01.html#kokugoz0020"
+        },
+        {
+          "n": 1677,
+          "front": "全数調査",
+          "back": "対象の全員・全件を調べる調査。",
+          "kaisetsu": "kokugoz-kaisetsu-01.html#kokugoz0021"
+        },
+        {
+          "n": 1678,
+          "front": "標本調査",
+          "back": "対象の一部を取り出して全体を推定する調査。",
+          "kaisetsu": "kokugoz-kaisetsu-01.html#kokugoz0022"
+        },
+        {
+          "n": 1679,
+          "front": "無作為抽出",
+          "back": "くじ引きのように、偶然に任せて標本を選ぶこと。",
+          "kaisetsu": "kokugoz-kaisetsu-01.html#kokugoz0023"
+        },
+        {
+          "n": 1680,
+          "front": "回答率",
+          "back": "調査対象のうち実際に回答した人の割合。",
+          "kaisetsu": "kokugoz-kaisetsu-01.html#kokugoz0024"
+        },
+        {
+          "n": 1681,
+          "front": "選択バイアス",
+          "back": "標本の選び方による偏り。",
+          "kaisetsu": "kokugoz-kaisetsu-01.html#kokugoz0025"
+        },
+        {
+          "n": 1682,
+          "front": "生存者バイアス",
+          "back": "残ったものだけを見て判断する偏り。",
+          "kaisetsu": "kokugoz-kaisetsu-01.html#kokugoz0026"
+        },
+        {
+          "n": 1683,
+          "front": "パーセントポイント",
+          "back": "割合同士の差を表す単位。",
+          "kaisetsu": "kokugoz-kaisetsu-01.html#kokugoz0027"
+        },
+        {
+          "n": 1684,
+          "front": "対前年比",
+          "back": "前の年の同じ時期と比べた増減の割合。",
+          "kaisetsu": "kokugoz-kaisetsu-01.html#kokugoz0028"
+        },
+        {
+          "n": 1685,
+          "front": "名目と実質",
+          "back": "名目は金額そのもの、実質は物価の影響を除いた値。",
+          "kaisetsu": "kokugoz-kaisetsu-01.html#kokugoz0029"
+        },
+        {
+          "n": 1686,
+          "front": "一人当たり",
+          "back": "全体の量を人数で割った値。",
+          "kaisetsu": "kokugoz-kaisetsu-01.html#kokugoz0030"
+        },
+        {
+          "n": 1687,
+          "front": "構成比",
+          "back": "全体の中で各部分が占める割合。",
+          "kaisetsu": "kokugoz-kaisetsu-02.html#kokugoz0031"
+        },
+        {
+          "n": 1688,
+          "front": "度数分布",
+          "back": "データが各階級にいくつ入るかを示したもの。",
+          "kaisetsu": "kokugoz-kaisetsu-02.html#kokugoz0032"
+        },
+        {
+          "n": 1689,
+          "front": "散布図",
+          "back": "二つの量の関係を点で表した図。",
+          "kaisetsu": "kokugoz-kaisetsu-02.html#kokugoz0033"
+        },
+        {
+          "n": 1690,
+          "front": "箱ひげ図",
+          "back": "中央値や四分位数でデータの散らばりを示す図。",
+          "kaisetsu": "kokugoz-kaisetsu-02.html#kokugoz0034"
+        },
+        {
+          "n": 1691,
+          "front": "四分位数",
+          "back": "データを小さい順に四等分する境目の値。",
+          "kaisetsu": "kokugoz-kaisetsu-02.html#kokugoz0035"
+        },
+        {
+          "n": 1692,
+          "front": "標準偏差",
+          "back": "データの散らばりの大きさを示す値。",
+          "kaisetsu": "kokugoz-kaisetsu-02.html#kokugoz0036"
+        },
+        {
+          "n": 1693,
+          "front": "正規分布",
+          "back": "平均の近くに多く集まる、釣鐘型の分布。",
+          "kaisetsu": "kokugoz-kaisetsu-02.html#kokugoz0037"
+        },
+        {
+          "n": 1694,
+          "front": "信頼区間",
+          "back": "推定値が含まれる範囲を、確からしさとともに示したもの。",
+          "kaisetsu": "kokugoz-kaisetsu-02.html#kokugoz0038"
+        },
+        {
+          "n": 1695,
+          "front": "帰無仮説",
+          "back": "差や効果がないと仮定する出発点の仮説。",
+          "kaisetsu": "kokugoz-kaisetsu-02.html#kokugoz0039"
+        },
+        {
+          "n": 1696,
+          "front": "有意水準",
+          "back": "偶然とみなす境目の確率。",
+          "kaisetsu": "kokugoz-kaisetsu-02.html#kokugoz0040"
+        },
+        {
+          "n": 1697,
+          "front": "効果量",
+          "back": "差や関係の大きさそのものを示す指標。",
+          "kaisetsu": "kokugoz-kaisetsu-02.html#kokugoz0041"
+        },
+        {
+          "n": 1698,
+          "front": "条項",
+          "back": "契約や規約の中の、一つ一つの決まり。",
+          "kaisetsu": "kokugoz-kaisetsu-02.html#kokugoz0042"
+        },
+        {
+          "n": 1699,
+          "front": "但し書き",
+          "back": "本文の決まりに対する例外や条件を示す部分。",
+          "kaisetsu": "kokugoz-kaisetsu-02.html#kokugoz0043"
+        },
+        {
+          "n": 1700,
+          "front": "免責",
+          "back": "責任を負わないこと、またはその条件。",
+          "kaisetsu": "kokugoz-kaisetsu-02.html#kokugoz0044"
+        },
+        {
+          "n": 1701,
+          "front": "違約金",
+          "back": "約束を破ったときに払う金銭。",
+          "kaisetsu": "kokugoz-kaisetsu-02.html#kokugoz0045"
+        },
+        {
+          "n": 1702,
+          "front": "自動更新",
+          "back": "手続きしなければ契約が自動で続く仕組み。",
+          "kaisetsu": "kokugoz-kaisetsu-02.html#kokugoz0046"
+        },
+        {
+          "n": 1703,
+          "front": "適用範囲",
+          "back": "決まりが当てはまる対象や条件の範囲。",
+          "kaisetsu": "kokugoz-kaisetsu-02.html#kokugoz0047"
+        },
+        {
+          "n": 1704,
+          "front": "併用不可",
+          "back": "ほかの割引や制度と一緒に使えないこと。",
+          "kaisetsu": "kokugoz-kaisetsu-02.html#kokugoz0048"
+        },
+        {
+          "n": 1705,
+          "front": "先着順",
+          "back": "申し込んだ順に受け付ける方式。",
+          "kaisetsu": "kokugoz-kaisetsu-02.html#kokugoz0049"
+        },
+        {
+          "n": 1706,
+          "front": "抽選",
+          "back": "くじで当選者を決める方式。",
+          "kaisetsu": "kokugoz-kaisetsu-02.html#kokugoz0050"
+        },
+        {
+          "n": 1707,
+          "front": "有効期限",
+          "back": "その日まで効力がある期限。",
+          "kaisetsu": "kokugoz-kaisetsu-02.html#kokugoz0051"
+        },
+        {
+          "n": 1708,
+          "front": "視点人物",
+          "back": "物語がその人物の目を通して描かれる中心人物。",
+          "kaisetsu": "kokugoz-kaisetsu-02.html#kokugoz0052"
+        },
+        {
+          "n": 1709,
+          "front": "焦点化",
+          "back": "誰の知覚や知識を通して物語が語られるかという仕組み。",
+          "kaisetsu": "kokugoz-kaisetsu-02.html#kokugoz0053"
+        },
+        {
+          "n": 1710,
+          "front": "描出話法",
+          "back": "登場人物の考えを、地の文の中に溶け込ませて表す方法。",
+          "kaisetsu": "kokugoz-kaisetsu-02.html#kokugoz0054"
+        },
+        {
+          "n": 1711,
+          "front": "額縁構造",
+          "back": "外側の物語の中に内側の物語が入る構造。",
+          "kaisetsu": "kokugoz-kaisetsu-02.html#kokugoz0055"
+        },
+        {
+          "n": 1712,
+          "front": "円環構造",
+          "back": "結末が冒頭に戻るように閉じる構造。",
+          "kaisetsu": "kokugoz-kaisetsu-02.html#kokugoz0056"
+        },
+        {
+          "n": 1713,
+          "front": "並行描写",
+          "back": "二つ以上の出来事を交互に描く方法。",
+          "kaisetsu": "kokugoz-kaisetsu-02.html#kokugoz0057"
+        },
+        {
+          "n": 1714,
+          "front": "伏線回収",
+          "back": "前に置かれた伏線が後で意味を持って回収されること。",
+          "kaisetsu": "kokugoz-kaisetsu-02.html#kokugoz0058"
+        },
+        {
+          "n": 1715,
+          "front": "外来語の言い換え",
+          "back": "外来語を分かりやすい日本語に置き換えること。",
+          "kaisetsu": "kokugoz-kaisetsu-02.html#kokugoz0059"
+        },
+        {
+          "n": 1716,
+          "front": "分かりやすい言葉遣い",
+          "back": "読み手に合わせて、誤解のない表現を選ぶこと。",
+          "kaisetsu": "kokugoz-kaisetsu-02.html#kokugoz0060"
+        },
+        {
+          "n": 1717,
+          "front": "あえか",
+          "back": "弱々しく繊細なさま。",
+          "kaisetsu": "kokugoz-kaisetsu-03.html#kokugoz0061"
+        },
+        {
+          "n": 1718,
+          "front": "あてはかなり",
+          "back": "上品で優美なさま。",
+          "kaisetsu": "kokugoz-kaisetsu-03.html#kokugoz0062"
+        },
+        {
+          "n": 1719,
+          "front": "あやにくなり",
+          "back": "折が悪い、意地が悪い。",
+          "kaisetsu": "kokugoz-kaisetsu-03.html#kokugoz0063"
+        },
+        {
+          "n": 1720,
+          "front": "いはけなし",
+          "back": "幼くあどけない。",
+          "kaisetsu": "kokugoz-kaisetsu-03.html#kokugoz0064"
+        },
+        {
+          "n": 1721,
+          "front": "うしろめたし",
+          "back": "先のことが気がかりだ。",
+          "kaisetsu": "kokugoz-kaisetsu-03.html#kokugoz0065"
+        },
+        {
+          "n": 1722,
+          "front": "うしろやすし",
+          "back": "先のことが安心だ。",
+          "kaisetsu": "kokugoz-kaisetsu-03.html#kokugoz0066"
+        },
+        {
+          "n": 1723,
+          "front": "おくゆかし",
+          "back": "奥をもっと知りたい、心ひかれる。",
+          "kaisetsu": "kokugoz-kaisetsu-03.html#kokugoz0067"
+        },
+        {
+          "n": 1724,
+          "front": "おほけなし",
+          "back": "身のほどを越えている、恐れ多い。",
+          "kaisetsu": "kokugoz-kaisetsu-03.html#kokugoz0068"
+        },
+        {
+          "n": 1725,
+          "front": "おほどかなり",
+          "back": "ゆったりしておおらかなさま。",
+          "kaisetsu": "kokugoz-kaisetsu-03.html#kokugoz0069"
+        },
+        {
+          "n": 1726,
+          "front": "おぼろけなり",
+          "back": "並ひととおりだ。",
+          "kaisetsu": "kokugoz-kaisetsu-03.html#kokugoz0070"
+        },
+        {
+          "n": 1727,
+          "front": "きよらなり",
+          "back": "際立って美しい。",
+          "kaisetsu": "kokugoz-kaisetsu-03.html#kokugoz0071"
+        },
+        {
+          "n": 1728,
+          "front": "けうなり",
+          "back": "めったにない、珍しい。",
+          "kaisetsu": "kokugoz-kaisetsu-03.html#kokugoz0072"
+        },
+        {
+          "n": 1729,
+          "front": "こころうし",
+          "back": "つらい、情けない。",
+          "kaisetsu": "kokugoz-kaisetsu-03.html#kokugoz0073"
+        },
+        {
+          "n": 1730,
+          "front": "こころぐるし",
+          "back": "見ていて気の毒で、自分の胸が痛む。",
+          "kaisetsu": "kokugoz-kaisetsu-03.html#kokugoz0074"
+        },
+        {
+          "n": 1731,
+          "front": "こころづきなし",
+          "back": "気に入らない。",
+          "kaisetsu": "kokugoz-kaisetsu-03.html#kokugoz0075"
+        },
+        {
+          "n": 1732,
+          "front": "さがなし",
+          "back": "性質がよくない、いたずらだ。",
+          "kaisetsu": "kokugoz-kaisetsu-03.html#kokugoz0076"
+        },
+        {
+          "n": 1733,
+          "front": "しどけなし",
+          "back": "くつろいでいて、しまりがない。",
+          "kaisetsu": "kokugoz-kaisetsu-03.html#kokugoz0077"
+        },
+        {
+          "n": 1734,
+          "front": "すごし",
+          "back": "ぞっとするほど寂しい、または素晴らしい。",
+          "kaisetsu": "kokugoz-kaisetsu-03.html#kokugoz0078"
+        },
+        {
+          "n": 1735,
+          "front": "せむかたなし",
+          "back": "どうしようもない。",
+          "kaisetsu": "kokugoz-kaisetsu-03.html#kokugoz0079"
+        },
+        {
+          "n": 1736,
+          "front": "たどたどし",
+          "back": "おぼつかない、ぎこちない。",
+          "kaisetsu": "kokugoz-kaisetsu-03.html#kokugoz0080"
+        },
+        {
+          "n": 1737,
+          "front": "つきづきし",
+          "back": "よく似合っている、ふさわしい。",
+          "kaisetsu": "kokugoz-kaisetsu-03.html#kokugoz0081"
+        },
+        {
+          "n": 1738,
+          "front": "つきなし",
+          "back": "ふさわしくない、場違いだ。",
+          "kaisetsu": "kokugoz-kaisetsu-03.html#kokugoz0082"
+        },
+        {
+          "n": 1739,
+          "front": "ところせし",
+          "back": "場所が窮屈だ、気詰まりだ。",
+          "kaisetsu": "kokugoz-kaisetsu-03.html#kokugoz0083"
+        },
+        {
+          "n": 1740,
+          "front": "とみなり",
+          "back": "急だ、にわかだ。",
+          "kaisetsu": "kokugoz-kaisetsu-03.html#kokugoz0084"
+        },
+        {
+          "n": 1741,
+          "front": "なさけなし",
+          "back": "思いやりがない、風情を解さない。",
+          "kaisetsu": "kokugoz-kaisetsu-03.html#kokugoz0085"
+        },
+        {
+          "n": 1742,
+          "front": "なのめなり",
+          "back": "並ひととおりだ、いいかげんだ。",
+          "kaisetsu": "kokugoz-kaisetsu-03.html#kokugoz0086"
+        },
+        {
+          "n": 1743,
+          "front": "なほざりなり",
+          "back": "いいかげんだ、おろそかだ。",
+          "kaisetsu": "kokugoz-kaisetsu-03.html#kokugoz0087"
+        },
+        {
+          "n": 1744,
+          "front": "なめし",
+          "back": "無礼だ、失礼だ。",
+          "kaisetsu": "kokugoz-kaisetsu-03.html#kokugoz0088"
+        },
+        {
+          "n": 1745,
+          "front": "ひがひがし",
+          "back": "ひねくれている、素直でない。",
+          "kaisetsu": "kokugoz-kaisetsu-03.html#kokugoz0089"
+        },
+        {
+          "n": 1746,
+          "front": "びんなし",
+          "back": "具合が悪い、困ったことだ。",
+          "kaisetsu": "kokugoz-kaisetsu-03.html#kokugoz0090"
+        },
+        {
+          "n": 1747,
+          "front": "まさなし",
+          "back": "よくない、感心できない。",
+          "kaisetsu": "kokugoz-kaisetsu-04.html#kokugoz0091"
+        },
+        {
+          "n": 1748,
+          "front": "まほなり",
+          "back": "欠けたところがなく整っている。",
+          "kaisetsu": "kokugoz-kaisetsu-04.html#kokugoz0092"
+        },
+        {
+          "n": 1749,
+          "front": "むくつけし",
+          "back": "不気味だ、無骨である。",
+          "kaisetsu": "kokugoz-kaisetsu-04.html#kokugoz0093"
+        },
+        {
+          "n": 1750,
+          "front": "めざまし",
+          "back": "心外だ、または意外なほど素晴らしい。",
+          "kaisetsu": "kokugoz-kaisetsu-04.html#kokugoz0094"
+        },
+        {
+          "n": 1751,
+          "front": "めやすし",
+          "back": "見た感じがよい。",
+          "kaisetsu": "kokugoz-kaisetsu-04.html#kokugoz0095"
+        },
+        {
+          "n": 1752,
+          "front": "よしなし",
+          "back": "理由がない、つまらない。",
+          "kaisetsu": "kokugoz-kaisetsu-04.html#kokugoz0096"
+        },
+        {
+          "n": 1753,
+          "front": "らうらうじ",
+          "back": "物慣れて洗練されている。",
+          "kaisetsu": "kokugoz-kaisetsu-04.html#kokugoz0097"
+        },
+        {
+          "n": 1754,
+          "front": "わりなし",
+          "back": "道理に合わない、どうしようもない、はなはだしい。",
+          "kaisetsu": "kokugoz-kaisetsu-04.html#kokugoz0098"
+        },
+        {
+          "n": 1755,
+          "front": "をかしげなり",
+          "back": "いかにも趣がある、かわいらしい。",
+          "kaisetsu": "kokugoz-kaisetsu-04.html#kokugoz0099"
+        },
+        {
+          "n": 1756,
+          "front": "いぬ",
+          "back": "その場を去る、帰る。",
+          "kaisetsu": "kokugoz-kaisetsu-04.html#kokugoz0100"
+        },
+        {
+          "n": 1757,
+          "front": "おくる",
+          "back": "後に残る、先立たれる。",
+          "kaisetsu": "kokugoz-kaisetsu-04.html#kokugoz0101"
+        },
+        {
+          "n": 1758,
+          "front": "おどろかす",
+          "back": "目を覚まさせる、注意を促す。",
+          "kaisetsu": "kokugoz-kaisetsu-04.html#kokugoz0102"
+        },
+        {
+          "n": 1759,
+          "front": "およすく",
+          "back": "成長する、大人びる。",
+          "kaisetsu": "kokugoz-kaisetsu-04.html#kokugoz0103"
+        },
+        {
+          "n": 1760,
+          "front": "かきくらす",
+          "back": "辺りを暗くする、悲しみで心を暗くする。",
+          "kaisetsu": "kokugoz-kaisetsu-04.html#kokugoz0104"
+        },
+        {
+          "n": 1761,
+          "front": "かしこまる",
+          "back": "恐れ入って身を慎む。",
+          "kaisetsu": "kokugoz-kaisetsu-04.html#kokugoz0105"
+        },
+        {
+          "n": 1762,
+          "front": "かづく",
+          "back": "衣を頭からかぶる、褒美の衣をいただく。",
+          "kaisetsu": "kokugoz-kaisetsu-04.html#kokugoz0106"
+        },
+        {
+          "n": 1763,
+          "front": "かなしぶ",
+          "back": "いとしく思う、悲しむ。",
+          "kaisetsu": "kokugoz-kaisetsu-04.html#kokugoz0107"
+        },
+        {
+          "n": 1764,
+          "front": "くんず",
+          "back": "気がふさぐ、うっとうしい。",
+          "kaisetsu": "kokugoz-kaisetsu-04.html#kokugoz0108"
+        },
+        {
+          "n": 1765,
+          "front": "けしきばむ",
+          "back": "気持ちが様子に表れる、ほのめかす。",
+          "kaisetsu": "kokugoz-kaisetsu-04.html#kokugoz0109"
+        },
+        {
+          "n": 1766,
+          "front": "こうず",
+          "back": "疲れ果てる、困り果てる。",
+          "kaisetsu": "kokugoz-kaisetsu-04.html#kokugoz0110"
+        },
+        {
+          "n": 1767,
+          "front": "ことわる",
+          "back": "筋道を立てて説明する、是非を判断する。",
+          "kaisetsu": "kokugoz-kaisetsu-04.html#kokugoz0111"
+        },
+        {
+          "n": 1768,
+          "front": "さす（途中でやめる）",
+          "back": "途中でやめる。",
+          "kaisetsu": "kokugoz-kaisetsu-04.html#kokugoz0112"
+        },
+        {
+          "n": 1769,
+          "front": "すく",
+          "back": "風流や恋愛に心を傾ける。",
+          "kaisetsu": "kokugoz-kaisetsu-04.html#kokugoz0113"
+        },
+        {
+          "n": 1770,
+          "front": "すさぶ",
+          "back": "気の向くままにする、荒れる。",
+          "kaisetsu": "kokugoz-kaisetsu-04.html#kokugoz0114"
+        },
+        {
+          "n": 1771,
+          "front": "たばかる",
+          "back": "工夫する、計略をめぐらす。",
+          "kaisetsu": "kokugoz-kaisetsu-04.html#kokugoz0115"
+        },
+        {
+          "n": 1772,
+          "front": "たゆ",
+          "back": "途切れる、絶える。",
+          "kaisetsu": "kokugoz-kaisetsu-04.html#kokugoz0116"
+        },
+        {
+          "n": 1773,
+          "front": "ついゐる",
+          "back": "ひざをついて座る。",
+          "kaisetsu": "kokugoz-kaisetsu-04.html#kokugoz0117"
+        },
+        {
+          "n": 1774,
+          "front": "つくろふ",
+          "back": "整える、手当てする、取り繕う。",
+          "kaisetsu": "kokugoz-kaisetsu-04.html#kokugoz0118"
+        },
+        {
+          "n": 1775,
+          "front": "ときめかす",
+          "back": "特別に寵愛する。",
+          "kaisetsu": "kokugoz-kaisetsu-04.html#kokugoz0119"
+        },
+        {
+          "n": 1776,
+          "front": "ながらふ",
+          "back": "命が長く生き続ける、物事が長く続く。",
+          "kaisetsu": "kokugoz-kaisetsu-04.html#kokugoz0120"
+        },
+        {
+          "n": 1777,
+          "front": "なぐさむ",
+          "back": "心が晴れる。下二段では気を紛らわせる。",
+          "kaisetsu": "kokugoz-kaisetsu-05.html#kokugoz0121"
+        },
+        {
+          "n": 1778,
+          "front": "なづむ",
+          "back": "滞る、執着する。",
+          "kaisetsu": "kokugoz-kaisetsu-05.html#kokugoz0122"
+        },
+        {
+          "n": 1779,
+          "front": "ねぶ",
+          "back": "年をとる、大人びる。",
+          "kaisetsu": "kokugoz-kaisetsu-05.html#kokugoz0123"
+        },
+        {
+          "n": 1780,
+          "front": "ねんず",
+          "back": "こらえる、心の中で祈る。",
+          "kaisetsu": "kokugoz-kaisetsu-05.html#kokugoz0124"
+        },
+        {
+          "n": 1781,
+          "front": "はからふ",
+          "back": "考えて処置する、相談する。",
+          "kaisetsu": "kokugoz-kaisetsu-05.html#kokugoz0125"
+        },
+        {
+          "n": 1782,
+          "front": "まうく",
+          "back": "用意する、設ける。",
+          "kaisetsu": "kokugoz-kaisetsu-05.html#kokugoz0126"
+        },
+        {
+          "n": 1783,
+          "front": "まうづ",
+          "back": "参上する、参詣する。",
+          "kaisetsu": "kokugoz-kaisetsu-05.html#kokugoz0127"
+        },
+        {
+          "n": 1784,
+          "front": "まかづ",
+          "back": "貴人のもとから退出する。",
+          "kaisetsu": "kokugoz-kaisetsu-05.html#kokugoz0128"
+        },
+        {
+          "n": 1785,
+          "front": "まねぶ",
+          "back": "まねる、見聞きしたことをそのまま伝える。",
+          "kaisetsu": "kokugoz-kaisetsu-05.html#kokugoz0129"
+        },
+        {
+          "n": 1786,
+          "front": "みす",
+          "back": "見せる、結婚させる。",
+          "kaisetsu": "kokugoz-kaisetsu-05.html#kokugoz0130"
+        },
+        {
+          "n": 1787,
+          "front": "みなす",
+          "back": "見て〜と思う、ことさら〜と見る。",
+          "kaisetsu": "kokugoz-kaisetsu-05.html#kokugoz0131"
+        },
+        {
+          "n": 1788,
+          "front": "むすぶ",
+          "back": "水を手ですくう、約束を交わす、露ができる。",
+          "kaisetsu": "kokugoz-kaisetsu-05.html#kokugoz0132"
+        },
+        {
+          "n": 1789,
+          "front": "めす",
+          "back": "お呼びになる、お召しになる、着る・乗るの尊敬語。",
+          "kaisetsu": "kokugoz-kaisetsu-05.html#kokugoz0133"
+        },
+        {
+          "n": 1790,
+          "front": "ゐざる",
+          "back": "座った姿勢のまま移動する。",
+          "kaisetsu": "kokugoz-kaisetsu-05.html#kokugoz0134"
+        },
+        {
+          "n": 1791,
+          "front": "ゐる",
+          "back": "座る、とどまる。率るなら連れる。",
+          "kaisetsu": "kokugoz-kaisetsu-05.html#kokugoz0135"
+        },
+        {
+          "n": 1792,
+          "front": "をり（居り）",
+          "back": "座っている、その場にいる。",
+          "kaisetsu": "kokugoz-kaisetsu-05.html#kokugoz0136"
+        },
+        {
+          "n": 1793,
+          "front": "何其〜",
+          "back": "なんと〜なことか。感嘆を表す。",
+          "kaisetsu": "kokugoz-kaisetsu-05.html#kokugoz0137"
+        },
+        {
+          "n": 1794,
+          "front": "寧〜不〜",
+          "back": "むしろ〜して、〜しない。選択を表す。",
+          "kaisetsu": "kokugoz-kaisetsu-05.html#kokugoz0138"
+        },
+        {
+          "n": 1795,
+          "front": "非〜不〜",
+          "back": "〜でなければ〜しない。限定と条件。",
+          "kaisetsu": "kokugoz-kaisetsu-05.html#kokugoz0139"
+        },
+        {
+          "n": 1796,
+          "front": "莫不〜",
+          "back": "〜しないものはない。すべて〜する。",
+          "kaisetsu": "kokugoz-kaisetsu-05.html#kokugoz0140"
+        },
+        {
+          "n": 1797,
+          "front": "不得已",
+          "back": "やむを得ず、仕方なく。",
+          "kaisetsu": "kokugoz-kaisetsu-05.html#kokugoz0141"
+        },
+        {
+          "n": 1798,
+          "front": "不可勝〜",
+          "back": "〜しきれないほどだ。",
+          "kaisetsu": "kokugoz-kaisetsu-05.html#kokugoz0142"
+        },
+        {
+          "n": 1799,
+          "front": "何足〜",
+          "back": "どうして〜するに足りようか。反語。",
+          "kaisetsu": "kokugoz-kaisetsu-05.html#kokugoz0143"
+        },
+        {
+          "n": 1800,
+          "front": "何必〜",
+          "back": "どうして必ず〜しなければならないか。反語。",
+          "kaisetsu": "kokugoz-kaisetsu-05.html#kokugoz0144"
+        },
+        {
+          "n": 1801,
+          "front": "何嘗〜",
+          "back": "どうしてかつて〜したことがあろうか。反語。",
+          "kaisetsu": "kokugoz-kaisetsu-05.html#kokugoz0145"
+        },
+        {
+          "n": 1802,
+          "front": "豈敢〜",
+          "back": "どうしてあえて〜しようか。反語・謙遜。",
+          "kaisetsu": "kokugoz-kaisetsu-05.html#kokugoz0146"
+        },
+        {
+          "n": 1803,
+          "front": "況於〜",
+          "back": "まして〜においてはなおさらだ。抑揚。",
+          "kaisetsu": "kokugoz-kaisetsu-05.html#kokugoz0147"
+        },
+        {
+          "n": 1804,
+          "front": "孝弟",
+          "back": "親への孝と、兄への弟（てい）。儒教の徳目。",
+          "kaisetsu": "kokugoz-kaisetsu-05.html#kokugoz0148"
+        },
+        {
+          "n": 1805,
+          "front": "忠信",
+          "back": "真心と誠実さ。",
+          "kaisetsu": "kokugoz-kaisetsu-05.html#kokugoz0149"
+        },
+        {
+          "n": 1806,
+          "front": "礼楽",
+          "back": "礼儀と音楽による秩序づくり。",
+          "kaisetsu": "kokugoz-kaisetsu-05.html#kokugoz0150"
+        },
+        {
+          "n": 1807,
+          "front": "刑罰",
+          "back": "罪に対する罰。",
+          "kaisetsu": "kokugoz-kaisetsu-06.html#kokugoz0151"
+        },
+        {
+          "n": 1808,
+          "front": "賞罰",
+          "back": "褒美と罰。",
+          "kaisetsu": "kokugoz-kaisetsu-06.html#kokugoz0152"
+        },
+        {
+          "n": 1809,
+          "front": "治乱",
+          "back": "治まることと乱れること。",
+          "kaisetsu": "kokugoz-kaisetsu-06.html#kokugoz0153"
+        },
+        {
+          "n": 1810,
+          "front": "興亡",
+          "back": "栄えることと滅びること。",
+          "kaisetsu": "kokugoz-kaisetsu-06.html#kokugoz0154"
+        },
+        {
+          "n": 1811,
+          "front": "得失",
+          "back": "得ることと失うこと、長所と短所。",
+          "kaisetsu": "kokugoz-kaisetsu-06.html#kokugoz0155"
+        },
+        {
+          "n": 1812,
+          "front": "利害",
+          "back": "利益と損害。",
+          "kaisetsu": "kokugoz-kaisetsu-06.html#kokugoz0156"
+        },
+        {
+          "n": 1813,
+          "front": "禍福",
+          "back": "災いと幸福。",
+          "kaisetsu": "kokugoz-kaisetsu-06.html#kokugoz0157"
+        },
+        {
+          "n": 1814,
+          "front": "栄辱",
+          "back": "栄誉と恥辱。",
+          "kaisetsu": "kokugoz-kaisetsu-06.html#kokugoz0158"
+        },
+        {
+          "n": 1815,
+          "front": "君臣",
+          "back": "君主と臣下。",
+          "kaisetsu": "kokugoz-kaisetsu-06.html#kokugoz0159"
+        },
+        {
+          "n": 1816,
+          "front": "師弟",
+          "back": "先生と弟子。",
+          "kaisetsu": "kokugoz-kaisetsu-06.html#kokugoz0160"
+        },
+        {
+          "n": 1817,
+          "front": "宰相",
+          "back": "君主を補佐する最高位の臣下。",
+          "kaisetsu": "kokugoz-kaisetsu-06.html#kokugoz0161"
+        },
+        {
+          "n": 1818,
+          "front": "太守",
+          "back": "郡の長官。",
+          "kaisetsu": "kokugoz-kaisetsu-06.html#kokugoz0162"
+        },
+        {
+          "n": 1819,
+          "front": "諫言",
+          "back": "目上の人の過ちをいさめる言葉。",
+          "kaisetsu": "kokugoz-kaisetsu-06.html#kokugoz0163"
+        },
+        {
+          "n": 1820,
+          "front": "讒言",
+          "back": "人を陥れるための悪口・告げ口。",
+          "kaisetsu": "kokugoz-kaisetsu-06.html#kokugoz0164"
+        },
+        {
+          "n": 1821,
+          "front": "佞臣",
+          "back": "へつらう臣下。",
+          "kaisetsu": "kokugoz-kaisetsu-06.html#kokugoz0165"
+        },
+        {
+          "n": 1822,
+          "front": "庶民",
+          "back": "一般の人々、民衆。",
+          "kaisetsu": "kokugoz-kaisetsu-06.html#kokugoz0166"
+        },
+        {
+          "n": 1823,
+          "front": "王朝文学",
+          "back": "平安時代の宮廷を中心に生まれた文学。",
+          "kaisetsu": "kokugoz-kaisetsu-06.html#kokugoz0167"
+        },
+        {
+          "n": 1824,
+          "front": "女流文学",
+          "back": "女性作家による文学の流れ。",
+          "kaisetsu": "kokugoz-kaisetsu-06.html#kokugoz0168"
+        },
+        {
+          "n": 1825,
+          "front": "隠者文学",
+          "back": "世を捨てた隠者が書いた文学。",
+          "kaisetsu": "kokugoz-kaisetsu-06.html#kokugoz0169"
+        },
+        {
+          "n": 1826,
+          "front": "五山文学",
+          "back": "鎌倉・室町期、禅宗寺院で栄えた漢詩文。",
+          "kaisetsu": "kokugoz-kaisetsu-06.html#kokugoz0170"
+        },
+        {
+          "n": 1827,
+          "front": "和漢混淆文",
+          "back": "和文と漢文の要素が混じった文体。",
+          "kaisetsu": "kokugoz-kaisetsu-06.html#kokugoz0171"
+        },
+        {
+          "n": 1828,
+          "front": "擬古文",
+          "back": "古典の文体をまねて書いた文。",
+          "kaisetsu": "kokugoz-kaisetsu-06.html#kokugoz0172"
+        },
+        {
+          "n": 1829,
+          "front": "戯作",
+          "back": "江戸後期の娯楽的な読み物全般。",
+          "kaisetsu": "kokugoz-kaisetsu-06.html#kokugoz0173"
+        },
+        {
+          "n": 1830,
+          "front": "草双紙",
+          "back": "絵を中心とした江戸の娯楽本。",
+          "kaisetsu": "kokugoz-kaisetsu-06.html#kokugoz0174"
+        },
+        {
+          "n": 1831,
+          "front": "硯友社",
+          "back": "尾崎紅葉を中心とする明治の文学結社。",
+          "kaisetsu": "kokugoz-kaisetsu-06.html#kokugoz0175"
+        },
+        {
+          "n": 1832,
+          "front": "泉鏡花",
+          "back": "幻想的で美しい文体の明治・大正の作家。",
+          "kaisetsu": "kokugoz-kaisetsu-06.html#kokugoz0176"
+        },
+        {
+          "n": 1833,
+          "front": "幸田露伴",
+          "back": "博学で理想主義的な明治の作家。",
+          "kaisetsu": "kokugoz-kaisetsu-06.html#kokugoz0177"
+        },
+        {
+          "n": 1834,
+          "front": "国木田独歩",
+          "back": "自然と人生を描いた明治の作家・詩人。",
+          "kaisetsu": "kokugoz-kaisetsu-06.html#kokugoz0178"
+        },
+        {
+          "n": 1835,
+          "front": "新思潮",
+          "back": "芥川龍之介らが拠った同人誌とその作家たち。",
+          "kaisetsu": "kokugoz-kaisetsu-06.html#kokugoz0179"
+        },
+        {
+          "n": 1836,
+          "front": "余裕派",
+          "back": "夏目漱石ら、余裕のある態度で描く作家たち。",
+          "kaisetsu": "kokugoz-kaisetsu-06.html#kokugoz0180"
+        },
+        {
+          "n": 1837,
+          "front": "民衆詩",
+          "back": "大正期、民衆の生活を平易に歌った詩。",
+          "kaisetsu": "kokugoz-kaisetsu-07.html#kokugoz0181"
+        },
+        {
+          "n": 1838,
+          "front": "口語自由詩",
+          "back": "口語で自由な形式で書く詩。",
+          "kaisetsu": "kokugoz-kaisetsu-07.html#kokugoz0182"
+        },
+        {
+          "n": 1839,
+          "front": "象徴詩",
+          "back": "象徴によって内面を表す詩。",
+          "kaisetsu": "kokugoz-kaisetsu-07.html#kokugoz0183"
+        },
+        {
+          "n": 1840,
+          "front": "新心理主義",
+          "back": "心理の流れを実験的に描く昭和初期の潮流。",
+          "kaisetsu": "kokugoz-kaisetsu-07.html#kokugoz0184"
+        },
+        {
+          "n": 1841,
+          "front": "戦後派",
+          "back": "戦後まもなく登場し、戦争体験を描いた作家たち。",
+          "kaisetsu": "kokugoz-kaisetsu-07.html#kokugoz0185"
+        },
+        {
+          "n": 1842,
+          "front": "第三の新人",
+          "back": "昭和30年前後に登場した作家たち。",
+          "kaisetsu": "kokugoz-kaisetsu-07.html#kokugoz0186"
         }
       ]
     },
@@ -38538,6 +40942,540 @@ window.JUKEN_WORDBOOK_DATA = {
           "front": "ハザードマップの重ね合わせ",
           "back": "【地理】洪水、土砂災害、津波などのハザードマップを重ねて、自宅や避難経路の危険性を確認することが重要である。",
           "kaisetsu": "chiriy-kaisetsu-09.html#chiriy0261"
+        },
+        {
+          "n": 1272,
+          "front": "階級区分図の階級幅の選び方",
+          "back": "【地理】同じ統計でも階級の区切り方で濃淡の印象が変わるため、凡例の数値範囲を必ず確認して読む図である。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0001"
+        },
+        {
+          "n": 1273,
+          "front": "比例記号図の円の面積比例",
+          "back": "【地理】人口や生産量を円などの記号の面積に比例させて表す主題図で、地域間の量の比較に使う。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0002"
+        },
+        {
+          "n": 1274,
+          "front": "等高線の間隔と傾斜の急緩",
+          "back": "【地理】等高線の間隔が狭いほど傾斜が急で、広いほど緩やかであることを地形図から読み取る。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0003"
+        },
+        {
+          "n": 1275,
+          "front": "地形図の三角点と水準点",
+          "back": "【地理】三角点は水平位置の基準、水準点は高さの基準となる測量点で、地形図に記号と標高が示される。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0004"
+        },
+        {
+          "n": 1276,
+          "front": "断面図の縦横比の誇張",
+          "back": "【地理】地形断面図は起伏を見やすくするため縦の縮尺を横より大きくすることが多く、実際の傾斜より急に見える。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0005"
+        },
+        {
+          "n": 1277,
+          "front": "衛星画像の可視光と赤外線",
+          "back": "【地理】可視光画像は見た目に近く、近赤外線は植生の活性や水域の判別に強いなど、波長で得られる情報が異なる。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0006"
+        },
+        {
+          "n": 1278,
+          "front": "GISの空間検索と属性検索",
+          "back": "【地理】GISでは位置による検索（空間検索）と、人口や用途などの属性値による検索を組み合わせて分析できる。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0007"
+        },
+        {
+          "n": 1279,
+          "front": "主題図の凡例と単位の確認",
+          "back": "【地理】主題図を読む際は凡例の単位・基準年・対象範囲を確認し、絶対量か割合かを区別する。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0008"
+        },
+        {
+          "n": 1280,
+          "front": "プレート境界の三類型の地形",
+          "back": "【地理】発散境界では海嶺、収束境界では海溝・山脈、すれ違い境界では断層地形が形成される。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0009"
+        },
+        {
+          "n": 1281,
+          "front": "褶曲山脈と断層山地の違い",
+          "back": "【地理】褶曲山脈は地層が圧縮され波打って隆起し、断層山地は地殻が割れてずれることで形成される。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0010"
+        },
+        {
+          "n": 1282,
+          "front": "扇状地の扇頂・扇央・扇端の土地利用",
+          "back": "【地理】扇頂は谷口で水が得にくく、扇央は水が伏流し、扇端では湧水が得られるため集落や水田が立地しやすい。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0011"
+        },
+        {
+          "n": 1283,
+          "front": "自然堤防と後背湿地の集落立地",
+          "back": "【地理】自然堤防は洪水時に土砂が堆積した微高地で集落や畑に適し、後背湿地は低湿で水田に利用されやすい。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0012"
+        },
+        {
+          "n": 1284,
+          "front": "三角州の形成と沈降・海面変化",
+          "back": "【地理】河川が運ぶ土砂の堆積が波や潮流による除去を上回ると三角州が前進し、逆だと後退する。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0013"
+        },
+        {
+          "n": 1285,
+          "front": "リアス海岸とフィヨルドの成因差",
+          "back": "【地理】リアス海岸は山地の沈水、フィヨルドは氷河が削ったU字谷への海水の侵入で形成される。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0014"
+        },
+        {
+          "n": 1286,
+          "front": "砂嘴・砂州・潟湖の関係",
+          "back": "【地理】沿岸流で運ばれた砂が堆積して砂嘴や砂州ができ、その内側に潟湖（ラグーン）が形成される。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0015"
+        },
+        {
+          "n": 1287,
+          "front": "カルスト地形と石灰岩の溶食",
+          "back": "【地理】石灰岩が雨水や地下水に溶かされてドリーネや鍾乳洞などのカルスト地形が形成される。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0016"
+        },
+        {
+          "n": 1288,
+          "front": "氷河地形のモレーンと氷河湖",
+          "back": "【地理】氷河が運んだ土砂が堆積したモレーンや、氷河が削った窪地に水がたまった氷河湖が見られる。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0017"
+        },
+        {
+          "n": 1289,
+          "front": "乾燥地形のワジと砂丘の移動",
+          "back": "【地理】ワジは普段は乾いた河道で降雨時に急な流れとなり、砂丘は風向きに応じて移動する。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0018"
+        },
+        {
+          "n": 1290,
+          "front": "火山地形の溶岩台地と火砕流台地",
+          "back": "【地理】溶岩が広く流れて固まると溶岩台地、火砕流の堆積が固まるとシラス台地などの火砕流台地ができる。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0019"
+        },
+        {
+          "n": 1291,
+          "front": "大気大循環と亜熱帯高圧帯",
+          "back": "【地理】赤道で上昇した空気が緯度30度付近で下降して亜熱帯高圧帯を作り、その下に乾燥地域が分布しやすい。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0020"
+        },
+        {
+          "n": 1292,
+          "front": "貿易風と偏西風の向き",
+          "back": "【地理】貿易風は亜熱帯高圧帯から赤道へ、偏西風は中緯度で西から東へ吹く恒常風である。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0021"
+        },
+        {
+          "n": 1293,
+          "front": "季節風（モンスーン）の交代",
+          "back": "【地理】大陸と海洋の温まり方の差で、夏は海洋から大陸へ、冬は大陸から海洋へ風向きが季節で交代する。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0022"
+        },
+        {
+          "n": 1294,
+          "front": "フェーン現象と山越えの高温乾燥風",
+          "back": "【地理】湿った空気が山を越える際に雨を降らせ、反対側では高温で乾燥した風となって吹き下ろす現象である。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0023"
+        },
+        {
+          "n": 1295,
+          "front": "寒流・暖流と沿岸気候",
+          "back": "【地理】暖流は沿岸を温暖湿潤にし、寒流は涼しく乾燥や霧をもたらすなど、海流は沿岸気候に影響する。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0024"
+        },
+        {
+          "n": 1296,
+          "front": "雨温図からみる地中海性気候の判定",
+          "back": "【地理】夏に降水量が少なく冬に多い雨温図は地中海性気候（Cs）の特徴で、北半球と南半球で月の位置が逆になる。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0025"
+        },
+        {
+          "n": 1297,
+          "front": "ステップ気候と砂漠気候の境界",
+          "back": "【地理】乾燥帯の中でも降水量がやや多く草原が広がるのがステップ気候（BS）、極端に少ないのが砂漠気候（BW）である。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0026"
+        },
+        {
+          "n": 1298,
+          "front": "ツンドラ気候と氷雪気候の植生差",
+          "back": "【地理】ツンドラ（ET）は夏に地表が融けてコケや低木が育ち、氷雪（EF）は一年中氷雪に覆われ植生がほぼない。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0027"
+        },
+        {
+          "n": 1299,
+          "front": "都市の気温と郊外の気温差の要因",
+          "back": "【地理】舗装や建物の蓄熱、人工排熱、緑地の少なさにより都市部は郊外より気温が高くなりやすい。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0028"
+        },
+        {
+          "n": 1300,
+          "front": "エルニーニョとラニーニャの世界影響",
+          "back": "【地理】赤道太平洋の海面水温が高い状態がエルニーニョ、低い状態がラニーニャで、世界の降水や気温に影響する。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0029"
+        },
+        {
+          "n": 1301,
+          "front": "熱帯雨林の成層構造と養分循環",
+          "back": "【地理】熱帯雨林は樹高の異なる層を持ち、養分の多くは植物体内と表層で速く循環するため土壌自体は痩せやすい。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0030"
+        },
+        {
+          "n": 1302,
+          "front": "サバナの樹木と草原のモザイク",
+          "back": "【地理】雨季と乾季のあるサバナでは草原に耐乾性の樹木が点在し、野火や草食動物が景観を維持する。",
+          "kaisetsu": "chiriz-kaisetsu-02.html#chiriz0031"
+        },
+        {
+          "n": 1303,
+          "front": "地中海性植生の硬葉樹林",
+          "back": "【地理】夏の乾燥に耐えるため葉が小さく厚い硬葉樹（オリーブ、コルクガシなど）が地中海沿岸に分布する。",
+          "kaisetsu": "chiriz-kaisetsu-02.html#chiriz0032"
+        },
+        {
+          "n": 1304,
+          "front": "タイガとポドゾル土壌",
+          "back": "【地理】冷帯の針葉樹林（タイガ）の下では酸性のポドゾルが形成され、農業には適しにくい。",
+          "kaisetsu": "chiriz-kaisetsu-02.html#chiriz0033"
+        },
+        {
+          "n": 1305,
+          "front": "チェルノーゼムと草原農業",
+          "back": "【地理】温帯草原に発達する黒色で肥沃なチェルノーゼムは小麦栽培に適し、ウクライナなどで分布する。",
+          "kaisetsu": "chiriz-kaisetsu-02.html#chiriz0034"
+        },
+        {
+          "n": 1306,
+          "front": "ラトソルと熱帯農業の制約",
+          "back": "【地理】高温多雨で風化が進んだ赤色のラトソルは養分が流亡しやすく、施肥なしでは生産性が低い。",
+          "kaisetsu": "chiriz-kaisetsu-02.html#chiriz0035"
+        },
+        {
+          "n": 1307,
+          "front": "焼畑農業の休閑と人口圧",
+          "back": "【地理】森林を焼いて灰を肥料とし数年耕作した後に休閑して地力を回復させる農法で、人口圧が高まると休閑が短くなり劣化する。",
+          "kaisetsu": "chiriz-kaisetsu-02.html#chiriz0036"
+        },
+        {
+          "n": 1308,
+          "front": "プランテーション農業の単一作物依存",
+          "back": "【地理】熱帯・亜熱帯で輸出用単一作物を大規模に栽培する農業で、国際価格の変動に経営が左右されやすい。",
+          "kaisetsu": "chiriz-kaisetsu-02.html#chiriz0037"
+        },
+        {
+          "n": 1309,
+          "front": "地中海式農業の作物組み合わせ",
+          "back": "【地理】夏の乾燥に強いオリーブ・ブドウと、冬の雨を利用する小麦、家畜飼育を組み合わせる農業である。",
+          "kaisetsu": "chiriz-kaisetsu-02.html#chiriz0038"
+        },
+        {
+          "n": 1310,
+          "front": "混合農業と輪作の役割",
+          "back": "【地理】作物栽培と家畜飼育を組み合わせ、飼料作物と穀物を輪作することで地力維持と経営安定を図る農業である。",
+          "kaisetsu": "chiriz-kaisetsu-02.html#chiriz0039"
+        },
+        {
+          "n": 1311,
+          "front": "酪農の立地と大都市市場",
+          "back": "【地理】生乳は腐敗しやすく輸送に制約があるため、酪農は大消費地の近郊や冷涼な地域に立地しやすい。",
+          "kaisetsu": "chiriz-kaisetsu-02.html#chiriz0040"
+        },
+        {
+          "n": 1312,
+          "front": "園芸農業と近郊農業の集約性",
+          "back": "【地理】野菜や花卉を集約的に栽培する園芸農業は、市場に近い近郊や温暖な地域で発達する。",
+          "kaisetsu": "chiriz-kaisetsu-02.html#chiriz0041"
+        },
+        {
+          "n": 1313,
+          "front": "灌漑農業と塩害の発生",
+          "back": "【地理】乾燥地で灌漑すると蒸発により塩分が地表に集積し、塩害で作物が育たなくなることがある。",
+          "kaisetsu": "chiriz-kaisetsu-02.html#chiriz0042"
+        },
+        {
+          "n": 1314,
+          "front": "米の二期作・三期作の条件",
+          "back": "【地理】高温で水が豊富な熱帯・亜熱帯のデルタなどでは、灌漑により年2〜3回の稲作が可能になる。",
+          "kaisetsu": "chiriz-kaisetsu-02.html#chiriz0043"
+        },
+        {
+          "n": 1315,
+          "front": "小麦の冬小麦と春小麦",
+          "back": "【地理】冬小麦は秋にまいて越冬し初夏に収穫、春小麦は春にまいて夏に収穫するなど、気候に応じた作型がある。",
+          "kaisetsu": "chiriz-kaisetsu-02.html#chiriz0044"
+        },
+        {
+          "n": 1316,
+          "front": "トウモロコシの飼料・工業利用",
+          "back": "【地理】トウモロコシは食用だけでなく家畜飼料やバイオエタノール原料として大量に利用される。",
+          "kaisetsu": "chiriz-kaisetsu-02.html#chiriz0045"
+        },
+        {
+          "n": 1317,
+          "front": "大豆の生産地と貿易の偏り",
+          "back": "【地理】大豆はアメリカ、ブラジル、アルゼンチンなどに生産が集中し、中国などへの輸出が多い。",
+          "kaisetsu": "chiriz-kaisetsu-02.html#chiriz0046"
+        },
+        {
+          "n": 1318,
+          "front": "コーヒー・カカオの適地と価格変動",
+          "back": "【地理】コーヒーは熱帯高地、カカオは高温多湿の熱帯低地が適地で、収穫量の変動が国際価格に影響する。",
+          "kaisetsu": "chiriz-kaisetsu-02.html#chiriz0047"
+        },
+        {
+          "n": 1319,
+          "front": "鉄鋼業の臨海立地の理由",
+          "back": "【地理】鉄鉱石と石炭を輸入に頼る国では、輸送費を抑えるため大型船が入る臨海部に製鉄所が立地しやすい。",
+          "kaisetsu": "chiriz-kaisetsu-02.html#chiriz0048"
+        },
+        {
+          "n": 1320,
+          "front": "石油化学コンビナートの原料連関",
+          "back": "【地理】石油精製で得られるナフサなどを原料に、複数の化学工場がパイプラインで結ばれて集積する。",
+          "kaisetsu": "chiriz-kaisetsu-02.html#chiriz0049"
+        },
+        {
+          "n": 1321,
+          "front": "自動車工業の部品供給網と集積",
+          "back": "【地理】自動車は多数の部品を必要とするため、組立工場の周辺に部品メーカーが集積しやすい。",
+          "kaisetsu": "chiriz-kaisetsu-02.html#chiriz0050"
+        },
+        {
+          "n": 1322,
+          "front": "半導体工場の水・電力・人材立地",
+          "back": "【地理】半導体工場は大量の超純水と安定した電力、技術人材を必要とし、誘致競争が各国で激しい。",
+          "kaisetsu": "chiriz-kaisetsu-02.html#chiriz0051"
+        },
+        {
+          "n": 1323,
+          "front": "繊維工業の労働指向と移転",
+          "back": "【地理】繊維・縫製は労働集約的で、賃金の安い地域へ生産が移転しやすい工業である。",
+          "kaisetsu": "chiriz-kaisetsu-02.html#chiriz0052"
+        },
+        {
+          "n": 1324,
+          "front": "資源の偏在と価格変動の地理",
+          "back": "【地理】石油やレアメタルなど産地が偏る資源は、政情や紛争で供給が不安定になり価格が変動しやすい。",
+          "kaisetsu": "chiriz-kaisetsu-02.html#chiriz0053"
+        },
+        {
+          "n": 1325,
+          "front": "水力発電の落差と流量の条件",
+          "back": "【地理】水力発電は落差と流量の積で出力が決まり、山地のダム式と平地の流れ込み式などがある。",
+          "kaisetsu": "chiriz-kaisetsu-02.html#chiriz0054"
+        },
+        {
+          "n": 1326,
+          "front": "太陽光発電の適地と系統制約",
+          "back": "【地理】日射量が多い地域が適地だが、発電量が天候で変動するため送電網への接続や蓄電が課題になる。",
+          "kaisetsu": "chiriz-kaisetsu-02.html#chiriz0055"
+        },
+        {
+          "n": 1327,
+          "front": "風力発電の洋上立地の利点と課題",
+          "back": "【地理】洋上は風が強く安定し大型化しやすい一方、建設・保守コストや漁業との調整が課題になる。",
+          "kaisetsu": "chiriz-kaisetsu-02.html#chiriz0056"
+        },
+        {
+          "n": 1328,
+          "front": "人口ピラミッドの富士山型・釣鐘型・つぼ型",
+          "back": "【地理】富士山型は多産多死、釣鐘型は少産少死への移行、つぼ型は少子高齢化が進んだ人口構成を示す。",
+          "kaisetsu": "chiriz-kaisetsu-02.html#chiriz0057"
+        },
+        {
+          "n": 1329,
+          "front": "年齢別人口構成と労働力人口",
+          "back": "【地理】生産年齢人口の割合が高いと労働力や税収の面で有利になりやすく、従属人口の増加は社会保障負担を高める。",
+          "kaisetsu": "chiriz-kaisetsu-02.html#chiriz0058"
+        },
+        {
+          "n": 1330,
+          "front": "都市人口率の定義の国による差",
+          "back": "【地理】都市の定義は国によって異なり、都市人口率の国際比較では定義の違いに注意が必要である。",
+          "kaisetsu": "chiriz-kaisetsu-02.html#chiriz0059"
+        },
+        {
+          "n": 1331,
+          "front": "メガシティの交通・住宅問題",
+          "back": "【地理】人口1,000万人超の大都市では交通渋滞、住宅不足、インフラ整備の遅れなどが課題になりやすい。",
+          "kaisetsu": "chiriz-kaisetsu-02.html#chiriz0060"
+        },
+        {
+          "n": 1332,
+          "front": "ジェントリフィケーションと住民 displacement",
+          "back": "【地理】再開発で地区の地価や家賃が上がり、従来の低所得住民が住み続けられなくなる現象を指す。",
+          "kaisetsu": "chiriz-kaisetsu-03.html#chiriz0061"
+        },
+        {
+          "n": 1333,
+          "front": "郊外のニュータウンの高齢化",
+          "back": "【地理】高度成長期に開発されたニュータウンでは住民の一斉高齢化と空き家、商業施設の衰退が進むことがある。",
+          "kaisetsu": "chiriz-kaisetsu-03.html#chiriz0062"
+        },
+        {
+          "n": 1334,
+          "front": "内陸水運の輸送費と速度",
+          "back": "【地理】河川や運河の水運は大量貨物を安く運べる一方、速度が遅く水位や凍結の影響を受ける。",
+          "kaisetsu": "chiriz-kaisetsu-03.html#chiriz0063"
+        },
+        {
+          "n": 1335,
+          "front": "パナマ運河とスエズ運河の航路短縮",
+          "back": "【地理】パナマ運河は大西洋と太平洋、スエズ運河は地中海と紅海を結び、迂回航路に比べ航行距離を大きく短縮する。",
+          "kaisetsu": "chiriz-kaisetsu-03.html#chiriz0064"
+        },
+        {
+          "n": 1336,
+          "front": "北極海航路の可能性と制約",
+          "back": "【地理】北極海の海氷減少でアジアとヨーロッパを結ぶ北極海航路の利用可能性が高まっている。",
+          "kaisetsu": "chiriz-kaisetsu-03.html#chiriz0065"
+        },
+        {
+          "n": 1337,
+          "front": "港湾の後背地と集荷範囲",
+          "back": "【地理】港湾の貨物量は後背地の産業や人口、内陸輸送網との接続によって決まる。",
+          "kaisetsu": "chiriz-kaisetsu-03.html#chiriz0066"
+        },
+        {
+          "n": 1338,
+          "front": "温室効果ガスの排出量と1人当たり排出量",
+          "back": "【地理】国全体の排出量と1人当たり排出量では順位が異なり、責任や対策の議論では両方を見る必要がある。",
+          "kaisetsu": "chiriz-kaisetsu-03.html#chiriz0067"
+        },
+        {
+          "n": 1339,
+          "front": "森林減少と炭素貯蔵・生物多様性",
+          "back": "【地理】森林は炭素を貯蔵し多様な生物の生息地となるため、減少は気候変動と生物多様性の両方に影響する。",
+          "kaisetsu": "chiriz-kaisetsu-03.html#chiriz0068"
+        },
+        {
+          "n": 1340,
+          "front": "砂漠化の人為的要因と対策",
+          "back": "【地理】過放牧、過耕作、薪炭材の過剰採取などが土地劣化を進め、干ばつと重なって砂漠化が進行する。",
+          "kaisetsu": "chiriz-kaisetsu-03.html#chiriz0069"
+        },
+        {
+          "n": 1341,
+          "front": "水資源の国際河川と水紛争",
+          "back": "【地理】複数の国を流れる国際河川では、上流の取水やダム建設が下流の水利用と対立することがある。",
+          "kaisetsu": "chiriz-kaisetsu-03.html#chiriz0070"
+        },
+        {
+          "n": 1342,
+          "front": "海洋酸性化とサンゴ礁への影響",
+          "back": "【地理】大気中の二酸化炭素が海水に溶けて酸性化が進むと、サンゴや貝類の石灰化が阻害される。",
+          "kaisetsu": "chiriz-kaisetsu-03.html#chiriz0071"
+        },
+        {
+          "n": 1343,
+          "front": "東アジアのモンスーンと稲作圏",
+          "back": "【地理】夏季モンスーンで降水が多い東・東南アジアでは灌漑稲作が発達し、人口密度の高い地域が多い。",
+          "kaisetsu": "chiriz-kaisetsu-03.html#chiriz0072"
+        },
+        {
+          "n": 1344,
+          "front": "南アジアのヒマラヤとモンスーン降水",
+          "back": "【地理】ヒマラヤ山脈が湿ったモンスーンを遮ることで山麓に多雨をもたらし、河川の水源となる。",
+          "kaisetsu": "chiriz-kaisetsu-03.html#chiriz0073"
+        },
+        {
+          "n": 1345,
+          "front": "西アジアの乾燥と灌漑農業の歴史",
+          "back": "【地理】乾燥した西アジアでは河川や地下水を利用した灌漑農業が古代から発達した。",
+          "kaisetsu": "chiriz-kaisetsu-03.html#chiriz0074"
+        },
+        {
+          "n": 1346,
+          "front": "アフリカの気候帯の南北対称性",
+          "back": "【地理】赤道を挟んで熱帯雨林、サバナ、砂漠、地中海性気候が南北に対称的に分布する傾向がある。",
+          "kaisetsu": "chiriz-kaisetsu-03.html#chiriz0075"
+        },
+        {
+          "n": 1347,
+          "front": "ヨーロッパの西岸海洋性気候と農業",
+          "back": "【地理】暖流と偏西風の影響で西ヨーロッパは高緯度の割に温暖で、混合農業や酪農が発達した。",
+          "kaisetsu": "chiriz-kaisetsu-03.html#chiriz0076"
+        },
+        {
+          "n": 1348,
+          "front": "北アメリカのプレーリーと穀物生産",
+          "back": "【地理】北アメリカ中央部の草原プレーリーは肥沃な土壌と大規模機械化で世界有数の穀物生産地となった。",
+          "kaisetsu": "chiriz-kaisetsu-03.html#chiriz0077"
+        },
+        {
+          "n": 1349,
+          "front": "南アメリカのアンデス高地の農業",
+          "back": "【地理】アンデス高地では標高ごとに気温が変わり、ジャガイモやキヌアなど高地適応作物の栽培が見られる。",
+          "kaisetsu": "chiriz-kaisetsu-03.html#chiriz0078"
+        },
+        {
+          "n": 1350,
+          "front": "オセアニアの島嶼国の海面上昇リスク",
+          "back": "【地理】標高の低い環礁国では海面上昇による浸水や淡水レンズの塩水化が生活基盤を脅かす。",
+          "kaisetsu": "chiriz-kaisetsu-03.html#chiriz0079"
+        },
+        {
+          "n": 1351,
+          "front": "日本の排他的経済水域と海洋資源",
+          "back": "【地理】日本は島国であるため領海と排他的経済水域を合わせた面積が国土面積よりはるかに大きい。",
+          "kaisetsu": "chiriz-kaisetsu-03.html#chiriz0080"
+        },
+        {
+          "n": 1352,
+          "front": "日本の平野の沖積平野と洪水リスク",
+          "back": "【地理】日本の大都市の多くは河川が作った沖積平野にあり、洪水や高潮、液状化のリスクと隣り合わせである。",
+          "kaisetsu": "chiriz-kaisetsu-03.html#chiriz0081"
+        },
+        {
+          "n": 1353,
+          "front": "盆地の気温の日較差と果樹栽培",
+          "back": "【地理】内陸盆地は昼夜の気温差が大きく、果樹の糖度が高まりやすいなど農業の特色を生む。",
+          "kaisetsu": "chiriz-kaisetsu-03.html#chiriz0082"
+        },
+        {
+          "n": 1354,
+          "front": "地方中枢都市と人口のダム機能",
+          "back": "【地理】地方の中枢都市が周辺地域から人口を受け止めることで、大都市圏への流出を緩和する役割が期待される。",
+          "kaisetsu": "chiriz-kaisetsu-03.html#chiriz0083"
+        },
+        {
+          "n": 1355,
+          "front": "日本の農業の法人化とスマート農業",
+          "back": "【地理】担い手不足を背景に農業法人の増加や、ドローン・センサーを使うスマート農業が進んでいる。",
+          "kaisetsu": "chiriz-kaisetsu-03.html#chiriz0084"
+        },
+        {
+          "n": 1356,
+          "front": "統計地図で日本を手がかりにする読み方",
+          "back": "【地理】世界地図の指標を当てる問題では、特徴が明確な日本など一国の値から候補を絞り、他地域で検証する。",
+          "kaisetsu": "chiriz-kaisetsu-03.html#chiriz0085"
+        },
+        {
+          "n": 1357,
+          "front": "雨温図の南半球都市の見分け方",
+          "back": "【地理】南半球では12〜2月が夏で気温が高く、6〜8月が冬になるため、気温の山の位置で南北を判定できる。",
+          "kaisetsu": "chiriz-kaisetsu-03.html#chiriz0086"
+        },
+        {
+          "n": 1358,
+          "front": "貿易統計の相手国構成の読み方",
+          "back": "【地理】輸出入の相手国構成は産業構造や資源依存を反映し、特定国への集中はリスクとして読める。",
+          "kaisetsu": "chiriz-kaisetsu-03.html#chiriz0087"
+        },
+        {
+          "n": 1359,
+          "front": "人口密度と可住地面積の補正",
+          "back": "【地理】国土全体の人口密度は砂漠や山地を含むため、可住地面積当たりで見ると生活空間の混雑度が分かる。",
+          "kaisetsu": "chiriz-kaisetsu-03.html#chiriz0088"
+        },
+        {
+          "n": 1360,
+          "front": "グラフの軸の切り取りと誇張",
+          "back": "【地理】縦軸の起点をゼロでなく途中で切ると、わずかな変化が大きく見えるため軸の目盛りを確認する。",
+          "kaisetsu": "chiriz-kaisetsu-03.html#chiriz0089"
         }
       ]
     },
@@ -48217,6 +51155,522 @@ window.JUKEN_WORDBOOK_DATA = {
           "front": "天明の飢饉と浅間山噴火",
           "back": "【日本史】1780年代の天明の飢饉では冷害と浅間山噴火が重なり、東北地方を中心に多くの餓死者が出た。",
           "kaisetsu": "nihonshiy-kaisetsu-09.html#nihonshiy0262"
+        },
+        {
+          "n": 1613,
+          "front": "縄文時代の定住と竪穴住居",
+          "back": "【日本史】縄文時代には竪穴住居を中心とする集落が形成され、狩猟・採集・漁労を基盤に定住が進んだ。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0001"
+        },
+        {
+          "n": 1614,
+          "front": "弥生時代の環濠集落と争い",
+          "back": "【日本史】弥生時代には防御のための環濠を巡らす集落が現れ、稲作の広がりとともに集落間の争いがあったことがうかがえる。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0002"
+        },
+        {
+          "n": 1615,
+          "front": "古墳の前方後円墳とヤマト政権",
+          "back": "【日本史】前方後円墳はヤマト政権の勢力圏の広がりを示す墓制で、各地の首長が共通の墳形を採用した。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0003"
+        },
+        {
+          "n": 1616,
+          "front": "大和政権の屯倉と部民制",
+          "back": "【日本史】ヤマト政権は直轄地である屯倉や、職業集団を組織する部民制を通じて支配を強めた。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0004"
+        },
+        {
+          "n": 1617,
+          "front": "聖徳太子の冠位十二階と十七条憲法",
+          "back": "【日本史】冠位十二階は家柄によらず能力で人材を登用する試みで、十七条憲法は官人の心構えを示した。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0005"
+        },
+        {
+          "n": 1618,
+          "front": "大化の改新と公地公民の理念",
+          "back": "【日本史】大化の改新では公地公民を掲げ、私地私民の廃止や戸籍・計帳の整備が進められた。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0006"
+        },
+        {
+          "n": 1619,
+          "front": "壬申の乱と天武天皇の律令国家建設",
+          "back": "【日本史】壬申の乱に勝利した天武天皇は皇親政治を進め、律令国家の建設や国史編纂を推進した。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0007"
+        },
+        {
+          "n": 1620,
+          "front": "平城京の条坊制と市",
+          "back": "【日本史】平城京は条坊制で区画され、東市・西市では官の監督のもと交易が行われた。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0008"
+        },
+        {
+          "n": 1621,
+          "front": "奈良時代の仏教と鎮護国家",
+          "back": "【日本史】奈良時代には仏教が国家を守る鎮護国家の思想のもとで保護され、国分寺や東大寺が建立された。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0009"
+        },
+        {
+          "n": 1622,
+          "front": "墾田永年私財法と荘園の発生",
+          "back": "【日本史】墾田永年私財法により開墾地の私有が認められ、貴族や寺社の荘園が拡大する契機となった。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0010"
+        },
+        {
+          "n": 1623,
+          "front": "平安時代の摂関政治と藤原氏",
+          "back": "【日本史】藤原氏は天皇の外戚として摂政・関白の地位を独占し、摂関政治を展開した。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0011"
+        },
+        {
+          "n": 1624,
+          "front": "国風文化と仮名文字の発達",
+          "back": "【日本史】遣唐使の停止後、日本の風土や生活に合った国風文化が発達し、仮名文字による文学が栄えた。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0012"
+        },
+        {
+          "n": 1625,
+          "front": "武士の成長と荘園の武装",
+          "back": "【日本史】荘園や公領の管理を担う在地領主が武装し、武士として成長していった。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0013"
+        },
+        {
+          "n": 1626,
+          "front": "平氏政権と日宋貿易",
+          "back": "【日本史】平清盛は太政大臣となり、日宋貿易を推進して経済的基盤を強めた。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0014"
+        },
+        {
+          "n": 1627,
+          "front": "鎌倉幕府の守護・地頭の設置",
+          "back": "【日本史】源頼朝は全国に守護、国ごとに地頭を置き、軍事・警察や荘園管理を通じて支配を広げた。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0015"
+        },
+        {
+          "n": 1628,
+          "front": "御恩と奉公の主従関係",
+          "back": "【日本史】将軍が御家人に領地を安堵・給与する御恩に対し、御家人は軍事奉公で応える主従関係が鎌倉幕府を支えた。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0016"
+        },
+        {
+          "n": 1629,
+          "front": "御成敗式目の制定と武家法",
+          "back": "【日本史】北条泰時は御成敗式目を制定し、武家社会の慣習や道理に基づく裁判の基準を示した。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0017"
+        },
+        {
+          "n": 1630,
+          "front": "元寇と御家人の窮乏",
+          "back": "【日本史】元寇の防衛に動員された御家人は、恩賞が十分でなく窮乏し、幕府への不満が高まった。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0018"
+        },
+        {
+          "n": 1631,
+          "front": "南北朝の動乱と守護大名の成長",
+          "back": "【日本史】南北朝の対立の中で守護が国内の支配を強め、守護大名へと成長していった。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0019"
+        },
+        {
+          "n": 1632,
+          "front": "室町幕府の管領と三管四職",
+          "back": "【日本史】室町幕府では管領が将軍を補佐し、斯波・畠山・細川の三管領家などが重職を担った。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0020"
+        },
+        {
+          "n": 1633,
+          "front": "応仁の乱と下剋上の風潮",
+          "back": "【日本史】応仁の乱で幕府の権威が低下し、実力で地位を奪う下剋上の風潮が広がった。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0021"
+        },
+        {
+          "n": 1634,
+          "front": "戦国大名の分国法と城下町",
+          "back": "【日本史】戦国大名は分国法を定め、城下町を建設して領国支配を強めた。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0022"
+        },
+        {
+          "n": 1635,
+          "front": "中世の商業と座・市",
+          "back": "【日本史】中世には定期市が発達し、同業者の組合である座が特権を持って商工業を営んだ。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0023"
+        },
+        {
+          "n": 1636,
+          "front": "鎌倉新仏教と民衆への広がり",
+          "back": "【日本史】法然・親鸞・日蓮・道元らの新仏教は、易しい教えや実践を通じて民衆へ広がった。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0024"
+        },
+        {
+          "n": 1637,
+          "front": "室町文化の北山・東山文化",
+          "back": "【日本史】北山文化は金閣に代表される公武融合の華やかさ、東山文化は銀閣に代表される侘びの美意識が特徴である。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0025"
+        },
+        {
+          "n": 1638,
+          "front": "織田信長の楽市・楽座と兵農分離",
+          "back": "【日本史】織田信長は楽市・楽座で商業を活性化し、検地や城下町集住を通じて兵農分離を進めた。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0026"
+        },
+        {
+          "n": 1639,
+          "front": "豊臣秀吉の太閤検地と刀狩",
+          "back": "【日本史】太閤検地で石高制が確立し、刀狩により農民の武装が禁止されて兵農分離が進んだ。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0027"
+        },
+        {
+          "n": 1640,
+          "front": "江戸幕府の幕藩体制と参勤交代",
+          "back": "【日本史】江戸幕府は大名を藩主として統制し、参勤交代により大名の財政と軍事力を抑えた。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0028"
+        },
+        {
+          "n": 1641,
+          "front": "鎖国政策と四つの窓口",
+          "back": "【日本史】江戸幕府は対外関係を長崎・対馬・薩摩・松前の四つの窓口に限定し、管理貿易を行った。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0029"
+        },
+        {
+          "n": 1642,
+          "front": "元禄文化と町人の経済力",
+          "back": "【日本史】元禄文化は上方を中心に町人の経済力を背景に発達し、浮世草子や人形浄瑠璃、歌舞伎が栄えた。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0030"
+        },
+        {
+          "n": 1643,
+          "front": "享保の改革と目安箱・公事方御定書",
+          "back": "【日本史】徳川吉宗の享保の改革では目安箱の設置、公事方御定書の制定、新田開発などが進められた。",
+          "kaisetsu": "nihonshiz-kaisetsu-02.html#nihonshiz0031"
+        },
+        {
+          "n": 1644,
+          "front": "田沼意次の重商主義的政策",
+          "back": "【日本史】田沼意次は株仲間の公認や長崎貿易の拡大など、商業の活力を財政再建に生かそうとした。",
+          "kaisetsu": "nihonshiz-kaisetsu-02.html#nihonshiz0032"
+        },
+        {
+          "n": 1645,
+          "front": "寛政の改革と朱子学の奨励",
+          "back": "【日本史】松平定信の寛政の改革では倹約令や棄捐令、異学の禁による朱子学奨励が行われた。",
+          "kaisetsu": "nihonshiz-kaisetsu-02.html#nihonshiz0033"
+        },
+        {
+          "n": 1646,
+          "front": "近世の貨幣制度と金銀銅の三貨",
+          "back": "【日本史】江戸時代には金貨・銀貨・銅銭の三貨が使われ、両替商が交換を担った。",
+          "kaisetsu": "nihonshiz-kaisetsu-02.html#nihonshiz0034"
+        },
+        {
+          "n": 1647,
+          "front": "大阪の蔵屋敷と天下の台所",
+          "back": "【日本史】大阪には諸藩の蔵屋敷が集まり、年貢米や特産物の取引で天下の台所と呼ばれた。",
+          "kaisetsu": "nihonshiz-kaisetsu-02.html#nihonshiz0035"
+        },
+        {
+          "n": 1648,
+          "front": "尊王攘夷運動と公武合体",
+          "back": "【日本史】外国勢力への危機感から尊王攘夷運動が高まる一方、幕府と朝廷の融和を目指す公武合体も進められた。",
+          "kaisetsu": "nihonshiz-kaisetsu-02.html#nihonshiz0036"
+        },
+        {
+          "n": 1649,
+          "front": "廃藩置県と中央集権化",
+          "back": "【日本史】廃藩置県により藩が廃止されて県が置かれ、中央集権国家の基礎が整えられた。",
+          "kaisetsu": "nihonshiz-kaisetsu-02.html#nihonshiz0037"
+        },
+        {
+          "n": 1650,
+          "front": "地租改正と近代的土地税制",
+          "back": "【日本史】地租改正では土地所有者に地券を交付し、地価の3％を現金で納める地租が定められた。",
+          "kaisetsu": "nihonshiz-kaisetsu-02.html#nihonshiz0038"
+        },
+        {
+          "n": 1651,
+          "front": "自由民権運動と国会開設の詔",
+          "back": "【日本史】自由民権運動の高まりを受け、政府は国会開設の詔を出して立憲政治への移行を約束した。",
+          "kaisetsu": "nihonshiz-kaisetsu-02.html#nihonshiz0039"
+        },
+        {
+          "n": 1652,
+          "front": "大日本帝国憲法と議会政治",
+          "back": "【日本史】大日本帝国憲法は天皇主権を原則とし、帝国議会の開設など立憲制の枠組みを定めた。",
+          "kaisetsu": "nihonshiz-kaisetsu-02.html#nihonshiz0040"
+        },
+        {
+          "n": 1653,
+          "front": "普通選挙法と治安維持法の同時期制定",
+          "back": "【日本史】1925年には普通選挙法と治安維持法が制定され、政治参加の拡大と思想統制が並行した。",
+          "kaisetsu": "nihonshiz-kaisetsu-02.html#nihonshiz0041"
+        },
+        {
+          "n": 1654,
+          "front": "金融恐慌と昭和恐慌",
+          "back": "【日本史】金融恐慌では多くの銀行が休業し、昭和恐慌では金解禁の影響などで深刻な不況が広がった。",
+          "kaisetsu": "nihonshiz-kaisetsu-02.html#nihonshiz0042"
+        },
+        {
+          "n": 1655,
+          "front": "日中戦争の拡大と国家総動員法",
+          "back": "【日本史】盧溝橋事件を機に日中戦争が全面化し、国家総動員法により物資や労働力の統制が強まった。",
+          "kaisetsu": "nihonshiz-kaisetsu-02.html#nihonshiz0043"
+        },
+        {
+          "n": 1656,
+          "front": "太平洋戦争と敗戦・占領",
+          "back": "【日本史】太平洋戦争は日本の敗戦で終わり、連合国による占領のもとで民主化改革が進められた。",
+          "kaisetsu": "nihonshiz-kaisetsu-02.html#nihonshiz0044"
+        },
+        {
+          "n": 1657,
+          "front": "日本国憲法の制定と三大原理",
+          "back": "【日本史】日本国憲法は国民主権、基本的人権の尊重、平和主義を三大原理とし、1947年に施行された。",
+          "kaisetsu": "nihonshiz-kaisetsu-02.html#nihonshiz0045"
+        },
+        {
+          "n": 1658,
+          "front": "農地改革と自作農の創出",
+          "back": "【日本史】農地改革により地主の土地が小作人に解放され、自作農が大量に創出された。",
+          "kaisetsu": "nihonshiz-kaisetsu-02.html#nihonshiz0046"
+        },
+        {
+          "n": 1659,
+          "front": "サンフランシスコ平和条約と独立回復",
+          "back": "【日本史】サンフランシスコ平和条約により日本は主権を回復したが、日米安全保障条約で米軍駐留が続いた。",
+          "kaisetsu": "nihonshiz-kaisetsu-02.html#nihonshiz0047"
+        },
+        {
+          "n": 1660,
+          "front": "公害問題と環境行政の整備",
+          "back": "【日本史】水俣病などの公害が社会問題化し、公害対策基本法や環境庁の設置など環境行政が整備された。",
+          "kaisetsu": "nihonshiz-kaisetsu-02.html#nihonshiz0048"
+        },
+        {
+          "n": 1661,
+          "front": "石油危機と経済構造の転換",
+          "back": "【日本史】石油危機によりエネルギー価格が高騰し、日本経済は省エネルギーや産業構造の転換を迫られた。",
+          "kaisetsu": "nihonshiz-kaisetsu-02.html#nihonshiz0049"
+        },
+        {
+          "n": 1662,
+          "front": "平安時代の浄土信仰と末法思想",
+          "back": "【日本史】末法思想の広がりの中で阿弥陀仏への信仰である浄土信仰が貴族や民衆に広がった。",
+          "kaisetsu": "nihonshiz-kaisetsu-02.html#nihonshiz0050"
+        },
+        {
+          "n": 1663,
+          "front": "近世の儒学と朱子学・陽明学",
+          "back": "【日本史】江戸時代には朱子学が幕府の官学とされ、陽明学や古学など多様な儒学が展開した。",
+          "kaisetsu": "nihonshiz-kaisetsu-02.html#nihonshiz0051"
+        },
+        {
+          "n": 1664,
+          "front": "国学の発達と本居宣長",
+          "back": "【日本史】国学は日本の古典研究を通じて日本固有の精神を探求し、本居宣長が古事記伝を著した。",
+          "kaisetsu": "nihonshiz-kaisetsu-02.html#nihonshiz0052"
+        },
+        {
+          "n": 1665,
+          "front": "蘭学と解体新書の刊行",
+          "back": "【日本史】杉田玄白らの解体新書は西洋医学の本格的導入を示し、蘭学が発達する契機となった。",
+          "kaisetsu": "nihonshiz-kaisetsu-02.html#nihonshiz0053"
+        },
+        {
+          "n": 1666,
+          "front": "明治の文明開化と教育制度",
+          "back": "【日本史】明治政府は学制を公布して近代教育制度を整え、文明開化の風潮の中で生活様式が変化した。",
+          "kaisetsu": "nihonshiz-kaisetsu-02.html#nihonshiz0054"
+        },
+        {
+          "n": 1667,
+          "front": "大正デモクラシーと民衆文化",
+          "back": "【日本史】大正期にはデモクラシーの風潮が広がり、映画やラジオなど大衆文化が発達した。",
+          "kaisetsu": "nihonshiz-kaisetsu-02.html#nihonshiz0055"
+        },
+        {
+          "n": 1668,
+          "front": "遣唐使の停止と国風文化への転換",
+          "back": "【日本史】菅原道真の建議により遣唐使が停止され、中国文化の受容から日本独自の文化形成へ比重が移った。",
+          "kaisetsu": "nihonshiz-kaisetsu-02.html#nihonshiz0056"
+        },
+        {
+          "n": 1669,
+          "front": "日明貿易と勘合符",
+          "back": "【日本史】室町幕府は明との勘合貿易を行い、倭寇と区別するための勘合符を用いた。",
+          "kaisetsu": "nihonshiz-kaisetsu-02.html#nihonshiz0057"
+        },
+        {
+          "n": 1670,
+          "front": "条約改正と領事裁判権・関税自主権の回復",
+          "back": "【日本史】明治政府は不平等条約の改正に取り組み、領事裁判権の撤廃と関税自主権の回復を段階的に実現した。",
+          "kaisetsu": "nihonshiz-kaisetsu-02.html#nihonshiz0058"
+        },
+        {
+          "n": 1671,
+          "front": "ワシントン体制と軍縮",
+          "back": "【日本史】ワシントン会議では海軍軍縮条約や九カ国条約が結ばれ、東アジアの国際秩序が再編された。",
+          "kaisetsu": "nihonshiz-kaisetsu-02.html#nihonshiz0059"
+        },
+        {
+          "n": 1672,
+          "front": "史料の一次史料と二次史料の区別",
+          "back": "【日本史】当時の記録である一次史料と、後世の研究である二次史料を区別し、史料批判を行って歴史を復元する。",
+          "kaisetsu": "nihonshiz-kaisetsu-02.html#nihonshiz0060"
+        },
+        {
+          "n": 1673,
+          "front": "考古資料と文献史料の照合",
+          "back": "【日本史】遺跡や遺物などの考古資料と文献史料を照合することで、文字のない時代や生活の実態が分かる。",
+          "kaisetsu": "nihonshiz-kaisetsu-03.html#nihonshiz0061"
+        },
+        {
+          "n": 1674,
+          "front": "絵図・地図史料の読み取り",
+          "back": "【日本史】絵図や古地図は当時の景観や土地利用を示すが、作成目的による誇張や省略に注意して読む。",
+          "kaisetsu": "nihonshiz-kaisetsu-03.html#nihonshiz0062"
+        },
+        {
+          "n": 1675,
+          "front": "年代の並び替えと時代区分の判断",
+          "back": "【日本史】出来事を年代順に並べる際は、制度や人物の活動時期など複数の手がかりで時代を特定する。",
+          "kaisetsu": "nihonshiz-kaisetsu-03.html#nihonshiz0063"
+        },
+        {
+          "n": 1676,
+          "front": "文化財の写真から時代を判定する視点",
+          "back": "【日本史】建築様式や仏像の特徴、絵画の技法などから文化財の制作時代を判定できる。",
+          "kaisetsu": "nihonshiz-kaisetsu-03.html#nihonshiz0064"
+        },
+        {
+          "n": 1677,
+          "front": "冊封体制と主権国家体制の対比",
+          "back": "【日本史】冊封体制は中国皇帝を中心とする上下関係の秩序、主権国家体制は対等な主権国家同士の秩序である。",
+          "kaisetsu": "nihonshiz-kaisetsu-03.html#nihonshiz0065"
+        },
+        {
+          "n": 1678,
+          "front": "感染症の流行と検疫・公衆衛生の歴史",
+          "back": "【日本史】コレラなどの感染症の流行は、検疫制度や上下水道整備など公衆衛生の発達を促した。",
+          "kaisetsu": "nihonshiz-kaisetsu-03.html#nihonshiz0066"
+        },
+        {
+          "n": 1679,
+          "front": "移民の歴史と排斥運動",
+          "back": "【日本史】19世紀以降の大量移民は労働力移動であると同時に、受け入れ国で排斥運動や移民制限法を生んだ。",
+          "kaisetsu": "nihonshiz-kaisetsu-03.html#nihonshiz0067"
+        },
+        {
+          "n": 1680,
+          "front": "都市の変容と産業革命・植民地化",
+          "back": "【日本史】産業革命や植民地化は大都市の人口構成や景観を大きく変え、華僑・華人の活動なども都市の性格を形づくった。",
+          "kaisetsu": "nihonshiz-kaisetsu-03.html#nihonshiz0068"
+        },
+        {
+          "n": 1681,
+          "front": "飛鳥文化と仏教美術の受容",
+          "back": "【日本史】飛鳥文化は仏教伝来を背景に寺院建築や仏像彫刻が発達した日本最初の仏教文化である。",
+          "kaisetsu": "nihonshiz-kaisetsu-03.html#nihonshiz0069"
+        },
+        {
+          "n": 1682,
+          "front": "天平文化と唐風文化の隆盛",
+          "back": "【日本史】奈良時代の天平文化は唐の影響を受けた国際色豊かな文化で、正倉院宝物にその姿が残る。",
+          "kaisetsu": "nihonshiz-kaisetsu-03.html#nihonshiz0070"
+        },
+        {
+          "n": 1683,
+          "front": "鎌倉文化の武士的気風と写実性",
+          "back": "【日本史】鎌倉文化は武士の気風を反映した力強さと写実性が特徴で、運慶・快慶の彫刻が代表である。",
+          "kaisetsu": "nihonshiz-kaisetsu-03.html#nihonshiz0071"
+        },
+        {
+          "n": 1684,
+          "front": "化政文化と江戸の町人文化",
+          "back": "【日本史】化政文化は江戸を中心に町人が担い手となり、浮世絵や滑稽本、川柳などが栄えた。",
+          "kaisetsu": "nihonshiz-kaisetsu-03.html#nihonshiz0072"
+        },
+        {
+          "n": 1685,
+          "front": "西南戦争と士族反乱の終焉",
+          "back": "【日本史】西南戦争は西郷隆盛を擁する士族の反乱で、鎮圧により士族反乱は終わり、徴兵制軍隊の優位が示された。",
+          "kaisetsu": "nihonshiz-kaisetsu-03.html#nihonshiz0073"
+        },
+        {
+          "n": 1686,
+          "front": "松方財政とデフレ政策・日本銀行設立",
+          "back": "【日本史】松方正義は紙幣整理と増税でデフレ政策を行い、日本銀行を設立して貨幣制度を整えた。",
+          "kaisetsu": "nihonshiz-kaisetsu-03.html#nihonshiz0074"
+        },
+        {
+          "n": 1687,
+          "front": "産業革命の進展と軽工業から重工業へ",
+          "back": "【日本史】明治後期には紡績業などの軽工業が発達し、日清・日露戦争を経て重化学工業も成長した。",
+          "kaisetsu": "nihonshiz-kaisetsu-03.html#nihonshiz0075"
+        },
+        {
+          "n": 1688,
+          "front": "護憲運動と政党政治の発展",
+          "back": "【日本史】第一次護憲運動では桂内閣が倒れ、政党政治の発展への道が開かれた。",
+          "kaisetsu": "nihonshiz-kaisetsu-03.html#nihonshiz0076"
+        },
+        {
+          "n": 1689,
+          "front": "五・一五事件と政党内閣の崩壊",
+          "back": "【日本史】五・一五事件で犬養毅首相が暗殺され、政党内閣の慣行が崩壊して挙国一致内閣へ移行した。",
+          "kaisetsu": "nihonshiz-kaisetsu-03.html#nihonshiz0077"
+        },
+        {
+          "n": 1690,
+          "front": "朝鮮戦争と特需景気・警察予備隊",
+          "back": "【日本史】朝鮮戦争による特需で日本経済は回復し、警察予備隊が創設されて再軍備が始まった。",
+          "kaisetsu": "nihonshiz-kaisetsu-03.html#nihonshiz0078"
+        },
+        {
+          "n": 1691,
+          "front": "55年体制の成立と政党政治",
+          "back": "【日本史】1955年に自由民主党と日本社会党が成立し、自民党が長期政権を担う55年体制が形成された。",
+          "kaisetsu": "nihonshiz-kaisetsu-03.html#nihonshiz0079"
+        },
+        {
+          "n": 1692,
+          "front": "日米安保条約改定と安保闘争",
+          "back": "【日本史】1960年の日米安全保障条約改定をめぐり大規模な安保闘争が起こり、岸内閣が退陣した。",
+          "kaisetsu": "nihonshiz-kaisetsu-03.html#nihonshiz0080"
+        },
+        {
+          "n": 1693,
+          "front": "沖縄返還と基地問題の継続",
+          "back": "【日本史】1972年に沖縄が本土に復帰したが、米軍基地の集中など基地問題は継続している。",
+          "kaisetsu": "nihonshiz-kaisetsu-03.html#nihonshiz0081"
+        },
+        {
+          "n": 1694,
+          "front": "戦後文化と大衆社会・テレビの普及",
+          "back": "【日本史】戦後はテレビの普及などで大衆文化が発達し、生活様式や価値観が大きく変化した。",
+          "kaisetsu": "nihonshiz-kaisetsu-03.html#nihonshiz0082"
+        },
+        {
+          "n": 1695,
+          "front": "プラザ合意と円高・内需拡大",
+          "back": "【日本史】1985年のプラザ合意で円高が進み、輸出産業が打撃を受ける一方、内需拡大策がバブル経済の一因となった。",
+          "kaisetsu": "nihonshiz-kaisetsu-03.html#nihonshiz0083"
+        },
+        {
+          "n": 1696,
+          "front": "統計史料から社会変容を読む視点",
+          "back": "【日本史】人口や耕地、税の統計を比較すると、災害や開発による社会変容を数量的に把握できる。",
+          "kaisetsu": "nihonshiz-kaisetsu-03.html#nihonshiz0084"
+        },
+        {
+          "n": 1697,
+          "front": "大衆化とメディア・プロパガンダの歴史",
+          "back": "【日本史】20世紀の大衆化の中で新聞・ラジオ・映画などのメディアが世論形成やプロパガンダに利用された。",
+          "kaisetsu": "nihonshiz-kaisetsu-03.html#nihonshiz0085"
+        },
+        {
+          "n": 1698,
+          "front": "グローバル化と地域統合・移民社会",
+          "back": "【日本史】グローバル化の中で地域統合や移民の増加が進み、多文化共生が各国の課題となっている。",
+          "kaisetsu": "nihonshiz-kaisetsu-03.html#nihonshiz0086"
         }
       ]
     },
@@ -57770,6 +61224,492 @@ window.JUKEN_WORDBOOK_DATA = {
           "front": "アラビアンナイトと物語文学",
           "back": "【世界史】千夜一夜物語はアラブやペルシア、インドの説話を集めた物語集で、世界文学に影響した。",
           "kaisetsu": "sekaishiy-kaisetsu-10.html#sekaishiy0274"
+        },
+        {
+          "n": 1592,
+          "front": "シュメールの灌漑農業と神殿経済",
+          "back": "【世界史】メソポタミア南部では灌漑農業を基盤に都市国家が成立し、神殿が経済の中心となった。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0001"
+        },
+        {
+          "n": 1593,
+          "front": "アッシリアの軍事帝国と属州統治",
+          "back": "【世界史】アッシリアは強力な軍隊で西アジアを統一し、属州制や強制移住で支配を維持した。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0002"
+        },
+        {
+          "n": 1594,
+          "front": "アケメネス朝ペルシアの寛容な統治",
+          "back": "【世界史】アケメネス朝は征服地の宗教や慣習を尊重し、サトラップ（総督）を通じて広大な帝国を統治した。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0003"
+        },
+        {
+          "n": 1595,
+          "front": "ナイル川の氾濫とエジプト農業",
+          "back": "【世界史】ナイル川の定期的な氾濫が肥沃な土を運び、エジプトの農業と暦の発達を支えた。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0004"
+        },
+        {
+          "n": 1596,
+          "front": "エジプトの神権政治とピラミッド",
+          "back": "【世界史】ファラオは神の化身とされ、ピラミッドは王権の強さと来世信仰を示す巨大建造物であった。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0005"
+        },
+        {
+          "n": 1597,
+          "front": "ポリスの市民と奴隷制・女性の地位",
+          "back": "【世界史】アテネの民主政は市民の参加を広げたが、奴隷や女性、居留外国人は政治参加から排除されていた。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0006"
+        },
+        {
+          "n": 1598,
+          "front": "ペルシア戦争とアテネの海上帝国",
+          "back": "【世界史】ペルシア戦争後、アテネはデロス同盟を率いて海上帝国化し、スパルタとの対立を深めた。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0007"
+        },
+        {
+          "n": 1599,
+          "front": "アレクサンドロス大王とヘレニズム世界",
+          "back": "【世界史】アレクサンドロスの東方遠征によりギリシア文化とオリエント文化が融合するヘレニズム世界が形成された。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0008"
+        },
+        {
+          "n": 1600,
+          "front": "ローマ共和政の元老院と民会",
+          "back": "【世界史】ローマ共和政では元老院が実権を持ち、民会や護民官が平民の利益を代表する仕組みがあった。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0009"
+        },
+        {
+          "n": 1601,
+          "front": "ローマ帝国の属州統治とローマ法",
+          "back": "【世界史】ローマ帝国は属州に総督を置き、ローマ法や市民権の付与で広大な領域を統合した。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0010"
+        },
+        {
+          "n": 1602,
+          "front": "キリスト教の公認と国教化",
+          "back": "【世界史】ミラノ勅令でキリスト教が公認され、テオドシウス帝の時代に国教化された。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0011"
+        },
+        {
+          "n": 1603,
+          "front": "インダス文明の都市計画と排水設備",
+          "back": "【世界史】モヘンジョ・ダロなどインダス文明の都市は格子状の道路や排水設備を持つ計画都市であった。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0012"
+        },
+        {
+          "n": 1604,
+          "front": "ヴァルナ制とカーストの形成",
+          "back": "【世界史】古代インドではヴァルナ（四姓）が社会秩序の理念となり、職業と結びつくジャーティとともにカースト制が形成された。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0013"
+        },
+        {
+          "n": 1605,
+          "front": "マウリヤ朝のアショーカ王と仏教保護",
+          "back": "【世界史】アショーカ王はカリンガ戦争の惨禍を機に仏教に帰依し、法（ダルマ）による統治を目指した。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0014"
+        },
+        {
+          "n": 1606,
+          "front": "周の封建制と諸侯の自立",
+          "back": "【世界史】周は血縁に基づく封建制で諸侯を分封したが、次第に諸侯が自立し春秋戦国時代へ移行した。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0015"
+        },
+        {
+          "n": 1607,
+          "front": "秦の中央集権化と郡県制",
+          "back": "【世界史】秦の始皇帝は郡県制を全国に施行し、文字・度量衡・貨幣を統一して中央集権を進めた。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0016"
+        },
+        {
+          "n": 1608,
+          "front": "科挙制度の成立と官僚制",
+          "back": "【世界史】隋に始まる科挙は試験による官吏登用制度で、門閥によらない人材選抜を目指した。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0017"
+        },
+        {
+          "n": 1609,
+          "front": "冊封と朝貢貿易の仕組み",
+          "back": "【世界史】中国皇帝が周辺国の君主に称号を与える冊封と、朝貢に伴う貿易が東アジアの国際秩序を形づくった。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0018"
+        },
+        {
+          "n": 1610,
+          "front": "ベトナムの独立と中国文化の影響",
+          "back": "【世界史】ベトナムは長く中国の支配を受けた後独立したが、儒教や漢字文化の影響を強く残した。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0019"
+        },
+        {
+          "n": 1611,
+          "front": "イスラームの成立とウンマの形成",
+          "back": "【世界史】ムハンマドはメッカからメディナへ移り（ヒジュラ）、信仰共同体ウンマを形成した。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0020"
+        },
+        {
+          "n": 1612,
+          "front": "イスラーム帝国の拡大とジズヤ",
+          "back": "【世界史】イスラーム帝国は征服地の非ムスリムに人頭税ジズヤを課し、信仰の存続を認める統治を行った。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0021"
+        },
+        {
+          "n": 1613,
+          "front": "イスラーム文明の学術と翻訳活動",
+          "back": "【世界史】バグダードではギリシアやペルシアの学術書がアラビア語に翻訳され、数学・医学・天文学が発達した。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0022"
+        },
+        {
+          "n": 1614,
+          "front": "封建制の主従関係と荘園制",
+          "back": "【世界史】中世ヨーロッパでは領主と家臣の主従関係と、農奴が耕作する荘園制が社会の基盤であった。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0023"
+        },
+        {
+          "n": 1615,
+          "front": "カトリック教会の権威と叙任権闘争",
+          "back": "【世界史】中世ヨーロッパでは教皇を頂点とするカトリック教会が大きな権威を持ち、皇帝と叙任権をめぐって争った。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0024"
+        },
+        {
+          "n": 1616,
+          "front": "十字軍と東西交流の拡大",
+          "back": "【世界史】十字軍は聖地回復を目的としたが、結果として地中海貿易や東西文化交流を活発化させた。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0025"
+        },
+        {
+          "n": 1617,
+          "front": "スペイン・ポルトガルの植民地経営",
+          "back": "【世界史】スペインは中南米にエンコミエンダ制などで植民地支配を行い、銀の採掘で富を得た。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0026"
+        },
+        {
+          "n": 1618,
+          "front": "宗教改革とプロテスタントの成立",
+          "back": "【世界史】ルターの宗教改革によりプロテスタントが成立し、ヨーロッパのキリスト教世界は分裂した。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0027"
+        },
+        {
+          "n": 1619,
+          "front": "絶対王政と重商主義政策",
+          "back": "【世界史】近世ヨーロッパでは国王に権力が集中する絶対王政が成立し、重商主義政策で国富の蓄積が図られた。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0028"
+        },
+        {
+          "n": 1620,
+          "front": "イギリス革命と立憲君主制の成立",
+          "back": "【世界史】ピューリタン革命と名誉革命を経て、イギリスでは議会主権に基づく立憲君主制が成立した。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0029"
+        },
+        {
+          "n": 1621,
+          "front": "清の統治と朝貢体制の維持",
+          "back": "【世界史】清は満州人が漢人を統治する征服王朝でありながら、儒教的統治と朝貢体制を維持した。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0030"
+        },
+        {
+          "n": 1622,
+          "front": "オスマン帝国の多民族統治とミッレト制",
+          "back": "【世界史】オスマン帝国は宗教共同体ごとの自治を認めるミッレト制などで多民族・多宗教の帝国を統治した。",
+          "kaisetsu": "sekaishiz-kaisetsu-02.html#sekaishiz0031"
+        },
+        {
+          "n": 1623,
+          "front": "産業革命の技術革新と工場制",
+          "back": "【世界史】蒸気機関や機械の発明により工場制機械工業が成立し、生産と労働の形態が大きく変化した。",
+          "kaisetsu": "sekaishiz-kaisetsu-02.html#sekaishiz0032"
+        },
+        {
+          "n": 1624,
+          "front": "資本主義の発達と労働運動・社会主義",
+          "back": "【世界史】資本主義の発達に伴い労働運動が高まり、マルクスらの社会主義思想が広がった。",
+          "kaisetsu": "sekaishiz-kaisetsu-02.html#sekaishiz0033"
+        },
+        {
+          "n": 1625,
+          "front": "イタリア・ドイツの統一と国民国家",
+          "back": "【世界史】19世紀後半にイタリアとドイツが統一され、国民国家の形成がヨーロッパで進んだ。",
+          "kaisetsu": "sekaishiz-kaisetsu-02.html#sekaishiz0034"
+        },
+        {
+          "n": 1626,
+          "front": "アヘン戦争と中国の半植民地化",
+          "back": "【世界史】アヘン戦争の敗北により清は南京条約で開港と香港割譲を強いられ、半植民地化が進んだ。",
+          "kaisetsu": "sekaishiz-kaisetsu-02.html#sekaishiz0035"
+        },
+        {
+          "n": 1627,
+          "front": "明治維新の国際的評価とアジアへの影響",
+          "back": "【世界史】日本の明治維新は非西洋諸国による近代化の事例として、アジアの改革運動に影響を与えた。",
+          "kaisetsu": "sekaishiz-kaisetsu-02.html#sekaishiz0036"
+        },
+        {
+          "n": 1628,
+          "front": "第一次世界大戦の総力戦と新兵器",
+          "back": "【世界史】第一次世界大戦は総力戦となり、毒ガスや戦車、航空機など新兵器が大量の犠牲を生んだ。",
+          "kaisetsu": "sekaishiz-kaisetsu-02.html#sekaishiz0037"
+        },
+        {
+          "n": 1629,
+          "front": "ロシア革命とソヴィエト政権の成立",
+          "back": "【世界史】ロシア革命によりソヴィエト政権が成立し、社会主義国家の建設が始まった。",
+          "kaisetsu": "sekaishiz-kaisetsu-02.html#sekaishiz0038"
+        },
+        {
+          "n": 1630,
+          "front": "世界恐慌とニューディール・ブロック経済",
+          "back": "【世界史】1929年の世界恐慌は各国に波及し、アメリカはニューディール政策、列強はブロック経済で対応した。",
+          "kaisetsu": "sekaishiz-kaisetsu-02.html#sekaishiz0039"
+        },
+        {
+          "n": 1631,
+          "front": "ファシズム・ナチズムの台頭",
+          "back": "【世界史】イタリアのファシズムやドイツのナチズムは、恐慌と社会不安の中で独裁体制を築いた。",
+          "kaisetsu": "sekaishiz-kaisetsu-02.html#sekaishiz0040"
+        },
+        {
+          "n": 1632,
+          "front": "第二次世界大戦と国際連合の成立",
+          "back": "【世界史】第二次世界大戦後、国際連合が成立し、安全保障理事会を中心とする集団安全保障体制が作られた。",
+          "kaisetsu": "sekaishiz-kaisetsu-02.html#sekaishiz0041"
+        },
+        {
+          "n": 1633,
+          "front": "冷戦の開始と東西両陣営の形成",
+          "back": "【世界史】米ソ対立による冷戦では、NATOとワルシャワ条約機構など東西両陣営が形成された。",
+          "kaisetsu": "sekaishiz-kaisetsu-02.html#sekaishiz0042"
+        },
+        {
+          "n": 1634,
+          "front": "アジア・アフリカの独立と第三世界",
+          "back": "【世界史】第二次世界大戦後、アジア・アフリカ諸国が相次いで独立し、非同盟運動など第三世界が形成された。",
+          "kaisetsu": "sekaishiz-kaisetsu-02.html#sekaishiz0043"
+        },
+        {
+          "n": 1635,
+          "front": "冷戦の終結とソ連の解体",
+          "back": "【世界史】ゴルバチョフのペレストロイカを経て冷戦が終結し、1991年にソ連が解体した。",
+          "kaisetsu": "sekaishiz-kaisetsu-02.html#sekaishiz0044"
+        },
+        {
+          "n": 1636,
+          "front": "グローバル化と国際分業の深化",
+          "back": "【世界史】グローバル化により生産工程が国境を越えて分業され、サプライチェーンが世界に広がった。",
+          "kaisetsu": "sekaishiz-kaisetsu-02.html#sekaishiz0045"
+        },
+        {
+          "n": 1637,
+          "front": "EUの統合とユーロの導入",
+          "back": "【世界史】ヨーロッパではEUの統合が進み、単一通貨ユーロが導入されたが、財政政策の調整が課題となった。",
+          "kaisetsu": "sekaishiz-kaisetsu-02.html#sekaishiz0046"
+        },
+        {
+          "n": 1638,
+          "front": "中東紛争とパレスチナ問題",
+          "back": "【世界史】イスラエル建国以降のパレスチナ問題は、中東紛争の中心課題として続いている。",
+          "kaisetsu": "sekaishiz-kaisetsu-02.html#sekaishiz0047"
+        },
+        {
+          "n": 1639,
+          "front": "ルネサンスの人文主義と芸術",
+          "back": "【世界史】ルネサンスでは古代ギリシア・ローマの文化復興を目指す人文主義が広がり、芸術や科学が発達した。",
+          "kaisetsu": "sekaishiz-kaisetsu-02.html#sekaishiz0048"
+        },
+        {
+          "n": 1640,
+          "front": "19世紀の文学・芸術と国民文化",
+          "back": "【世界史】19世紀にはロマン主義やリアリズムの文学・芸術が発達し、国民文化の形成と結びついた。",
+          "kaisetsu": "sekaishiz-kaisetsu-02.html#sekaishiz0049"
+        },
+        {
+          "n": 1641,
+          "front": "史料の比較と歴史叙述の立場性",
+          "back": "【世界史】同じ出来事でも史料の作成者の立場で記述が異なり、複数の史料を比較して歴史を復元する必要がある。",
+          "kaisetsu": "sekaishiz-kaisetsu-02.html#sekaishiz0050"
+        },
+        {
+          "n": 1642,
+          "front": "地図・統計史料から社会を読む視点",
+          "back": "【世界史】歴史地図や人口・税の統計からは、支配の範囲や社会経済の変化を読み取ることができる。",
+          "kaisetsu": "sekaishiz-kaisetsu-02.html#sekaishiz0051"
+        },
+        {
+          "n": 1643,
+          "front": "法制度の歴史比較の視点",
+          "back": "【世界史】律令や慣習法など法制度を比較すると、各社会の統治原理や身分秩序の違いが分かる。",
+          "kaisetsu": "sekaishiz-kaisetsu-02.html#sekaishiz0052"
+        },
+        {
+          "n": 1644,
+          "front": "帝国統治の比較の視点",
+          "back": "【世界史】ローマやムガル、ラテンアメリカの植民地など帝国の統治方式を比較すると、統合と支配の多様性が分かる。",
+          "kaisetsu": "sekaishiz-kaisetsu-02.html#sekaishiz0053"
+        },
+        {
+          "n": 1645,
+          "front": "フェニキア人の海上貿易とアルファベット",
+          "back": "【世界史】フェニキア人は地中海貿易を展開し、表音文字であるアルファベットの原型を広めた。",
+          "kaisetsu": "sekaishiz-kaisetsu-02.html#sekaishiz0054"
+        },
+        {
+          "n": 1646,
+          "front": "ギリシア哲学のソクラテス・プラトン・アリストテレス",
+          "back": "【世界史】ギリシア哲学はソクラテスの倫理探究、プラトンのイデア論、アリストテレスの体系化へと展開した。",
+          "kaisetsu": "sekaishiz-kaisetsu-02.html#sekaishiz0055"
+        },
+        {
+          "n": 1647,
+          "front": "ポエニ戦争と地中海支配の確立",
+          "back": "【世界史】ローマはカルタゴとのポエニ戦争に勝利し、地中海世界の支配を確立した。",
+          "kaisetsu": "sekaishiz-kaisetsu-02.html#sekaishiz0056"
+        },
+        {
+          "n": 1648,
+          "front": "グプタ朝とインド古典文化の黄金期",
+          "back": "【世界史】グプタ朝時代はサンスクリット文学や数学・天文学が発達したインド古典文化の黄金期とされる。",
+          "kaisetsu": "sekaishiz-kaisetsu-02.html#sekaishiz0057"
+        },
+        {
+          "n": 1649,
+          "front": "唐の律令制と長安の国際都市",
+          "back": "【世界史】唐は律令制に基づく統治を行い、首都長安はシルクロード交易で栄える国際都市であった。",
+          "kaisetsu": "sekaishiz-kaisetsu-02.html#sekaishiz0058"
+        },
+        {
+          "n": 1650,
+          "front": "宋の商業発達と紙幣・都市文化",
+          "back": "【世界史】宋代には商業が発達し、紙幣（交子・会子）が発行され、都市文化が栄えた。",
+          "kaisetsu": "sekaishiz-kaisetsu-02.html#sekaishiz0059"
+        },
+        {
+          "n": 1651,
+          "front": "モンゴル帝国のユーラシア統合と駅伝制",
+          "back": "【世界史】モンゴル帝国はユーラシアの広大な領域を統一し、駅伝制（ジャムチ）で交通と通信を整備した。",
+          "kaisetsu": "sekaishiz-kaisetsu-02.html#sekaishiz0060"
+        },
+        {
+          "n": 1652,
+          "front": "ビザンツ帝国の存続とギリシア正教",
+          "back": "【世界史】ビザンツ帝国はローマ帝国の継承者として存続し、ギリシア正教とギリシア文化を保持した。",
+          "kaisetsu": "sekaishiz-kaisetsu-03.html#sekaishiz0061"
+        },
+        {
+          "n": 1653,
+          "front": "黒死病の流行と社会変容",
+          "back": "【世界史】14世紀の黒死病（ペスト）はヨーロッパ人口を激減させ、労働力不足から農奴制の解体を促した。",
+          "kaisetsu": "sekaishiz-kaisetsu-03.html#sekaishiz0062"
+        },
+        {
+          "n": 1654,
+          "front": "オランダの商業覇権と東インド会社",
+          "back": "【世界史】オランダは東インド会社を設立してアジア貿易を独占的に展開し、商業覇権を握った。",
+          "kaisetsu": "sekaishiz-kaisetsu-03.html#sekaishiz0063"
+        },
+        {
+          "n": 1655,
+          "front": "イギリスの植民地帝国と奴隷貿易",
+          "back": "【世界史】イギリスは北米やインドに植民地を広げ、大西洋奴隷貿易で富を蓄積した。",
+          "kaisetsu": "sekaishiz-kaisetsu-03.html#sekaishiz0064"
+        },
+        {
+          "n": 1656,
+          "front": "清の康熙帝・乾隆帝と版図拡大",
+          "back": "【世界史】清の康熙帝・乾隆帝の時代に版図が最大となり、チベットや新疆などが支配下に入った。",
+          "kaisetsu": "sekaishiz-kaisetsu-03.html#sekaishiz0065"
+        },
+        {
+          "n": 1657,
+          "front": "ウィーン体制と自由主義・民族主義運動",
+          "back": "【世界史】ナポレオン戦争後のウィーン体制は保守的秩序を目指したが、自由主義と民族主義の運動が各地で高まった。",
+          "kaisetsu": "sekaishiz-kaisetsu-03.html#sekaishiz0066"
+        },
+        {
+          "n": 1658,
+          "front": "アメリカの西漸運動と南北戦争",
+          "back": "【世界史】アメリカは西部へ領土を拡大し、奴隷制をめぐる南北対立が南北戦争に至った。",
+          "kaisetsu": "sekaishiz-kaisetsu-03.html#sekaishiz0067"
+        },
+        {
+          "n": 1659,
+          "front": "ロシアの改革とクリミア戦争・農奴解放",
+          "back": "【世界史】クリミア戦争の敗北を機にロシアは農奴解放などの改革を行ったが、近代化は遅れた。",
+          "kaisetsu": "sekaishiz-kaisetsu-03.html#sekaishiz0068"
+        },
+        {
+          "n": 1660,
+          "front": "東南アジアの植民地化とタイの独立維持",
+          "back": "【世界史】東南アジアの多くが列強の植民地となる中で、タイは緩衝国として独立を維持した。",
+          "kaisetsu": "sekaishiz-kaisetsu-03.html#sekaishiz0069"
+        },
+        {
+          "n": 1661,
+          "front": "ヴェルサイユ体制と国際連盟の限界",
+          "back": "【世界史】第一次世界大戦後のヴェルサイユ体制と国際連盟は、制裁手段の弱さなどから平和維持に限界があった。",
+          "kaisetsu": "sekaishiz-kaisetsu-03.html#sekaishiz0070"
+        },
+        {
+          "n": 1662,
+          "front": "インド独立運動とガンディーの非暴力抵抗",
+          "back": "【世界史】ガンディーは非暴力・不服従運動でインド独立運動を率い、塩の行進などで大衆を動員した。",
+          "kaisetsu": "sekaishiz-kaisetsu-03.html#sekaishiz0071"
+        },
+        {
+          "n": 1663,
+          "front": "イスラエル建国と中東戦争の繰り返し",
+          "back": "【世界史】1948年のイスラエル建国後、アラブ諸国との中東戦争が繰り返され、パレスチナ難民問題が生じた。",
+          "kaisetsu": "sekaishiz-kaisetsu-03.html#sekaishiz0072"
+        },
+        {
+          "n": 1664,
+          "front": "ベトナム戦争とアメリカ社会への影響",
+          "back": "【世界史】ベトナム戦争はアメリカの介入が長期化し、国内の反戦運動や財政負担が社会に大きな影響を与えた。",
+          "kaisetsu": "sekaishiz-kaisetsu-03.html#sekaishiz0073"
+        },
+        {
+          "n": 1665,
+          "front": "アパルトヘイトの撤廃と南アフリカの民主化",
+          "back": "【世界史】南アフリカのアパルトヘイト（人種隔離政策）は国際的批判を受け、1994年に民主的選挙でマンデラ政権が成立した。",
+          "kaisetsu": "sekaishiz-kaisetsu-03.html#sekaishiz0074"
+        },
+        {
+          "n": 1666,
+          "front": "テロリズムと国際安全保障の変容",
+          "back": "【世界史】2001年の同時多発テロ以降、非国家主体によるテロへの対応が国際安全保障の中心課題となった。",
+          "kaisetsu": "sekaishiz-kaisetsu-03.html#sekaishiz0075"
+        },
+        {
+          "n": 1667,
+          "front": "気候変動問題と国際交渉の歴史",
+          "back": "【世界史】気候変動は国際的課題となり、京都議定書からパリ協定へと枠組みが変化してきた。",
+          "kaisetsu": "sekaishiz-kaisetsu-03.html#sekaishiz0076"
+        },
+        {
+          "n": 1668,
+          "front": "イスラーム文化の建築とアラベスク",
+          "back": "【世界史】イスラーム建築はモスクやマドラサを中心に、幾何学模様のアラベスク装飾が発達した。",
+          "kaisetsu": "sekaishiz-kaisetsu-03.html#sekaishiz0077"
+        },
+        {
+          "n": 1669,
+          "front": "中国文化の書画・陶磁器と東アジアへの伝播",
+          "back": "【世界史】中国の書画や陶磁器は東アジア各地に伝播し、日本や朝鮮の文化形成に影響した。",
+          "kaisetsu": "sekaishiz-kaisetsu-03.html#sekaishiz0078"
+        },
+        {
+          "n": 1670,
+          "front": "年表の並び替えと同時代性の把握",
+          "back": "【世界史】世界史では異なる地域の出来事の同時代性を年表で把握し、交流や影響関係を考えることが重要である。",
+          "kaisetsu": "sekaishiz-kaisetsu-03.html#sekaishiz0079"
+        },
+        {
+          "n": 1671,
+          "front": "風刺画・絵画史料の読み取り視点",
+          "back": "【世界史】風刺画や絵画は当時の社会批判や価値観を示す史料であり、描き手の立場を踏まえて読む必要がある。",
+          "kaisetsu": "sekaishiz-kaisetsu-03.html#sekaishiz0080"
+        },
+        {
+          "n": 1672,
+          "front": "税制度から社会変容を読む視点",
+          "back": "【世界史】徴税方式の変化は国家と社会の関係の変化を示し、郷紳や徴税請負制などが分析の対象となる。",
+          "kaisetsu": "sekaishiz-kaisetsu-03.html#sekaishiz0081"
         }
       ]
     },
@@ -64623,6 +68563,510 @@ window.JUKEN_WORDBOOK_DATA = {
           "front": "オンブズマンと行政監視",
           "back": "【公共・倫理】オンブズマンは行政への苦情を調査し勧告する制度で、市民の権利救済に役立つ。",
           "kaisetsu": "rinriy-kaisetsu-09.html#rinriy0267"
+        },
+        {
+          "n": 1142,
+          "front": "自我同一性の拡散とモラトリアム",
+          "back": "【公共・倫理】青年期に自分が何者か分からなくなる同一性拡散を避けるため、試行錯誤の猶予期間であるモラトリアムが重要とされる。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0001"
+        },
+        {
+          "n": 1143,
+          "front": "防衛機制の合理化・投影・置換",
+          "back": "【公共・倫理】不安を避ける心の働きが防衛機制で、理由づけする合理化、自分の感情を他者に帰す投影、対象を置き換える置換などがある。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0002"
+        },
+        {
+          "n": 1144,
+          "front": "欲求階層説と自己実現",
+          "back": "【公共・倫理】マズローは人間の欲求を生理的欲求から自己実現欲求まで階層的に捉え、低次が満たされると高次が現れるとした。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0003"
+        },
+        {
+          "n": 1145,
+          "front": "認知バイアスと確証バイアス",
+          "back": "【公共・倫理】自分の考えに合う情報ばかり集める確証バイアスなど、認知の偏りが判断を誤らせることがある。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0004"
+        },
+        {
+          "n": 1146,
+          "front": "記憶の仕組みと忘却曲線",
+          "back": "【公共・倫理】記憶は感覚記憶・短期記憶・長期記憶に分けられ、復習の間隔を空けることで定着が高まる。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0005"
+        },
+        {
+          "n": 1147,
+          "front": "帰納法と演繹法の推論の違い",
+          "back": "【公共・倫理】帰納法は個別事例から一般法則を導き、演繹法は一般原理から個別結論を導く推論である。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0006"
+        },
+        {
+          "n": 1148,
+          "front": "クリティカルシンキングと根拠の吟味",
+          "back": "【公共・倫理】主張の根拠や前提を吟味し、論理の飛躍や感情的訴えを見抜く批判的思考が情報社会で求められる。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0007"
+        },
+        {
+          "n": 1149,
+          "front": "ソクラテスの無知の知と問答法",
+          "back": "【公共・倫理】ソクラテスは自分の無知を自覚すること（無知の知）を出発点に、問答を通じて真理を探求した。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0008"
+        },
+        {
+          "n": 1150,
+          "front": "プラトンのイデア論と哲人政治",
+          "back": "【公共・倫理】プラトンは感覚世界の背後に永遠不変のイデアの世界があるとし、哲人による政治を理想とした。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0009"
+        },
+        {
+          "n": 1151,
+          "front": "アリストテレスの形相と質料・中庸",
+          "back": "【公共・倫理】アリストテレスは事物を形相と質料で説明し、徳は両極端の中庸にあるとした。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0010"
+        },
+        {
+          "n": 1152,
+          "front": "ストア派の禁欲と自然に従う生き方",
+          "back": "【公共・倫理】ストア派は感情に左右されず自然の理法（ロゴス）に従って生きることを説いた。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0011"
+        },
+        {
+          "n": 1153,
+          "front": "エピクロス派の快楽主義と死の恐怖の克服",
+          "back": "【公共・倫理】エピクロスは快楽を善としたが、肉体的快楽より心の平静（アタラクシア）を重視した。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0012"
+        },
+        {
+          "n": 1154,
+          "front": "キリスト教の原罪と救済・隣人愛",
+          "back": "【公共・倫理】キリスト教は人間の原罪とイエスによる救済を説き、神への愛と隣人愛を教えの中心とする。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0013"
+        },
+        {
+          "n": 1155,
+          "front": "イスラームの六信五行と共同体",
+          "back": "【公共・倫理】イスラームでは六信（信仰箇条）と五行（礼拝・断食など）が信者の生活規範となる。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0014"
+        },
+        {
+          "n": 1156,
+          "front": "仏教の四諦・八正道と縁起",
+          "back": "【公共・倫理】仏教は苦の原因と滅苦の道を示す四諦・八正道を説き、すべてのものは縁起によって生じるとする。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0015"
+        },
+        {
+          "n": 1157,
+          "front": "儒教の仁・礼と孝の思想",
+          "back": "【公共・倫理】孔子は仁（思いやり）と礼（秩序）を説き、家族への孝を社会秩序の基礎とした。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0016"
+        },
+        {
+          "n": 1158,
+          "front": "道家の無為自然と老荘思想",
+          "back": "【公共・倫理】老子・荘子は人為を排し自然のままに生きる無為自然を説き、儒教の礼教を批判した。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0017"
+        },
+        {
+          "n": 1159,
+          "front": "ヒンドゥー教の輪廻・解脱とカースト",
+          "back": "【公共・倫理】ヒンドゥー教では輪廻転生からの解脱が目標とされ、カースト秩序と結びついてきた。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0018"
+        },
+        {
+          "n": 1160,
+          "front": "古代日本の神観念と記紀神話",
+          "back": "【公共・倫理】古事記・日本書紀の神話は天皇の由来や国土の成り立ちを語り、神道の基盤となった。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0019"
+        },
+        {
+          "n": 1161,
+          "front": "聖徳太子と仏教受容・和の精神",
+          "back": "【公共・倫理】聖徳太子は仏教を保護し、十七条憲法で和の精神を説いたとされる。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0020"
+        },
+        {
+          "n": 1162,
+          "front": "最澄と空海の天台・真言の教え",
+          "back": "【公共・倫理】最澄は天台宗で法華経を中心に一切衆生の成仏を説き、空海は真言密教で即身成仏を説いた。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0021"
+        },
+        {
+          "n": 1163,
+          "front": "法然・親鸞の浄土思想と他力本願",
+          "back": "【公共・倫理】法然は念仏による往生を説き、親鸞は阿弥陀仏の本願力に頼る他力の信仰を徹底した。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0022"
+        },
+        {
+          "n": 1164,
+          "front": "道元の只管打坐と禅の実践",
+          "back": "【公共・倫理】道元はひたすら坐禅する只管打坐を説き、修証一如の立場を示した。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0023"
+        },
+        {
+          "n": 1165,
+          "front": "日蓮の法華経信仰と立正安国論",
+          "back": "【公共・倫理】日蓮は法華経を最高の経典とし、題目を唱えることを説き、立正安国論で国家の在り方を論じた。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0024"
+        },
+        {
+          "n": 1166,
+          "front": "江戸時代の朱子学と武士の倫理",
+          "back": "【公共・倫理】朱子学は上下秩序と忠孝を重んじ、江戸幕府の官学として武士の倫理を支えた。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0025"
+        },
+        {
+          "n": 1167,
+          "front": "伊藤仁斎・荻生徂徠の古学",
+          "back": "【公共・倫理】伊藤仁斎は孔子の原典回帰を説き、荻生徂徠は経世済民の政治論を展開した。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0026"
+        },
+        {
+          "n": 1168,
+          "front": "本居宣長の国学ともののあはれ",
+          "back": "【公共・倫理】本居宣長は古事記研究を通じて日本固有の精神を探求し、もののあはれを美意識の核心とした。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0027"
+        },
+        {
+          "n": 1169,
+          "front": "福沢諭吉の独立自尊と文明論",
+          "back": "【公共・倫理】福沢諭吉は学問のすゝめで独立自尊を説き、西洋文明の導入と封建的慣習の打破を主張した。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0028"
+        },
+        {
+          "n": 1170,
+          "front": "夏目漱石・森鴎外と近代的自我",
+          "back": "【公共・倫理】明治の文学者は西洋近代と日本の伝統の間で近代的自我の確立と葛藤を描いた。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0029"
+        },
+        {
+          "n": 1171,
+          "front": "西田幾多郎の純粋経験と場所の論理",
+          "back": "【公共・倫理】西田幾多郎は主客未分の純粋経験を出発点に、場所の論理など独自の哲学を構築した。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0030"
+        },
+        {
+          "n": 1172,
+          "front": "柳田国男の民俗学と常民の生活",
+          "back": "【公共・倫理】柳田国男は民俗学を創始し、常民の生活文化や民間信仰を記録・研究した。",
+          "kaisetsu": "rinriz-kaisetsu-02.html#rinriz0031"
+        },
+        {
+          "n": 1173,
+          "front": "丸山真男と加藤周一の日本文化論",
+          "back": "【公共・倫理】丸山真男は日本政治思想史を分析し、加藤周一は雑種文化論で日本文化の混淆性を論じた。",
+          "kaisetsu": "rinriz-kaisetsu-02.html#rinriz0032"
+        },
+        {
+          "n": 1174,
+          "front": "デカルトの我思うゆえに我あり",
+          "back": "【公共・倫理】デカルトは方法的懐疑の末に、考える自己の存在を確実な出発点とし、心身二元論を唱えた。",
+          "kaisetsu": "rinriz-kaisetsu-02.html#rinriz0033"
+        },
+        {
+          "n": 1175,
+          "front": "ベーコンの帰納法とイドラ批判",
+          "back": "【公共・倫理】ベーコンは観察と実験に基づく帰納法を唱え、偏見であるイドラの排除を求めた。",
+          "kaisetsu": "rinriz-kaisetsu-02.html#rinriz0034"
+        },
+        {
+          "n": 1176,
+          "front": "ホッブズ・ロック・ルソーの社会契約説比較",
+          "back": "【公共・倫理】ホッブズは絶対主権、ロックは自然権と抵抗権、ルソーは一般意志に基づく人民主権を説いた。",
+          "kaisetsu": "rinriz-kaisetsu-02.html#rinriz0035"
+        },
+        {
+          "n": 1177,
+          "front": "カントの定言命法と人格の尊重",
+          "back": "【公共・倫理】カントは普遍化可能な行為規範である定言命法を説き、人格を目的として扱うことを求めた。",
+          "kaisetsu": "rinriz-kaisetsu-02.html#rinriz0036"
+        },
+        {
+          "n": 1178,
+          "front": "ベンサム・ミルの功利主義と自由論",
+          "back": "【公共・倫理】ベンサムは最大多数の最大幸福を説き、ミルは質的功利主義と自由論で個人の自由を擁護した。",
+          "kaisetsu": "rinriz-kaisetsu-02.html#rinriz0037"
+        },
+        {
+          "n": 1179,
+          "front": "ヘーゲルの弁証法と歴史哲学",
+          "back": "【公共・倫理】ヘーゲルは正・反・合の弁証法で歴史が精神の自己実現として展開すると考えた。",
+          "kaisetsu": "rinriz-kaisetsu-02.html#rinriz0038"
+        },
+        {
+          "n": 1180,
+          "front": "マルクスの唯物史観と階級闘争",
+          "back": "【公共・倫理】マルクスは生産力と生産関係の矛盾が歴史を動かし、階級闘争を通じて社会が変革されると説いた。",
+          "kaisetsu": "rinriz-kaisetsu-02.html#rinriz0039"
+        },
+        {
+          "n": 1181,
+          "front": "ニーチェの超人と価値の転換",
+          "back": "【公共・倫理】ニーチェは神の死を宣言し、既存の価値を超えて自ら価値を創造する超人を説いた。",
+          "kaisetsu": "rinriz-kaisetsu-02.html#rinriz0040"
+        },
+        {
+          "n": 1182,
+          "front": "実存主義のサルトルと自由の刑",
+          "back": "【公共・倫理】サルトルは実存は本質に先立つと説き、人間は自由であることを宣告されているとした。",
+          "kaisetsu": "rinriz-kaisetsu-02.html#rinriz0041"
+        },
+        {
+          "n": 1183,
+          "front": "ハイデガーの存在論と死への先駆",
+          "back": "【公共・倫理】ハイデガーは人間の存在（現存在）の分析から、死を自覚して本来的に生きることを説いた。",
+          "kaisetsu": "rinriz-kaisetsu-02.html#rinriz0042"
+        },
+        {
+          "n": 1184,
+          "front": "構造主義とレヴィ＝ストロース",
+          "back": "【公共・倫理】構造主義は文化や神話の背後にある無意識の構造を分析し、レヴィ＝ストロースが人類学に応用した。",
+          "kaisetsu": "rinriz-kaisetsu-02.html#rinriz0043"
+        },
+        {
+          "n": 1185,
+          "front": "フーコーの権力論と規律訓練",
+          "back": "【公共・倫理】フーコーは権力が監視や規律訓練を通じて身体や主体を形成する仕組みを分析した。",
+          "kaisetsu": "rinriz-kaisetsu-02.html#rinriz0044"
+        },
+        {
+          "n": 1186,
+          "front": "ハーバーマスの公共圏と対話的理性",
+          "back": "【公共・倫理】ハーバーマスは市民が議論する公共圏の重要性を説き、コミュニケーション的合理性を提唱した。",
+          "kaisetsu": "rinriz-kaisetsu-02.html#rinriz0045"
+        },
+        {
+          "n": 1187,
+          "front": "アーレントの活動と公共空間",
+          "back": "【公共・倫理】アーレントは労働・仕事・活動を区別し、言論と行為による公共空間の形成を重視した。",
+          "kaisetsu": "rinriz-kaisetsu-02.html#rinriz0046"
+        },
+        {
+          "n": 1188,
+          "front": "ロールズの正義論と無知のヴェール",
+          "back": "【公共・倫理】ロールズは無知のヴェールのもとで選ばれる原理として、自由の平等と格差原理を提示した。",
+          "kaisetsu": "rinriz-kaisetsu-02.html#rinriz0047"
+        },
+        {
+          "n": 1189,
+          "front": "生命倫理の自己決定権とインフォームド・コンセント",
+          "back": "【公共・倫理】医療では患者の自己決定権を尊重し、十分な説明と同意に基づくインフォームド・コンセントが求められる。",
+          "kaisetsu": "rinriz-kaisetsu-02.html#rinriz0048"
+        },
+        {
+          "n": 1190,
+          "front": "脳死と臓器移植の倫理的課題",
+          "back": "【公共・倫理】脳死を人の死とみなすかどうかは臓器移植の前提となり、家族の同意や公平な配分が課題となる。",
+          "kaisetsu": "rinriz-kaisetsu-02.html#rinriz0049"
+        },
+        {
+          "n": 1191,
+          "front": "生殖医療とデザイナーベビーの問題",
+          "back": "【公共・倫理】体外受精や遺伝子診断の進歩は、子どもの選択や優生思想につながる危険性が倫理的課題となる。",
+          "kaisetsu": "rinriz-kaisetsu-02.html#rinriz0050"
+        },
+        {
+          "n": 1192,
+          "front": "情報倫理とプライバシー・表現の自由",
+          "back": "【公共・倫理】インターネット社会ではプライバシー保護と表現の自由、偽情報への対応が情報倫理の課題となる。",
+          "kaisetsu": "rinriz-kaisetsu-02.html#rinriz0051"
+        },
+        {
+          "n": 1193,
+          "front": "AI倫理と責任の所在",
+          "back": "【公共・倫理】AIの判断による損害の責任や、偏見の再生産、雇用への影響がAI倫理の課題である。",
+          "kaisetsu": "rinriz-kaisetsu-02.html#rinriz0052"
+        },
+        {
+          "n": 1194,
+          "front": "戦争と平和の倫理・正戦論",
+          "back": "【公共・倫理】正戦論は戦争の正当化条件を論じ、無差別攻撃の禁止など国際人道法の基礎となった。",
+          "kaisetsu": "rinriz-kaisetsu-02.html#rinriz0053"
+        },
+        {
+          "n": 1195,
+          "front": "芸術と倫理・表現の自由と規制",
+          "back": "【公共・倫理】芸術表現の自由と、差別や暴力表現への規制のバランスが現代の倫理的課題となる。",
+          "kaisetsu": "rinriz-kaisetsu-02.html#rinriz0054"
+        },
+        {
+          "n": 1196,
+          "front": "世界の宗教の死生観の比較",
+          "back": "【公共・倫理】キリスト教・イスラームの来世観、仏教の輪廻と解脱、神道の祖霊信仰など死生観は宗教で異なる。",
+          "kaisetsu": "rinriz-kaisetsu-02.html#rinriz0055"
+        },
+        {
+          "n": 1197,
+          "front": "宗教と科学の関係の歴史",
+          "back": "【公共・倫理】地動説や進化論をめぐる宗教と科学の対立は、知の権威の移行を示す歴史的課題である。",
+          "kaisetsu": "rinriz-kaisetsu-02.html#rinriz0056"
+        },
+        {
+          "n": 1198,
+          "front": "公共空間の形成と対話の条件",
+          "back": "【公共・倫理】公共空間は多様な人々が対話や議論を通じて共通の課題を形成する場であり、自由な言論と相互尊重が条件となる。",
+          "kaisetsu": "rinriz-kaisetsu-02.html#rinriz0057"
+        },
+        {
+          "n": 1199,
+          "front": "男女共同参画とクオータ制",
+          "back": "【公共・倫理】男女共同参画社会の実現のため、政治や雇用における女性の参画を促すクオータ制などが議論される。",
+          "kaisetsu": "rinriz-kaisetsu-02.html#rinriz0058"
+        },
+        {
+          "n": 1200,
+          "front": "法の支配と立憲主義の意義",
+          "back": "【公共・倫理】法の支配は権力も法に従う原則で、立憲主義は憲法により権力を制限して人権を保障する考え方である。",
+          "kaisetsu": "rinriz-kaisetsu-02.html#rinriz0059"
+        },
+        {
+          "n": 1201,
+          "front": "民主主義の多数決と少数者保護",
+          "back": "【公共・倫理】民主主義は多数決を基本としつつ、少数者の権利保護や熟議による合意形成が不可欠である。",
+          "kaisetsu": "rinriz-kaisetsu-02.html#rinriz0060"
+        },
+        {
+          "n": 1202,
+          "front": "アイデンティティと他者からの承認",
+          "back": "【公共・倫理】自我同一性の確立には自己認識だけでなく、他者や社会からの承認が重要な役割を果たす。",
+          "kaisetsu": "rinriz-kaisetsu-03.html#rinriz0061"
+        },
+        {
+          "n": 1203,
+          "front": "発達課題とライフサイクルの各段階",
+          "back": "【公共・倫理】エリクソンは人生を八段階に分け、各段階に固有の発達課題と危機があるとした。",
+          "kaisetsu": "rinriz-kaisetsu-03.html#rinriz0062"
+        },
+        {
+          "n": 1204,
+          "front": "ソフィストの相対主義とプロタゴラス",
+          "back": "【公共・倫理】ソフィストは弁論術を教え、プロタゴラスは人間は万物の尺度と説いて相対主義を示した。",
+          "kaisetsu": "rinriz-kaisetsu-03.html#rinriz0063"
+        },
+        {
+          "n": 1205,
+          "front": "ユダヤ教の律法と預言者の思想",
+          "back": "【公共・倫理】ユダヤ教は唯一神への信仰と律法（トーラー）の遵守を中心とし、預言者は社会正義を訴えた。",
+          "kaisetsu": "rinriz-kaisetsu-03.html#rinriz0064"
+        },
+        {
+          "n": 1206,
+          "front": "大乗仏教の空の思想と中観派",
+          "back": "【公共・倫理】大乗仏教ではすべてのものに実体がないとする空の思想が説かれ、龍樹が中観派を体系化した。",
+          "kaisetsu": "rinriz-kaisetsu-03.html#rinriz0065"
+        },
+        {
+          "n": 1207,
+          "front": "法家の法治主義と韓非子",
+          "back": "【公共・倫理】法家は法による統治を説き、韓非子は君主の権術と法の厳格な適用を主張した。",
+          "kaisetsu": "rinriz-kaisetsu-03.html#rinriz0066"
+        },
+        {
+          "n": 1208,
+          "front": "神仏習合と本地垂迹説",
+          "back": "【公共・倫理】日本では神道と仏教が融合する神仏習合が進み、神は仏の化身とする本地垂迹説が唱えられた。",
+          "kaisetsu": "rinriz-kaisetsu-03.html#rinriz0067"
+        },
+        {
+          "n": 1209,
+          "front": "山鹿素行・熊沢蕃山の儒学と経世論",
+          "back": "【公共・倫理】江戸初期の儒学者は武士道や経世済民を論じ、朱子学の解釈を超えた実践的思想を展開した。",
+          "kaisetsu": "rinriz-kaisetsu-03.html#rinriz0068"
+        },
+        {
+          "n": 1210,
+          "front": "安藤昌益の自然真営道と平等思想",
+          "back": "【公共・倫理】安藤昌益は身分制社会を批判し、農耕に基づく平等の社会を構想した。",
+          "kaisetsu": "rinriz-kaisetsu-03.html#rinriz0069"
+        },
+        {
+          "n": 1211,
+          "front": "貝原益軒の養生訓と実学思想",
+          "back": "【公共・倫理】貝原益軒は養生訓で健康法を説き、庶民向けの実学的な著作を多く残した。",
+          "kaisetsu": "rinriz-kaisetsu-03.html#rinriz0070"
+        },
+        {
+          "n": 1212,
+          "front": "中江兆民の自由民権思想とルソー受容",
+          "back": "【公共・倫理】中江兆民はルソーの社会契約論を翻訳・紹介し、自由民権運動の理論的指導者となった。",
+          "kaisetsu": "rinriz-kaisetsu-03.html#rinriz0071"
+        },
+        {
+          "n": 1213,
+          "front": "内村鑑三の無教会主義とキリスト教受容",
+          "back": "【公共・倫理】内村鑑三は無教会主義を唱え、日本的キリスト教の在り方を探求した。",
+          "kaisetsu": "rinriz-kaisetsu-03.html#rinriz0072"
+        },
+        {
+          "n": 1214,
+          "front": "ルターの信仰義認と聖書中心主義",
+          "back": "【公共・倫理】ルターは信仰のみによって義とされると説き、聖書を信仰の唯一の基準とした。",
+          "kaisetsu": "rinriz-kaisetsu-03.html#rinriz0073"
+        },
+        {
+          "n": 1215,
+          "front": "スピノザの汎神論と自由意志批判",
+          "back": "【公共・倫理】スピノザは神即自然とする汎神論を唱え、自由意志を否定して必然性の認識による自由を説いた。",
+          "kaisetsu": "rinriz-kaisetsu-03.html#rinriz0074"
+        },
+        {
+          "n": 1216,
+          "front": "ライプニッツのモナド論と予定調和",
+          "back": "【公共・倫理】ライプニッツは世界をモナド（単子）の集合とし、神による予定調和を説いた。",
+          "kaisetsu": "rinriz-kaisetsu-03.html#rinriz0075"
+        },
+        {
+          "n": 1217,
+          "front": "ヒュームの懐疑論と因果関係批判",
+          "back": "【公共・倫理】ヒュームは因果関係は習慣による信念にすぎないと批判し、経験論を徹底した。",
+          "kaisetsu": "rinriz-kaisetsu-03.html#rinriz0076"
+        },
+        {
+          "n": 1218,
+          "front": "ドゥルーズとガタリのリゾーム・欲望の思想",
+          "back": "【公共・倫理】ドゥルーズとガタリは樹木型の思考に対抗してリゾーム（根茎）型の接続を説き、欲望の生産を論じた。",
+          "kaisetsu": "rinriz-kaisetsu-03.html#rinriz0077"
+        },
+        {
+          "n": 1219,
+          "front": "レヴィナスの他者論と顔の倫理",
+          "back": "【公共・倫理】レヴィナスは他者の顔が私に責任を課すとする他者論を展開し、倫理を第一哲学とした。",
+          "kaisetsu": "rinriz-kaisetsu-03.html#rinriz0078"
+        },
+        {
+          "n": 1220,
+          "front": "センの潜在能力アプローチと開発倫理",
+          "back": "【公共・倫理】アマルティア・センは人々が実際にできること（潜在能力）の拡大を開発と正義の基準とした。",
+          "kaisetsu": "rinriz-kaisetsu-03.html#rinriz0079"
+        },
+        {
+          "n": 1221,
+          "front": "安楽死・尊厳死と自己決定の限界",
+          "back": "【公共・倫理】安楽死や尊厳死をめぐっては、自己決定権と生命の尊厳、医療者の役割が倫理的争点となる。",
+          "kaisetsu": "rinriz-kaisetsu-03.html#rinriz0080"
+        },
+        {
+          "n": 1222,
+          "front": "動物倫理と種差別批判",
+          "back": "【公共・倫理】動物の苦痛を考慮すべきとする動物倫理は、人間中心の種差別を批判し、菜食や動物実験の是非を問う。",
+          "kaisetsu": "rinriz-kaisetsu-03.html#rinriz0081"
+        },
+        {
+          "n": 1223,
+          "front": "科学技術と倫理・デュアルユース問題",
+          "back": "【公共・倫理】科学技術は平和利用と軍事利用の両面を持つデュアルユースの問題を抱え、研究者の社会的責任が問われる。",
+          "kaisetsu": "rinriz-kaisetsu-03.html#rinriz0082"
+        },
+        {
+          "n": 1224,
+          "front": "日本人の宗教観と年中行事・通過儀礼",
+          "back": "【公共・倫理】日本では神道・仏教・キリスト教の行事が生活に混在し、年中行事や通過儀礼に宗教観が表れる。",
+          "kaisetsu": "rinriz-kaisetsu-03.html#rinriz0083"
+        },
+        {
+          "n": 1225,
+          "front": "情報社会のメディアリテラシーとフェイクニュース",
+          "back": "【公共・倫理】情報社会では情報の真偽を見極めるメディアリテラシーが求められ、フェイクニュースへの対応が課題となる。",
+          "kaisetsu": "rinriz-kaisetsu-03.html#rinriz0084"
         }
       ]
     },
@@ -72478,6 +76922,504 @@ window.JUKEN_WORDBOOK_DATA = {
           "front": "国際比較統計と一人当たりGDP",
           "back": "【公共・政治経済】一人当たりGDPの国際比較では、為替換算と購買力平価換算の違いや人口構成を考慮して読む。",
           "kaisetsu": "seikeiy-kaisetsu-09.html#seikeiy0255"
+        },
+        {
+          "n": 1309,
+          "front": "憲法13条の個人の尊重と幸福追求権",
+          "back": "【公共・政治経済】憲法13条は個人の尊重と幸福追求権を定め、新しい人権の根拠条文とされる。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0001"
+        },
+        {
+          "n": 1310,
+          "front": "憲法14条の法の下の平等と合理的区別",
+          "back": "【公共・政治経済】憲法14条は法の下の平等を定めるが、合理的な理由のある区別は許されると解釈される。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0002"
+        },
+        {
+          "n": 1311,
+          "front": "信教の自由と政教分離原則",
+          "back": "【公共・政治経済】憲法20条は信教の自由を保障し、国が宗教活動を行うことを禁じる政教分離を定める。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0003"
+        },
+        {
+          "n": 1312,
+          "front": "生存権と朝日訴訟・プログラム規定説",
+          "back": "【公共・政治経済】憲法25条の生存権は健康で文化的な最低限度の生活を保障し、朝日訴訟でその法的性格が争われた。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0004"
+        },
+        {
+          "n": 1313,
+          "front": "財産権の保障と公共の福祉・損失補償",
+          "back": "【公共・政治経済】憲法29条は財産権を保障し、公共のために用いる場合は正当な補償が必要と定める。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0005"
+        },
+        {
+          "n": 1314,
+          "front": "憲法9条と自衛隊・安全保障法制",
+          "back": "【公共・政治経済】憲法9条は戦争放棄と戦力不保持を定め、自衛隊の合憲性や集団的自衛権の解釈が議論されてきた。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0006"
+        },
+        {
+          "n": 1315,
+          "front": "憲法改正手続きと国民投票",
+          "back": "【公共・政治経済】憲法改正には国会の総議員の3分の2以上の賛成による発議と、国民投票での過半数の承認が必要である。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0007"
+        },
+        {
+          "n": 1316,
+          "front": "国会の二院制と衆議院の優越",
+          "back": "【公共・政治経済】国会は衆議院と参議院からなり、予算や条約、内閣総理大臣の指名では衆議院が優越する。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0008"
+        },
+        {
+          "n": 1317,
+          "front": "内閣の議院内閣制と内閣不信任決議",
+          "back": "【公共・政治経済】内閣は国会の信任に基づいて存立し、衆議院の不信任決議に対して総辞職か解散を選ぶ。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0009"
+        },
+        {
+          "n": 1318,
+          "front": "司法権の独立と違憲審査制",
+          "back": "【公共・政治経済】裁判所は司法権の独立のもとで、法律などが憲法に適合するか判断する違憲審査権を持つ。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0010"
+        },
+        {
+          "n": 1319,
+          "front": "地方自治の本旨と住民自治・団体自治",
+          "back": "【公共・政治経済】地方自治は住民自治と団体自治を本旨とし、憲法92条以下で保障される。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0011"
+        },
+        {
+          "n": 1320,
+          "front": "直接請求制度と住民投票",
+          "back": "【公共・政治経済】条例制定や首長解職などを住民が直接請求でき、住民投票で意思を示す制度がある。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0012"
+        },
+        {
+          "n": 1321,
+          "front": "行政の肥大化と行政改革・規制改革",
+          "back": "【公共・政治経済】行政機能の拡大に伴い、行政改革や規制改革、民営化が進められてきた。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0013"
+        },
+        {
+          "n": 1322,
+          "front": "ドント式による比例代表の議席配分",
+          "back": "【公共・政治経済】比例代表の議席配分には各党の得票数を整数で割って商の大きい順に配分するドント式が使われる。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0014"
+        },
+        {
+          "n": 1323,
+          "front": "政党交付金と政治資金規正",
+          "back": "【公共・政治経済】政党交付金は国会議員数や得票率に応じて交付され、政治資金の透明化が政治資金規正法で図られる。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0015"
+        },
+        {
+          "n": 1324,
+          "front": "選挙権年齢の引き下げと主権者教育",
+          "back": "【公共・政治経済】選挙権年齢は18歳に引き下げられ、主権者教育の充実が求められている。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0016"
+        },
+        {
+          "n": 1325,
+          "front": "国連安全保障理事会と拒否権",
+          "back": "【公共・政治経済】安全保障理事会は国際平和の維持を担い、常任理事国5か国が拒否権を持つ。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0017"
+        },
+        {
+          "n": 1326,
+          "front": "国際法の法源と条約・慣習国際法",
+          "back": "【公共・政治経済】国際法は条約と慣習国際法を主な法源とし、国家間の合意と慣行に基づいて形成される。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0018"
+        },
+        {
+          "n": 1327,
+          "front": "核軍縮と核不拡散条約（NPT）体制",
+          "back": "【公共・政治経済】NPTは核兵器国の限定と非核兵器国の核保有禁止、平和利用を柱とする核不拡散体制である。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0019"
+        },
+        {
+          "n": 1328,
+          "front": "PKOと日本の国際平和協力",
+          "back": "【公共・政治経済】国連平和維持活動（PKO）は停戦監視や選挙支援などを行い、日本も自衛隊や文民を派遣してきた。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0020"
+        },
+        {
+          "n": 1329,
+          "front": "難民条約と難民認定・保護",
+          "back": "【公共・政治経済】難民条約は迫害を受けるおそれのある者を難民と定義し、送還禁止などの保護を定める。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0021"
+        },
+        {
+          "n": 1330,
+          "front": "需要曲線・供給曲線と市場均衡",
+          "back": "【公共・政治経済】価格が上がると需要量は減り供給量は増える傾向があり、両曲線の交点で市場均衡が決まる。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0022"
+        },
+        {
+          "n": 1331,
+          "front": "価格弾力性と売上高の増減",
+          "back": "【公共・政治経済】需要の価格弾力性が大きいと値下げで売上高が増えやすく、小さいと値上げで増えやすい。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0023"
+        },
+        {
+          "n": 1332,
+          "front": "市場の失敗と外部効果・公共財",
+          "back": "【公共・政治経済】外部効果や公共財、情報の非対称性があると市場は効率的資源配分に失敗し、政府の介入が正当化される。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0024"
+        },
+        {
+          "n": 1333,
+          "front": "独占・寡占と独占禁止法の役割",
+          "back": "【公共・政治経済】独占や寡占では価格が高止まりしやすく、独占禁止法がカルテルや不当な取引制限を規制する。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0025"
+        },
+        {
+          "n": 1334,
+          "front": "GDPと経済成長・景気循環の指標",
+          "back": "【公共・政治経済】GDPは国内で生産された付加価値の合計で、経済成長率や景気判断の中心指標である。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0026"
+        },
+        {
+          "n": 1335,
+          "front": "物価指数とインフレーション・デフレーション",
+          "back": "【公共・政治経済】消費者物価指数などで物価変動を測り、持続的な物価上昇がインフレ、下落がデフレである。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0027"
+        },
+        {
+          "n": 1336,
+          "front": "財政の三機能と自動安定化装置",
+          "back": "【公共・政治経済】財政は資源配分・所得再分配・経済安定化の機能を持ち、累進課税や失業給付は自動安定化装置として働く。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0028"
+        },
+        {
+          "n": 1337,
+          "front": "国債発行と財政の持続可能性",
+          "back": "【公共・政治経済】政府は歳出不足を国債発行で賄い、債務残高の対GDP比などが財政の持続可能性の指標となる。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0029"
+        },
+        {
+          "n": 1338,
+          "front": "日本銀行の金融政策と物価安定目標",
+          "back": "【公共・政治経済】日本銀行は物価安定を目標に政策金利や国債買い入れなどの金融政策を行う。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0030"
+        },
+        {
+          "n": 1339,
+          "front": "為替レートの変動と輸出入への影響",
+          "back": "【公共・政治経済】円安は輸出企業の収益を押し上げる一方、輸入物価の上昇で家計や輸入産業を圧迫する。",
+          "kaisetsu": "seikeiz-kaisetsu-02.html#seikeiz0031"
+        },
+        {
+          "n": 1340,
+          "front": "国際収支と経常収支・資本移転等収支",
+          "back": "【公共・政治経済】国際収支は経常収支、資本移転等収支、金融収支からなり、貿易収支や所得収支の動向を示す。",
+          "kaisetsu": "seikeiz-kaisetsu-02.html#seikeiz0032"
+        },
+        {
+          "n": 1341,
+          "front": "労働三権と労働組合・団体交渉",
+          "back": "【公共・政治経済】憲法28条は団結権・団体交渉権・団体行動権の労働三権を保障する。",
+          "kaisetsu": "seikeiz-kaisetsu-02.html#seikeiz0033"
+        },
+        {
+          "n": 1342,
+          "front": "非正規雇用の拡大と同一労働同一賃金",
+          "back": "【公共・政治経済】非正規雇用の拡大に伴い、正規との待遇格差是正のため同一労働同一賃金の原則が法制化された。",
+          "kaisetsu": "seikeiz-kaisetsu-02.html#seikeiz0034"
+        },
+        {
+          "n": 1343,
+          "front": "年金制度の賦課方式と少子高齢化",
+          "back": "【公共・政治経済】日本の公的年金は現役世代の保険料で高齢者を支える賦課方式を基本とし、少子高齢化で給付と負担の調整が課題となる。",
+          "kaisetsu": "seikeiz-kaisetsu-02.html#seikeiz0035"
+        },
+        {
+          "n": 1344,
+          "front": "医療・介護保険と地域包括ケア",
+          "back": "【公共・政治経済】医療保険と介護保険は社会保険方式で運営され、地域包括ケアシステムで在宅生活の支援が進められる。",
+          "kaisetsu": "seikeiz-kaisetsu-02.html#seikeiz0036"
+        },
+        {
+          "n": 1345,
+          "front": "貧困の測定と相対的貧困率",
+          "back": "【公共・政治経済】相対的貧困率は所得の中央値の半分未満の人の割合で、子どもの貧困などが社会課題となっている。",
+          "kaisetsu": "seikeiz-kaisetsu-02.html#seikeiz0037"
+        },
+        {
+          "n": 1346,
+          "front": "消費者契約法とクーリング・オフ制度",
+          "back": "【公共・政治経済】消費者契約法は不当な勧誘による契約の取消しを認め、クーリング・オフは一定期間の無条件解約を保障する。",
+          "kaisetsu": "seikeiz-kaisetsu-02.html#seikeiz0038"
+        },
+        {
+          "n": 1347,
+          "front": "企業の社会的責任（CSR）とESG投資",
+          "back": "【公共・政治経済】企業には利益追求だけでなく社会的責任が求められ、環境・社会・ガバナンスを重視するESG投資が広がっている。",
+          "kaisetsu": "seikeiz-kaisetsu-02.html#seikeiz0039"
+        },
+        {
+          "n": 1348,
+          "front": "循環型社会と3R・拡大生産者責任",
+          "back": "【公共・政治経済】循環型社会ではリデュース・リユース・リサイクルの3Rを進め、生産者に製品の廃棄まで責任を負わせる考え方がある。",
+          "kaisetsu": "seikeiz-kaisetsu-02.html#seikeiz0040"
+        },
+        {
+          "n": 1349,
+          "front": "少子高齢化と人口減少社会の政策課題",
+          "back": "【公共・政治経済】少子高齢化と人口減少は労働力不足や社会保障負担の増大を招き、子育て支援や外国人労働者の受け入れが議論される。",
+          "kaisetsu": "seikeiz-kaisetsu-02.html#seikeiz0041"
+        },
+        {
+          "n": 1350,
+          "front": "デジタル社会と個人情報保護・サイバーセキュリティ",
+          "back": "【公共・政治経済】デジタル化の進展に伴い、個人情報保護とサイバーセキュリティ、デジタル格差への対応が課題となる。",
+          "kaisetsu": "seikeiz-kaisetsu-02.html#seikeiz0042"
+        },
+        {
+          "n": 1351,
+          "front": "農業への企業参入と食料安全保障",
+          "back": "【公共・政治経済】農業への企業参入は経営多角化や販路開拓などの目的と課題を持ち、食料自給率の向上が政策課題である。",
+          "kaisetsu": "seikeiz-kaisetsu-02.html#seikeiz0043"
+        },
+        {
+          "n": 1352,
+          "front": "統計表の構成比と実数の読み分け",
+          "back": "【公共・政治経済】統計表では構成比の大小と実数の大小が逆転することがあり、両方を確認して判断する。",
+          "kaisetsu": "seikeiz-kaisetsu-02.html#seikeiz0044"
+        },
+        {
+          "n": 1353,
+          "front": "グラフの国名対応問題の絞り込み方",
+          "back": "【公共・政治経済】複数国のグラフ対応では、特徴が明確な国から確定し、残りを消去法で絞る方法が有効である。",
+          "kaisetsu": "seikeiz-kaisetsu-02.html#seikeiz0045"
+        },
+        {
+          "n": 1354,
+          "front": "需要曲線を使った売上高計算の手順",
+          "back": "【公共・政治経済】需要曲線から数量に対応する価格を読み取り、数量と価格を掛けて売上総額を求め、年度間の差を計算する。",
+          "kaisetsu": "seikeiz-kaisetsu-02.html#seikeiz0046"
+        },
+        {
+          "n": 1355,
+          "front": "男女共同参画の統計と法律の目的",
+          "back": "【公共・政治経済】男女共同参画社会基本法は男女が対等に参画する社会の実現を目的とし、統計で参画状況が測られる。",
+          "kaisetsu": "seikeiz-kaisetsu-02.html#seikeiz0047"
+        },
+        {
+          "n": 1356,
+          "front": "公共空間の探究と複数資料の照合",
+          "back": "【公共・政治経済】公共空間の形成をめぐる探究では、思想家の主張と統計資料を照合して判断する力が問われる。",
+          "kaisetsu": "seikeiz-kaisetsu-02.html#seikeiz0048"
+        },
+        {
+          "n": 1357,
+          "front": "憲法31条の適正手続きと罪刑法定主義",
+          "back": "【公共・政治経済】憲法31条は法律の定める手続きによらなければ刑罰を科されない適正手続きを保障し、罪刑法定主義の根拠となる。",
+          "kaisetsu": "seikeiz-kaisetsu-02.html#seikeiz0049"
+        },
+        {
+          "n": 1358,
+          "front": "教育を受ける権利と義務教育の無償",
+          "back": "【公共・政治経済】憲法26条は教育を受ける権利と義務教育の無償を定め、教育の機会均等を保障する。",
+          "kaisetsu": "seikeiz-kaisetsu-02.html#seikeiz0050"
+        },
+        {
+          "n": 1359,
+          "front": "勤労の権利と労働基本権の保障",
+          "back": "【公共・政治経済】憲法27条は勤労の権利と労働条件の法定を、28条は労働基本権を定める。",
+          "kaisetsu": "seikeiz-kaisetsu-02.html#seikeiz0051"
+        },
+        {
+          "n": 1360,
+          "front": "首相公選制・大統領制と議院内閣制の比較",
+          "back": "【公共・政治経済】大統領制は大統領が国民から直接選ばれ議会と分立し、議院内閣制は内閣が議会の信任に依存する。",
+          "kaisetsu": "seikeiz-kaisetsu-02.html#seikeiz0052"
+        },
+        {
+          "n": 1361,
+          "front": "二大政党制と多党制・連立政権",
+          "back": "【公共・政治経済】選挙制度や社会の亀裂により二大政党制か多党制かが決まり、多党制では連立政権が形成されやすい。",
+          "kaisetsu": "seikeiz-kaisetsu-02.html#seikeiz0053"
+        },
+        {
+          "n": 1362,
+          "front": "圧力団体と利益集団の政治過程",
+          "back": "【公共・政治経済】労働組合や業界団体などの圧力団体は、選挙によらず政策決定に影響を与えようとする。",
+          "kaisetsu": "seikeiz-kaisetsu-02.html#seikeiz0054"
+        },
+        {
+          "n": 1363,
+          "front": "参議院選挙の比例代表と特定枠制度",
+          "back": "【公共・政治経済】参議院の比例代表では非拘束名簿式が採用され、特定枠により優先当選者を定めることができる。",
+          "kaisetsu": "seikeiz-kaisetsu-02.html#seikeiz0055"
+        },
+        {
+          "n": 1364,
+          "front": "投票率の低下と政治的無関心の要因",
+          "back": "【公共・政治経済】投票率の低下は政治的無関心や政党支持の弱まりと関係し、主権者教育や選挙制度改革が議論される。",
+          "kaisetsu": "seikeiz-kaisetsu-02.html#seikeiz0056"
+        },
+        {
+          "n": 1365,
+          "front": "日米同盟と安全保障体制の変遷",
+          "back": "【公共・政治経済】日米同盟は安全保障条約を基盤とし、防衛協力のガイドライン改定などで協力範囲が拡大してきた。",
+          "kaisetsu": "seikeiz-kaisetsu-02.html#seikeiz0057"
+        },
+        {
+          "n": 1366,
+          "front": "中国の台頭と米中対立・国際秩序",
+          "back": "【公共・政治経済】中国の経済・軍事的台頭により米中対立が深まり、貿易や技術、海洋進出をめぐる競争が国際秩序に影響している。",
+          "kaisetsu": "seikeiz-kaisetsu-02.html#seikeiz0058"
+        },
+        {
+          "n": 1367,
+          "front": "地球環境問題と国際協力・持続可能な開発目標",
+          "back": "【公共・政治経済】気候変動などの地球環境問題には国際協力が不可欠で、持続可能な開発目標（SDGs）が共通目標とされる。",
+          "kaisetsu": "seikeiz-kaisetsu-02.html#seikeiz0059"
+        },
+        {
+          "n": 1368,
+          "front": "ケインズ経済学と有効需要・乗数効果",
+          "back": "【公共・政治経済】ケインズは有効需要の不足が失業を生むとし、政府支出の乗数効果による景気対策を主張した。",
+          "kaisetsu": "seikeiz-kaisetsu-02.html#seikeiz0060"
+        },
+        {
+          "n": 1369,
+          "front": "マネタリズムと貨幣数量説・インフレ期待",
+          "back": "【公共・政治経済】マネタリズムは貨幣供給量の管理を重視し、インフレは貨幣的現象であるとする。",
+          "kaisetsu": "seikeiz-kaisetsu-03.html#seikeiz0061"
+        },
+        {
+          "n": 1370,
+          "front": "比較優位と国際分業・貿易の利益",
+          "back": "【公共・政治経済】比較優位を持つ財に特化して貿易することで、各国が利益を得られるというのが比較生産費説である。",
+          "kaisetsu": "seikeiz-kaisetsu-03.html#seikeiz0062"
+        },
+        {
+          "n": 1371,
+          "front": "為替相場制度の固定相場制と変動相場制",
+          "back": "【公共・政治経済】固定相場制は為替レートを一定に保ち、変動相場制は市場で決まる制度で、現在は主要国で変動相場制が採用される。",
+          "kaisetsu": "seikeiz-kaisetsu-03.html#seikeiz0063"
+        },
+        {
+          "n": 1372,
+          "front": "税制の直間比率と消費税の役割",
+          "back": "【公共・政治経済】所得税などの直接税と消費税などの間接税の比率が直間比率で、消費税は安定財源として重視される。",
+          "kaisetsu": "seikeiz-kaisetsu-03.html#seikeiz0064"
+        },
+        {
+          "n": 1373,
+          "front": "金融機関の信用創造と預金通貨",
+          "back": "【公共・政治経済】銀行は貸出を通じて預金通貨を創造し、信用創造により貨幣供給量が拡大する。",
+          "kaisetsu": "seikeiz-kaisetsu-03.html#seikeiz0065"
+        },
+        {
+          "n": 1374,
+          "front": "株式市場と企業統治・株主の役割",
+          "back": "【公共・政治経済】株式市場は企業の資金調達の場であり、株主は経営の監視を通じて企業統治に関与する。",
+          "kaisetsu": "seikeiz-kaisetsu-03.html#seikeiz0066"
+        },
+        {
+          "n": 1375,
+          "front": "最低賃金制度と賃金決定の仕組み",
+          "back": "【公共・政治経済】最低賃金は法律で賃金の下限を定め、地域別に審議会の答申を経て決定される。",
+          "kaisetsu": "seikeiz-kaisetsu-03.html#seikeiz0067"
+        },
+        {
+          "n": 1376,
+          "front": "雇用保険と失業給付・職業訓練",
+          "back": "【公共・政治経済】雇用保険は失業時の給付や職業訓練の支援を通じて労働者の生活と再就職を支える。",
+          "kaisetsu": "seikeiz-kaisetsu-03.html#seikeiz0068"
+        },
+        {
+          "n": 1377,
+          "front": "生活保護制度と自立支援・捕捉率",
+          "back": "【公共・政治経済】生活保護は最低生活を保障する最後のセーフティネットで、自立支援と捕捉率の低さが課題である。",
+          "kaisetsu": "seikeiz-kaisetsu-03.html#seikeiz0069"
+        },
+        {
+          "n": 1378,
+          "front": "食品安全とリスクコミュニケーション",
+          "back": "【公共・政治経済】食品の安全確保には科学的リスク評価と、消費者とのリスクコミュニケーションが重要である。",
+          "kaisetsu": "seikeiz-kaisetsu-03.html#seikeiz0070"
+        },
+        {
+          "n": 1379,
+          "front": "エネルギー政策と再生可能エネルギーの拡大",
+          "back": "【公共・政治経済】エネルギー政策では安定供給・経済性・環境適合のバランスが求められ、再生可能エネルギーの拡大が進められる。",
+          "kaisetsu": "seikeiz-kaisetsu-03.html#seikeiz0071"
+        },
+        {
+          "n": 1380,
+          "front": "地方創生と過疎対策・地域経済循環",
+          "back": "【公共・政治経済】地方創生は人口減少下で地域の雇用や移住を促す政策で、地域経済循環の形成が目指される。",
+          "kaisetsu": "seikeiz-kaisetsu-03.html#seikeiz0072"
+        },
+        {
+          "n": 1381,
+          "front": "外国人労働者の受け入れと多文化共生政策",
+          "back": "【公共・政治経済】労働力不足を背景に外国人労働者の受け入れが拡大し、多文化共生や日本語教育の整備が課題となる。",
+          "kaisetsu": "seikeiz-kaisetsu-03.html#seikeiz0073"
+        },
+        {
+          "n": 1382,
+          "front": "防災政策と国土強靭化・災害復興",
+          "back": "【公共・政治経済】防災政策では予防・応急・復旧復興の各段階の対策と、国土強靭化によるインフラ整備が進められる。",
+          "kaisetsu": "seikeiz-kaisetsu-03.html#seikeiz0074"
+        },
+        {
+          "n": 1383,
+          "front": "景気動向指数と景気判断の読み方",
+          "back": "【公共・政治経済】景気動向指数は複数の経済指標を合成して景気の局面を判断する資料で、先行・一致・遅行系列に分けられる。",
+          "kaisetsu": "seikeiz-kaisetsu-03.html#seikeiz0075"
+        },
+        {
+          "n": 1384,
+          "front": "世論調査の読み方と標本誤差",
+          "back": "【公共・政治経済】世論調査は標本調査であり、標本誤差や質問文の wording が結果に影響するため、調査方法を確認して読む。",
+          "kaisetsu": "seikeiz-kaisetsu-03.html#seikeiz0076"
+        },
+        {
+          "n": 1385,
+          "front": "地域社会の課題と住民参加・協働",
+          "back": "【公共・政治経済】地域社会の課題解決には行政だけでなく住民やNPO、企業との協働と住民参加の仕組みが重要である。",
+          "kaisetsu": "seikeiz-kaisetsu-03.html#seikeiz0077"
+        },
+        {
+          "n": 1386,
+          "front": "企業の新規参入と起業支援・競争政策",
+          "back": "【公共・政治経済】企業の新規参入は競争と革新を促し、起業支援や規制改革、競争政策がその環境を整える。",
+          "kaisetsu": "seikeiz-kaisetsu-03.html#seikeiz0078"
+        },
+        {
+          "n": 1387,
+          "front": "ブレトンウッズ体制とIMF・世界銀行",
+          "back": "【公共・政治経済】第二次世界大戦後のブレトンウッズ体制ではIMFと世界銀行が設立され、ドルを基軸とする固定相場制が採用された。",
+          "kaisetsu": "seikeiz-kaisetsu-03.html#seikeiz0079"
+        },
+        {
+          "n": 1388,
+          "front": "WTOと自由貿易体制・貿易摩擦",
+          "back": "【公共・政治経済】WTOは自由貿易のルールを定め、紛争処理を通じて貿易摩擦の解決を図る国際機関である。",
+          "kaisetsu": "seikeiz-kaisetsu-03.html#seikeiz0080"
+        },
+        {
+          "n": 1389,
+          "front": "預金保険制度と金融システムの安定",
+          "back": "【公共・政治経済】預金保険制度は金融機関破綻時に預金者を保護し、金融システムの安定を図る仕組みである。",
+          "kaisetsu": "seikeiz-kaisetsu-03.html#seikeiz0081"
+        },
+        {
+          "n": 1390,
+          "front": "育児・介護休業制度とワークライフバランス",
+          "back": "【公共・政治経済】育児・介護休業制度は仕事と家庭の両立を支援し、ワークライフバランスの実現を目指す。",
+          "kaisetsu": "seikeiz-kaisetsu-03.html#seikeiz0082"
+        },
+        {
+          "n": 1391,
+          "front": "食料安全保障と食品ロス削減の政策",
+          "back": "【公共・政治経済】食料安全保障の確保と食品ロスの削減は、生産・流通・消費の各段階での対策が求められる政策課題である。",
+          "kaisetsu": "seikeiz-kaisetsu-03.html#seikeiz0083"
         }
       ]
     },
@@ -76709,6 +81651,726 @@ window.JUKEN_WORDBOOK_DATA = {
           "front": "x+y=12, xy=35のときx²+y²を求めよ",
           "back": "74",
           "kaisetsu": "sugaku1y-kaisetsu-07.html#sugaku1y0208"
+        },
+        {
+          "n": 705,
+          "front": "【複合・文章題】ボールの高さがh=-5t²+20t（m、t秒）で表される。最高点の時刻と高さ、地面に戻る時刻を求めよ",
+          "back": "t=2秒で最高20m、戻るのはt=4秒",
+          "kaisetsu": "sugaku1z-kaisetsu-01.html#sugaku1z0001"
+        },
+        {
+          "n": 706,
+          "front": "【複合・文章題】ボールの高さがh=-5t²+30t（m、t秒）で表される。最高点の時刻と高さ、地面に戻る時刻を求めよ",
+          "back": "t=3秒で最高45m、戻るのはt=6秒",
+          "kaisetsu": "sugaku1z-kaisetsu-01.html#sugaku1z0002"
+        },
+        {
+          "n": 707,
+          "front": "【複合・文章題】ボールの高さがh=-5t²+40t（m、t秒）で表される。最高点の時刻と高さ、地面に戻る時刻を求めよ",
+          "back": "t=4秒で最高80m、戻るのはt=8秒",
+          "kaisetsu": "sugaku1z-kaisetsu-01.html#sugaku1z0003"
+        },
+        {
+          "n": 708,
+          "front": "【複合・文章題】ボールの高さがh=-5t²+50t（m、t秒）で表される。最高点の時刻と高さ、地面に戻る時刻を求めよ",
+          "back": "t=5秒で最高125m、戻るのはt=10秒",
+          "kaisetsu": "sugaku1z-kaisetsu-01.html#sugaku1z0004"
+        },
+        {
+          "n": 709,
+          "front": "【複合・文章題】単価p円のとき販売数が280-2p個、1個あたり原価20円とする。利益が最大になる単価と最大利益を求めよ（販売数は正とする）",
+          "back": "単価80円、最大利益7200円",
+          "kaisetsu": "sugaku1z-kaisetsu-01.html#sugaku1z0005"
+        },
+        {
+          "n": 710,
+          "front": "【複合・文章題】単価p円のとき販売数が480-3p個、1個あたり原価30円とする。利益が最大になる単価と最大利益を求めよ（販売数は正とする）",
+          "back": "単価95円、最大利益12675円",
+          "kaisetsu": "sugaku1z-kaisetsu-01.html#sugaku1z0006"
+        },
+        {
+          "n": 711,
+          "front": "【複合・文章題】単価p円のとき販売数が120-1p個、1個あたり原価10円とする。利益が最大になる単価と最大利益を求めよ（販売数は正とする）",
+          "back": "単価65円、最大利益3025円",
+          "kaisetsu": "sugaku1z-kaisetsu-01.html#sugaku1z0007"
+        },
+        {
+          "n": 712,
+          "front": "【複合・文章題】単価p円のとき販売数が950-5p個、1個あたり原価50円とする。利益が最大になる単価と最大利益を求めよ（販売数は正とする）",
+          "back": "単価120円、最大利益24500円",
+          "kaisetsu": "sugaku1z-kaisetsu-01.html#sugaku1z0008"
+        },
+        {
+          "n": 713,
+          "front": "【複合・文章題】壁を一辺として長さ40mのロープで長方形の囲いを作る。壁に垂直な辺をx mとするとき、面積が最大になるxと最大面積を求めよ",
+          "back": "x=10m、最大面積200m²",
+          "kaisetsu": "sugaku1z-kaisetsu-01.html#sugaku1z0009"
+        },
+        {
+          "n": 714,
+          "front": "【複合・文章題】壁を一辺として長さ60mのロープで長方形の囲いを作る。壁に垂直な辺をx mとするとき、面積が最大になるxと最大面積を求めよ",
+          "back": "x=15m、最大面積450m²",
+          "kaisetsu": "sugaku1z-kaisetsu-01.html#sugaku1z0010"
+        },
+        {
+          "n": 715,
+          "front": "【複合・文章題】壁を一辺として長さ80mのロープで長方形の囲いを作る。壁に垂直な辺をx mとするとき、面積が最大になるxと最大面積を求めよ",
+          "back": "x=20m、最大面積800m²",
+          "kaisetsu": "sugaku1z-kaisetsu-01.html#sugaku1z0011"
+        },
+        {
+          "n": 716,
+          "front": "【複合・文章題】壁を一辺として長さ100mのロープで長方形の囲いを作る。壁に垂直な辺をx mとするとき、面積が最大になるxと最大面積を求めよ",
+          "back": "x=25m、最大面積1250m²",
+          "kaisetsu": "sugaku1z-kaisetsu-01.html#sugaku1z0012"
+        },
+        {
+          "n": 717,
+          "front": "【複合・文章題】噴水の水の軌跡を放物線とし、落下点までの水平距離10m、最高点の高さ5m、噴出口を原点とする。軌跡の式y=ax(x-10)のaと、x=5での高さを求めよ",
+          "back": "a=-1/5、高さ5m",
+          "kaisetsu": "sugaku1z-kaisetsu-01.html#sugaku1z0013"
+        },
+        {
+          "n": 718,
+          "front": "【複合・文章題】噴水の水の軌跡を放物線とし、落下点までの水平距離12m、最高点の高さ6m、噴出口を原点とする。軌跡の式y=ax(x-12)のaと、x=6での高さを求めよ",
+          "back": "a=-1/6、高さ6m",
+          "kaisetsu": "sugaku1z-kaisetsu-01.html#sugaku1z0014"
+        },
+        {
+          "n": 719,
+          "front": "【複合・文章題】噴水の水の軌跡を放物線とし、落下点までの水平距離20m、最高点の高さ8m、噴出口を原点とする。軌跡の式y=ax(x-20)のaと、x=10での高さを求めよ",
+          "back": "a=-2/25、高さ8m",
+          "kaisetsu": "sugaku1z-kaisetsu-01.html#sugaku1z0015"
+        },
+        {
+          "n": 720,
+          "front": "【複合・文章題】噴水の水の軌跡を放物線とし、落下点までの水平距離8m、最高点の高さ4m、噴出口を原点とする。軌跡の式y=ax(x-8)のaと、x=4での高さを求めよ",
+          "back": "a=-1/4、高さ4m",
+          "kaisetsu": "sugaku1z-kaisetsu-01.html#sugaku1z0016"
+        },
+        {
+          "n": 721,
+          "front": "【複合・文章題】|x+0|+|x-4|=6を解け（距離の和として考える）",
+          "back": "x=-1, 5",
+          "kaisetsu": "sugaku1z-kaisetsu-01.html#sugaku1z0017"
+        },
+        {
+          "n": 722,
+          "front": "【複合・文章題】|x+2|+|x-2|=6を解け（距離の和として考える）",
+          "back": "x=-3, 3",
+          "kaisetsu": "sugaku1z-kaisetsu-01.html#sugaku1z0018"
+        },
+        {
+          "n": 723,
+          "front": "【複合・文章題】|x-1|+|x-5|=8を解け（距離の和として考える）",
+          "back": "x=-1, 7",
+          "kaisetsu": "sugaku1z-kaisetsu-01.html#sugaku1z0019"
+        },
+        {
+          "n": 724,
+          "front": "【複合・文章題】|x+3|+|x-3|=10を解け（距離の和として考える）",
+          "back": "x=-5, 5",
+          "kaisetsu": "sugaku1z-kaisetsu-01.html#sugaku1z0020"
+        },
+        {
+          "n": 725,
+          "front": "【複合・文章題】√50の整数部分と小数部分を求めよ（7²と8²で挟む）",
+          "back": "整数部分7、小数部分√50-7",
+          "kaisetsu": "sugaku1z-kaisetsu-01.html#sugaku1z0021"
+        },
+        {
+          "n": 726,
+          "front": "【複合・文章題】√80の整数部分と小数部分を求めよ（8²と9²で挟む）",
+          "back": "整数部分8、小数部分√80-8",
+          "kaisetsu": "sugaku1z-kaisetsu-01.html#sugaku1z0022"
+        },
+        {
+          "n": 727,
+          "front": "【複合・文章題】√120の整数部分と小数部分を求めよ（10²と11²で挟む）",
+          "back": "整数部分10、小数部分√120-10",
+          "kaisetsu": "sugaku1z-kaisetsu-01.html#sugaku1z0023"
+        },
+        {
+          "n": 728,
+          "front": "【複合・文章題】√200の整数部分と小数部分を求めよ（14²と15²で挟む）",
+          "back": "整数部分14、小数部分√200-14",
+          "kaisetsu": "sugaku1z-kaisetsu-01.html#sugaku1z0024"
+        },
+        {
+          "n": 729,
+          "front": "【複合・文章題】方程式(t-2)x²+2x+1=0について、t=2のときの解と、それが二次方程式でなくなる理由を述べよ",
+          "back": "x=-1/2、x²の係数が0になり一次方程式になる",
+          "kaisetsu": "sugaku1z-kaisetsu-01.html#sugaku1z0025"
+        },
+        {
+          "n": 730,
+          "front": "【複合・文章題】方程式(t-3)x²+2x+1=0について、t=3のときの解と、それが二次方程式でなくなる理由を述べよ",
+          "back": "x=-1/2、x²の係数が0になり一次方程式になる",
+          "kaisetsu": "sugaku1z-kaisetsu-01.html#sugaku1z0026"
+        },
+        {
+          "n": 731,
+          "front": "【複合・文章題】方程式(t-4)x²+2x+1=0について、t=4のときの解と、それが二次方程式でなくなる理由を述べよ",
+          "back": "x=-1/2、x²の係数が0になり一次方程式になる",
+          "kaisetsu": "sugaku1z-kaisetsu-01.html#sugaku1z0027"
+        },
+        {
+          "n": 732,
+          "front": "【複合・文章題】方程式(t-5)x²+2x+1=0について、t=5のときの解と、それが二次方程式でなくなる理由を述べよ",
+          "back": "x=-1/2、x²の係数が0になり一次方程式になる",
+          "kaisetsu": "sugaku1z-kaisetsu-01.html#sugaku1z0028"
+        },
+        {
+          "n": 733,
+          "front": "【複合・文章題】x²+2x+2がすべての実数xで正であることを、平方完成と判別式の両方で示せ",
+          "back": "(x+1)²+1≧1>0、判別式D=-4<0",
+          "kaisetsu": "sugaku1z-kaisetsu-01.html#sugaku1z0029"
+        },
+        {
+          "n": 734,
+          "front": "【複合・文章題】x²+2x+3がすべての実数xで正であることを、平方完成と判別式の両方で示せ",
+          "back": "(x+1)²+2≧2>0、判別式D=-8<0",
+          "kaisetsu": "sugaku1z-kaisetsu-01.html#sugaku1z0030"
+        },
+        {
+          "n": 735,
+          "front": "【複合・文章題】x²+2x+4がすべての実数xで正であることを、平方完成と判別式の両方で示せ",
+          "back": "(x+1)²+3≧3>0、判別式D=-12<0",
+          "kaisetsu": "sugaku1z-kaisetsu-02.html#sugaku1z0031"
+        },
+        {
+          "n": 736,
+          "front": "【複合・文章題】x²+2x+5がすべての実数xで正であることを、平方完成と判別式の両方で示せ",
+          "back": "(x+1)²+4≧4>0、判別式D=-16<0",
+          "kaisetsu": "sugaku1z-kaisetsu-02.html#sugaku1z0032"
+        },
+        {
+          "n": 737,
+          "front": "【複合・文章題】利益（万円）が-(x-2)(x-8)で表される。利益が0以上になるxの範囲と、利益が最大になるxを求めよ",
+          "back": "2≦x≦8、最大はx=5",
+          "kaisetsu": "sugaku1z-kaisetsu-02.html#sugaku1z0033"
+        },
+        {
+          "n": 738,
+          "front": "【複合・文章題】利益（万円）が-(x-3)(x-9)で表される。利益が0以上になるxの範囲と、利益が最大になるxを求めよ",
+          "back": "3≦x≦9、最大はx=6",
+          "kaisetsu": "sugaku1z-kaisetsu-02.html#sugaku1z0034"
+        },
+        {
+          "n": 739,
+          "front": "【複合・文章題】利益（万円）が-(x-4)(x-10)で表される。利益が0以上になるxの範囲と、利益が最大になるxを求めよ",
+          "back": "4≦x≦10、最大はx=7",
+          "kaisetsu": "sugaku1z-kaisetsu-02.html#sugaku1z0035"
+        },
+        {
+          "n": 740,
+          "front": "【複合・文章題】利益（万円）が-(x-5)(x-15)で表される。利益が0以上になるxの範囲と、利益が最大になるxを求めよ",
+          "back": "5≦x≦15、最大はx=10",
+          "kaisetsu": "sugaku1z-kaisetsu-02.html#sugaku1z0036"
+        },
+        {
+          "n": 741,
+          "front": "【複合・文章題】x>0のときx+9/xの最小値と、そのときのxを求めよ（等号条件まで）",
+          "back": "最小値6（x=3のとき）",
+          "kaisetsu": "sugaku1z-kaisetsu-02.html#sugaku1z0037"
+        },
+        {
+          "n": 742,
+          "front": "【複合・文章題】x>0のときx+16/xの最小値と、そのときのxを求めよ（等号条件まで）",
+          "back": "最小値8（x=4のとき）",
+          "kaisetsu": "sugaku1z-kaisetsu-02.html#sugaku1z0038"
+        },
+        {
+          "n": 743,
+          "front": "【複合・文章題】x>0のときx+25/xの最小値と、そのときのxを求めよ（等号条件まで）",
+          "back": "最小値10（x=5のとき）",
+          "kaisetsu": "sugaku1z-kaisetsu-02.html#sugaku1z0039"
+        },
+        {
+          "n": 744,
+          "front": "【複合・文章題】x>0のときx+36/xの最小値と、そのときのxを求めよ（等号条件まで）",
+          "back": "最小値12（x=6のとき）",
+          "kaisetsu": "sugaku1z-kaisetsu-02.html#sugaku1z0040"
+        },
+        {
+          "n": 745,
+          "front": "【複合・文章題】全体100人、A40人・B35人・C30人、A∩B15人・B∩C12人・C∩A10人、3つとも5人のとき、少なくとも1つに属する人数と、どれにも属さない人数を求めよ",
+          "back": "少なくとも1つは73人、どれにも属さないのは27人",
+          "kaisetsu": "sugaku1z-kaisetsu-02.html#sugaku1z0041"
+        },
+        {
+          "n": 746,
+          "front": "【複合・文章題】全体80人、A30人・B28人・C25人、A∩B12人・B∩C10人・C∩A8人、3つとも4人のとき、少なくとも1つに属する人数と、どれにも属さない人数を求めよ",
+          "back": "少なくとも1つは57人、どれにも属さないのは23人",
+          "kaisetsu": "sugaku1z-kaisetsu-02.html#sugaku1z0042"
+        },
+        {
+          "n": 747,
+          "front": "【複合・文章題】全体120人、A50人・B45人・C40人、A∩B20人・B∩C18人・C∩A15人、3つとも8人のとき、少なくとも1つに属する人数と、どれにも属さない人数を求めよ",
+          "back": "少なくとも1つは90人、どれにも属さないのは30人",
+          "kaisetsu": "sugaku1z-kaisetsu-02.html#sugaku1z0043"
+        },
+        {
+          "n": 748,
+          "front": "【複合・文章題】全体60人、A25人・B22人・C20人、A∩B10人・B∩C8人・C∩A7人、3つとも3人のとき、少なくとも1つに属する人数と、どれにも属さない人数を求めよ",
+          "back": "少なくとも1つは45人、どれにも属さないのは15人",
+          "kaisetsu": "sugaku1z-kaisetsu-02.html#sugaku1z0044"
+        },
+        {
+          "n": 749,
+          "front": "【複合・文章題】整数nについて「n²が3の倍数ならnも3の倍数」の対偶を述べ、元の命題の真偽の判定方法を説明せよ",
+          "back": "対偶は「nが3の倍数でなければn²も3の倍数でない」。3が素数なので真（nを3で割った余りで場合分けして示す）",
+          "kaisetsu": "sugaku1z-kaisetsu-02.html#sugaku1z0045"
+        },
+        {
+          "n": 750,
+          "front": "【複合・文章題】整数nについて「n²が5の倍数ならnも5の倍数」の対偶を述べ、元の命題の真偽の判定方法を説明せよ",
+          "back": "対偶は「nが5の倍数でなければn²も5の倍数でない」。5が素数なので真（nを5で割った余りで場合分けして示す）",
+          "kaisetsu": "sugaku1z-kaisetsu-02.html#sugaku1z0046"
+        },
+        {
+          "n": 751,
+          "front": "【複合・文章題】整数nについて「n²が7の倍数ならnも7の倍数」の対偶を述べ、元の命題の真偽の判定方法を説明せよ",
+          "back": "対偶は「nが7の倍数でなければn²も7の倍数でない」。7が素数なので真（nを7で割った余りで場合分けして示す）",
+          "kaisetsu": "sugaku1z-kaisetsu-02.html#sugaku1z0047"
+        },
+        {
+          "n": 752,
+          "front": "【複合・文章題】整数nについて「n²が11の倍数ならnも11の倍数」の対偶を述べ、元の命題の真偽の判定方法を説明せよ",
+          "back": "対偶は「nが11の倍数でなければn²も11の倍数でない」。11が素数なので真（nを11で割った余りで場合分けして示す）",
+          "kaisetsu": "sugaku1z-kaisetsu-02.html#sugaku1z0048"
+        },
+        {
+          "n": 753,
+          "front": "【複合・文章題】塔の真下から20m離れた地点で塔の先端を見上げる角のtanが1/2だった。目の高さを無視して塔の高さを求めよ。また距離を半分にするとtanはいくつになるか",
+          "back": "高さ10m、距離半分ではtan=1",
+          "kaisetsu": "sugaku1z-kaisetsu-02.html#sugaku1z0049"
+        },
+        {
+          "n": 754,
+          "front": "【複合・文章題】塔の真下から30m離れた地点で塔の先端を見上げる角のtanが1/2だった。目の高さを無視して塔の高さを求めよ。また距離を半分にするとtanはいくつになるか",
+          "back": "高さ15m、距離半分ではtan=1",
+          "kaisetsu": "sugaku1z-kaisetsu-02.html#sugaku1z0050"
+        },
+        {
+          "n": 755,
+          "front": "【複合・文章題】塔の真下から10m離れた地点で塔の先端を見上げる角のtanが1だった。目の高さを無視して塔の高さを求めよ。また距離を半分にするとtanはいくつになるか",
+          "back": "高さ10m、距離半分ではtan=2",
+          "kaisetsu": "sugaku1z-kaisetsu-02.html#sugaku1z0051"
+        },
+        {
+          "n": 756,
+          "front": "【複合・文章題】塔の真下から40m離れた地点で塔の先端を見上げる角のtanが1/2だった。目の高さを無視して塔の高さを求めよ。また距離を半分にするとtanはいくつになるか",
+          "back": "高さ20m、距離半分ではtan=1",
+          "kaisetsu": "sugaku1z-kaisetsu-02.html#sugaku1z0052"
+        },
+        {
+          "n": 757,
+          "front": "【複合・文章題】三角形で2辺が5,8、その間の角が60°のとき、対辺の2乗と面積（sin60°=√3/2を用いて）を求めよ",
+          "back": "対辺²=49、面積=20×√3/2",
+          "kaisetsu": "sugaku1z-kaisetsu-02.html#sugaku1z0053"
+        },
+        {
+          "n": 758,
+          "front": "【複合・文章題】三角形で2辺が6,10、その間の角が60°のとき、対辺の2乗と面積（sin60°=√3/2を用いて）を求めよ",
+          "back": "対辺²=76、面積=30×√3/2",
+          "kaisetsu": "sugaku1z-kaisetsu-02.html#sugaku1z0054"
+        },
+        {
+          "n": 759,
+          "front": "【複合・文章題】三角形で2辺が4,7、その間の角が120°のとき、対辺の2乗と面積（sin120°=√3/2を用いて）を求めよ",
+          "back": "対辺²=93、面積=14×√3/2",
+          "kaisetsu": "sugaku1z-kaisetsu-02.html#sugaku1z0055"
+        },
+        {
+          "n": 760,
+          "front": "【複合・文章題】三角形で2辺が8,8、その間の角が90°のとき、対辺の2乗と面積（sin90°=1を用いて）を求めよ",
+          "back": "対辺²=128、面積=32×1",
+          "kaisetsu": "sugaku1z-kaisetsu-02.html#sugaku1z0056"
+        },
+        {
+          "n": 761,
+          "front": "【複合・文章題】三角形の1辺が6、その対角のsinが1/2のとき、外接円の半径Rを求めよ",
+          "back": "R=6",
+          "kaisetsu": "sugaku1z-kaisetsu-02.html#sugaku1z0057"
+        },
+        {
+          "n": 762,
+          "front": "【複合・文章題】三角形の1辺が10、その対角のsinが1/2のとき、外接円の半径Rを求めよ",
+          "back": "R=10",
+          "kaisetsu": "sugaku1z-kaisetsu-02.html#sugaku1z0058"
+        },
+        {
+          "n": 763,
+          "front": "【複合・文章題】三角形の1辺が8、その対角のsinが√3/2のとき、外接円の半径Rを求めよ",
+          "back": "R=8√3/3",
+          "kaisetsu": "sugaku1z-kaisetsu-02.html#sugaku1z0059"
+        },
+        {
+          "n": 764,
+          "front": "【複合・文章題】三角形の1辺が14、その対角のsinが√3/2のとき、外接円の半径Rを求めよ",
+          "back": "R=14√3/3",
+          "kaisetsu": "sugaku1z-kaisetsu-02.html#sugaku1z0060"
+        },
+        {
+          "n": 765,
+          "front": "【複合・文章題】鋭角θでtanθ=3/4のとき、sinθとcosθを求めよ",
+          "back": "sinθ=3/5、cosθ=4/5",
+          "kaisetsu": "sugaku1z-kaisetsu-03.html#sugaku1z0061"
+        },
+        {
+          "n": 766,
+          "front": "【複合・文章題】鋭角θでtanθ=5/12のとき、sinθとcosθを求めよ",
+          "back": "sinθ=5/13、cosθ=12/13",
+          "kaisetsu": "sugaku1z-kaisetsu-03.html#sugaku1z0062"
+        },
+        {
+          "n": 767,
+          "front": "【複合・文章題】鋭角θでtanθ=8/15のとき、sinθとcosθを求めよ",
+          "back": "sinθ=8/17、cosθ=15/17",
+          "kaisetsu": "sugaku1z-kaisetsu-03.html#sugaku1z0063"
+        },
+        {
+          "n": 768,
+          "front": "【複合・文章題】鋭角θでtanθ=7/24のとき、sinθとcosθを求めよ",
+          "back": "sinθ=7/25、cosθ=24/25",
+          "kaisetsu": "sugaku1z-kaisetsu-03.html#sugaku1z0064"
+        },
+        {
+          "n": 769,
+          "front": "【複合・文章題】縦3・横4・高さ12の直方体の対角線の長さを求めよ（底面の対角線を経由する）",
+          "back": "13",
+          "kaisetsu": "sugaku1z-kaisetsu-03.html#sugaku1z0065"
+        },
+        {
+          "n": 770,
+          "front": "【複合・文章題】縦6・横8・高さ24の直方体の対角線の長さを求めよ（底面の対角線を経由する）",
+          "back": "26",
+          "kaisetsu": "sugaku1z-kaisetsu-03.html#sugaku1z0066"
+        },
+        {
+          "n": 771,
+          "front": "【複合・文章題】縦2・横3・高さ6の直方体の対角線の長さを求めよ（底面の対角線を経由する）",
+          "back": "7",
+          "kaisetsu": "sugaku1z-kaisetsu-03.html#sugaku1z0067"
+        },
+        {
+          "n": 772,
+          "front": "【複合・文章題】縦9・横12・高さ20の直方体の対角線の長さを求めよ（底面の対角線を経由する）",
+          "back": "25",
+          "kaisetsu": "sugaku1z-kaisetsu-03.html#sugaku1z0068"
+        },
+        {
+          "n": 773,
+          "front": "【複合・文章題】第1四分位数Q1=10、第3四分位数Q3=20のデータで、値36は外れ値か（Q3+1.5×四分位範囲を超えるものを外れ値とする）",
+          "back": "四分位範囲10、上限35なので36は外れ値",
+          "kaisetsu": "sugaku1z-kaisetsu-03.html#sugaku1z0069"
+        },
+        {
+          "n": 774,
+          "front": "【複合・文章題】第1四分位数Q1=5、第3四分位数Q3=15のデータで、値31は外れ値か（Q3+1.5×四分位範囲を超えるものを外れ値とする）",
+          "back": "四分位範囲10、上限30なので31は外れ値",
+          "kaisetsu": "sugaku1z-kaisetsu-03.html#sugaku1z0070"
+        },
+        {
+          "n": 775,
+          "front": "【複合・文章題】第1四分位数Q1=20、第3四分位数Q3=30のデータで、値46は外れ値か（Q3+1.5×四分位範囲を超えるものを外れ値とする）",
+          "back": "四分位範囲10、上限45なので46は外れ値",
+          "kaisetsu": "sugaku1z-kaisetsu-03.html#sugaku1z0071"
+        },
+        {
+          "n": 776,
+          "front": "【複合・文章題】第1四分位数Q1=8、第3四分位数Q3=18のデータで、値34は外れ値か（Q3+1.5×四分位範囲を超えるものを外れ値とする）",
+          "back": "四分位範囲10、上限33なので34は外れ値",
+          "kaisetsu": "sugaku1z-kaisetsu-03.html#sugaku1z0072"
+        },
+        {
+          "n": 777,
+          "front": "【複合・文章題】Var(X)=4、Var(Y)=9、共分散Cov(X,Y)=3のとき、Var(X+Y)とVar(2X+3)を求めよ",
+          "back": "Var(X+Y)=19、Var(2X+3)=16",
+          "kaisetsu": "sugaku1z-kaisetsu-03.html#sugaku1z0073"
+        },
+        {
+          "n": 778,
+          "front": "【複合・文章題】Var(X)=9、Var(Y)=16、共分散Cov(X,Y)=6のとき、Var(X+Y)とVar(2X+3)を求めよ",
+          "back": "Var(X+Y)=37、Var(2X+3)=36",
+          "kaisetsu": "sugaku1z-kaisetsu-03.html#sugaku1z0074"
+        },
+        {
+          "n": 779,
+          "front": "【複合・文章題】Var(X)=16、Var(Y)=25、共分散Cov(X,Y)=10のとき、Var(X+Y)とVar(2X+3)を求めよ",
+          "back": "Var(X+Y)=61、Var(2X+3)=64",
+          "kaisetsu": "sugaku1z-kaisetsu-03.html#sugaku1z0075"
+        },
+        {
+          "n": 780,
+          "front": "【複合・文章題】Var(X)=25、Var(Y)=36、共分散Cov(X,Y)=12のとき、Var(X+Y)とVar(2X+3)を求めよ",
+          "back": "Var(X+Y)=85、Var(2X+3)=100",
+          "kaisetsu": "sugaku1z-kaisetsu-03.html#sugaku1z0076"
+        },
+        {
+          "n": 781,
+          "front": "【複合・文章題】x（万円）とy（個）の関係を表す直線がy=2x+5のとき、x=10でのyの予測値と、傾き2の意味を述べよ",
+          "back": "予測値25個、xが1万円増えるとyは平均的に2個増える傾向",
+          "kaisetsu": "sugaku1z-kaisetsu-03.html#sugaku1z0077"
+        },
+        {
+          "n": 782,
+          "front": "【複合・文章題】x（万円）とy（個）の関係を表す直線がy=3x-4のとき、x=20でのyの予測値と、傾き3の意味を述べよ",
+          "back": "予測値56個、xが1万円増えるとyは平均的に3個増える傾向",
+          "kaisetsu": "sugaku1z-kaisetsu-03.html#sugaku1z0078"
+        },
+        {
+          "n": 783,
+          "front": "【複合・文章題】x（万円）とy（個）の関係を表す直線がy=1/2x+10のとき、x=40でのyの予測値と、傾き1/2の意味を述べよ",
+          "back": "予測値30個、xが1万円増えるとyは平均的に1/2個増える傾向",
+          "kaisetsu": "sugaku1z-kaisetsu-03.html#sugaku1z0079"
+        },
+        {
+          "n": 784,
+          "front": "【複合・文章題】x（万円）とy（個）の関係を表す直線がy=5x+0のとき、x=8でのyの予測値と、傾き5の意味を述べよ",
+          "back": "予測値40個、xが1万円増えるとyは平均的に5個増える傾向",
+          "kaisetsu": "sugaku1z-kaisetsu-03.html#sugaku1z0080"
+        },
+        {
+          "n": 785,
+          "front": "【複合・文章題】硬貨を10回投げて表が9回出た。公平な硬貨でこれ以上偏る確率が0.0107と与えられたとき、有意水準5%で「公平でない」と判断できるか",
+          "back": "できる（0.0107<0.05）",
+          "kaisetsu": "sugaku1z-kaisetsu-03.html#sugaku1z0081"
+        },
+        {
+          "n": 786,
+          "front": "【複合・文章題】硬貨を20回投げて表が16回出た。公平な硬貨でこれ以上偏る確率が0.0059と与えられたとき、有意水準5%で「公平でない」と判断できるか",
+          "back": "できる（0.0059<0.05）",
+          "kaisetsu": "sugaku1z-kaisetsu-03.html#sugaku1z0082"
+        },
+        {
+          "n": 787,
+          "front": "【複合・文章題】硬貨を10回投げて表が1回出た。公平な硬貨でこれ以上偏る確率が0.0107と与えられたとき、有意水準5%で「公平でない」と判断できるか",
+          "back": "できる（0.0107<0.05）",
+          "kaisetsu": "sugaku1z-kaisetsu-03.html#sugaku1z0083"
+        },
+        {
+          "n": 788,
+          "front": "【複合・文章題】硬貨を20回投げて表が4回出た。公平な硬貨でこれ以上偏る確率が0.0059と与えられたとき、有意水準5%で「公平でない」と判断できるか",
+          "back": "できる（0.0059<0.05）",
+          "kaisetsu": "sugaku1z-kaisetsu-03.html#sugaku1z0084"
+        },
+        {
+          "n": 789,
+          "front": "【複合・文章題】集団Aは中央値50・四分位範囲10、集団Bは中央値55・四分位範囲20。中心の位置と散らばりについて正しい比較を述べよ",
+          "back": "中心はBが高く、散らばりはBが大きい",
+          "kaisetsu": "sugaku1z-kaisetsu-03.html#sugaku1z0085"
+        },
+        {
+          "n": 790,
+          "front": "【複合・文章題】集団Aは中央値30・四分位範囲5、集団Bは中央値30・四分位範囲15。中心の位置と散らばりについて正しい比較を述べよ",
+          "back": "中心は同じが高く、散らばりはBが大きい",
+          "kaisetsu": "sugaku1z-kaisetsu-03.html#sugaku1z0086"
+        },
+        {
+          "n": 791,
+          "front": "【複合・文章題】集団Aは中央値70・四分位範囲12、集団Bは中央値65・四分位範囲6。中心の位置と散らばりについて正しい比較を述べよ",
+          "back": "中心はAが高く、散らばりはAが大きい",
+          "kaisetsu": "sugaku1z-kaisetsu-03.html#sugaku1z0087"
+        },
+        {
+          "n": 792,
+          "front": "【複合・文章題】集団Aは中央値40・四分位範囲8、集団Bは中央値45・四分位範囲8。中心の位置と散らばりについて正しい比較を述べよ",
+          "back": "中心はBが高く、散らばりは同じが大きい",
+          "kaisetsu": "sugaku1z-kaisetsu-03.html#sugaku1z0088"
+        },
+        {
+          "n": 793,
+          "front": "【複合・文章題】平均50・標準偏差10のデータXをY=2X+5に変換する。Yの平均と標準偏差、X=60の標準化した値を求めよ",
+          "back": "Yの平均105、標準偏差20、標準化した値は1",
+          "kaisetsu": "sugaku1z-kaisetsu-03.html#sugaku1z0089"
+        },
+        {
+          "n": 794,
+          "front": "【複合・文章題】平均30・標準偏差4のデータXをY=3X-6に変換する。Yの平均と標準偏差、X=34の標準化した値を求めよ",
+          "back": "Yの平均84、標準偏差12、標準化した値は1",
+          "kaisetsu": "sugaku1z-kaisetsu-03.html#sugaku1z0090"
+        },
+        {
+          "n": 795,
+          "front": "【複合・文章題】平均80・標準偏差15のデータXをY=2X+10に変換する。Yの平均と標準偏差、X=95の標準化した値を求めよ",
+          "back": "Yの平均170、標準偏差30、標準化した値は1",
+          "kaisetsu": "sugaku1z-kaisetsu-04.html#sugaku1z0091"
+        },
+        {
+          "n": 796,
+          "front": "【複合・文章題】平均20・標準偏差5のデータXをY=4X+0に変換する。Yの平均と標準偏差、X=25の標準化した値を求めよ",
+          "back": "Yの平均80、標準偏差20、標準化した値は1",
+          "kaisetsu": "sugaku1z-kaisetsu-04.html#sugaku1z0092"
+        },
+        {
+          "n": 797,
+          "front": "【複合・文章題】共分散6、xの標準偏差2、yの標準偏差5のとき相関係数rを求めよ。またxを2倍に変換するとrはどうなるか",
+          "back": "r=3/5、2倍にしてもrは変わらない",
+          "kaisetsu": "sugaku1z-kaisetsu-04.html#sugaku1z0093"
+        },
+        {
+          "n": 798,
+          "front": "【複合・文章題】共分散12、xの標準偏差3、yの標準偏差5のとき相関係数rを求めよ。またxを2倍に変換するとrはどうなるか",
+          "back": "r=4/5、2倍にしてもrは変わらない",
+          "kaisetsu": "sugaku1z-kaisetsu-04.html#sugaku1z0094"
+        },
+        {
+          "n": 799,
+          "front": "【複合・文章題】共分散8、xの標準偏差4、yの標準偏差5のとき相関係数rを求めよ。またxを2倍に変換するとrはどうなるか",
+          "back": "r=2/5、2倍にしてもrは変わらない",
+          "kaisetsu": "sugaku1z-kaisetsu-04.html#sugaku1z0095"
+        },
+        {
+          "n": 800,
+          "front": "【複合・文章題】共分散15、xの標準偏差5、yの標準偏差6のとき相関係数rを求めよ。またxを2倍に変換するとrはどうなるか",
+          "back": "r=1/2、2倍にしてもrは変わらない",
+          "kaisetsu": "sugaku1z-kaisetsu-04.html#sugaku1z0096"
+        },
+        {
+          "n": 801,
+          "front": "【複合・文章題】y=(x-2)²+3（0≦x≦5）の最大値と最小値を求めよ",
+          "back": "最大値12（x=5）、最小値3（x=2）",
+          "kaisetsu": "sugaku1z-kaisetsu-04.html#sugaku1z0097"
+        },
+        {
+          "n": 802,
+          "front": "【複合・文章題】y=(x+1)²+4（0≦x≦6）の最大値と最小値を求めよ",
+          "back": "最大値53（x=6）、最小値5（x=0）",
+          "kaisetsu": "sugaku1z-kaisetsu-04.html#sugaku1z0098"
+        },
+        {
+          "n": 803,
+          "front": "【複合・文章題】y=(x-3)²+1（4≦x≦8）の最大値と最小値を求めよ",
+          "back": "最大値26（x=8）、最小値2（x=4）",
+          "kaisetsu": "sugaku1z-kaisetsu-04.html#sugaku1z0099"
+        },
+        {
+          "n": 804,
+          "front": "【複合・文章題】y=(x+0)²+5（-2≦x≦3）の最大値と最小値を求めよ",
+          "back": "最大値14（x=3）、最小値5（x=0）",
+          "kaisetsu": "sugaku1z-kaisetsu-04.html#sugaku1z0100"
+        },
+        {
+          "n": 805,
+          "front": "【複合・文章題】√(x+2)=xを解け（二乗した後の確認まで）",
+          "back": "x=2",
+          "kaisetsu": "sugaku1z-kaisetsu-04.html#sugaku1z0101"
+        },
+        {
+          "n": 806,
+          "front": "【複合・文章題】√(x+6)=xを解け（二乗した後の確認まで）",
+          "back": "x=3",
+          "kaisetsu": "sugaku1z-kaisetsu-04.html#sugaku1z0102"
+        },
+        {
+          "n": 807,
+          "front": "【複合・文章題】√(x+12)=xを解け（二乗した後の確認まで）",
+          "back": "x=4",
+          "kaisetsu": "sugaku1z-kaisetsu-04.html#sugaku1z0103"
+        },
+        {
+          "n": 808,
+          "front": "【複合・文章題】√(x+20)=xを解け（二乗した後の確認まで）",
+          "back": "x=5",
+          "kaisetsu": "sugaku1z-kaisetsu-04.html#sugaku1z0104"
+        },
+        {
+          "n": 809,
+          "front": "【複合・文章題】製品の長さxが基準100mmから2mm以内なら合格とする。合格条件を絶対値の不等式で表し、xの範囲を求めよ",
+          "back": "|x-100|≦2、98≦x≦102",
+          "kaisetsu": "sugaku1z-kaisetsu-04.html#sugaku1z0105"
+        },
+        {
+          "n": 810,
+          "front": "【複合・文章題】製品の長さxが基準50mmから1mm以内なら合格とする。合格条件を絶対値の不等式で表し、xの範囲を求めよ",
+          "back": "|x-50|≦1、49≦x≦51",
+          "kaisetsu": "sugaku1z-kaisetsu-04.html#sugaku1z0106"
+        },
+        {
+          "n": 811,
+          "front": "【複合・文章題】製品の長さxが基準200mmから5mm以内なら合格とする。合格条件を絶対値の不等式で表し、xの範囲を求めよ",
+          "back": "|x-200|≦5、195≦x≦205",
+          "kaisetsu": "sugaku1z-kaisetsu-04.html#sugaku1z0107"
+        },
+        {
+          "n": 812,
+          "front": "【複合・文章題】製品の長さxが基準80mmから4mm以内なら合格とする。合格条件を絶対値の不等式で表し、xの範囲を求めよ",
+          "back": "|x-80|≦4、76≦x≦84",
+          "kaisetsu": "sugaku1z-kaisetsu-04.html#sugaku1z0108"
+        },
+        {
+          "n": 813,
+          "front": "【複合・文章題】0°≦θ≦180°でsinθ=1/2を満たすθをすべて求めよ（sin30°=1/2、対象は30°とその補角）",
+          "back": "θ=30°, 150°",
+          "kaisetsu": "sugaku1z-kaisetsu-04.html#sugaku1z0109"
+        },
+        {
+          "n": 814,
+          "front": "【複合・文章題】0°≦θ≦180°でsinθ=√3/2を満たすθをすべて求めよ（sin60°=√3/2、対象は60°とその補角）",
+          "back": "θ=60°, 120°",
+          "kaisetsu": "sugaku1z-kaisetsu-04.html#sugaku1z0110"
+        },
+        {
+          "n": 815,
+          "front": "【複合・文章題】0°≦θ≦180°でsinθ=1/√2を満たすθをすべて求めよ（sin45°=1/√2、対象は45°とその補角）",
+          "back": "θ=45°, 135°",
+          "kaisetsu": "sugaku1z-kaisetsu-04.html#sugaku1z0111"
+        },
+        {
+          "n": 816,
+          "front": "【複合・文章題】0°≦θ<360°でsinθ=1/2を満たすθをすべて求めよ（単位円を1周する）",
+          "back": "θ=30°, 150°",
+          "kaisetsu": "sugaku1z-kaisetsu-04.html#sugaku1z0112"
+        },
+        {
+          "n": 817,
+          "front": "【複合・文章題】20人の平均60点と30人の平均70点を合わせた全体の平均を求めよ",
+          "back": "66点",
+          "kaisetsu": "sugaku1z-kaisetsu-04.html#sugaku1z0113"
+        },
+        {
+          "n": 818,
+          "front": "【複合・文章題】10人の平均50点と40人の平均80点を合わせた全体の平均を求めよ",
+          "back": "74点",
+          "kaisetsu": "sugaku1z-kaisetsu-04.html#sugaku1z0114"
+        },
+        {
+          "n": 819,
+          "front": "【複合・文章題】25人の平均40点と25人の平均60点を合わせた全体の平均を求めよ",
+          "back": "50点",
+          "kaisetsu": "sugaku1z-kaisetsu-04.html#sugaku1z0115"
+        },
+        {
+          "n": 820,
+          "front": "【複合・文章題】30人の平均70点と10人の平均90点を合わせた全体の平均を求めよ",
+          "back": "75点",
+          "kaisetsu": "sugaku1z-kaisetsu-04.html#sugaku1z0116"
+        },
+        {
+          "n": 821,
+          "front": "【複合・文章題】x²+2x+0=0の実数解の個数を求めよ。また定数項を1に変えると個数はどう変わるか",
+          "back": "判別式D=4-4×(0)=4>0で2個。定数項1ではD=0で重解1個（x=-1）",
+          "kaisetsu": "sugaku1z-kaisetsu-04.html#sugaku1z0117"
+        },
+        {
+          "n": 822,
+          "front": "【複合・文章題】x²+2x+-1=0の実数解の個数を求めよ。また定数項を1に変えると個数はどう変わるか",
+          "back": "判別式D=4-4×(-1)=8>0で2個。定数項1ではD=0で重解1個（x=-1）",
+          "kaisetsu": "sugaku1z-kaisetsu-04.html#sugaku1z0118"
+        },
+        {
+          "n": 823,
+          "front": "【複合・文章題】x²+2x+-2=0の実数解の個数を求めよ。また定数項を1に変えると個数はどう変わるか",
+          "back": "判別式D=4-4×(-2)=12>0で2個。定数項1ではD=0で重解1個（x=-1）",
+          "kaisetsu": "sugaku1z-kaisetsu-04.html#sugaku1z0119"
+        },
+        {
+          "n": 824,
+          "front": "【複合・文章題】x²+2x+-4=0の実数解の個数を求めよ。また定数項を1に変えると個数はどう変わるか",
+          "back": "判別式D=4-4×(-4)=20>0で2個。定数項1ではD=0で重解1個（x=-1）",
+          "kaisetsu": "sugaku1z-kaisetsu-04.html#sugaku1z0120"
         }
       ]
     },
@@ -82938,6 +88600,702 @@ window.JUKEN_WORDBOOK_DATA = {
           "front": "三角形の3頂点のx座標が0,12,6のとき、重心のx座標を求めよ",
           "back": "6",
           "kaisetsu": "sugakuay-kaisetsu-07.html#sugakuay0208"
+        },
+        {
+          "n": 1038,
+          "front": "【複合・文章題】参加料100円、確率1/10で1000円もらえるゲームがある。もらえる金額の期待値と、参加料との比較による妥当性を述べよ",
+          "back": "期待値100円、参加料100円より等しいので参加者側が公平",
+          "kaisetsu": "sugakuaz-kaisetsu-01.html#sugakuaz0001"
+        },
+        {
+          "n": 1039,
+          "front": "【複合・文章題】参加料80円、確率1/5で500円もらえるゲームがある。もらえる金額の期待値と、参加料との比較による妥当性を述べよ",
+          "back": "期待値100円、参加料80円より高いので参加者側が有利",
+          "kaisetsu": "sugakuaz-kaisetsu-01.html#sugakuaz0002"
+        },
+        {
+          "n": 1040,
+          "front": "【複合・文章題】参加料120円、確率1/20で2000円もらえるゲームがある。もらえる金額の期待値と、参加料との比較による妥当性を述べよ",
+          "back": "期待値100円、参加料120円より低いので参加者側が不利",
+          "kaisetsu": "sugakuaz-kaisetsu-01.html#sugakuaz0003"
+        },
+        {
+          "n": 1041,
+          "front": "【複合・文章題】参加料90円、確率1/3で300円もらえるゲームがある。もらえる金額の期待値と、参加料との比較による妥当性を述べよ",
+          "back": "期待値100円、参加料90円より高いので参加者側が有利",
+          "kaisetsu": "sugakuaz-kaisetsu-01.html#sugakuaz0004"
+        },
+        {
+          "n": 1042,
+          "front": "【複合・文章題】くじの賞金が確率1/2で0円、1/4で100円、1/4で300円のとき、賞金の期待値を求めよ",
+          "back": "100円",
+          "kaisetsu": "sugakuaz-kaisetsu-01.html#sugakuaz0005"
+        },
+        {
+          "n": 1043,
+          "front": "【複合・文章題】くじの賞金が確率2/3で0円、1/6で200円、1/6で600円のとき、賞金の期待値を求めよ",
+          "back": "400/3円",
+          "kaisetsu": "sugakuaz-kaisetsu-01.html#sugakuaz0006"
+        },
+        {
+          "n": 1044,
+          "front": "【複合・文章題】くじの賞金が確率3/4で0円、1/8で400円、1/8で800円のとき、賞金の期待値を求めよ",
+          "back": "150円",
+          "kaisetsu": "sugakuaz-kaisetsu-01.html#sugakuaz0007"
+        },
+        {
+          "n": 1045,
+          "front": "【複合・文章題】くじの賞金が確率1/3で0円、1/3で150円、1/3で450円のとき、賞金の期待値を求めよ",
+          "back": "200円",
+          "kaisetsu": "sugakuaz-kaisetsu-01.html#sugakuaz0008"
+        },
+        {
+          "n": 1046,
+          "front": "【複合・文章題】ある状態の割合が1/100、状態があるとき陽性になる確率99/100、ないとき陽性になる確率1/20の検査で、陽性のときに実際に状態がある確率を求めよ",
+          "back": "1/6",
+          "kaisetsu": "sugakuaz-kaisetsu-01.html#sugakuaz0009"
+        },
+        {
+          "n": 1047,
+          "front": "【複合・文章題】ある状態の割合が1/50、状態があるとき陽性になる確率9/10、ないとき陽性になる確率1/10の検査で、陽性のときに実際に状態がある確率を求めよ",
+          "back": "9/58",
+          "kaisetsu": "sugakuaz-kaisetsu-01.html#sugakuaz0010"
+        },
+        {
+          "n": 1048,
+          "front": "【複合・文章題】ある状態の割合が1/20、状態があるとき陽性になる確率19/20、ないとき陽性になる確率1/20の検査で、陽性のときに実際に状態がある確率を求めよ",
+          "back": "1/2",
+          "kaisetsu": "sugakuaz-kaisetsu-01.html#sugakuaz0011"
+        },
+        {
+          "n": 1049,
+          "front": "【複合・文章題】ある状態の割合が1/10、状態があるとき陽性になる確率4/5、ないとき陽性になる確率1/5の検査で、陽性のときに実際に状態がある確率を求めよ",
+          "back": "4/13",
+          "kaisetsu": "sugakuaz-kaisetsu-01.html#sugakuaz0012"
+        },
+        {
+          "n": 1050,
+          "front": "【複合・文章題】赤3個・白5個から2個を同時に取り出す。少なくとも1個が赤だと分かったとき、2個とも赤である確率を求めよ",
+          "back": "1/6",
+          "kaisetsu": "sugakuaz-kaisetsu-01.html#sugakuaz0013"
+        },
+        {
+          "n": 1051,
+          "front": "【複合・文章題】赤4個・白6個から2個を同時に取り出す。少なくとも1個が赤だと分かったとき、2個とも赤である確率を求めよ",
+          "back": "1/5",
+          "kaisetsu": "sugakuaz-kaisetsu-01.html#sugakuaz0014"
+        },
+        {
+          "n": 1052,
+          "front": "【複合・文章題】赤5個・白5個から2個を同時に取り出す。少なくとも1個が赤だと分かったとき、2個とも赤である確率を求めよ",
+          "back": "2/7",
+          "kaisetsu": "sugakuaz-kaisetsu-01.html#sugakuaz0015"
+        },
+        {
+          "n": 1053,
+          "front": "【複合・文章題】赤2個・白8個から2個を同時に取り出す。少なくとも1個が赤だと分かったとき、2個とも赤である確率を求めよ",
+          "back": "1/17",
+          "kaisetsu": "sugakuaz-kaisetsu-01.html#sugakuaz0016"
+        },
+        {
+          "n": 1054,
+          "front": "【複合・文章題】成功確率1/2の試行を5回行い、ちょうど3回成功する確率を求めよ",
+          "back": "5/16",
+          "kaisetsu": "sugakuaz-kaisetsu-01.html#sugakuaz0017"
+        },
+        {
+          "n": 1055,
+          "front": "【複合・文章題】成功確率1/3の試行を4回行い、ちょうど2回成功する確率を求めよ",
+          "back": "8/27",
+          "kaisetsu": "sugakuaz-kaisetsu-01.html#sugakuaz0018"
+        },
+        {
+          "n": 1056,
+          "front": "【複合・文章題】成功確率1/2の試行を6回行い、ちょうど4回成功する確率を求めよ",
+          "back": "15/64",
+          "kaisetsu": "sugakuaz-kaisetsu-01.html#sugakuaz0019"
+        },
+        {
+          "n": 1057,
+          "front": "【複合・文章題】成功確率2/3の試行を3回行い、ちょうど2回成功する確率を求めよ",
+          "back": "4/9",
+          "kaisetsu": "sugakuaz-kaisetsu-01.html#sugakuaz0020"
+        },
+        {
+          "n": 1058,
+          "front": "【複合・文章題】8人のシングルイリミネーション（3回戦）で、試合の総数と、全員同等の強さのとき特定の1人が優勝する確率を求めよ",
+          "back": "試合数7、優勝確率1/8",
+          "kaisetsu": "sugakuaz-kaisetsu-01.html#sugakuaz0021"
+        },
+        {
+          "n": 1059,
+          "front": "【複合・文章題】16人のシングルイリミネーション（4回戦）で、試合の総数と、全員同等の強さのとき特定の1人が優勝する確率を求めよ",
+          "back": "試合数15、優勝確率1/16",
+          "kaisetsu": "sugakuaz-kaisetsu-01.html#sugakuaz0022"
+        },
+        {
+          "n": 1060,
+          "front": "【複合・文章題】32人のシングルイリミネーション（5回戦）で、試合の総数と、全員同等の強さのとき特定の1人が優勝する確率を求めよ",
+          "back": "試合数31、優勝確率1/32",
+          "kaisetsu": "sugakuaz-kaisetsu-01.html#sugakuaz0023"
+        },
+        {
+          "n": 1061,
+          "front": "【複合・文章題】4人のシングルイリミネーション（2回戦）で、試合の総数と、全員同等の強さのとき特定の1人が優勝する確率を求めよ",
+          "back": "試合数3、優勝確率1/4",
+          "kaisetsu": "sugakuaz-kaisetsu-01.html#sugakuaz0024"
+        },
+        {
+          "n": 1062,
+          "front": "【複合・文章題】6チームが総当たり戦を1回ずつ行うとき、試合の総数を求めよ",
+          "back": "15試合",
+          "kaisetsu": "sugakuaz-kaisetsu-01.html#sugakuaz0025"
+        },
+        {
+          "n": 1063,
+          "front": "【複合・文章題】8チームが総当たり戦を1回ずつ行うとき、試合の総数を求めよ",
+          "back": "28試合",
+          "kaisetsu": "sugakuaz-kaisetsu-01.html#sugakuaz0026"
+        },
+        {
+          "n": 1064,
+          "front": "【複合・文章題】10チームが総当たり戦を1回ずつ行うとき、試合の総数を求めよ",
+          "back": "45試合",
+          "kaisetsu": "sugakuaz-kaisetsu-01.html#sugakuaz0027"
+        },
+        {
+          "n": 1065,
+          "front": "【複合・文章題】12チームが総当たり戦を1回ずつ行うとき、試合の総数を求めよ",
+          "back": "66試合",
+          "kaisetsu": "sugakuaz-kaisetsu-01.html#sugakuaz0028"
+        },
+        {
+          "n": 1066,
+          "front": "【複合・文章題】異なる5人を横一列に並べるとき、特定の2人が隣り合わない並び方の数を求めよ",
+          "back": "72通り",
+          "kaisetsu": "sugakuaz-kaisetsu-01.html#sugakuaz0029"
+        },
+        {
+          "n": 1067,
+          "front": "【複合・文章題】異なる6人を横一列に並べるとき、特定の2人が隣り合わない並び方の数を求めよ",
+          "back": "480通り",
+          "kaisetsu": "sugakuaz-kaisetsu-01.html#sugakuaz0030"
+        },
+        {
+          "n": 1068,
+          "front": "【複合・文章題】異なる7人を横一列に並べるとき、特定の2人が隣り合わない並び方の数を求めよ",
+          "back": "3600通り",
+          "kaisetsu": "sugakuaz-kaisetsu-02.html#sugakuaz0031"
+        },
+        {
+          "n": 1069,
+          "front": "【複合・文章題】異なる8人を横一列に並べるとき、特定の2人が隣り合わない並び方の数を求めよ",
+          "back": "30240通り",
+          "kaisetsu": "sugakuaz-kaisetsu-02.html#sugakuaz0032"
+        },
+        {
+          "n": 1070,
+          "front": "【複合・文章題】異なる5人が円形のテーブルに座るとき、特定の2人が隣り合う座り方の数を求めよ（回転して同じものは同一視）",
+          "back": "12通り",
+          "kaisetsu": "sugakuaz-kaisetsu-02.html#sugakuaz0033"
+        },
+        {
+          "n": 1071,
+          "front": "【複合・文章題】異なる6人が円形のテーブルに座るとき、特定の2人が隣り合う座り方の数を求めよ（回転して同じものは同一視）",
+          "back": "48通り",
+          "kaisetsu": "sugakuaz-kaisetsu-02.html#sugakuaz0034"
+        },
+        {
+          "n": 1072,
+          "front": "【複合・文章題】異なる7人が円形のテーブルに座るとき、特定の2人が隣り合う座り方の数を求めよ（回転して同じものは同一視）",
+          "back": "240通り",
+          "kaisetsu": "sugakuaz-kaisetsu-02.html#sugakuaz0035"
+        },
+        {
+          "n": 1073,
+          "front": "【複合・文章題】異なる8人が円形のテーブルに座るとき、特定の2人が隣り合う座り方の数を求めよ（回転して同じものは同一視）",
+          "back": "1440通り",
+          "kaisetsu": "sugakuaz-kaisetsu-02.html#sugakuaz0036"
+        },
+        {
+          "n": 1074,
+          "front": "【複合・文章題】文字AABBCをすべて使って作れる文字列の数を求めよ",
+          "back": "30通り",
+          "kaisetsu": "sugakuaz-kaisetsu-02.html#sugakuaz0037"
+        },
+        {
+          "n": 1075,
+          "front": "【複合・文章題】文字AAABCをすべて使って作れる文字列の数を求めよ",
+          "back": "20通り",
+          "kaisetsu": "sugakuaz-kaisetsu-02.html#sugakuaz0038"
+        },
+        {
+          "n": 1076,
+          "front": "【複合・文章題】文字AABBCCをすべて使って作れる文字列の数を求めよ",
+          "back": "90通り",
+          "kaisetsu": "sugakuaz-kaisetsu-02.html#sugakuaz0039"
+        },
+        {
+          "n": 1077,
+          "front": "【複合・文章題】文字AAABBCをすべて使って作れる文字列の数を求めよ",
+          "back": "60通り",
+          "kaisetsu": "sugakuaz-kaisetsu-02.html#sugakuaz0040"
+        },
+        {
+          "n": 1078,
+          "front": "【複合・文章題】右に4・上に3進む格子で最短経路の総数と、右2・上1の地点を通る経路の数を求めよ",
+          "back": "総数35通り、指定地点を通るのは18通り",
+          "kaisetsu": "sugakuaz-kaisetsu-02.html#sugakuaz0041"
+        },
+        {
+          "n": 1079,
+          "front": "【複合・文章題】右に5・上に4進む格子で最短経路の総数と、右2・上2の地点を通る経路の数を求めよ",
+          "back": "総数126通り、指定地点を通るのは60通り",
+          "kaisetsu": "sugakuaz-kaisetsu-02.html#sugakuaz0042"
+        },
+        {
+          "n": 1080,
+          "front": "【複合・文章題】右に6・上に3進む格子で最短経路の総数と、右3・上1の地点を通る経路の数を求めよ",
+          "back": "総数84通り、指定地点を通るのは40通り",
+          "kaisetsu": "sugakuaz-kaisetsu-02.html#sugakuaz0043"
+        },
+        {
+          "n": 1081,
+          "front": "【複合・文章題】右に5・上に5進む格子で最短経路の総数と、右2・上3の地点を通る経路の数を求めよ",
+          "back": "総数252通り、指定地点を通るのは100通り",
+          "kaisetsu": "sugakuaz-kaisetsu-02.html#sugakuaz0044"
+        },
+        {
+          "n": 1082,
+          "front": "【複合・文章題】6人を3人と3人の2組に分ける方法の数を求めよ（組に名前はない）",
+          "back": "10通り",
+          "kaisetsu": "sugakuaz-kaisetsu-02.html#sugakuaz0045"
+        },
+        {
+          "n": 1083,
+          "front": "【複合・文章題】8人を4人と4人の2組に分ける方法の数を求めよ（組に名前はない）",
+          "back": "35通り",
+          "kaisetsu": "sugakuaz-kaisetsu-02.html#sugakuaz0046"
+        },
+        {
+          "n": 1084,
+          "front": "【複合・文章題】9人を3人と6人の2組に分ける方法の数を求めよ（組に名前はない）",
+          "back": "84通り",
+          "kaisetsu": "sugakuaz-kaisetsu-02.html#sugakuaz0047"
+        },
+        {
+          "n": 1085,
+          "front": "【複合・文章題】10人を5人と5人の2組に分ける方法の数を求めよ（組に名前はない）",
+          "back": "126通り",
+          "kaisetsu": "sugakuaz-kaisetsu-02.html#sugakuaz0048"
+        },
+        {
+          "n": 1086,
+          "front": "【複合・文章題】2個のサイコロを投げて目の和が7になる確率を求めよ",
+          "back": "1/6",
+          "kaisetsu": "sugakuaz-kaisetsu-02.html#sugakuaz0049"
+        },
+        {
+          "n": 1087,
+          "front": "【複合・文章題】2個のサイコロを投げて目の和が8になる確率を求めよ",
+          "back": "5/36",
+          "kaisetsu": "sugakuaz-kaisetsu-02.html#sugakuaz0050"
+        },
+        {
+          "n": 1088,
+          "front": "【複合・文章題】2個のサイコロを投げて目の和が9になる確率を求めよ",
+          "back": "1/9",
+          "kaisetsu": "sugakuaz-kaisetsu-02.html#sugakuaz0051"
+        },
+        {
+          "n": 1089,
+          "front": "【複合・文章題】2個のサイコロを投げて目の和が10になる確率を求めよ",
+          "back": "1/12",
+          "kaisetsu": "sugakuaz-kaisetsu-02.html#sugakuaz0052"
+        },
+        {
+          "n": 1090,
+          "front": "【複合・文章題】52枚のカードから2枚を同時に引くとき、指定された13枚の種類のカードが2枚とも出る確率を求めよ",
+          "back": "1/17",
+          "kaisetsu": "sugakuaz-kaisetsu-02.html#sugakuaz0053"
+        },
+        {
+          "n": 1091,
+          "front": "【複合・文章題】52枚のカードから2枚を同時に引くとき、指定された26枚の種類のカードが2枚とも出る確率を求めよ",
+          "back": "25/102",
+          "kaisetsu": "sugakuaz-kaisetsu-02.html#sugakuaz0054"
+        },
+        {
+          "n": 1092,
+          "front": "【複合・文章題】52枚のカードから2枚を同時に引くとき、指定された4枚の種類のカードが2枚とも出る確率を求めよ",
+          "back": "1/221",
+          "kaisetsu": "sugakuaz-kaisetsu-02.html#sugakuaz0055"
+        },
+        {
+          "n": 1093,
+          "front": "【複合・文章題】52枚のカードから2枚を同時に引くとき、指定された12枚の種類のカードが2枚とも出る確率を求めよ",
+          "back": "11/221",
+          "kaisetsu": "sugakuaz-kaisetsu-02.html#sugakuaz0056"
+        },
+        {
+          "n": 1094,
+          "front": "【複合・文章題】円の2弦が内部で交わり、一方の弦が3と4、他方の弦の一方が6のとき、他方を求めよ",
+          "back": "2",
+          "kaisetsu": "sugakuaz-kaisetsu-02.html#sugakuaz0057"
+        },
+        {
+          "n": 1095,
+          "front": "【複合・文章題】円の2弦が内部で交わり、一方の弦が2と6、他方の弦の一方が4のとき、他方を求めよ",
+          "back": "3",
+          "kaisetsu": "sugakuaz-kaisetsu-02.html#sugakuaz0058"
+        },
+        {
+          "n": 1096,
+          "front": "【複合・文章題】円の2弦が内部で交わり、一方の弦が4と5、他方の弦の一方が10のとき、他方を求めよ",
+          "back": "2",
+          "kaisetsu": "sugakuaz-kaisetsu-02.html#sugakuaz0059"
+        },
+        {
+          "n": 1097,
+          "front": "【複合・文章題】円の2弦が内部で交わり、一方の弦が3と8、他方の弦の一方が6のとき、他方を求めよ",
+          "back": "4",
+          "kaisetsu": "sugakuaz-kaisetsu-02.html#sugakuaz0060"
+        },
+        {
+          "n": 1098,
+          "front": "【複合・文章題】円外の点から引いた接線の長さが6、割線の外部の部分が4のとき、割線の内部の部分を求めよ",
+          "back": "5",
+          "kaisetsu": "sugakuaz-kaisetsu-03.html#sugakuaz0061"
+        },
+        {
+          "n": 1099,
+          "front": "【複合・文章題】円外の点から引いた接線の長さが8、割線の外部の部分が4のとき、割線の内部の部分を求めよ",
+          "back": "12",
+          "kaisetsu": "sugakuaz-kaisetsu-03.html#sugakuaz0062"
+        },
+        {
+          "n": 1100,
+          "front": "【複合・文章題】円外の点から引いた接線の長さが10、割線の外部の部分が5のとき、割線の内部の部分を求めよ",
+          "back": "15",
+          "kaisetsu": "sugakuaz-kaisetsu-03.html#sugakuaz0063"
+        },
+        {
+          "n": 1101,
+          "front": "【複合・文章題】円外の点から引いた接線の長さが12、割線の外部の部分が8のとき、割線の内部の部分を求めよ",
+          "back": "10",
+          "kaisetsu": "sugakuaz-kaisetsu-03.html#sugakuaz0064"
+        },
+        {
+          "n": 1102,
+          "front": "【複合・文章題】三角形の2辺が6,9、周の長さが30のとき、6と9の間の角の二等分線が対辺を分ける2部分の長さを求めよ",
+          "back": "6と9（6の側が6）",
+          "kaisetsu": "sugakuaz-kaisetsu-03.html#sugakuaz0065"
+        },
+        {
+          "n": 1103,
+          "front": "【複合・文章題】三角形の2辺が8,12、周の長さが40のとき、8と12の間の角の二等分線が対辺を分ける2部分の長さを求めよ",
+          "back": "8と12（8の側が8）",
+          "kaisetsu": "sugakuaz-kaisetsu-03.html#sugakuaz0066"
+        },
+        {
+          "n": 1104,
+          "front": "【複合・文章題】三角形の2辺が5,10、周の長さが30のとき、5と10の間の角の二等分線が対辺を分ける2部分の長さを求めよ",
+          "back": "5と10（5の側が5）",
+          "kaisetsu": "sugakuaz-kaisetsu-03.html#sugakuaz0067"
+        },
+        {
+          "n": 1105,
+          "front": "【複合・文章題】三角形の2辺が9,12、周の長さが42のとき、9と12の間の角の二等分線が対辺を分ける2部分の長さを求めよ",
+          "back": "9と12（9の側が9）",
+          "kaisetsu": "sugakuaz-kaisetsu-03.html#sugakuaz0068"
+        },
+        {
+          "n": 1106,
+          "front": "【複合・文章題】三角形の中線の長さが9のとき、重心は頂点から何の位置にあるか。重心から対辺の中点までの長さも求めよ",
+          "back": "頂点から6、中点まで3（2:1に分ける）",
+          "kaisetsu": "sugakuaz-kaisetsu-03.html#sugakuaz0069"
+        },
+        {
+          "n": 1107,
+          "front": "【複合・文章題】三角形の中線の長さが12のとき、重心は頂点から何の位置にあるか。重心から対辺の中点までの長さも求めよ",
+          "back": "頂点から8、中点まで4（2:1に分ける）",
+          "kaisetsu": "sugakuaz-kaisetsu-03.html#sugakuaz0070"
+        },
+        {
+          "n": 1108,
+          "front": "【複合・文章題】三角形の中線の長さが15のとき、重心は頂点から何の位置にあるか。重心から対辺の中点までの長さも求めよ",
+          "back": "頂点から10、中点まで5（2:1に分ける）",
+          "kaisetsu": "sugakuaz-kaisetsu-03.html#sugakuaz0071"
+        },
+        {
+          "n": 1109,
+          "front": "【複合・文章題】三角形の中線の長さが18のとき、重心は頂点から何の位置にあるか。重心から対辺の中点までの長さも求めよ",
+          "back": "頂点から12、中点まで6（2:1に分ける）",
+          "kaisetsu": "sugakuaz-kaisetsu-03.html#sugakuaz0072"
+        },
+        {
+          "n": 1110,
+          "front": "【複合・文章題】三角形の1つの角が50°のとき、その角の対辺に対する中心角（外心）と、内心から見たその辺の両端の角を求めよ",
+          "back": "中心角100°、内心の角115°",
+          "kaisetsu": "sugakuaz-kaisetsu-03.html#sugakuaz0073"
+        },
+        {
+          "n": 1111,
+          "front": "【複合・文章題】三角形の1つの角が70°のとき、その角の対辺に対する中心角（外心）と、内心から見たその辺の両端の角を求めよ",
+          "back": "中心角140°、内心の角125°",
+          "kaisetsu": "sugakuaz-kaisetsu-03.html#sugakuaz0074"
+        },
+        {
+          "n": 1112,
+          "front": "【複合・文章題】三角形の1つの角が80°のとき、その角の対辺に対する中心角（外心）と、内心から見たその辺の両端の角を求めよ",
+          "back": "中心角160°、内心の角130°",
+          "kaisetsu": "sugakuaz-kaisetsu-03.html#sugakuaz0075"
+        },
+        {
+          "n": 1113,
+          "front": "【複合・文章題】三角形の1つの角が100°のとき、その角の対辺に対する中心角（外心）と、内心から見たその辺の両端の角を求めよ",
+          "back": "中心角200°、内心の角140°",
+          "kaisetsu": "sugakuaz-kaisetsu-03.html#sugakuaz0076"
+        },
+        {
+          "n": 1114,
+          "front": "【複合・文章題】相似な2つの三角形の相似比が1:2、小さい方の面積が12のとき、大きい方の面積を求めよ",
+          "back": "48",
+          "kaisetsu": "sugakuaz-kaisetsu-03.html#sugakuaz0077"
+        },
+        {
+          "n": 1115,
+          "front": "【複合・文章題】相似な2つの三角形の相似比が1:3、小さい方の面積が18のとき、大きい方の面積を求めよ",
+          "back": "162",
+          "kaisetsu": "sugakuaz-kaisetsu-03.html#sugakuaz0078"
+        },
+        {
+          "n": 1116,
+          "front": "【複合・文章題】相似な2つの三角形の相似比が1:1/2、小さい方の面積が20のとき、大きい方の面積を求めよ",
+          "back": "5",
+          "kaisetsu": "sugakuaz-kaisetsu-03.html#sugakuaz0079"
+        },
+        {
+          "n": 1117,
+          "front": "【複合・文章題】相似な2つの三角形の相似比が1:4、小さい方の面積が32のとき、大きい方の面積を求めよ",
+          "back": "512",
+          "kaisetsu": "sugakuaz-kaisetsu-03.html#sugakuaz0080"
+        },
+        {
+          "n": 1118,
+          "front": "【複合・文章題】三角形の頂点から対辺へ引いた3直線が1点で交わる。2辺上の比の積が2×3のとき、残りの辺上の比（チェバの定理の積=1から）を求めよ",
+          "back": "1/6",
+          "kaisetsu": "sugakuaz-kaisetsu-03.html#sugakuaz0081"
+        },
+        {
+          "n": 1119,
+          "front": "【複合・文章題】三角形の頂点から対辺へ引いた3直線が1点で交わる。2辺上の比の積が3×4のとき、残りの辺上の比（チェバの定理の積=1から）を求めよ",
+          "back": "1/12",
+          "kaisetsu": "sugakuaz-kaisetsu-03.html#sugakuaz0082"
+        },
+        {
+          "n": 1120,
+          "front": "【複合・文章題】三角形の頂点から対辺へ引いた3直線が1点で交わる。2辺上の比の積が1×2のとき、残りの辺上の比（チェバの定理の積=1から）を求めよ",
+          "back": "1/2",
+          "kaisetsu": "sugakuaz-kaisetsu-03.html#sugakuaz0083"
+        },
+        {
+          "n": 1121,
+          "front": "【複合・文章題】三角形の頂点から対辺へ引いた3直線が1点で交わる。2辺上の比の積が4×5のとき、残りの辺上の比（チェバの定理の積=1から）を求めよ",
+          "back": "1/20",
+          "kaisetsu": "sugakuaz-kaisetsu-03.html#sugakuaz0084"
+        },
+        {
+          "n": 1122,
+          "front": "【複合・文章題】円に内接する四角形の1つの内角が70°のとき、その対角と、外角の大きさを求めよ",
+          "back": "対角110°、外角110°",
+          "kaisetsu": "sugakuaz-kaisetsu-03.html#sugakuaz0085"
+        },
+        {
+          "n": 1123,
+          "front": "【複合・文章題】円に内接する四角形の1つの内角が85°のとき、その対角と、外角の大きさを求めよ",
+          "back": "対角95°、外角95°",
+          "kaisetsu": "sugakuaz-kaisetsu-03.html#sugakuaz0086"
+        },
+        {
+          "n": 1124,
+          "front": "【複合・文章題】円に内接する四角形の1つの内角が95°のとき、その対角と、外角の大きさを求めよ",
+          "back": "対角85°、外角85°",
+          "kaisetsu": "sugakuaz-kaisetsu-03.html#sugakuaz0087"
+        },
+        {
+          "n": 1125,
+          "front": "【複合・文章題】円に内接する四角形の1つの内角が110°のとき、その対角と、外角の大きさを求めよ",
+          "back": "対角70°、外角70°",
+          "kaisetsu": "sugakuaz-kaisetsu-03.html#sugakuaz0088"
+        },
+        {
+          "n": 1126,
+          "front": "【複合・文章題】1辺2の立方体の対角線の長さと、底面の対角線の長さを求めよ",
+          "back": "空間の対角線2√3、底面の対角線2√2",
+          "kaisetsu": "sugakuaz-kaisetsu-03.html#sugakuaz0089"
+        },
+        {
+          "n": 1127,
+          "front": "【複合・文章題】1辺3の立方体の対角線の長さと、底面の対角線の長さを求めよ",
+          "back": "空間の対角線3√3、底面の対角線3√2",
+          "kaisetsu": "sugakuaz-kaisetsu-03.html#sugakuaz0090"
+        },
+        {
+          "n": 1128,
+          "front": "【複合・文章題】1辺4の立方体の対角線の長さと、底面の対角線の長さを求めよ",
+          "back": "空間の対角線4√3、底面の対角線4√2",
+          "kaisetsu": "sugakuaz-kaisetsu-04.html#sugakuaz0091"
+        },
+        {
+          "n": 1129,
+          "front": "【複合・文章題】1辺6の立方体の対角線の長さと、底面の対角線の長さを求めよ",
+          "back": "空間の対角線6√3、底面の対角線6√2",
+          "kaisetsu": "sugakuaz-kaisetsu-04.html#sugakuaz0092"
+        },
+        {
+          "n": 1130,
+          "front": "【複合・文章題】独立な2つの事象A,Bの確率が1/2,1/3のとき、両方起こる確率と少なくとも一方が起こる確率を求めよ",
+          "back": "両方1/6、少なくとも一方2/3",
+          "kaisetsu": "sugakuaz-kaisetsu-04.html#sugakuaz0093"
+        },
+        {
+          "n": 1131,
+          "front": "【複合・文章題】独立な2つの事象A,Bの確率が2/3,1/4のとき、両方起こる確率と少なくとも一方が起こる確率を求めよ",
+          "back": "両方1/6、少なくとも一方3/4",
+          "kaisetsu": "sugakuaz-kaisetsu-04.html#sugakuaz0094"
+        },
+        {
+          "n": 1132,
+          "front": "【複合・文章題】独立な2つの事象A,Bの確率が3/4,2/5のとき、両方起こる確率と少なくとも一方が起こる確率を求めよ",
+          "back": "両方3/10、少なくとも一方17/20",
+          "kaisetsu": "sugakuaz-kaisetsu-04.html#sugakuaz0095"
+        },
+        {
+          "n": 1133,
+          "front": "【複合・文章題】独立な2つの事象A,Bの確率が1/5,1/5のとき、両方起こる確率と少なくとも一方が起こる確率を求めよ",
+          "back": "両方1/25、少なくとも一方9/25",
+          "kaisetsu": "sugakuaz-kaisetsu-04.html#sugakuaz0096"
+        },
+        {
+          "n": 1134,
+          "front": "【複合・文章題】値[0, 2, 4]を確率['1/4', '1/2', '1/4']で取る変量の期待値と分散を求めよ",
+          "back": "期待値2、分散2",
+          "kaisetsu": "sugakuaz-kaisetsu-04.html#sugakuaz0097"
+        },
+        {
+          "n": 1135,
+          "front": "【複合・文章題】値[1, 3, 5]を確率['1/3', '1/3', '1/3']で取る変量の期待値と分散を求めよ",
+          "back": "期待値3、分散8/3",
+          "kaisetsu": "sugakuaz-kaisetsu-04.html#sugakuaz0098"
+        },
+        {
+          "n": 1136,
+          "front": "【複合・文章題】値[0, 10, 20]を確率['1/2', '1/4', '1/4']で取る変量の期待値と分散を求めよ",
+          "back": "期待値15/2、分散275/4",
+          "kaisetsu": "sugakuaz-kaisetsu-04.html#sugakuaz0099"
+        },
+        {
+          "n": 1137,
+          "front": "【複合・文章題】値[2, 4, 6]を確率['1/6', '1/3', '1/2']で取る変量の期待値と分散を求めよ",
+          "back": "期待値14/3、分散20/9",
+          "kaisetsu": "sugakuaz-kaisetsu-04.html#sugakuaz0100"
+        },
+        {
+          "n": 1138,
+          "front": "【複合・文章題】集団1は成功30人・失敗70人、集団2は成功60人・失敗40人。各集団内での成功率を求め、成功率が高いのはどちらか述べよ",
+          "back": "集団1の成功率3/10、集団2の成功率3/5。成功率は集団2が高い",
+          "kaisetsu": "sugakuaz-kaisetsu-04.html#sugakuaz0101"
+        },
+        {
+          "n": 1139,
+          "front": "【複合・文章題】集団1は成功20人・失敗80人、集団2は成功50人・失敗50人。各集団内での成功率を求め、成功率が高いのはどちらか述べよ",
+          "back": "集団1の成功率1/5、集団2の成功率1/2。成功率は集団2が高い",
+          "kaisetsu": "sugakuaz-kaisetsu-04.html#sugakuaz0102"
+        },
+        {
+          "n": 1140,
+          "front": "【複合・文章題】集団1は成功45人・失敗55人、集団2は成功30人・失敗70人。各集団内での成功率を求め、成功率が高いのはどちらか述べよ",
+          "back": "集団1の成功率9/20、集団2の成功率3/10。成功率は集団1が高い",
+          "kaisetsu": "sugakuaz-kaisetsu-04.html#sugakuaz0103"
+        },
+        {
+          "n": 1141,
+          "front": "【複合・文章題】集団1は成功10人・失敗90人、集団2は成功40人・失敗60人。各集団内での成功率を求め、成功率が高いのはどちらか述べよ",
+          "back": "集団1の成功率1/10、集団2の成功率2/5。成功率は集団2が高い",
+          "kaisetsu": "sugakuaz-kaisetsu-04.html#sugakuaz0104"
+        },
+        {
+          "n": 1142,
+          "front": "【複合・文章題】3桁の整数で、各位の数字がすべて異なり、最高位の候補が9通りあるものの個数を求めよ（0は最高位に使えない）",
+          "back": "648個",
+          "kaisetsu": "sugakuaz-kaisetsu-04.html#sugakuaz0105"
+        },
+        {
+          "n": 1143,
+          "front": "【複合・文章題】4桁の整数で、各位の数字がすべて異なり、最高位の候補が9通りあるものの個数を求めよ（0は最高位に使えない）",
+          "back": "4536個",
+          "kaisetsu": "sugakuaz-kaisetsu-04.html#sugakuaz0106"
+        },
+        {
+          "n": 1144,
+          "front": "【複合・文章題】3桁の整数で、各位の数字がすべて異なり、最高位の候補が5通りあるものの個数を求めよ（0は最高位に使えない）",
+          "back": "360個",
+          "kaisetsu": "sugakuaz-kaisetsu-04.html#sugakuaz0107"
+        },
+        {
+          "n": 1145,
+          "front": "【複合・文章題】4桁の整数で、各位の数字がすべて異なり、最高位の候補が5通りあるものの個数を求めよ（0は最高位に使えない）",
+          "back": "2520個",
+          "kaisetsu": "sugakuaz-kaisetsu-04.html#sugakuaz0108"
+        },
+        {
+          "n": 1146,
+          "front": "【複合・文章題】三角形の中線上の点が頂点から中点へ2:1に分ける位置にあるとき、その点と底辺で作る小さい三角形の面積は全体の何倍か",
+          "back": "1/6",
+          "kaisetsu": "sugakuaz-kaisetsu-04.html#sugakuaz0109"
+        },
+        {
+          "n": 1147,
+          "front": "【複合・文章題】三角形の中線上の点が頂点から中点へ3:1に分ける位置にあるとき、その点と底辺で作る小さい三角形の面積は全体の何倍か",
+          "back": "1/8",
+          "kaisetsu": "sugakuaz-kaisetsu-04.html#sugakuaz0110"
+        },
+        {
+          "n": 1148,
+          "front": "【複合・文章題】三角形の中線上の点が頂点から中点へ4:1に分ける位置にあるとき、その点と底辺で作る小さい三角形の面積は全体の何倍か",
+          "back": "1/10",
+          "kaisetsu": "sugakuaz-kaisetsu-04.html#sugakuaz0111"
+        },
+        {
+          "n": 1149,
+          "front": "【複合・文章題】三角形の中線上の点が頂点から中点へ5:1に分ける位置にあるとき、その点と底辺で作る小さい三角形の面積は全体の何倍か",
+          "back": "1/12",
+          "kaisetsu": "sugakuaz-kaisetsu-04.html#sugakuaz0112"
+        },
+        {
+          "n": 1150,
+          "front": "【複合・文章題】晴れの翌日が晴れの確率3/4、雨の翌日が晴れの確率1/2。今日晴れのとき、2日後が晴れの確率を求めよ",
+          "back": "11/16",
+          "kaisetsu": "sugakuaz-kaisetsu-04.html#sugakuaz0113"
+        },
+        {
+          "n": 1151,
+          "front": "【複合・文章題】晴れの翌日が晴れの確率2/3、雨の翌日が晴れの確率1/3。今日晴れのとき、2日後が晴れの確率を求めよ",
+          "back": "5/9",
+          "kaisetsu": "sugakuaz-kaisetsu-04.html#sugakuaz0114"
+        },
+        {
+          "n": 1152,
+          "front": "【複合・文章題】晴れの翌日が晴れの確率4/5、雨の翌日が晴れの確率2/5。今日晴れのとき、2日後が晴れの確率を求めよ",
+          "back": "18/25",
+          "kaisetsu": "sugakuaz-kaisetsu-04.html#sugakuaz0115"
+        },
+        {
+          "n": 1153,
+          "front": "【複合・文章題】晴れの翌日が晴れの確率1/2、雨の翌日が晴れの確率1/4。今日晴れのとき、2日後が晴れの確率を求めよ",
+          "back": "3/8",
+          "kaisetsu": "sugakuaz-kaisetsu-04.html#sugakuaz0116"
         }
       ]
     },
@@ -89383,6 +95741,726 @@ window.JUKEN_WORDBOOK_DATA = {
           "front": "f(x)=4x²+1x-2の極値を取るxと極値を求めよ",
           "back": "x=-1/8で極小値-33/16",
           "kaisetsu": "sugaku2bcy-kaisetsu-08.html#sugaku2bcy0232"
+        },
+        {
+          "n": 1074,
+          "front": "【複合・文章題】0≦θ<2πでsinθ=sin(π/6)を満たすθをすべて求めよ（sinの値の一致と角の一致の区別）",
+          "back": "θ=π/6, 5π/6",
+          "kaisetsu": "sugaku2bcz-kaisetsu-01.html#sugaku2bcz0001"
+        },
+        {
+          "n": 1075,
+          "front": "【複合・文章題】0≦θ<2πでsinθ=sin(π/4)を満たすθをすべて求めよ（sinの値の一致と角の一致の区別）",
+          "back": "θ=π/4, 3π/4",
+          "kaisetsu": "sugaku2bcz-kaisetsu-01.html#sugaku2bcz0002"
+        },
+        {
+          "n": 1076,
+          "front": "【複合・文章題】0≦θ<2πでsinθ=sin(π/3)を満たすθをすべて求めよ（sinの値の一致と角の一致の区別）",
+          "back": "θ=π/3, 2π/3",
+          "kaisetsu": "sugaku2bcz-kaisetsu-01.html#sugaku2bcz0003"
+        },
+        {
+          "n": 1077,
+          "front": "【複合・文章題】0≦θ<2πでsinθ=sin(π/2)を満たすθをすべて求めよ（sinの値の一致と角の一致の区別）",
+          "back": "θ=π/2",
+          "kaisetsu": "sugaku2bcz-kaisetsu-01.html#sugaku2bcz0004"
+        },
+        {
+          "n": 1078,
+          "front": "【複合・文章題】3sinθ+4cosθをRsin(θ+α)の形に合成するとき、Rと、最大値を求めよ",
+          "back": "R=5、最大値5",
+          "kaisetsu": "sugaku2bcz-kaisetsu-01.html#sugaku2bcz0005"
+        },
+        {
+          "n": 1079,
+          "front": "【複合・文章題】5sinθ+12cosθをRsin(θ+α)の形に合成するとき、Rと、最大値を求めよ",
+          "back": "R=13、最大値13",
+          "kaisetsu": "sugaku2bcz-kaisetsu-01.html#sugaku2bcz0006"
+        },
+        {
+          "n": 1080,
+          "front": "【複合・文章題】8sinθ+15cosθをRsin(θ+α)の形に合成するとき、Rと、最大値を求めよ",
+          "back": "R=17、最大値17",
+          "kaisetsu": "sugaku2bcz-kaisetsu-01.html#sugaku2bcz0007"
+        },
+        {
+          "n": 1081,
+          "front": "【複合・文章題】7sinθ+24cosθをRsin(θ+α)の形に合成するとき、Rと、最大値を求めよ",
+          "back": "R=25、最大値25",
+          "kaisetsu": "sugaku2bcz-kaisetsu-01.html#sugaku2bcz0008"
+        },
+        {
+          "n": 1082,
+          "front": "【複合・文章題】f(θ)=sinθ+sin(θ+π/2)の最大値を、和積の公式で求める手順と値（cos(π/4)を用いて）を述べよ",
+          "back": "2cos(π/4)",
+          "kaisetsu": "sugaku2bcz-kaisetsu-01.html#sugaku2bcz0009"
+        },
+        {
+          "n": 1083,
+          "front": "【複合・文章題】f(θ)=sinθ+sin(θ+π/3)の最大値を、和積の公式で求める手順と値（cos(π/6)を用いて）を述べよ",
+          "back": "2cos(π/6)",
+          "kaisetsu": "sugaku2bcz-kaisetsu-01.html#sugaku2bcz0010"
+        },
+        {
+          "n": 1084,
+          "front": "【複合・文章題】f(θ)=sinθ+sin(θ+π/4)の最大値を、和積の公式で求める手順と値（cos(π/8)を用いて）を述べよ",
+          "back": "2cos(π/8)",
+          "kaisetsu": "sugaku2bcz-kaisetsu-01.html#sugaku2bcz0011"
+        },
+        {
+          "n": 1085,
+          "front": "【複合・文章題】f(θ)=sinθ+sin(θ+π/5)の最大値を、和積の公式で求める手順と値（cos(π/10)を用いて）を述べよ",
+          "back": "2cos(π/10)",
+          "kaisetsu": "sugaku2bcz-kaisetsu-01.html#sugaku2bcz0012"
+        },
+        {
+          "n": 1086,
+          "front": "【複合・文章題】毎年2倍に増える量がある。3年後の倍率と、元の量の8倍になるまでの年数を求めよ",
+          "back": "3年後は8倍、8倍になるのは3年後",
+          "kaisetsu": "sugaku2bcz-kaisetsu-01.html#sugaku2bcz0013"
+        },
+        {
+          "n": 1087,
+          "front": "【複合・文章題】毎年3倍に増える量がある。2年後の倍率と、元の量の9倍になるまでの年数を求めよ",
+          "back": "2年後は9倍、9倍になるのは2年後",
+          "kaisetsu": "sugaku2bcz-kaisetsu-01.html#sugaku2bcz0014"
+        },
+        {
+          "n": 1088,
+          "front": "【複合・文章題】毎年3/2倍に増える量がある。4年後の倍率と、元の量の81/16倍になるまでの年数を求めよ",
+          "back": "4年後は81/16倍、81/16倍になるのは4年後",
+          "kaisetsu": "sugaku2bcz-kaisetsu-01.html#sugaku2bcz0015"
+        },
+        {
+          "n": 1089,
+          "front": "【複合・文章題】毎年4倍に増える量がある。2年後の倍率と、元の量の16倍になるまでの年数を求めよ",
+          "back": "2年後は16倍、16倍になるのは2年後",
+          "kaisetsu": "sugaku2bcz-kaisetsu-01.html#sugaku2bcz0016"
+        },
+        {
+          "n": 1090,
+          "front": "【複合・文章題】log_2x>log_28を解け（真数条件まで）",
+          "back": "x>8",
+          "kaisetsu": "sugaku2bcz-kaisetsu-01.html#sugaku2bcz0017"
+        },
+        {
+          "n": 1091,
+          "front": "【複合・文章題】log_3x>log_327を解け（真数条件まで）",
+          "back": "x>27",
+          "kaisetsu": "sugaku2bcz-kaisetsu-01.html#sugaku2bcz0018"
+        },
+        {
+          "n": 1092,
+          "front": "【複合・文章題】log_2x>log_232を解け（真数条件まで）",
+          "back": "x>32",
+          "kaisetsu": "sugaku2bcz-kaisetsu-01.html#sugaku2bcz0019"
+        },
+        {
+          "n": 1093,
+          "front": "【複合・文章題】log_5x>log_525を解け（真数条件まで）",
+          "back": "x>25",
+          "kaisetsu": "sugaku2bcz-kaisetsu-01.html#sugaku2bcz0020"
+        },
+        {
+          "n": 1094,
+          "front": "【複合・文章題】log₁₀2=0.301とするとき、2^20の桁数を求めよ（常用対数の整数部分を使う）",
+          "back": "7桁",
+          "kaisetsu": "sugaku2bcz-kaisetsu-01.html#sugaku2bcz0021"
+        },
+        {
+          "n": 1095,
+          "front": "【複合・文章題】log₁₀2=0.301とするとき、2^30の桁数を求めよ（常用対数の整数部分を使う）",
+          "back": "10桁",
+          "kaisetsu": "sugaku2bcz-kaisetsu-01.html#sugaku2bcz0022"
+        },
+        {
+          "n": 1096,
+          "front": "【複合・文章題】log₁₀2=0.301とするとき、2^10の桁数を求めよ（常用対数の整数部分を使う）",
+          "back": "4桁",
+          "kaisetsu": "sugaku2bcz-kaisetsu-01.html#sugaku2bcz0023"
+        },
+        {
+          "n": 1097,
+          "front": "【複合・文章題】log₁₀2=0.301とするとき、2^50の桁数を求めよ（常用対数の整数部分を使う）",
+          "back": "16桁",
+          "kaisetsu": "sugaku2bcz-kaisetsu-01.html#sugaku2bcz0024"
+        },
+        {
+          "n": 1098,
+          "front": "【複合・文章題】曲線y=1x²+0x上の点x=2における接線の方程式を求めよ",
+          "back": "y=4x-4",
+          "kaisetsu": "sugaku2bcz-kaisetsu-01.html#sugaku2bcz0025"
+        },
+        {
+          "n": 1099,
+          "front": "【複合・文章題】曲線y=2x²+1x上の点x=1における接線の方程式を求めよ",
+          "back": "y=5x-2",
+          "kaisetsu": "sugaku2bcz-kaisetsu-01.html#sugaku2bcz0026"
+        },
+        {
+          "n": 1100,
+          "front": "【複合・文章題】曲線y=1x²-3x上の点x=2における接線の方程式を求めよ",
+          "back": "y=1x-4",
+          "kaisetsu": "sugaku2bcz-kaisetsu-01.html#sugaku2bcz0027"
+        },
+        {
+          "n": 1101,
+          "front": "【複合・文章題】曲線y=3x²+0x上の点x=1における接線の方程式を求めよ",
+          "back": "y=6x-3",
+          "kaisetsu": "sugaku2bcz-kaisetsu-01.html#sugaku2bcz0028"
+        },
+        {
+          "n": 1102,
+          "front": "【複合・文章題】f(x)=x³-3xの極大値と極小値を取るxと、その値を求めよ",
+          "back": "x=-1で極大値2、x=1で極小値-2",
+          "kaisetsu": "sugaku2bcz-kaisetsu-01.html#sugaku2bcz0029"
+        },
+        {
+          "n": 1103,
+          "front": "【複合・文章題】f(x)=x³-12xの極大値と極小値を取るxと、その値を求めよ",
+          "back": "x=-2で極大値16、x=2で極小値-16",
+          "kaisetsu": "sugaku2bcz-kaisetsu-01.html#sugaku2bcz0030"
+        },
+        {
+          "n": 1104,
+          "front": "【複合・文章題】f(x)=x³-27xの極大値と極小値を取るxと、その値を求めよ",
+          "back": "x=-3で極大値54、x=3で極小値-54",
+          "kaisetsu": "sugaku2bcz-kaisetsu-02.html#sugaku2bcz0031"
+        },
+        {
+          "n": 1105,
+          "front": "【複合・文章題】f(x)=x³-48xの極大値と極小値を取るxと、その値を求めよ",
+          "back": "x=-4で極大値128、x=4で極小値-128",
+          "kaisetsu": "sugaku2bcz-kaisetsu-02.html#sugaku2bcz0032"
+        },
+        {
+          "n": 1106,
+          "front": "【複合・文章題】放物線y=-(x+0)(x-2)とx軸で囲まれた部分の面積を求めよ",
+          "back": "4/3",
+          "kaisetsu": "sugaku2bcz-kaisetsu-02.html#sugaku2bcz0033"
+        },
+        {
+          "n": 1107,
+          "front": "【複合・文章題】放物線y=-(x-1)(x-3)とx軸で囲まれた部分の面積を求めよ",
+          "back": "4/3",
+          "kaisetsu": "sugaku2bcz-kaisetsu-02.html#sugaku2bcz0034"
+        },
+        {
+          "n": 1108,
+          "front": "【複合・文章題】放物線y=-(x+1)(x-1)とx軸で囲まれた部分の面積を求めよ",
+          "back": "4/3",
+          "kaisetsu": "sugaku2bcz-kaisetsu-02.html#sugaku2bcz0035"
+        },
+        {
+          "n": 1109,
+          "front": "【複合・文章題】放物線y=-(x+0)(x-3)とx軸で囲まれた部分の面積を求めよ",
+          "back": "9/2",
+          "kaisetsu": "sugaku2bcz-kaisetsu-02.html#sugaku2bcz0036"
+        },
+        {
+          "n": 1110,
+          "front": "【複合・文章題】∫₀¹ ax dx=2を満たす定数aを求めよ。またそのとき∫₀² ax dxの値を求めよ",
+          "back": "a=4、∫₀²=8",
+          "kaisetsu": "sugaku2bcz-kaisetsu-02.html#sugaku2bcz0037"
+        },
+        {
+          "n": 1111,
+          "front": "【複合・文章題】∫₀¹ ax dx=3を満たす定数aを求めよ。またそのとき∫₀² ax dxの値を求めよ",
+          "back": "a=6、∫₀²=12",
+          "kaisetsu": "sugaku2bcz-kaisetsu-02.html#sugaku2bcz0038"
+        },
+        {
+          "n": 1112,
+          "front": "【複合・文章題】∫₀¹ ax dx=4を満たす定数aを求めよ。またそのとき∫₀² ax dxの値を求めよ",
+          "back": "a=8、∫₀²=16",
+          "kaisetsu": "sugaku2bcz-kaisetsu-02.html#sugaku2bcz0039"
+        },
+        {
+          "n": 1113,
+          "front": "【複合・文章題】∫₀¹ ax dx=6を満たす定数aを求めよ。またそのとき∫₀² ax dxの値を求めよ",
+          "back": "a=12、∫₀²=24",
+          "kaisetsu": "sugaku2bcz-kaisetsu-02.html#sugaku2bcz0040"
+        },
+        {
+          "n": 1114,
+          "front": "【複合・文章題】格子点(x,y)で1≦x≦4、1≦y≦xを満たす点の総数を、xごとに数えて求めよ",
+          "back": "10個",
+          "kaisetsu": "sugaku2bcz-kaisetsu-02.html#sugaku2bcz0041"
+        },
+        {
+          "n": 1115,
+          "front": "【複合・文章題】格子点(x,y)で1≦x≦5、1≦y≦xを満たす点の総数を、xごとに数えて求めよ",
+          "back": "15個",
+          "kaisetsu": "sugaku2bcz-kaisetsu-02.html#sugaku2bcz0042"
+        },
+        {
+          "n": 1116,
+          "front": "【複合・文章題】格子点(x,y)で1≦x≦6、1≦y≦xを満たす点の総数を、xごとに数えて求めよ",
+          "back": "21個",
+          "kaisetsu": "sugaku2bcz-kaisetsu-02.html#sugaku2bcz0043"
+        },
+        {
+          "n": 1117,
+          "front": "【複合・文章題】格子点(x,y)で1≦x≦10、1≦y≦xを満たす点の総数を、xごとに数えて求めよ",
+          "back": "55個",
+          "kaisetsu": "sugaku2bcz-kaisetsu-02.html#sugaku2bcz0044"
+        },
+        {
+          "n": 1118,
+          "front": "【複合・文章題】S=Σ(k=1..3) k・2^k の値を求めよ（ずらして引く方法の結果を確認する）",
+          "back": "34",
+          "kaisetsu": "sugaku2bcz-kaisetsu-02.html#sugaku2bcz0045"
+        },
+        {
+          "n": 1119,
+          "front": "【複合・文章題】S=Σ(k=1..4) k・2^k の値を求めよ（ずらして引く方法の結果を確認する）",
+          "back": "98",
+          "kaisetsu": "sugaku2bcz-kaisetsu-02.html#sugaku2bcz0046"
+        },
+        {
+          "n": 1120,
+          "front": "【複合・文章題】S=Σ(k=1..5) k・2^k の値を求めよ（ずらして引く方法の結果を確認する）",
+          "back": "258",
+          "kaisetsu": "sugaku2bcz-kaisetsu-02.html#sugaku2bcz0047"
+        },
+        {
+          "n": 1121,
+          "front": "【複合・文章題】S=Σ(k=1..6) k・2^k の値を求めよ（ずらして引く方法の結果を確認する）",
+          "back": "642",
+          "kaisetsu": "sugaku2bcz-kaisetsu-02.html#sugaku2bcz0048"
+        },
+        {
+          "n": 1122,
+          "front": "【複合・文章題】a₁=1、a_{n+1}=2a_n+3のとき、a_5を求めよ（特性方程式で等比数列に帰着）",
+          "back": "61",
+          "kaisetsu": "sugaku2bcz-kaisetsu-02.html#sugaku2bcz0049"
+        },
+        {
+          "n": 1123,
+          "front": "【複合・文章題】a₁=1、a_{n+1}=3a_n+2のとき、a_4を求めよ（特性方程式で等比数列に帰着）",
+          "back": "53",
+          "kaisetsu": "sugaku2bcz-kaisetsu-02.html#sugaku2bcz0050"
+        },
+        {
+          "n": 1124,
+          "front": "【複合・文章題】a₁=3、a_{n+1}=2a_n+1のとき、a_6を求めよ（特性方程式で等比数列に帰着）",
+          "back": "127",
+          "kaisetsu": "sugaku2bcz-kaisetsu-02.html#sugaku2bcz0051"
+        },
+        {
+          "n": 1125,
+          "front": "【複合・文章題】a₁=0、a_{n+1}=3a_n+4のとき、a_4を求めよ（特性方程式で等比数列に帰着）",
+          "back": "52",
+          "kaisetsu": "sugaku2bcz-kaisetsu-02.html#sugaku2bcz0052"
+        },
+        {
+          "n": 1126,
+          "front": "【複合・文章題】初項2の等差数列（公差3）と等比数列（公比2）の第5項をそれぞれ求め、どちらが大きいか述べよ",
+          "back": "等差は14、等比は32で等比が大きい",
+          "kaisetsu": "sugaku2bcz-kaisetsu-02.html#sugaku2bcz0053"
+        },
+        {
+          "n": 1127,
+          "front": "【複合・文章題】初項1の等差数列（公差2）と等比数列（公比3）の第4項をそれぞれ求め、どちらが大きいか述べよ",
+          "back": "等差は7、等比は27で等比が大きい",
+          "kaisetsu": "sugaku2bcz-kaisetsu-02.html#sugaku2bcz0054"
+        },
+        {
+          "n": 1128,
+          "front": "【複合・文章題】初項3の等差数列（公差1）と等比数列（公比2）の第6項をそれぞれ求め、どちらが大きいか述べよ",
+          "back": "等差は8、等比は96で等比が大きい",
+          "kaisetsu": "sugaku2bcz-kaisetsu-02.html#sugaku2bcz0055"
+        },
+        {
+          "n": 1129,
+          "front": "【複合・文章題】初項5の等差数列（公差5）と等比数列（公比2）の第4項をそれぞれ求め、どちらが大きいか述べよ",
+          "back": "等差は20、等比は40で等比が大きい",
+          "kaisetsu": "sugaku2bcz-kaisetsu-02.html#sugaku2bcz0056"
+        },
+        {
+          "n": 1130,
+          "front": "【複合・文章題】Xが平均110・標準偏差20の正規分布に従う。P(0≦Z≦3/2)=0.4332（標準正規分布表）が与えられたとき、P(110≦X≦140)を求めよ",
+          "back": "0.4332",
+          "kaisetsu": "sugaku2bcz-kaisetsu-02.html#sugaku2bcz0057"
+        },
+        {
+          "n": 1131,
+          "front": "【複合・文章題】Xが平均50・標準偏差10の正規分布に従う。P(0≦Z≦3/2)=0.4332（標準正規分布表）が与えられたとき、P(50≦X≦65)を求めよ",
+          "back": "0.4332",
+          "kaisetsu": "sugaku2bcz-kaisetsu-02.html#sugaku2bcz0058"
+        },
+        {
+          "n": 1132,
+          "front": "【複合・文章題】Xが平均100・標準偏差15の正規分布に従う。P(0≦Z≦1)=0.3413（標準正規分布表）が与えられたとき、P(85≦X≦100)を求めよ",
+          "back": "0.3413",
+          "kaisetsu": "sugaku2bcz-kaisetsu-02.html#sugaku2bcz0059"
+        },
+        {
+          "n": 1133,
+          "front": "【複合・文章題】Xが平均60・標準偏差12の正規分布に従う。P(0≦Z≦1)=0.3413（標準正規分布表）が与えられたとき、P(60≦X≦72)を求めよ",
+          "back": "0.3413",
+          "kaisetsu": "sugaku2bcz-kaisetsu-02.html#sugaku2bcz0060"
+        },
+        {
+          "n": 1134,
+          "front": "【複合・文章題】成功確率1/2の試行を100回行うとき、成功回数の期待値と分散を求めよ",
+          "back": "期待値50、分散25",
+          "kaisetsu": "sugaku2bcz-kaisetsu-03.html#sugaku2bcz0061"
+        },
+        {
+          "n": 1135,
+          "front": "【複合・文章題】成功確率1/5の試行を50回行うとき、成功回数の期待値と分散を求めよ",
+          "back": "期待値10、分散8",
+          "kaisetsu": "sugaku2bcz-kaisetsu-03.html#sugaku2bcz0062"
+        },
+        {
+          "n": 1136,
+          "front": "【複合・文章題】成功確率3/10の試行を200回行うとき、成功回数の期待値と分散を求めよ",
+          "back": "期待値60、分散42",
+          "kaisetsu": "sugaku2bcz-kaisetsu-03.html#sugaku2bcz0063"
+        },
+        {
+          "n": 1137,
+          "front": "【複合・文章題】成功確率1/4の試行を80回行うとき、成功回数の期待値と分散を求めよ",
+          "back": "期待値20、分散15",
+          "kaisetsu": "sugaku2bcz-kaisetsu-03.html#sugaku2bcz0064"
+        },
+        {
+          "n": 1138,
+          "front": "【複合・文章題】母標準偏差20、95%信頼区間（1.96を用いる）の幅を4以下にするために必要な最小の標本数を求めよ",
+          "back": "385",
+          "kaisetsu": "sugaku2bcz-kaisetsu-03.html#sugaku2bcz0065"
+        },
+        {
+          "n": 1139,
+          "front": "【複合・文章題】母標準偏差10、95%信頼区間（1.96を用いる）の幅を2以下にするために必要な最小の標本数を求めよ",
+          "back": "385",
+          "kaisetsu": "sugaku2bcz-kaisetsu-03.html#sugaku2bcz0066"
+        },
+        {
+          "n": 1140,
+          "front": "【複合・文章題】母標準偏差30、95%信頼区間（1.96を用いる）の幅を6以下にするために必要な最小の標本数を求めよ",
+          "back": "385",
+          "kaisetsu": "sugaku2bcz-kaisetsu-03.html#sugaku2bcz0067"
+        },
+        {
+          "n": 1141,
+          "front": "【複合・文章題】母標準偏差15、95%信頼区間（1.96を用いる）の幅を3以下にするために必要な最小の標本数を求めよ",
+          "back": "385",
+          "kaisetsu": "sugaku2bcz-kaisetsu-03.html#sugaku2bcz0068"
+        },
+        {
+          "n": 1142,
+          "front": "【複合・文章題】母平均110・母標準偏差20と仮定し、標本数100で標本平均106が得られた。標準化した値zを求め、|z|>1.96なら有意水準5%（両側）で仮定を棄却できるか述べよ",
+          "back": "z=-2、棄却できる",
+          "kaisetsu": "sugaku2bcz-kaisetsu-03.html#sugaku2bcz0069"
+        },
+        {
+          "n": 1143,
+          "front": "【複合・文章題】母平均50・母標準偏差10と仮定し、標本数25で標本平均47が得られた。標準化した値zを求め、|z|>1.96なら有意水準5%（両側）で仮定を棄却できるか述べよ",
+          "back": "z=-1.5、棄却できない",
+          "kaisetsu": "sugaku2bcz-kaisetsu-03.html#sugaku2bcz0070"
+        },
+        {
+          "n": 1144,
+          "front": "【複合・文章題】母平均100・母標準偏差15と仮定し、標本数36で標本平均96が得られた。標準化した値zを求め、|z|>1.96なら有意水準5%（両側）で仮定を棄却できるか述べよ",
+          "back": "z=-1.6、棄却できない",
+          "kaisetsu": "sugaku2bcz-kaisetsu-03.html#sugaku2bcz0071"
+        },
+        {
+          "n": 1145,
+          "front": "【複合・文章題】母平均60・母標準偏差12と仮定し、標本数16で標本平均55が得られた。標準化した値zを求め、|z|>1.96なら有意水準5%（両側）で仮定を棄却できるか述べよ",
+          "back": "z=-1.67、棄却できない",
+          "kaisetsu": "sugaku2bcz-kaisetsu-03.html#sugaku2bcz0072"
+        },
+        {
+          "n": 1146,
+          "front": "【複合・文章題】ベクトル(t,2)と(3,-1)が垂直になるtを求めよ（内積=0を使う）",
+          "back": "2/3",
+          "kaisetsu": "sugaku2bcz-kaisetsu-03.html#sugaku2bcz0073"
+        },
+        {
+          "n": 1147,
+          "front": "【複合・文章題】ベクトル(t,3)と(-1,-1)が垂直になるtを求めよ（内積=0を使う）",
+          "back": "-3",
+          "kaisetsu": "sugaku2bcz-kaisetsu-03.html#sugaku2bcz0074"
+        },
+        {
+          "n": 1148,
+          "front": "【複合・文章題】ベクトル(t,4)と(2,-1)が垂直になるtを求めよ（内積=0を使う）",
+          "back": "2",
+          "kaisetsu": "sugaku2bcz-kaisetsu-03.html#sugaku2bcz0075"
+        },
+        {
+          "n": 1149,
+          "front": "【複合・文章題】ベクトル(t,-2)と(5,-1)が垂直になるtを求めよ（内積=0を使う）",
+          "back": "-2/5",
+          "kaisetsu": "sugaku2bcz-kaisetsu-03.html#sugaku2bcz0076"
+        },
+        {
+          "n": 1150,
+          "front": "【複合・文章題】点Pが線分ABを2:1に内分するとき、位置ベクトルpをa,bで表せ。またm=nのときの形も述べよ",
+          "back": "p=(1a+2b)/(2+1)、m=nでは中点(a+b)/2",
+          "kaisetsu": "sugaku2bcz-kaisetsu-03.html#sugaku2bcz0077"
+        },
+        {
+          "n": 1151,
+          "front": "【複合・文章題】点Pが線分ABを3:2に内分するとき、位置ベクトルpをa,bで表せ。またm=nのときの形も述べよ",
+          "back": "p=(2a+3b)/(3+2)、m=nでは中点(a+b)/2",
+          "kaisetsu": "sugaku2bcz-kaisetsu-03.html#sugaku2bcz0078"
+        },
+        {
+          "n": 1152,
+          "front": "【複合・文章題】点Pが線分ABを1:3に内分するとき、位置ベクトルpをa,bで表せ。またm=nのときの形も述べよ",
+          "back": "p=(3a+1b)/(1+3)、m=nでは中点(a+b)/2",
+          "kaisetsu": "sugaku2bcz-kaisetsu-03.html#sugaku2bcz0079"
+        },
+        {
+          "n": 1153,
+          "front": "【複合・文章題】点Pが線分ABを4:1に内分するとき、位置ベクトルpをa,bで表せ。またm=nのときの形も述べよ",
+          "back": "p=(1a+4b)/(4+1)、m=nでは中点(a+b)/2",
+          "kaisetsu": "sugaku2bcz-kaisetsu-03.html#sugaku2bcz0080"
+        },
+        {
+          "n": 1154,
+          "front": "【複合・文章題】空間ベクトル(3,4,z)の大きさが10になる実数zが存在するか。存在すればzを求めよ",
+          "back": "z=±8で存在する",
+          "kaisetsu": "sugaku2bcz-kaisetsu-03.html#sugaku2bcz0081"
+        },
+        {
+          "n": 1155,
+          "front": "【複合・文章題】空間ベクトル(6,8,z)の大きさが15になる実数zが存在するか。存在すればzを求めよ",
+          "back": "z=±11で存在する",
+          "kaisetsu": "sugaku2bcz-kaisetsu-03.html#sugaku2bcz0082"
+        },
+        {
+          "n": 1156,
+          "front": "【複合・文章題】空間ベクトル(5,12,z)の大きさが18になる実数zが存在するか。存在すればzを求めよ",
+          "back": "z=±12で存在する",
+          "kaisetsu": "sugaku2bcz-kaisetsu-03.html#sugaku2bcz0083"
+        },
+        {
+          "n": 1157,
+          "front": "【複合・文章題】空間ベクトル(8,15,z)の大きさが22になる実数zが存在するか。存在すればzを求めよ",
+          "back": "z=±13で存在する",
+          "kaisetsu": "sugaku2bcz-kaisetsu-03.html#sugaku2bcz0084"
+        },
+        {
+          "n": 1158,
+          "front": "【複合・文章題】複素数1+1iにiを掛けた結果と、元の絶対値を求めよ（原点中心の回転として）",
+          "back": "-1+1i、絶対値√2",
+          "kaisetsu": "sugaku2bcz-kaisetsu-03.html#sugaku2bcz0085"
+        },
+        {
+          "n": 1159,
+          "front": "【複合・文章題】複素数2+0iにiを掛けた結果と、元の絶対値を求めよ（原点中心の回転として）",
+          "back": "0+2i、絶対値√4",
+          "kaisetsu": "sugaku2bcz-kaisetsu-03.html#sugaku2bcz0086"
+        },
+        {
+          "n": 1160,
+          "front": "【複合・文章題】複素数0+3iにiを掛けた結果と、元の絶対値を求めよ（原点中心の回転として）",
+          "back": "-3+0i、絶対値√9",
+          "kaisetsu": "sugaku2bcz-kaisetsu-03.html#sugaku2bcz0087"
+        },
+        {
+          "n": 1161,
+          "front": "【複合・文章題】複素数1-1iにiを掛けた結果と、元の絶対値を求めよ（原点中心の回転として）",
+          "back": "1+1i、絶対値√2",
+          "kaisetsu": "sugaku2bcz-kaisetsu-03.html#sugaku2bcz0088"
+        },
+        {
+          "n": 1162,
+          "front": "【複合・文章題】|z-1|=|z+1|を満たす点zの軌跡を求めよ。またz=1iはこの軌跡上にあるか",
+          "back": "虚軸（実部0）、1iは軌跡上にある",
+          "kaisetsu": "sugaku2bcz-kaisetsu-03.html#sugaku2bcz0089"
+        },
+        {
+          "n": 1163,
+          "front": "【複合・文章題】|z-2|=|z+2|を満たす点zの軌跡を求めよ。またz=2iはこの軌跡上にあるか",
+          "back": "虚軸（実部0）、2iは軌跡上にある",
+          "kaisetsu": "sugaku2bcz-kaisetsu-03.html#sugaku2bcz0090"
+        },
+        {
+          "n": 1164,
+          "front": "【複合・文章題】|z-3|=|z+3|を満たす点zの軌跡を求めよ。またz=3iはこの軌跡上にあるか",
+          "back": "虚軸（実部0）、3iは軌跡上にある",
+          "kaisetsu": "sugaku2bcz-kaisetsu-04.html#sugaku2bcz0091"
+        },
+        {
+          "n": 1165,
+          "front": "【複合・文章題】|z-4|=|z+4|を満たす点zの軌跡を求めよ。またz=4iはこの軌跡上にあるか",
+          "back": "虚軸（実部0）、4iは軌跡上にある",
+          "kaisetsu": "sugaku2bcz-kaisetsu-04.html#sugaku2bcz0092"
+        },
+        {
+          "n": 1166,
+          "front": "【複合・文章題】楕円x²/25+y²/9=1の焦点の座標と、長軸・短軸の長さを求めよ",
+          "back": "焦点(±4,0)、長軸10、短軸6",
+          "kaisetsu": "sugaku2bcz-kaisetsu-04.html#sugaku2bcz0093"
+        },
+        {
+          "n": 1167,
+          "front": "【複合・文章題】楕円x²/100+y²/36=1の焦点の座標と、長軸・短軸の長さを求めよ",
+          "back": "焦点(±8,0)、長軸20、短軸12",
+          "kaisetsu": "sugaku2bcz-kaisetsu-04.html#sugaku2bcz0094"
+        },
+        {
+          "n": 1168,
+          "front": "【複合・文章題】楕円x²/169+y²/25=1の焦点の座標と、長軸・短軸の長さを求めよ",
+          "back": "焦点(±12,0)、長軸26、短軸10",
+          "kaisetsu": "sugaku2bcz-kaisetsu-04.html#sugaku2bcz0095"
+        },
+        {
+          "n": 1169,
+          "front": "【複合・文章題】楕円x²/625+y²/49=1の焦点の座標と、長軸・短軸の長さを求めよ",
+          "back": "焦点(±24,0)、長軸50、短軸14",
+          "kaisetsu": "sugaku2bcz-kaisetsu-04.html#sugaku2bcz0096"
+        },
+        {
+          "n": 1170,
+          "front": "【複合・文章題】放物線y²=4xの焦点と準線を求めよ",
+          "back": "焦点(1,0)、準線x=-1",
+          "kaisetsu": "sugaku2bcz-kaisetsu-04.html#sugaku2bcz0097"
+        },
+        {
+          "n": 1171,
+          "front": "【複合・文章題】放物線y²=8xの焦点と準線を求めよ",
+          "back": "焦点(2,0)、準線x=-2",
+          "kaisetsu": "sugaku2bcz-kaisetsu-04.html#sugaku2bcz0098"
+        },
+        {
+          "n": 1172,
+          "front": "【複合・文章題】放物線y²=12xの焦点と準線を求めよ",
+          "back": "焦点(3,0)、準線x=-3",
+          "kaisetsu": "sugaku2bcz-kaisetsu-04.html#sugaku2bcz0099"
+        },
+        {
+          "n": 1173,
+          "front": "【複合・文章題】放物線y²=16xの焦点と準線を求めよ",
+          "back": "焦点(4,0)、準線x=-4",
+          "kaisetsu": "sugaku2bcz-kaisetsu-04.html#sugaku2bcz0100"
+        },
+        {
+          "n": 1174,
+          "front": "【複合・文章題】円x²+y²=25と(x-4)²+y²=9の交点を通る直線の方程式を求めよ（2式を引く）",
+          "back": "x=4",
+          "kaisetsu": "sugaku2bcz-kaisetsu-04.html#sugaku2bcz0101"
+        },
+        {
+          "n": 1175,
+          "front": "【複合・文章題】円x²+y²=100と(x-8)²+y²=36の交点を通る直線の方程式を求めよ（2式を引く）",
+          "back": "x=8",
+          "kaisetsu": "sugaku2bcz-kaisetsu-04.html#sugaku2bcz0102"
+        },
+        {
+          "n": 1176,
+          "front": "【複合・文章題】円x²+y²=169と(x-12)²+y²=25の交点を通る直線の方程式を求めよ（2式を引く）",
+          "back": "x=12",
+          "kaisetsu": "sugaku2bcz-kaisetsu-04.html#sugaku2bcz0103"
+        },
+        {
+          "n": 1177,
+          "front": "【複合・文章題】円x²+y²=25と(x-3)²+y²=16の交点を通る直線の方程式を求めよ（2式を引く）",
+          "back": "x=3",
+          "kaisetsu": "sugaku2bcz-kaisetsu-04.html#sugaku2bcz0104"
+        },
+        {
+          "n": 1178,
+          "front": "【複合・文章題】x≧0,y≧0,x+y≦12の領域で2x+3yの最大値と、そのときの(x,y)を求めよ",
+          "back": "最大値36（x=0,y=12）",
+          "kaisetsu": "sugaku2bcz-kaisetsu-04.html#sugaku2bcz0105"
+        },
+        {
+          "n": 1179,
+          "front": "【複合・文章題】x≧0,y≧0,x+y≦18の領域で3x+2yの最大値と、そのときの(x,y)を求めよ",
+          "back": "最大値54（x=18,y=0）",
+          "kaisetsu": "sugaku2bcz-kaisetsu-04.html#sugaku2bcz0106"
+        },
+        {
+          "n": 1180,
+          "front": "【複合・文章題】x≧0,y≧0,x+y≦20の領域で1x+4yの最大値と、そのときの(x,y)を求めよ",
+          "back": "最大値80（x=0,y=20）",
+          "kaisetsu": "sugaku2bcz-kaisetsu-04.html#sugaku2bcz0107"
+        },
+        {
+          "n": 1181,
+          "front": "【複合・文章題】x≧0,y≧0,x+y≦16の領域で4x+1yの最大値と、そのときの(x,y)を求めよ",
+          "back": "最大値64（x=16,y=0）",
+          "kaisetsu": "sugaku2bcz-kaisetsu-04.html#sugaku2bcz0108"
+        },
+        {
+          "n": 1182,
+          "front": "【複合・文章題】原点から直線3x+4y=10までの距離を求めよ",
+          "back": "2",
+          "kaisetsu": "sugaku2bcz-kaisetsu-04.html#sugaku2bcz0109"
+        },
+        {
+          "n": 1183,
+          "front": "【複合・文章題】原点から直線5x+12y=26までの距離を求めよ",
+          "back": "2",
+          "kaisetsu": "sugaku2bcz-kaisetsu-04.html#sugaku2bcz0110"
+        },
+        {
+          "n": 1184,
+          "front": "【複合・文章題】原点から直線6x+8y=20までの距離を求めよ",
+          "back": "2",
+          "kaisetsu": "sugaku2bcz-kaisetsu-04.html#sugaku2bcz0111"
+        },
+        {
+          "n": 1185,
+          "front": "【複合・文章題】原点から直線8x+15y=34までの距離を求めよ",
+          "back": "2",
+          "kaisetsu": "sugaku2bcz-kaisetsu-04.html#sugaku2bcz0112"
+        },
+        {
+          "n": 1186,
+          "front": "【複合・文章題】∫₀^2 |x-1| dxを求めよ（符号で区間を分ける）",
+          "back": "1",
+          "kaisetsu": "sugaku2bcz-kaisetsu-04.html#sugaku2bcz0113"
+        },
+        {
+          "n": 1187,
+          "front": "【複合・文章題】∫₀^4 |x-2| dxを求めよ（符号で区間を分ける）",
+          "back": "4",
+          "kaisetsu": "sugaku2bcz-kaisetsu-04.html#sugaku2bcz0114"
+        },
+        {
+          "n": 1188,
+          "front": "【複合・文章題】∫₀^6 |x-3| dxを求めよ（符号で区間を分ける）",
+          "back": "9",
+          "kaisetsu": "sugaku2bcz-kaisetsu-04.html#sugaku2bcz0115"
+        },
+        {
+          "n": 1189,
+          "front": "【複合・文章題】∫₀^8 |x-4| dxを求めよ（符号で区間を分ける）",
+          "back": "16",
+          "kaisetsu": "sugaku2bcz-kaisetsu-04.html#sugaku2bcz0116"
+        },
+        {
+          "n": 1190,
+          "front": "【複合・文章題】Σ(k=1..9) 1/(k(k+1))を求めよ（部分分数分解で打ち消す）",
+          "back": "9/10",
+          "kaisetsu": "sugaku2bcz-kaisetsu-04.html#sugaku2bcz0117"
+        },
+        {
+          "n": 1191,
+          "front": "【複合・文章題】Σ(k=1..19) 1/(k(k+1))を求めよ（部分分数分解で打ち消す）",
+          "back": "19/20",
+          "kaisetsu": "sugaku2bcz-kaisetsu-04.html#sugaku2bcz0118"
+        },
+        {
+          "n": 1192,
+          "front": "【複合・文章題】Σ(k=1..29) 1/(k(k+1))を求めよ（部分分数分解で打ち消す）",
+          "back": "29/30",
+          "kaisetsu": "sugaku2bcz-kaisetsu-04.html#sugaku2bcz0119"
+        },
+        {
+          "n": 1193,
+          "front": "【複合・文章題】Σ(k=1..99) 1/(k(k+1))を求めよ（部分分数分解で打ち消す）",
+          "back": "99/100",
+          "kaisetsu": "sugaku2bcz-kaisetsu-04.html#sugaku2bcz0120"
         }
       ]
     },
@@ -95594,6 +102672,660 @@ window.JUKEN_WORDBOOK_DATA = {
           "front": "コンデンサーの蓄積エネルギーの計算：電気容量5μF・電圧40Vのとき",
           "back": "【物理】U＝(1/2)CV²＝0.004J。",
           "kaisetsu": "butsuriy-kaisetsu-08.html#butsuriy0213"
+        },
+        {
+          "n": 1035,
+          "front": "v-tグラフの面積が変位になる理由（符号つき）",
+          "back": "面積は速度×時間の積の和で変位を表す。時間軸より下の面積は負の変位として引く。",
+          "kaisetsu": "butsuriz-kaisetsu-01.html#butsuriz0001"
+        },
+        {
+          "n": 1036,
+          "front": "a-tグラフの面積と速度変化の関係",
+          "back": "a-tグラフの符号つき面積は速度変化Δvに等しい。",
+          "kaisetsu": "butsuriz-kaisetsu-01.html#butsuriz0002"
+        },
+        {
+          "n": 1037,
+          "front": "F-xグラフの面積が仕事になる条件",
+          "back": "力の変位方向成分と変位のグラフの面積が仕事になる。ばねでは三角形の面積(1/2)kx²。",
+          "kaisetsu": "butsuriz-kaisetsu-01.html#butsuriz0003"
+        },
+        {
+          "n": 1038,
+          "front": "x-tグラフの傾きと接線から速度を読む方法",
+          "back": "x-tグラフの接線の傾きがその時刻の速度。曲線では接線を引いて傾きを測る。",
+          "kaisetsu": "butsuriz-kaisetsu-01.html#butsuriz0004"
+        },
+        {
+          "n": 1039,
+          "front": "作用点の異なる3力の合力をモーメントで決める方法",
+          "back": "合力の大きさ・向きはベクトル和、作用線の位置はモーメントの和が等しくなる点で決める。",
+          "kaisetsu": "butsuriz-kaisetsu-01.html#butsuriz0005"
+        },
+        {
+          "n": 1040,
+          "front": "偶力のモーメントが作用点によらない理由",
+          "back": "大きさが等しく逆向きの2力のモーメントは、力の大きさ×力の作用線間の距離で決まり基準点によらない。",
+          "kaisetsu": "butsuriz-kaisetsu-01.html#butsuriz0006"
+        },
+        {
+          "n": 1041,
+          "front": "単振り子で周期を測るとき往復回数を多くとる理由",
+          "back": "全時間を回数で割るため、ストップウォッチの反応誤差が1周期あたりでは小さくなる。",
+          "kaisetsu": "butsuriz-kaisetsu-01.html#butsuriz0007"
+        },
+        {
+          "n": 1042,
+          "front": "単振り子の周期から重力加速度を求める式の変形",
+          "back": "T=2π√(L/g)よりg=4π²L/T²。長さは支点からおもりの重心まで。",
+          "kaisetsu": "butsuriz-kaisetsu-01.html#butsuriz0008"
+        },
+        {
+          "n": 1043,
+          "front": "遠心力が観測者の立場で現れる見かけの力であること",
+          "back": "回転する座標系では、中心向きの向心力とつり合う向きに遠心力mv²/rが現れる。慣性系では実在しない。",
+          "kaisetsu": "butsuriz-kaisetsu-01.html#butsuriz0009"
+        },
+        {
+          "n": 1044,
+          "front": "静止摩擦力が最大値以下で自動調整されること",
+          "back": "静止摩擦力は外力につり合う大きさで働き、最大静止摩擦力μsNを超えると滑り出す。",
+          "kaisetsu": "butsuriz-kaisetsu-01.html#butsuriz0010"
+        },
+        {
+          "n": 1045,
+          "front": "張力が軽い糸の両端で等しくなる理由",
+          "back": "質量の無視できる糸では、両端の力の差がma≒0となり張力は一様になる。",
+          "kaisetsu": "butsuriz-kaisetsu-01.html#butsuriz0011"
+        },
+        {
+          "n": 1046,
+          "front": "重心運動が外力だけで決まること",
+          "back": "重心の運動方程式は全質量×重心加速度＝外力の和。内力は重心運動に影響しない。",
+          "kaisetsu": "butsuriz-kaisetsu-01.html#butsuriz0012"
+        },
+        {
+          "n": 1047,
+          "front": "運動量保存と力学的エネルギー保存が同時に成り立つ条件",
+          "back": "外力の力積が無視でき、かつ非保存力の仕事がなければ両方成り立つ。弾性衝突が代表例。",
+          "kaisetsu": "butsuriz-kaisetsu-01.html#butsuriz0013"
+        },
+        {
+          "n": 1048,
+          "front": "反発係数が相対速度の比で定義されること",
+          "back": "e＝衝突後の相対速度の大きさ÷衝突前の相対速度の大きさ。壁が静止していれば速さの比になる。",
+          "kaisetsu": "butsuriz-kaisetsu-01.html#butsuriz0014"
+        },
+        {
+          "n": 1049,
+          "front": "人工衛星の速さが軌道半径だけで決まる理由",
+          "back": "万有引力が向心力となりv=√(GM/r)。衛星の質量は消える。",
+          "kaisetsu": "butsuriz-kaisetsu-01.html#butsuriz0015"
+        },
+        {
+          "n": 1050,
+          "front": "脱出速度が円軌道速度の√2倍になること",
+          "back": "力学的エネルギー0の条件からv=√(2GM/r)で、同じ半径の円軌道速度の√2倍。",
+          "kaisetsu": "butsuriz-kaisetsu-01.html#butsuriz0016"
+        },
+        {
+          "n": 1051,
+          "front": "P-Vグラフの面積が気体のする仕事になること",
+          "back": "P-Vグラフで曲線の下の面積が気体がした仕事。膨張で正、圧縮で負。",
+          "kaisetsu": "butsuriz-kaisetsu-01.html#butsuriz0017"
+        },
+        {
+          "n": 1052,
+          "front": "定圧変化と定積変化で熱量が異なる理由",
+          "back": "定圧では膨張仕事の分だけ余分に熱が必要で、定圧モル比熱は定積モル比熱より気体定数Rだけ大きい。",
+          "kaisetsu": "butsuriz-kaisetsu-01.html#butsuriz0018"
+        },
+        {
+          "n": 1053,
+          "front": "断熱変化で温度が変わる仕組み",
+          "back": "熱の出入りがないため、気体が仕事をすると内部エネルギーが減って温度が下がる。",
+          "kaisetsu": "butsuriz-kaisetsu-01.html#butsuriz0019"
+        },
+        {
+          "n": 1054,
+          "front": "内部エネルギーが温度だけで決まる理想気体の性質",
+          "back": "理想気体の内部エネルギーは絶対温度のみの関数で、体積や圧力によらない。",
+          "kaisetsu": "butsuriz-kaisetsu-01.html#butsuriz0020"
+        },
+        {
+          "n": 1055,
+          "front": "比熱測定で熱量計の熱容量を補正する理由",
+          "back": "容器や温度計も温まるため、試料だけの熱量収支では比熱を過小・過大に見積もる。",
+          "kaisetsu": "butsuriz-kaisetsu-01.html#butsuriz0021"
+        },
+        {
+          "n": 1056,
+          "front": "波の進行を図示して位相を追う方法",
+          "back": "波形を進行方向へvΔtだけ平行移動させ、各点の変位の変化を読む。",
+          "kaisetsu": "butsuriz-kaisetsu-01.html#butsuriz0022"
+        },
+        {
+          "n": 1057,
+          "front": "波の式y=Asin2π(t/T−x/λ)の読み方",
+          "back": "t/Tの項は時間による位相、x/λの項は位置による位相の遅れを表す。",
+          "kaisetsu": "butsuriz-kaisetsu-01.html#butsuriz0023"
+        },
+        {
+          "n": 1058,
+          "front": "経路差が波長の整数倍で強め合う条件の導き方",
+          "back": "2波の到達時間差が周期の整数倍なら位相がそろい強め合う。経路差＝波長×整数。",
+          "kaisetsu": "butsuriz-kaisetsu-01.html#butsuriz0024"
+        },
+        {
+          "n": 1059,
+          "front": "定常波の腹と節の間隔がλ/4であること",
+          "back": "節から腹までは4分の1波長、腹と腹・節と節の間隔は半波長。",
+          "kaisetsu": "butsuriz-kaisetsu-01.html#butsuriz0025"
+        },
+        {
+          "n": 1060,
+          "front": "うなりの回数から未知の振動数を求める方法",
+          "back": "うなりの回数は2音の振動数の差の絶対値。音叉に蝋を付けて振動数を下げる変化で大小を判定する。",
+          "kaisetsu": "butsuriz-kaisetsu-01.html#butsuriz0026"
+        },
+        {
+          "n": 1061,
+          "front": "ドップラー効果で音源と観測者の運動が非対称な理由",
+          "back": "音源の運動は波長そのものを変え、観測者の運動は波を受ける回数を変えるため式の形が異なる。",
+          "kaisetsu": "butsuriz-kaisetsu-01.html#butsuriz0027"
+        },
+        {
+          "n": 1062,
+          "front": "全反射が起こる入射方向の条件",
+          "back": "屈折率の大きい媒質から小さい媒質へ進み、入射角が臨界角を超えたときだけ全反射する。",
+          "kaisetsu": "butsuriz-kaisetsu-01.html#butsuriz0028"
+        },
+        {
+          "n": 1063,
+          "front": "ヤングの実験で明線間隔が波長に比例すること",
+          "back": "明線間隔Δx=λL/d。波長が長いほど、スクリーンが遠いほど間隔が広がる。",
+          "kaisetsu": "butsuriz-kaisetsu-01.html#butsuriz0029"
+        },
+        {
+          "n": 1064,
+          "front": "レンズの像が実像か虚像かを符号で判定する方法",
+          "back": "レンズの公式1/a+1/b=1/fで、bが正なら反対側の実像、負なら同じ側の虚像。",
+          "kaisetsu": "butsuriz-kaisetsu-01.html#butsuriz0030"
+        },
+        {
+          "n": 1065,
+          "front": "電場と電位の違いを仕事で説明する方法",
+          "back": "電場は単位電荷あたりの力、電位は単位電荷あたりの位置エネルギー。電場は電位の傾きの逆向き。",
+          "kaisetsu": "butsuriz-kaisetsu-02.html#butsuriz0031"
+        },
+        {
+          "n": 1066,
+          "front": "コンデンサーに誘電体を入れるとき電池接続の有無で結論が変わること",
+          "back": "電池接続時は電圧一定で電荷が増え、切断時は電荷一定で電圧が下がる。容量はいずれも増える。",
+          "kaisetsu": "butsuriz-kaisetsu-02.html#butsuriz0032"
+        },
+        {
+          "n": 1067,
+          "front": "レンツの法則で誘導電流の向きを決める手順",
+          "back": "磁束の変化を妨げる向きに磁場を作るよう、誘導電流の向きを右ねじの法則で決める。",
+          "kaisetsu": "butsuriz-kaisetsu-02.html#butsuriz0033"
+        },
+        {
+          "n": 1068,
+          "front": "導体棒の電磁誘導で起電力がBlvになる理由",
+          "back": "磁場中を動く導体内の電荷がローレンツ力を受け、棒の両端に電荷が偏って電位差Blvが生じる。",
+          "kaisetsu": "butsuriz-kaisetsu-02.html#butsuriz0034"
+        },
+        {
+          "n": 1069,
+          "front": "コイルを含む回路で電流が急に変われない理由",
+          "back": "自己誘導により、電流の変化を妨げる向きに誘導起電力が生じるため電流は連続的に変化する。",
+          "kaisetsu": "butsuriz-kaisetsu-02.html#butsuriz0035"
+        },
+        {
+          "n": 1070,
+          "front": "コイル回路の電流-時間グラフから時定数を読む方法",
+          "back": "電流が最終値の約63%に達する時間が時定数L/Rの目安になる。",
+          "kaisetsu": "butsuriz-kaisetsu-02.html#butsuriz0036"
+        },
+        {
+          "n": 1071,
+          "front": "交流の実効値が直流換算の値であること",
+          "back": "実効値は、同じ抵抗で同じ平均電力を生じる直流の値で、最大値を√2で割ったもの。",
+          "kaisetsu": "butsuriz-kaisetsu-02.html#butsuriz0037"
+        },
+        {
+          "n": 1072,
+          "front": "変圧器で電圧と電流が逆向きに変わる理由",
+          "back": "電力がほぼ保存されるため、電圧を上げると電流は下がる。巻数比が電圧比になる。",
+          "kaisetsu": "butsuriz-kaisetsu-02.html#butsuriz0038"
+        },
+        {
+          "n": 1073,
+          "front": "スマートフォンの磁場センサーで磁場を測る注意点",
+          "back": "センサーは3軸成分を測るため、向きを変えると各成分が変わるが大きさはほぼ一定になる。",
+          "kaisetsu": "butsuriz-kaisetsu-02.html#butsuriz0039"
+        },
+        {
+          "n": 1074,
+          "front": "ローレンツ力が仕事をしない理由",
+          "back": "ローレンツ力は常に速度に垂直なため、速さは変えず向きだけを変える。",
+          "kaisetsu": "butsuriz-kaisetsu-02.html#butsuriz0040"
+        },
+        {
+          "n": 1075,
+          "front": "光電効果で光の強さと振動数の役割が分かれること",
+          "back": "振動数が限界以下では光を強くしても電子は飛び出さず、振動数が高いほど電子の最大運動エネルギーが大きい。",
+          "kaisetsu": "butsuriz-kaisetsu-02.html#butsuriz0041"
+        },
+        {
+          "n": 1076,
+          "front": "ブラッグ反射で物質波の波長を測る仕組み",
+          "back": "結晶面で反射した物質波が、経路差が波長の整数倍のときに強め合うことから波長を求める。",
+          "kaisetsu": "butsuriz-kaisetsu-02.html#butsuriz0042"
+        },
+        {
+          "n": 1077,
+          "front": "ボーア模型でスペクトル線が離散的になる理由",
+          "back": "電子のエネルギー準位が飛び飛びのため、準位間の差に等しいエネルギーの光子だけが放出・吸収される。",
+          "kaisetsu": "butsuriz-kaisetsu-02.html#butsuriz0043"
+        },
+        {
+          "n": 1078,
+          "front": "半減期が確率的な量であること",
+          "back": "個々の原子核の崩壊時刻は予測できず、多数の原子核の半分が崩壊する時間が半減期。",
+          "kaisetsu": "butsuriz-kaisetsu-02.html#butsuriz0044"
+        },
+        {
+          "n": 1079,
+          "front": "対照実験で変える条件を1つに絞る理由",
+          "back": "条件を複数変えると、結果の変化がどの条件によるものか特定できないため。",
+          "kaisetsu": "butsuriz-kaisetsu-02.html#butsuriz0045"
+        },
+        {
+          "n": 1080,
+          "front": "測定値の平均とばらつきから誤差を評価する方法",
+          "back": "繰り返し測定の平均が代表値、ばらつきの大きさが偶然誤差の目安になる。",
+          "kaisetsu": "butsuriz-kaisetsu-02.html#butsuriz0046"
+        },
+        {
+          "n": 1081,
+          "front": "グラフの直線化で比例関係を確かめる方法",
+          "back": "横軸を二乗や逆数に取り替えて直線になれば、元の関係がその関数形であることが確かめられる。",
+          "kaisetsu": "butsuriz-kaisetsu-02.html#butsuriz0047"
+        },
+        {
+          "n": 1082,
+          "front": "文字式の次元確認で式の誤りを見つける方法",
+          "back": "等式の両辺で単位（次元）が一致しない式は誤り。速度は長さ÷時間、力は質量×長さ÷時間²。",
+          "kaisetsu": "butsuriz-kaisetsu-02.html#butsuriz0048"
+        },
+        {
+          "n": 1083,
+          "front": "仕事率と速度の関係P=Fvの使い方",
+          "back": "一定の力で等速運動するとき仕事率は力×速度。自動車のエンジン出力と最高速度の関係に使う。",
+          "kaisetsu": "butsuriz-kaisetsu-02.html#butsuriz0049"
+        },
+        {
+          "n": 1084,
+          "front": "流体の連続の式とベルヌーイの定理の使い分け",
+          "back": "連続の式は流量保存で流速の比を、ベルヌーイの定理は圧力と流速・高さの関係を与える。",
+          "kaisetsu": "butsuriz-kaisetsu-02.html#butsuriz0050"
+        },
+        {
+          "n": 1085,
+          "front": "熱機関の効率が1にならない理由",
+          "back": "低温熱源へ熱を捨てなければサイクルが回らず、受け取った熱の全部を仕事には変えられない。",
+          "kaisetsu": "butsuriz-kaisetsu-02.html#butsuriz0051"
+        },
+        {
+          "n": 1086,
+          "front": "音の強さが振幅の二乗に比例すること",
+          "back": "波のエネルギーは振幅の二乗に比例し、音の強さ（単位面積あたりのエネルギー）も同様。",
+          "kaisetsu": "butsuriz-kaisetsu-02.html#butsuriz0052"
+        },
+        {
+          "n": 1087,
+          "front": "半導体ダイオードの整流作用の仕組み",
+          "back": "p型とn型の接合では、順方向にだけ電流が流れやすく、交流を直流に変える整流ができる。",
+          "kaisetsu": "butsuriz-kaisetsu-02.html#butsuriz0053"
+        },
+        {
+          "n": 1088,
+          "front": "核反応で質量欠損がエネルギーになること",
+          "back": "原子核の質量は構成粒子の質量の和より小さく、その差が結合エネルギーに相当する。",
+          "kaisetsu": "butsuriz-kaisetsu-02.html#butsuriz0054"
+        },
+        {
+          "n": 1089,
+          "front": "探究実験のv-tグラフの面積の計算：初速度0m/sから10m/sまで4秒で直線的に変化するときの変位",
+          "back": "【物理】台形の面積より変位は20m。",
+          "kaisetsu": "butsuriz-kaisetsu-02.html#butsuriz0055"
+        },
+        {
+          "n": 1090,
+          "front": "探究実験のv-tグラフの面積の計算：初速度2m/sから12m/sまで5秒で直線的に変化するときの変位",
+          "back": "【物理】台形の面積より変位は35m。",
+          "kaisetsu": "butsuriz-kaisetsu-02.html#butsuriz0056"
+        },
+        {
+          "n": 1091,
+          "front": "探究実験のv-tグラフの面積の計算：初速度0m/sから20m/sまで2秒で直線的に変化するときの変位",
+          "back": "【物理】台形の面積より変位は20m。",
+          "kaisetsu": "butsuriz-kaisetsu-02.html#butsuriz0057"
+        },
+        {
+          "n": 1092,
+          "front": "探究実験のv-tグラフの面積の計算：初速度5m/sから15m/sまで6秒で直線的に変化するときの変位",
+          "back": "【物理】台形の面積より変位は60m。",
+          "kaisetsu": "butsuriz-kaisetsu-02.html#butsuriz0058"
+        },
+        {
+          "n": 1093,
+          "front": "探究実験のv-tグラフの面積の計算：初速度10m/sから0m/sまで3秒で直線的に変化するときの変位",
+          "back": "【物理】台形の面積より変位は15m。",
+          "kaisetsu": "butsuriz-kaisetsu-02.html#butsuriz0059"
+        },
+        {
+          "n": 1094,
+          "front": "探究実験のa-tグラフの面積の計算：加速度2m/s²が5秒間一定のときの速度変化",
+          "back": "【物理】面積より速度変化は10m/s。",
+          "kaisetsu": "butsuriz-kaisetsu-02.html#butsuriz0060"
+        },
+        {
+          "n": 1095,
+          "front": "探究実験のa-tグラフの面積の計算：加速度3m/s²が4秒間一定のときの速度変化",
+          "back": "【物理】面積より速度変化は12m/s。",
+          "kaisetsu": "butsuriz-kaisetsu-03.html#butsuriz0061"
+        },
+        {
+          "n": 1096,
+          "front": "探究実験のa-tグラフの面積の計算：加速度-2m/s²が6秒間一定のときの速度変化",
+          "back": "【物理】面積より速度変化は-12m/s。",
+          "kaisetsu": "butsuriz-kaisetsu-03.html#butsuriz0062"
+        },
+        {
+          "n": 1097,
+          "front": "探究実験のa-tグラフの面積の計算：加速度5m/s²が2秒間一定のときの速度変化",
+          "back": "【物理】面積より速度変化は10m/s。",
+          "kaisetsu": "butsuriz-kaisetsu-03.html#butsuriz0063"
+        },
+        {
+          "n": 1098,
+          "front": "探究実験のa-tグラフの面積の計算：加速度0.5m/s²が10秒間一定のときの速度変化",
+          "back": "【物理】面積より速度変化は5m/s。",
+          "kaisetsu": "butsuriz-kaisetsu-03.html#butsuriz0064"
+        },
+        {
+          "n": 1099,
+          "front": "F-xグラフの三角形の面積の計算：力が0から10Nまで直線的に増えながら2m変位するときの仕事",
+          "back": "【物理】三角形の面積より仕事は10J。",
+          "kaisetsu": "butsuriz-kaisetsu-03.html#butsuriz0065"
+        },
+        {
+          "n": 1100,
+          "front": "F-xグラフの三角形の面積の計算：力が0から20Nまで直線的に増えながら0.5m変位するときの仕事",
+          "back": "【物理】三角形の面積より仕事は5J。",
+          "kaisetsu": "butsuriz-kaisetsu-03.html#butsuriz0066"
+        },
+        {
+          "n": 1101,
+          "front": "F-xグラフの三角形の面積の計算：力が0から50Nまで直線的に増えながら0.2m変位するときの仕事",
+          "back": "【物理】三角形の面積より仕事は5J。",
+          "kaisetsu": "butsuriz-kaisetsu-03.html#butsuriz0067"
+        },
+        {
+          "n": 1102,
+          "front": "F-xグラフの三角形の面積の計算：力が0から8Nまで直線的に増えながら3m変位するときの仕事",
+          "back": "【物理】三角形の面積より仕事は12J。",
+          "kaisetsu": "butsuriz-kaisetsu-03.html#butsuriz0068"
+        },
+        {
+          "n": 1103,
+          "front": "F-xグラフの三角形の面積の計算：力が0から100Nまで直線的に増えながら0.1m変位するときの仕事",
+          "back": "【物理】三角形の面積より仕事は5J。",
+          "kaisetsu": "butsuriz-kaisetsu-03.html#butsuriz0069"
+        },
+        {
+          "n": 1104,
+          "front": "P-Vグラフの長方形の面積の計算：圧力100kPa一定で体積が2L増加するとき気体がする仕事",
+          "back": "【物理】仕事は200J。",
+          "kaisetsu": "butsuriz-kaisetsu-03.html#butsuriz0070"
+        },
+        {
+          "n": 1105,
+          "front": "P-Vグラフの長方形の面積の計算：圧力200kPa一定で体積が0.5L増加するとき気体がする仕事",
+          "back": "【物理】仕事は100J。",
+          "kaisetsu": "butsuriz-kaisetsu-03.html#butsuriz0071"
+        },
+        {
+          "n": 1106,
+          "front": "P-Vグラフの長方形の面積の計算：圧力50kPa一定で体積が4L増加するとき気体がする仕事",
+          "back": "【物理】仕事は200J。",
+          "kaisetsu": "butsuriz-kaisetsu-03.html#butsuriz0072"
+        },
+        {
+          "n": 1107,
+          "front": "P-Vグラフの長方形の面積の計算：圧力300kPa一定で体積が1L増加するとき気体がする仕事",
+          "back": "【物理】仕事は300J。",
+          "kaisetsu": "butsuriz-kaisetsu-03.html#butsuriz0073"
+        },
+        {
+          "n": 1108,
+          "front": "P-Vグラフの長方形の面積の計算：圧力150kPa一定で体積が2L増加するとき気体がする仕事",
+          "back": "【物理】仕事は300J。",
+          "kaisetsu": "butsuriz-kaisetsu-03.html#butsuriz0074"
+        },
+        {
+          "n": 1109,
+          "front": "単振り子の周期測定から重力加速度を求める計算：糸の長さ1m・周期2秒の単振り子",
+          "back": "【物理】g＝4π²L/T²≒9.87m/s²。",
+          "kaisetsu": "butsuriz-kaisetsu-03.html#butsuriz0075"
+        },
+        {
+          "n": 1110,
+          "front": "単振り子の周期測定から重力加速度を求める計算：糸の長さ0.25m・周期1秒の単振り子",
+          "back": "【物理】g＝4π²L/T²≒9.87m/s²。",
+          "kaisetsu": "butsuriz-kaisetsu-03.html#butsuriz0076"
+        },
+        {
+          "n": 1111,
+          "front": "単振り子の周期測定から重力加速度を求める計算：糸の長さ4m・周期4秒の単振り子",
+          "back": "【物理】g＝4π²L/T²≒9.87m/s²。",
+          "kaisetsu": "butsuriz-kaisetsu-03.html#butsuriz0077"
+        },
+        {
+          "n": 1112,
+          "front": "単振り子の周期測定から重力加速度を求める計算：糸の長さ2.25m・周期3秒の単振り子",
+          "back": "【物理】g＝4π²L/T²≒9.87m/s²。",
+          "kaisetsu": "butsuriz-kaisetsu-03.html#butsuriz0078"
+        },
+        {
+          "n": 1113,
+          "front": "単振り子の周期測定から重力加速度を求める計算：糸の長さ0.64m・周期1.6秒の単振り子",
+          "back": "【物理】g＝4π²L/T²≒9.87m/s²。",
+          "kaisetsu": "butsuriz-kaisetsu-03.html#butsuriz0079"
+        },
+        {
+          "n": 1114,
+          "front": "レール上の導体棒の誘導起電力の計算：磁束密度0.5T・棒の長さ0.4m・速さ2m/sで垂直に動くとき",
+          "back": "【物理】起電力Blv＝0.4V。",
+          "kaisetsu": "butsuriz-kaisetsu-03.html#butsuriz0080"
+        },
+        {
+          "n": 1115,
+          "front": "レール上の導体棒の誘導起電力の計算：磁束密度1T・棒の長さ0.2m・速さ5m/sで垂直に動くとき",
+          "back": "【物理】起電力Blv＝1V。",
+          "kaisetsu": "butsuriz-kaisetsu-03.html#butsuriz0081"
+        },
+        {
+          "n": 1116,
+          "front": "レール上の導体棒の誘導起電力の計算：磁束密度0.2T・棒の長さ0.5m・速さ10m/sで垂直に動くとき",
+          "back": "【物理】起電力Blv＝1V。",
+          "kaisetsu": "butsuriz-kaisetsu-03.html#butsuriz0082"
+        },
+        {
+          "n": 1117,
+          "front": "レール上の導体棒の誘導起電力の計算：磁束密度2T・棒の長さ0.1m・速さ3m/sで垂直に動くとき",
+          "back": "【物理】起電力Blv＝0.6V。",
+          "kaisetsu": "butsuriz-kaisetsu-03.html#butsuriz0083"
+        },
+        {
+          "n": 1118,
+          "front": "レール上の導体棒の誘導起電力の計算：磁束密度0.1T・棒の長さ1m・速さ4m/sで垂直に動くとき",
+          "back": "【物理】起電力Blv＝0.4V。",
+          "kaisetsu": "butsuriz-kaisetsu-03.html#butsuriz0084"
+        },
+        {
+          "n": 1119,
+          "front": "波の干渉の経路差の計算：経路差2m・波長0.5mのとき波長の何倍か",
+          "back": "【物理】経路差は波長の4倍で、整数倍なので強め合う。",
+          "kaisetsu": "butsuriz-kaisetsu-03.html#butsuriz0085"
+        },
+        {
+          "n": 1120,
+          "front": "波の干渉の経路差の計算：経路差3m・波長1mのとき波長の何倍か",
+          "back": "【物理】経路差は波長の3倍で、整数倍なので強め合う。",
+          "kaisetsu": "butsuriz-kaisetsu-03.html#butsuriz0086"
+        },
+        {
+          "n": 1121,
+          "front": "波の干渉の経路差の計算：経路差1.5m・波長0.5mのとき波長の何倍か",
+          "back": "【物理】経路差は波長の3倍で、整数倍なので強め合う。",
+          "kaisetsu": "butsuriz-kaisetsu-03.html#butsuriz0087"
+        },
+        {
+          "n": 1122,
+          "front": "波の干渉の経路差の計算：経路差4m・波長0.8mのとき波長の何倍か",
+          "back": "【物理】経路差は波長の5倍で、整数倍なので強め合う。",
+          "kaisetsu": "butsuriz-kaisetsu-03.html#butsuriz0088"
+        },
+        {
+          "n": 1123,
+          "front": "波の干渉の経路差の計算：経路差0.75m・波長0.25mのとき波長の何倍か",
+          "back": "【物理】経路差は波長の3倍で、整数倍なので強め合う。",
+          "kaisetsu": "butsuriz-kaisetsu-03.html#butsuriz0089"
+        },
+        {
+          "n": 1124,
+          "front": "うなりの回数の計算（探究実験）：振動数440Hzと442Hzの音を同時に出すとき1秒間のうなり",
+          "back": "【物理】うなりは1秒間に2回。",
+          "kaisetsu": "butsuriz-kaisetsu-03.html#butsuriz0090"
+        },
+        {
+          "n": 1125,
+          "front": "うなりの回数の計算（探究実験）：振動数256Hzと254Hzの音を同時に出すとき1秒間のうなり",
+          "back": "【物理】うなりは1秒間に2回。",
+          "kaisetsu": "butsuriz-kaisetsu-04.html#butsuriz0091"
+        },
+        {
+          "n": 1126,
+          "front": "うなりの回数の計算（探究実験）：振動数1000Hzと1003Hzの音を同時に出すとき1秒間のうなり",
+          "back": "【物理】うなりは1秒間に3回。",
+          "kaisetsu": "butsuriz-kaisetsu-04.html#butsuriz0092"
+        },
+        {
+          "n": 1127,
+          "front": "うなりの回数の計算（探究実験）：振動数512Hzと510Hzの音を同時に出すとき1秒間のうなり",
+          "back": "【物理】うなりは1秒間に2回。",
+          "kaisetsu": "butsuriz-kaisetsu-04.html#butsuriz0093"
+        },
+        {
+          "n": 1128,
+          "front": "うなりの回数の計算（探究実験）：振動数330Hzと335Hzの音を同時に出すとき1秒間のうなり",
+          "back": "【物理】うなりは1秒間に5回。",
+          "kaisetsu": "butsuriz-kaisetsu-04.html#butsuriz0094"
+        },
+        {
+          "n": 1129,
+          "front": "合力の大きさの作図計算：直交する2成分が3Nと4Nの合力",
+          "back": "【物理】合力は√(3²+4²)＝5N。",
+          "kaisetsu": "butsuriz-kaisetsu-04.html#butsuriz0095"
+        },
+        {
+          "n": 1130,
+          "front": "合力の大きさの作図計算：直交する2成分が6Nと8Nの合力",
+          "back": "【物理】合力は√(6²+8²)＝10N。",
+          "kaisetsu": "butsuriz-kaisetsu-04.html#butsuriz0096"
+        },
+        {
+          "n": 1131,
+          "front": "合力の大きさの作図計算：直交する2成分が5Nと12Nの合力",
+          "back": "【物理】合力は√(5²+12²)＝13N。",
+          "kaisetsu": "butsuriz-kaisetsu-04.html#butsuriz0097"
+        },
+        {
+          "n": 1132,
+          "front": "合力の大きさの作図計算：直交する2成分が9Nと12Nの合力",
+          "back": "【物理】合力は√(9²+12²)＝15N。",
+          "kaisetsu": "butsuriz-kaisetsu-04.html#butsuriz0098"
+        },
+        {
+          "n": 1133,
+          "front": "合力の大きさの作図計算：直交する2成分が8Nと15Nの合力",
+          "back": "【物理】合力は√(8²+15²)＝17N。",
+          "kaisetsu": "butsuriz-kaisetsu-04.html#butsuriz0099"
+        },
+        {
+          "n": 1134,
+          "front": "熱機関のサイクルの面積と効率の計算：高温熱源から1000J受け取り低温熱源へ600J捨てる熱機関",
+          "back": "【物理】仕事は400J、熱効率は40%。",
+          "kaisetsu": "butsuriz-kaisetsu-04.html#butsuriz0100"
+        },
+        {
+          "n": 1135,
+          "front": "熱機関のサイクルの面積と効率の計算：高温熱源から500J受け取り低温熱源へ200J捨てる熱機関",
+          "back": "【物理】仕事は300J、熱効率は60%。",
+          "kaisetsu": "butsuriz-kaisetsu-04.html#butsuriz0101"
+        },
+        {
+          "n": 1136,
+          "front": "熱機関のサイクルの面積と効率の計算：高温熱源から2000J受け取り低温熱源へ1500J捨てる熱機関",
+          "back": "【物理】仕事は500J、熱効率は25%。",
+          "kaisetsu": "butsuriz-kaisetsu-04.html#butsuriz0102"
+        },
+        {
+          "n": 1137,
+          "front": "熱機関のサイクルの面積と効率の計算：高温熱源から800J受け取り低温熱源へ500J捨てる熱機関",
+          "back": "【物理】仕事は300J、熱効率は37.5%。",
+          "kaisetsu": "butsuriz-kaisetsu-04.html#butsuriz0103"
+        },
+        {
+          "n": 1138,
+          "front": "熱機関のサイクルの面積と効率の計算：高温熱源から1200J受け取り低温熱源へ900J捨てる熱機関",
+          "back": "【物理】仕事は300J、熱効率は25%。",
+          "kaisetsu": "butsuriz-kaisetsu-04.html#butsuriz0104"
+        },
+        {
+          "n": 1139,
+          "front": "光子のエネルギーの計算（hc=1240eV·nm）：波長400nmの光子",
+          "back": "【物理】E＝hc/λ≒3.10eV。",
+          "kaisetsu": "butsuriz-kaisetsu-04.html#butsuriz0105"
+        },
+        {
+          "n": 1140,
+          "front": "光子のエネルギーの計算（hc=1240eV·nm）：波長500nmの光子",
+          "back": "【物理】E＝hc/λ≒2.48eV。",
+          "kaisetsu": "butsuriz-kaisetsu-04.html#butsuriz0106"
+        },
+        {
+          "n": 1141,
+          "front": "光子のエネルギーの計算（hc=1240eV·nm）：波長600nmの光子",
+          "back": "【物理】E＝hc/λ≒2.07eV。",
+          "kaisetsu": "butsuriz-kaisetsu-04.html#butsuriz0107"
+        },
+        {
+          "n": 1142,
+          "front": "光子のエネルギーの計算（hc=1240eV·nm）：波長700nmの光子",
+          "back": "【物理】E＝hc/λ≒1.77eV。",
+          "kaisetsu": "butsuriz-kaisetsu-04.html#butsuriz0108"
+        },
+        {
+          "n": 1143,
+          "front": "光子のエネルギーの計算（hc=1240eV·nm）：波長450nmの光子",
+          "back": "【物理】E＝hc/λ≒2.76eV。",
+          "kaisetsu": "butsuriz-kaisetsu-04.html#butsuriz0109"
         }
       ]
     },
@@ -101811,6 +109543,660 @@ window.JUKEN_WORDBOOK_DATA = {
           "front": "同位体の存在比と原子量の計算：質量数107が52%・質量数109が48%の元素",
           "back": "【化学】原子量＝(107×52＋109×48)/100≒108。",
           "kaisetsu": "kagakuy-kaisetsu-08.html#kagakuy0214"
+        },
+        {
+          "n": 1036,
+          "front": "六方最密構造の断面図から原子の並びを読む方法",
+          "back": "【化学】六方最密構造はABAB…の積み重なりで、配位数は12。断面の切り方で見える原子数が変わる。",
+          "kaisetsu": "kagakuz-kaisetsu-01.html#kagakuz0001"
+        },
+        {
+          "n": 1037,
+          "front": "体心立方と面心立方の配位数と充填率の違い",
+          "back": "【化学】体心立方は配位数8・充填率約68%、面心立方は配位数12・充填率約74%。",
+          "kaisetsu": "kagakuz-kaisetsu-01.html#kagakuz0002"
+        },
+        {
+          "n": 1038,
+          "front": "コロイドの凝析と塩析の違い",
+          "back": "【化学】疎水コロイドは少量の電解質で沈殿する凝析、親水コロイドは多量の電解質で沈殿する塩析が起こる。",
+          "kaisetsu": "kagakuz-kaisetsu-01.html#kagakuz0003"
+        },
+        {
+          "n": 1039,
+          "front": "透析でコロイドと低分子を分ける仕組み",
+          "back": "【化学】半透膜は水や低分子イオンを通すが、大きなコロイド粒子は通さないため分離できる。",
+          "kaisetsu": "kagakuz-kaisetsu-01.html#kagakuz0004"
+        },
+        {
+          "n": 1040,
+          "front": "緩衝液がpHを保つ仕組み",
+          "back": "【化学】弱酸とその塩の混合溶液では、加えた酸・塩基を電離平衡の移動で吸収しpH変化を小さくする。",
+          "kaisetsu": "kagakuz-kaisetsu-01.html#kagakuz0005"
+        },
+        {
+          "n": 1041,
+          "front": "溶解度積で金属イオンを分離する条件の決め方",
+          "back": "【化学】イオン積が溶解度積を超えると沈殿する。pHを調整して硫化物などの溶解度の差で分離する。",
+          "kaisetsu": "kagakuz-kaisetsu-01.html#kagakuz0006"
+        },
+        {
+          "n": 1042,
+          "front": "エンタルピー変化の符号と発熱・吸熱の対応",
+          "back": "【化学】エンタルピー変化ΔHが負なら発熱、正なら吸熱。生成エンタルピーから反応エンタルピーを計算する。",
+          "kaisetsu": "kagakuz-kaisetsu-01.html#kagakuz0007"
+        },
+        {
+          "n": 1043,
+          "front": "反応速度式の次数を実験データから決める方法",
+          "back": "【化学】濃度を変えたときの初速度の比から、各物質についての次数を決める。",
+          "kaisetsu": "kagakuz-kaisetsu-01.html#kagakuz0008"
+        },
+        {
+          "n": 1044,
+          "front": "活性化エネルギーと触媒の関係をエネルギー図で読む方法",
+          "back": "【化学】触媒は活性化エネルギーの低い別経路を与え、正反応も逆反応も速くするが平衡は変えない。",
+          "kaisetsu": "kagakuz-kaisetsu-01.html#kagakuz0009"
+        },
+        {
+          "n": 1045,
+          "front": "気体の発生法と捕集法の組み合わせの選び方",
+          "back": "【化学】水に溶けにくい気体は水上置換、空気より重く水に溶ける気体は下方置換、軽い気体は上方置換で集める。",
+          "kaisetsu": "kagakuz-kaisetsu-01.html#kagakuz0010"
+        },
+        {
+          "n": 1046,
+          "front": "ヨウ素の製造とヨウ素デンプン反応の色の変化",
+          "back": "【化学】ヨウ化物イオンを酸化するとヨウ素が生成し、デンプンと青紫色を呈する。加熱すると色が消え冷やすと戻る。",
+          "kaisetsu": "kagakuz-kaisetsu-01.html#kagakuz0011"
+        },
+        {
+          "n": 1047,
+          "front": "遷移金属化合物の色と酸化数の関係",
+          "back": "【化学】遷移金属イオンは酸化数や配位子によって色が変わり、クロム酸イオンは黄色、二クロム酸イオンは橙色。",
+          "kaisetsu": "kagakuz-kaisetsu-01.html#kagakuz0012"
+        },
+        {
+          "n": 1048,
+          "front": "水ガラスとケイ酸の性質",
+          "back": "【化学】ケイ酸ナトリウムの水溶液が水ガラスで、酸を加えるとケイ酸のゲルが得られ、乾燥するとシリカゲルになる。",
+          "kaisetsu": "kagakuz-kaisetsu-01.html#kagakuz0013"
+        },
+        {
+          "n": 1049,
+          "front": "リンの同素体と燃焼生成物の性質",
+          "back": "【化学】黄リンは自然発火しやすく有毒、赤リンは比較的安定。燃焼で十酸化四リンが生じ水と反応してリン酸になる。",
+          "kaisetsu": "kagakuz-kaisetsu-01.html#kagakuz0014"
+        },
+        {
+          "n": 1050,
+          "front": "バナジウム化合物の酸化数と色の変化",
+          "back": "【化学】バナジウムは複数の酸化数をとり、還元が進むにつれて溶液の色が段階的に変わる。",
+          "kaisetsu": "kagakuz-kaisetsu-01.html#kagakuz0015"
+        },
+        {
+          "n": 1051,
+          "front": "ケイ素半導体とドーピングの仕組み",
+          "back": "【化学】純粋なケイ素に微量の不純物を加えると、電子が余るn型と正孔が余るp型の半導体になる。",
+          "kaisetsu": "kagakuz-kaisetsu-01.html#kagakuz0016"
+        },
+        {
+          "n": 1052,
+          "front": "原油の分留で得られる留分の沸点と用途",
+          "back": "【化学】原油を沸点の違いで分けると、沸点の低い順に石油ガス・ガソリン・灯油・軽油・重油などが得られる。",
+          "kaisetsu": "kagakuz-kaisetsu-01.html#kagakuz0017"
+        },
+        {
+          "n": 1053,
+          "front": "イミド結合の形成とポリイミドの原料の考え方",
+          "back": "【化学】イミド結合は窒素原子が2つのカルボニル基と結合した構造で、酸無水物とジアミンの縮合でポリイミドが得られる。",
+          "kaisetsu": "kagakuz-kaisetsu-01.html#kagakuz0018"
+        },
+        {
+          "n": 1054,
+          "front": "ナイロン6とナイロン66の原料の違い",
+          "back": "【化学】ナイロン6はε-カプロラクタムの開環重合、ナイロン66はアジピン酸とヘキサメチレンジアミンの縮合重合で得られる。",
+          "kaisetsu": "kagakuz-kaisetsu-01.html#kagakuz0019"
+        },
+        {
+          "n": 1055,
+          "front": "アセチレンからビニロン合成までの流れ",
+          "back": "【化学】アセチレンに酢酸を付加して酢酸ビニルとし、重合・けん化を経てポリビニルアルコール、さらにホルムアルデヒドでアセタール化してビニロンになる。",
+          "kaisetsu": "kagakuz-kaisetsu-01.html#kagakuz0020"
+        },
+        {
+          "n": 1056,
+          "front": "エステルの構造決定で加水分解生成物を使う方法",
+          "back": "【化学】エステルを加水分解するとカルボン酸とアルコールに分かれ、それぞれの性質から元の構造を組み立てる。",
+          "kaisetsu": "kagakuz-kaisetsu-01.html#kagakuz0021"
+        },
+        {
+          "n": 1057,
+          "front": "C4H8の異性体を数える方法",
+          "back": "【化学】C4H8にはブテン類3種とシクロブタン・メチルシクロプロパンの環状化合物があり、幾何異性体も含めて数える。",
+          "kaisetsu": "kagakuz-kaisetsu-01.html#kagakuz0022"
+        },
+        {
+          "n": 1058,
+          "front": "フェノール類の合成経路と性質",
+          "back": "【化学】ベンゼンからクメン法などでフェノールが合成される。フェノールは弱酸性で塩化鉄(III)水溶液で紫色を呈する。",
+          "kaisetsu": "kagakuz-kaisetsu-01.html#kagakuz0023"
+        },
+        {
+          "n": 1059,
+          "front": "糖類の還元性と構造の関係",
+          "back": "【化学】グルコースやマルトースは還元性を示すが、スクロースは還元性を示さない。",
+          "kaisetsu": "kagakuz-kaisetsu-01.html#kagakuz0024"
+        },
+        {
+          "n": 1060,
+          "front": "グルタチオンなどペプチドの構造と性質の読み方",
+          "back": "【化学】ペプチドはアミノ酸がペプチド結合でつながったもので、加水分解すると構成アミノ酸が得られる。",
+          "kaisetsu": "kagakuz-kaisetsu-01.html#kagakuz0025"
+        },
+        {
+          "n": 1061,
+          "front": "アミノ酸の等電点とpHによる電荷の変化",
+          "back": "【化学】アミノ酸は酸性では陽イオン、塩基性では陰イオンになり、等電点では電荷の和が0になる。",
+          "kaisetsu": "kagakuz-kaisetsu-01.html#kagakuz0026"
+        },
+        {
+          "n": 1062,
+          "front": "中和滴定で終点を正確に決める操作",
+          "back": "【化学】ビュレットの目盛りは液面のメニスカスの下端で読み、指示薬の変色が消えにくくなった点を終点とする。",
+          "kaisetsu": "kagakuz-kaisetsu-01.html#kagakuz0027"
+        },
+        {
+          "n": 1063,
+          "front": "再結晶で不純物を除く原理と操作",
+          "back": "【化学】温度による溶解度の差を利用し、熱溶液を冷やして目的物質だけを結晶化させる。",
+          "kaisetsu": "kagakuz-kaisetsu-01.html#kagakuz0028"
+        },
+        {
+          "n": 1064,
+          "front": "蒸留と分留の違いと温度計の位置",
+          "back": "【化学】蒸留は沸点差で液体を分け、分留は精留塔で繰り返し気化・凝縮させて分離を高める。温度計は枝管の付け根の高さに置く。",
+          "kaisetsu": "kagakuz-kaisetsu-01.html#kagakuz0029"
+        },
+        {
+          "n": 1065,
+          "front": "気体の捕集で水上置換の体積を補正する理由",
+          "back": "【化学】水上置換で集めた気体には水蒸気が含まれ、分圧の法則で水蒸気圧を差し引いて計算する。",
+          "kaisetsu": "kagakuz-kaisetsu-01.html#kagakuz0030"
+        },
+        {
+          "n": 1066,
+          "front": "海水淡水化に逆浸透が使われる仕組み",
+          "back": "【化学】浸透圧より大きな圧力をかけると、水だけが半透膜を通って塩分と分離される。",
+          "kaisetsu": "kagakuz-kaisetsu-02.html#kagakuz0031"
+        },
+        {
+          "n": 1067,
+          "front": "化学発光と蛍光・りん光の違い",
+          "back": "【化学】化学発光は化学反応のエネルギーで励起状態が生じ発光する。蛍光は光を吸収してすぐ発光する。",
+          "kaisetsu": "kagakuz-kaisetsu-02.html#kagakuz0032"
+        },
+        {
+          "n": 1068,
+          "front": "アルコールロケットの燃焼と気体の膨張",
+          "back": "【化学】アルコールの燃焼で生じた高温の気体が急膨張し、反作用で容器が飛ぶ。燃焼の化学反応式から気体の物質量を見積もる。",
+          "kaisetsu": "kagakuz-kaisetsu-02.html#kagakuz0033"
+        },
+        {
+          "n": 1069,
+          "front": "収率と限界反応物の考え方",
+          "back": "【化学】反応物が余る場合は、少ない方の物質（限界反応物）が生成物の最大量を決める。収率は実際の生成量÷理論量。",
+          "kaisetsu": "kagakuz-kaisetsu-02.html#kagakuz0034"
+        },
+        {
+          "n": 1070,
+          "front": "グラフから反応速度や平衡濃度を読み取る方法",
+          "back": "【化学】濃度-時間グラフの接線の傾きがその時刻の速度、水平になった部分が平衡状態を表す。",
+          "kaisetsu": "kagakuz-kaisetsu-02.html#kagakuz0035"
+        },
+        {
+          "n": 1071,
+          "front": "イオン結晶の融点とイオンの価数・半径の関係",
+          "back": "【化学】イオンの価数が大きく半径が小さいほど静電気的引力が強く、融点が高くなる傾向がある。",
+          "kaisetsu": "kagakuz-kaisetsu-02.html#kagakuz0036"
+        },
+        {
+          "n": 1072,
+          "front": "分子間力の強さと沸点の関係",
+          "back": "【化学】水素結合をもつ物質は分子量の割に沸点が高く、分子量が大きいほど分散力が強く沸点が上がる傾向がある。",
+          "kaisetsu": "kagakuz-kaisetsu-02.html#kagakuz0037"
+        },
+        {
+          "n": 1073,
+          "front": "酸化還元反応を電子の授受で判定する方法",
+          "back": "【化学】酸化数が増えた原子が酸化され、減った原子が還元される。電子の授受の数をそろえて反応式を作る。",
+          "kaisetsu": "kagakuz-kaisetsu-02.html#kagakuz0038"
+        },
+        {
+          "n": 1074,
+          "front": "電池の起電力と電極電位の差の関係",
+          "back": "【化学】電池の起電力は正極と負極の電極電位の差で決まり、イオン化傾向の差が大きいほど大きい傾向がある。",
+          "kaisetsu": "kagakuz-kaisetsu-02.html#kagakuz0039"
+        },
+        {
+          "n": 1075,
+          "front": "電気分解で電極に析出する物質の決め方",
+          "back": "【化学】陰極ではイオン化傾向の小さい金属イオンが析出しやすく、陽極では陰イオンや電極自身が酸化される。",
+          "kaisetsu": "kagakuz-kaisetsu-02.html#kagakuz0040"
+        },
+        {
+          "n": 1076,
+          "front": "鉛蓄電池の充放電と硫酸濃度の変化",
+          "back": "【化学】放電で硫酸が消費されて濃度が下がり、充電で戻る。密度を測ることで充電状態が分かる。",
+          "kaisetsu": "kagakuz-kaisetsu-02.html#kagakuz0041"
+        },
+        {
+          "n": 1077,
+          "front": "燃料電池の反応と効率の考え方",
+          "back": "【化学】水素と酸素を電気化学的に反応させて電気を取り出し、生成物は水のみ。燃焼より効率が高い。",
+          "kaisetsu": "kagakuz-kaisetsu-02.html#kagakuz0042"
+        },
+        {
+          "n": 1078,
+          "front": "塩の加水分解で水溶液が酸性・塩基性になる条件",
+          "back": "【化学】弱酸と強塩基の塩は塩基性、強酸と弱塩基の塩は酸性、強酸と強塩基の塩は中性になる。",
+          "kaisetsu": "kagakuz-kaisetsu-02.html#kagakuz0043"
+        },
+        {
+          "n": 1079,
+          "front": "指示薬の変色域と滴定の組み合わせ",
+          "back": "【化学】強酸と強塩基の滴定ではフェノールフタレインもメチルオレンジも使えるが、弱酸と強塩基ではフェノールフタレインが適する。",
+          "kaisetsu": "kagakuz-kaisetsu-02.html#kagakuz0044"
+        },
+        {
+          "n": 1080,
+          "front": "金属イオンの沈殿の色による判別",
+          "back": "【化学】水酸化物や硫化物の沈殿の色と、過剰の試薬への溶解性で金属イオンを判別する。",
+          "kaisetsu": "kagakuz-kaisetsu-02.html#kagakuz0045"
+        },
+        {
+          "n": 1081,
+          "front": "炎色反応で金属元素を判別する方法",
+          "back": "【化学】ナトリウムは黄色、カリウムは紫色、カルシウムは橙赤色、銅は青緑色の炎色を示す。",
+          "kaisetsu": "kagakuz-kaisetsu-02.html#kagakuz0046"
+        },
+        {
+          "n": 1082,
+          "front": "アルケンへの付加反応とマルコフニコフ則の考え方",
+          "back": "【化学】非対称アルケンへのHX付加では、水素が水素の多い炭素に付く生成物が主になる傾向がある。",
+          "kaisetsu": "kagakuz-kaisetsu-02.html#kagakuz0047"
+        },
+        {
+          "n": 1083,
+          "front": "アルデヒドの酸化と銀鏡反応・フェーリング反応",
+          "back": "【化学】アルデヒドは酸化されやすく、銀鏡反応とフェーリング液の還元で検出できる。ケトンは通常示さない。",
+          "kaisetsu": "kagakuz-kaisetsu-02.html#kagakuz0048"
+        },
+        {
+          "n": 1084,
+          "front": "合成高分子の用途と構造の関係",
+          "back": "【化学】ポリエチレンは包装材、ポリ塩化ビニルは建材、ポリエステルは繊維やボトルに使われる。",
+          "kaisetsu": "kagakuz-kaisetsu-02.html#kagakuz0049"
+        },
+        {
+          "n": 1085,
+          "front": "測定値の有効数字と誤差の扱い方",
+          "back": "【化学】計算結果の有効数字は、最も桁数の少ない測定値に合わせる。平均値とばらつきで信頼性を評価する。",
+          "kaisetsu": "kagakuz-kaisetsu-02.html#kagakuz0050"
+        },
+        {
+          "n": 1086,
+          "front": "同素体と同位体の区別",
+          "back": "【化学】同素体は同じ元素からなる単体で性質が異なるもの、同位体は陽子数が同じで中性子数が異なる原子。",
+          "kaisetsu": "kagakuz-kaisetsu-02.html#kagakuz0051"
+        },
+        {
+          "n": 1087,
+          "front": "周期表の族と典型元素・遷移元素の性質の違い",
+          "back": "【化学】典型元素は族ごとに性質が似て、遷移元素は横方向にも性質が似て複数の酸化数をとる。",
+          "kaisetsu": "kagakuz-kaisetsu-02.html#kagakuz0052"
+        },
+        {
+          "n": 1088,
+          "front": "肥料の三要素と窒素化合物の循環",
+          "back": "【化学】植物の肥料三要素は窒素・リン・カリウム。アンモニアはハーバー・ボッシュ法で合成され肥料の原料になる。",
+          "kaisetsu": "kagakuz-kaisetsu-02.html#kagakuz0053"
+        },
+        {
+          "n": 1089,
+          "front": "温室効果ガスと化学物質の環境影響の評価",
+          "back": "【化学】二酸化炭素やメタンは温室効果をもち、フロンはオゾン層破壊の原因となった。代替物質への置換が進められた。",
+          "kaisetsu": "kagakuz-kaisetsu-02.html#kagakuz0054"
+        },
+        {
+          "n": 1090,
+          "front": "滴定に使う溶液の物質量の計算：濃度0.1mol/L・体積20mLの溶液中の溶質",
+          "back": "【化学】物質量は0.002mol。",
+          "kaisetsu": "kagakuz-kaisetsu-02.html#kagakuz0055"
+        },
+        {
+          "n": 1091,
+          "front": "滴定に使う溶液の物質量の計算：濃度0.2mol/L・体積25mLの溶液中の溶質",
+          "back": "【化学】物質量は0.005mol。",
+          "kaisetsu": "kagakuz-kaisetsu-02.html#kagakuz0056"
+        },
+        {
+          "n": 1092,
+          "front": "滴定に使う溶液の物質量の計算：濃度0.05mol/L・体積40mLの溶液中の溶質",
+          "back": "【化学】物質量は0.002mol。",
+          "kaisetsu": "kagakuz-kaisetsu-02.html#kagakuz0057"
+        },
+        {
+          "n": 1093,
+          "front": "滴定に使う溶液の物質量の計算：濃度0.5mol/L・体積10mLの溶液中の溶質",
+          "back": "【化学】物質量は0.005mol。",
+          "kaisetsu": "kagakuz-kaisetsu-02.html#kagakuz0058"
+        },
+        {
+          "n": 1094,
+          "front": "滴定に使う溶液の物質量の計算：濃度0.01mol/L・体積100mLの溶液中の溶質",
+          "back": "【化学】物質量は0.001mol。",
+          "kaisetsu": "kagakuz-kaisetsu-02.html#kagakuz0059"
+        },
+        {
+          "n": 1095,
+          "front": "肥料成分の物質量換算の計算：質量36g・モル質量18g/molの物質",
+          "back": "【化学】物質量は2mol。",
+          "kaisetsu": "kagakuz-kaisetsu-02.html#kagakuz0060"
+        },
+        {
+          "n": 1096,
+          "front": "肥料成分の物質量換算の計算：質量88g・モル質量44g/molの物質",
+          "back": "【化学】物質量は2mol。",
+          "kaisetsu": "kagakuz-kaisetsu-03.html#kagakuz0061"
+        },
+        {
+          "n": 1097,
+          "front": "肥料成分の物質量換算の計算：質量58.5g・モル質量58.5g/molの物質",
+          "back": "【化学】物質量は1mol。",
+          "kaisetsu": "kagakuz-kaisetsu-03.html#kagakuz0062"
+        },
+        {
+          "n": 1098,
+          "front": "肥料成分の物質量換算の計算：質量180g・モル質量180g/molの物質",
+          "back": "【化学】物質量は1mol。",
+          "kaisetsu": "kagakuz-kaisetsu-03.html#kagakuz0063"
+        },
+        {
+          "n": 1099,
+          "front": "肥料成分の物質量換算の計算：質量4g・モル質量2g/molの物質",
+          "back": "【化学】物質量は2mol。",
+          "kaisetsu": "kagakuz-kaisetsu-03.html#kagakuz0064"
+        },
+        {
+          "n": 1100,
+          "front": "溶解度積とイオン積の比較の計算：イオン濃度が0.01mol/Lと0.01mol/Lのときのイオン積",
+          "back": "【化学】イオン積は1.00e-04（mol/L）²。",
+          "kaisetsu": "kagakuz-kaisetsu-03.html#kagakuz0065"
+        },
+        {
+          "n": 1101,
+          "front": "溶解度積とイオン積の比較の計算：イオン濃度が0.02mol/Lと0.01mol/Lのときのイオン積",
+          "back": "【化学】イオン積は2.00e-04（mol/L）²。",
+          "kaisetsu": "kagakuz-kaisetsu-03.html#kagakuz0066"
+        },
+        {
+          "n": 1102,
+          "front": "溶解度積とイオン積の比較の計算：イオン濃度が0.01mol/Lと0.04mol/Lのときのイオン積",
+          "back": "【化学】イオン積は4.00e-04（mol/L）²。",
+          "kaisetsu": "kagakuz-kaisetsu-03.html#kagakuz0067"
+        },
+        {
+          "n": 1103,
+          "front": "溶解度積とイオン積の比較の計算：イオン濃度が0.03mol/Lと0.03mol/Lのときのイオン積",
+          "back": "【化学】イオン積は9.00e-04（mol/L）²。",
+          "kaisetsu": "kagakuz-kaisetsu-03.html#kagakuz0068"
+        },
+        {
+          "n": 1104,
+          "front": "溶解度積とイオン積の比較の計算：イオン濃度が0.05mol/Lと0.02mol/Lのときのイオン積",
+          "back": "【化学】イオン積は1.00e-03（mol/L）²。",
+          "kaisetsu": "kagakuz-kaisetsu-03.html#kagakuz0069"
+        },
+        {
+          "n": 1105,
+          "front": "緩衝液のpHと水素イオン濃度の計算：pH1の水溶液",
+          "back": "【化学】水素イオン濃度は1e-01mol/L。",
+          "kaisetsu": "kagakuz-kaisetsu-03.html#kagakuz0070"
+        },
+        {
+          "n": 1106,
+          "front": "緩衝液のpHと水素イオン濃度の計算：pH2の水溶液",
+          "back": "【化学】水素イオン濃度は1e-02mol/L。",
+          "kaisetsu": "kagakuz-kaisetsu-03.html#kagakuz0071"
+        },
+        {
+          "n": 1107,
+          "front": "緩衝液のpHと水素イオン濃度の計算：pH3の水溶液",
+          "back": "【化学】水素イオン濃度は1e-03mol/L。",
+          "kaisetsu": "kagakuz-kaisetsu-03.html#kagakuz0072"
+        },
+        {
+          "n": 1108,
+          "front": "緩衝液のpHと水素イオン濃度の計算：pH5の水溶液",
+          "back": "【化学】水素イオン濃度は1e-05mol/L。",
+          "kaisetsu": "kagakuz-kaisetsu-03.html#kagakuz0073"
+        },
+        {
+          "n": 1109,
+          "front": "緩衝液のpHと水素イオン濃度の計算：pH11の水溶液",
+          "back": "【化学】水素イオン濃度は1e-11mol/L。",
+          "kaisetsu": "kagakuz-kaisetsu-03.html#kagakuz0074"
+        },
+        {
+          "n": 1110,
+          "front": "反応速度式の速度定数の計算：初速度2（任意単位）・濃度0.1mol/Lで一次反応のとき",
+          "back": "【化学】速度定数は20（単位は速度の単位÷濃度）。",
+          "kaisetsu": "kagakuz-kaisetsu-03.html#kagakuz0075"
+        },
+        {
+          "n": 1111,
+          "front": "反応速度式の速度定数の計算：初速度4（任意単位）・濃度0.2mol/Lで一次反応のとき",
+          "back": "【化学】速度定数は20（単位は速度の単位÷濃度）。",
+          "kaisetsu": "kagakuz-kaisetsu-03.html#kagakuz0076"
+        },
+        {
+          "n": 1112,
+          "front": "反応速度式の速度定数の計算：初速度1（任意単位）・濃度0.05mol/Lで一次反応のとき",
+          "back": "【化学】速度定数は20（単位は速度の単位÷濃度）。",
+          "kaisetsu": "kagakuz-kaisetsu-03.html#kagakuz0077"
+        },
+        {
+          "n": 1113,
+          "front": "反応速度式の速度定数の計算：初速度8（任意単位）・濃度0.4mol/Lで一次反応のとき",
+          "back": "【化学】速度定数は20（単位は速度の単位÷濃度）。",
+          "kaisetsu": "kagakuz-kaisetsu-03.html#kagakuz0078"
+        },
+        {
+          "n": 1114,
+          "front": "反応速度式の速度定数の計算：初速度0.5（任意単位）・濃度0.1mol/Lで一次反応のとき",
+          "back": "【化学】速度定数は5（単位は速度の単位÷濃度）。",
+          "kaisetsu": "kagakuz-kaisetsu-03.html#kagakuz0079"
+        },
+        {
+          "n": 1115,
+          "front": "合成実験の収率の計算：実際の生成量8g・理論量10gのとき",
+          "back": "【化学】収率は80%。",
+          "kaisetsu": "kagakuz-kaisetsu-03.html#kagakuz0080"
+        },
+        {
+          "n": 1116,
+          "front": "合成実験の収率の計算：実際の生成量45g・理論量50gのとき",
+          "back": "【化学】収率は90%。",
+          "kaisetsu": "kagakuz-kaisetsu-03.html#kagakuz0081"
+        },
+        {
+          "n": 1117,
+          "front": "合成実験の収率の計算：実際の生成量18g・理論量20gのとき",
+          "back": "【化学】収率は90%。",
+          "kaisetsu": "kagakuz-kaisetsu-03.html#kagakuz0082"
+        },
+        {
+          "n": 1118,
+          "front": "合成実験の収率の計算：実際の生成量90g・理論量100gのとき",
+          "back": "【化学】収率は90%。",
+          "kaisetsu": "kagakuz-kaisetsu-03.html#kagakuz0083"
+        },
+        {
+          "n": 1119,
+          "front": "合成実験の収率の計算：実際の生成量3.6g・理論量4gのとき",
+          "back": "【化学】収率は90%。",
+          "kaisetsu": "kagakuz-kaisetsu-03.html#kagakuz0084"
+        },
+        {
+          "n": 1120,
+          "front": "エンタルピー変化と熱量の計算：反応エンタルピー-286kJ/molの反応が2mol分進むとき",
+          "back": "【化学】エンタルピー変化は-572kJで、負なので発熱である。",
+          "kaisetsu": "kagakuz-kaisetsu-03.html#kagakuz0085"
+        },
+        {
+          "n": 1121,
+          "front": "エンタルピー変化と熱量の計算：反応エンタルピー-394kJ/molの反応が1mol分進むとき",
+          "back": "【化学】エンタルピー変化は-394kJで、負なので発熱である。",
+          "kaisetsu": "kagakuz-kaisetsu-03.html#kagakuz0086"
+        },
+        {
+          "n": 1122,
+          "front": "エンタルピー変化と熱量の計算：反応エンタルピー-890kJ/molの反応が0.5mol分進むとき",
+          "back": "【化学】エンタルピー変化は-445kJで、負なので発熱である。",
+          "kaisetsu": "kagakuz-kaisetsu-03.html#kagakuz0087"
+        },
+        {
+          "n": 1123,
+          "front": "エンタルピー変化と熱量の計算：反応エンタルピー-110kJ/molの反応が3mol分進むとき",
+          "back": "【化学】エンタルピー変化は-330kJで、負なので発熱である。",
+          "kaisetsu": "kagakuz-kaisetsu-03.html#kagakuz0088"
+        },
+        {
+          "n": 1124,
+          "front": "エンタルピー変化と熱量の計算：反応エンタルピー-824kJ/molの反応が2mol分進むとき",
+          "back": "【化学】エンタルピー変化は-1648kJで、負なので発熱である。",
+          "kaisetsu": "kagakuz-kaisetsu-03.html#kagakuz0089"
+        },
+        {
+          "n": 1125,
+          "front": "電気分解で流れる電子の物質量の計算：電流1Aを9650秒流す電気分解",
+          "back": "【化学】電子は0.1mol流れる。",
+          "kaisetsu": "kagakuz-kaisetsu-03.html#kagakuz0090"
+        },
+        {
+          "n": 1126,
+          "front": "電気分解で流れる電子の物質量の計算：電流2Aを9650秒流す電気分解",
+          "back": "【化学】電子は0.2mol流れる。",
+          "kaisetsu": "kagakuz-kaisetsu-04.html#kagakuz0091"
+        },
+        {
+          "n": 1127,
+          "front": "電気分解で流れる電子の物質量の計算：電流0.5Aを19300秒流す電気分解",
+          "back": "【化学】電子は0.1mol流れる。",
+          "kaisetsu": "kagakuz-kaisetsu-04.html#kagakuz0092"
+        },
+        {
+          "n": 1128,
+          "front": "電気分解で流れる電子の物質量の計算：電流1Aを19300秒流す電気分解",
+          "back": "【化学】電子は0.2mol流れる。",
+          "kaisetsu": "kagakuz-kaisetsu-04.html#kagakuz0093"
+        },
+        {
+          "n": 1129,
+          "front": "電気分解で流れる電子の物質量の計算：電流2Aを4825秒流す電気分解",
+          "back": "【化学】電子は0.1mol流れる。",
+          "kaisetsu": "kagakuz-kaisetsu-04.html#kagakuz0094"
+        },
+        {
+          "n": 1130,
+          "front": "結晶の単位格子中の原子数の計算：単位格子中の原子数が2個・配位数が8の結晶",
+          "back": "【化学】単位格子中の原子数は2個、配位数は8である。",
+          "kaisetsu": "kagakuz-kaisetsu-04.html#kagakuz0095"
+        },
+        {
+          "n": 1131,
+          "front": "結晶の単位格子中の原子数の計算：単位格子中の原子数が4個・配位数が4の結晶",
+          "back": "【化学】単位格子中の原子数は4個、配位数は4である。",
+          "kaisetsu": "kagakuz-kaisetsu-04.html#kagakuz0096"
+        },
+        {
+          "n": 1132,
+          "front": "結晶の単位格子中の原子数の計算：単位格子中の原子数が1個・配位数が8の結晶",
+          "back": "【化学】単位格子中の原子数は1個、配位数は8である。",
+          "kaisetsu": "kagakuz-kaisetsu-04.html#kagakuz0097"
+        },
+        {
+          "n": 1133,
+          "front": "結晶の単位格子中の原子数の計算：単位格子中の原子数が4個・配位数が8の結晶",
+          "back": "【化学】単位格子中の原子数は4個、配位数は8である。",
+          "kaisetsu": "kagakuz-kaisetsu-04.html#kagakuz0098"
+        },
+        {
+          "n": 1134,
+          "front": "結晶の単位格子中の原子数の計算：単位格子中の原子数が2個・配位数が4の結晶",
+          "back": "【化学】単位格子中の原子数は2個、配位数は4である。",
+          "kaisetsu": "kagakuz-kaisetsu-04.html#kagakuz0099"
+        },
+        {
+          "n": 1135,
+          "front": "気体の体積から質量を求める計算：モル質量16g/molの気体が標準状態で22.4Lあるとき",
+          "back": "【化学】物質量1mol、質量は16g。",
+          "kaisetsu": "kagakuz-kaisetsu-04.html#kagakuz0100"
+        },
+        {
+          "n": 1136,
+          "front": "気体の体積から質量を求める計算：モル質量44g/molの気体が標準状態で22.4Lあるとき",
+          "back": "【化学】物質量1mol、質量は44g。",
+          "kaisetsu": "kagakuz-kaisetsu-04.html#kagakuz0101"
+        },
+        {
+          "n": 1137,
+          "front": "気体の体積から質量を求める計算：モル質量2g/molの気体が標準状態で22.4Lあるとき",
+          "back": "【化学】物質量1mol、質量は2g。",
+          "kaisetsu": "kagakuz-kaisetsu-04.html#kagakuz0102"
+        },
+        {
+          "n": 1138,
+          "front": "気体の体積から質量を求める計算：モル質量32g/molの気体が標準状態で11.2Lあるとき",
+          "back": "【化学】物質量0.5mol、質量は16g。",
+          "kaisetsu": "kagakuz-kaisetsu-04.html#kagakuz0103"
+        },
+        {
+          "n": 1139,
+          "front": "気体の体積から質量を求める計算：モル質量28g/molの気体が標準状態で44.8Lあるとき",
+          "back": "【化学】物質量2mol、質量は56g。",
+          "kaisetsu": "kagakuz-kaisetsu-04.html#kagakuz0104"
+        },
+        {
+          "n": 1140,
+          "front": "弱酸のpH近似の計算：濃度0.1mol/L・電離定数1e-05の弱酸のpH",
+          "back": "【化学】[H⁺]≒√(Ka·C)＝1.00e-03mol/L、pH≒3.0。",
+          "kaisetsu": "kagakuz-kaisetsu-04.html#kagakuz0105"
+        },
+        {
+          "n": 1141,
+          "front": "弱酸のpH近似の計算：濃度0.2mol/L・電離定数1e-05の弱酸のpH",
+          "back": "【化学】[H⁺]≒√(Ka·C)＝1.41e-03mol/L、pH≒2.8。",
+          "kaisetsu": "kagakuz-kaisetsu-04.html#kagakuz0106"
+        },
+        {
+          "n": 1142,
+          "front": "弱酸のpH近似の計算：濃度0.1mol/L・電離定数5e-06の弱酸のpH",
+          "back": "【化学】[H⁺]≒√(Ka·C)＝7.07e-04mol/L、pH≒3.2。",
+          "kaisetsu": "kagakuz-kaisetsu-04.html#kagakuz0107"
+        },
+        {
+          "n": 1143,
+          "front": "弱酸のpH近似の計算：濃度0.4mol/L・電離定数2e-05の弱酸のpH",
+          "back": "【化学】[H⁺]≒√(Ka·C)＝2.83e-03mol/L、pH≒2.5。",
+          "kaisetsu": "kagakuz-kaisetsu-04.html#kagakuz0108"
+        },
+        {
+          "n": 1144,
+          "front": "弱酸のpH近似の計算：濃度0.05mol/L・電離定数5e-06の弱酸のpH",
+          "back": "【化学】[H⁺]≒√(Ka·C)＝5.00e-04mol/L、pH≒3.3。",
+          "kaisetsu": "kagakuz-kaisetsu-04.html#kagakuz0109"
         }
       ]
     },
@@ -108034,6 +116420,654 @@ window.JUKEN_WORDBOOK_DATA = {
           "front": "酵素反応速度と温度の関係の計算：15℃で速度が基準の3倍のときのQ10の目安",
           "back": "【生物】10℃上昇で速度が約2倍になるQ10の目安と比べ、15℃での3倍は温度依存性の表れ。",
           "kaisetsu": "seibutsuy-kaisetsu-08.html#seibutsuy0215"
+        },
+        {
+          "n": 1037,
+          "front": "PTC苦味受容体の遺伝的多型とSNPの読み方",
+          "back": "【生物】苦味を感じるかどうかは受容体遺伝子の1塩基の違い（SNP）による多型で説明でき、味覚の多様性の一例になる。",
+          "kaisetsu": "seibutsuz-kaisetsu-01.html#seibutsuz0001"
+        },
+        {
+          "n": 1038,
+          "front": "ネアンデルタール人との交雑がゲノムに残した証拠",
+          "back": "【生物】現代人のゲノムの一部にネアンデルタール人由来の配列が含まれ、過去の交雑があったことが示される。",
+          "kaisetsu": "seibutsuz-kaisetsu-01.html#seibutsuz0002"
+        },
+        {
+          "n": 1039,
+          "front": "遺伝的浮動が小さい集団で強く働く理由",
+          "back": "【生物】偶然による遺伝子頻度の変化は、集団が小さいほど相対的な影響が大きくなる。",
+          "kaisetsu": "seibutsuz-kaisetsu-01.html#seibutsuz0003"
+        },
+        {
+          "n": 1040,
+          "front": "細胞骨格の種類と役割の区別",
+          "back": "【生物】アクチンフィラメントは細胞の形や運動、微小管は物質輸送や鞭毛・繊毛の運動、中間径フィラメントは強度の維持に関わる。",
+          "kaisetsu": "seibutsuz-kaisetsu-01.html#seibutsuz0004"
+        },
+        {
+          "n": 1041,
+          "front": "軸索輸送で物質が運ばれる仕組み",
+          "back": "【生物】神経細胞では細胞体で作られた物質が微小管上をモータータンパク質によって軸索末端へ運ばれる。",
+          "kaisetsu": "seibutsuz-kaisetsu-01.html#seibutsuz0005"
+        },
+        {
+          "n": 1042,
+          "front": "精子鞭毛運動の仕組み",
+          "back": "【生物】鞭毛内の微小管の滑り運動が屈曲を生み、ATPのエネルギーが使われる。",
+          "kaisetsu": "seibutsuz-kaisetsu-01.html#seibutsuz0006"
+        },
+        {
+          "n": 1043,
+          "front": "ショウジョウバエの前後軸形成の分子機構",
+          "back": "【生物】卵の中で母性因子の濃度勾配ができ、位置情報として体の前後が決まる。",
+          "kaisetsu": "seibutsuz-kaisetsu-01.html#seibutsuz0007"
+        },
+        {
+          "n": 1044,
+          "front": "中胚葉誘導と形成体（オーガナイザー）の働き",
+          "back": "【生物】原口背唇部などの形成体が周囲の細胞に働きかけ、中胚葉や神経管の形成を誘導する。",
+          "kaisetsu": "seibutsuz-kaisetsu-01.html#seibutsuz0008"
+        },
+        {
+          "n": 1045,
+          "front": "エチレンが胚軸の成長に与える影響",
+          "back": "【生物】エチレンは茎の伸長を抑え、太く短い成長を促す。果実の成熟も促進する。",
+          "kaisetsu": "seibutsuz-kaisetsu-01.html#seibutsuz0009"
+        },
+        {
+          "n": 1046,
+          "front": "ガがコウモリの超音波を避ける行動の仕組み",
+          "back": "【生物】ガはコウモリの発する超音波を感知して、落下や旋回などの回避行動をとる。",
+          "kaisetsu": "seibutsuz-kaisetsu-01.html#seibutsuz0010"
+        },
+        {
+          "n": 1047,
+          "front": "マングローブと窒素固定細菌の共生",
+          "back": "【生物】貧栄養の環境では、植物が窒素固定細菌と共生して窒素源を得ることが生存に有利になる。",
+          "kaisetsu": "seibutsuz-kaisetsu-01.html#seibutsuz0011"
+        },
+        {
+          "n": 1048,
+          "front": "林床の光合成速度と呼吸速度を分けて測る方法",
+          "back": "【生物】明所では見かけの光合成速度、暗所では呼吸速度が測れ、真の光合成速度は両者の和になる。",
+          "kaisetsu": "seibutsuz-kaisetsu-01.html#seibutsuz0012"
+        },
+        {
+          "n": 1049,
+          "front": "遺伝子組換え酵母の選抜に栄養要求性を使う方法",
+          "back": "【生物】特定の栄養素を作れない酵母に遺伝子を導入し、その栄養素のない培地で育つ個体を選ぶことで組換え体を選抜できる。",
+          "kaisetsu": "seibutsuz-kaisetsu-01.html#seibutsuz0013"
+        },
+        {
+          "n": 1050,
+          "front": "植物と昆虫の相互作用が共進化を促す仕組み",
+          "back": "【生物】植物の防御物質と昆虫の解毒能力が互いに選択圧となり、特殊化が進むことがある。",
+          "kaisetsu": "seibutsuz-kaisetsu-01.html#seibutsuz0014"
+        },
+        {
+          "n": 1051,
+          "front": "イネの発芽と光周性の関係の読み方",
+          "back": "【生物】発芽や開花は光の長さや暗期の長さに反応し、フィトクロムなどの光受容体が関わる。",
+          "kaisetsu": "seibutsuz-kaisetsu-01.html#seibutsuz0015"
+        },
+        {
+          "n": 1052,
+          "front": "ラッカセイの重力屈性と子房柄の動き",
+          "back": "【生物】受粉後に子房柄が下向きに伸びて地中に入り、莢が地中で成熟する。重力屈性の一例。",
+          "kaisetsu": "seibutsuz-kaisetsu-01.html#seibutsuz0016"
+        },
+        {
+          "n": 1053,
+          "front": "実験結果の表から結論を導くときの対照の役割",
+          "back": "【生物】対照区との比較により、処理の効果と偶然の変動を区別できる。",
+          "kaisetsu": "seibutsuz-kaisetsu-01.html#seibutsuz0017"
+        },
+        {
+          "n": 1054,
+          "front": "グラフの軸と単位を確認してから傾向を読む手順",
+          "back": "【生物】軸の量・単位・目盛りの範囲を確認し、増加・減少・飽和の形を読み取る。",
+          "kaisetsu": "seibutsuz-kaisetsu-01.html#seibutsuz0018"
+        },
+        {
+          "n": 1055,
+          "front": "免疫の記憶とワクチンの仕組み",
+          "back": "【生物】一度感染すると記憶細胞が残り、二度目は速く強く抗体が作られる。ワクチンはこの記憶をあらかじめ作る。",
+          "kaisetsu": "seibutsuz-kaisetsu-01.html#seibutsuz0019"
+        },
+        {
+          "n": 1056,
+          "front": "アレルギーと自己免疫疾患の違い",
+          "back": "【生物】アレルギーは無害な物質への過剰な免疫反応、自己免疫疾患は自己の組織への攻撃である。",
+          "kaisetsu": "seibutsuz-kaisetsu-01.html#seibutsuz0020"
+        },
+        {
+          "n": 1057,
+          "front": "遺伝子発現の調節が細胞の分化を生む仕組み",
+          "back": "【生物】同じゲノムをもつ細胞でも、発現する遺伝子の組み合わせが異なることで形や働きが分化する。",
+          "kaisetsu": "seibutsuz-kaisetsu-01.html#seibutsuz0021"
+        },
+        {
+          "n": 1058,
+          "front": "エピジェネティックな調節の考え方",
+          "back": "【生物】DNAの塩基配列を変えずに、メチル化などで遺伝子の発現状態が変わり、細胞分裂で受け継がれることがある。",
+          "kaisetsu": "seibutsuz-kaisetsu-01.html#seibutsuz0022"
+        },
+        {
+          "n": 1059,
+          "front": "ミトコンドリアと葉緑体の起源を示す証拠",
+          "back": "【生物】独自のDNAと二重膜をもち、原核生物に似たリボソームをもつことが細胞内共生説の証拠になる。",
+          "kaisetsu": "seibutsuz-kaisetsu-01.html#seibutsuz0023"
+        },
+        {
+          "n": 1060,
+          "front": "酵素の基質特異性と活性部位の関係",
+          "back": "【生物】酵素の活性部位の形が基質と合うことで、特定の反応だけを触媒する。",
+          "kaisetsu": "seibutsuz-kaisetsu-01.html#seibutsuz0024"
+        },
+        {
+          "n": 1061,
+          "front": "光合成の電子伝達とATP・NADPHの生成",
+          "back": "【生物】明反応では光エネルギーで水が分解され、電子伝達によりATPとNADPHが作られる。",
+          "kaisetsu": "seibutsuz-kaisetsu-01.html#seibutsuz0025"
+        },
+        {
+          "n": 1062,
+          "front": "呼吸の解糖系・クエン酸回路・電子伝達系の場所",
+          "back": "【生物】解糖系は細胞質基質、クエン酸回路はミトコンドリアのマトリックス、電子伝達系は内膜で行われる。",
+          "kaisetsu": "seibutsuz-kaisetsu-01.html#seibutsuz0026"
+        },
+        {
+          "n": 1063,
+          "front": "腎臓のネフロンで尿が作られる過程",
+          "back": "【生物】糸球体でろ過された原尿から、細尿管で必要な物質と水が再吸収されて尿になる。",
+          "kaisetsu": "seibutsuz-kaisetsu-01.html#seibutsuz0027"
+        },
+        {
+          "n": 1064,
+          "front": "血糖調節におけるインスリンとグルカゴンの拮抗作用",
+          "back": "【生物】血糖値が高いとインスリンが分泌され取り込みと貯蔵を促し、低いとグルカゴンが分解を促す。",
+          "kaisetsu": "seibutsuz-kaisetsu-01.html#seibutsuz0028"
+        },
+        {
+          "n": 1065,
+          "front": "活動時と休息時で自律神経の働きが切り替わる仕組み",
+          "back": "【生物】交感神経は活動時に心拍を上げ消化を抑え、副交感神経は休息時に逆の働きをする。",
+          "kaisetsu": "seibutsuz-kaisetsu-01.html#seibutsuz0029"
+        },
+        {
+          "n": 1066,
+          "front": "眼の網膜で光が神経信号に変わる仕組み",
+          "back": "【生物】視細胞の視物質が光で変化し、神経細胞を通じて信号が脳へ送られる。",
+          "kaisetsu": "seibutsuz-kaisetsu-01.html#seibutsuz0030"
+        },
+        {
+          "n": 1067,
+          "front": "個体群密度の調節と密度効果",
+          "back": "【生物】密度が高くなると競争や病気で死亡率が上がり、個体群の増加が抑えられる。",
+          "kaisetsu": "seibutsuz-kaisetsu-02.html#seibutsuz0031"
+        },
+        {
+          "n": 1068,
+          "front": "生態系の物質循環とエネルギーの流れの違い",
+          "back": "【生物】炭素や窒素などの物質は循環するが、エネルギーは太陽から入り熱として失われ一方向に流れる。",
+          "kaisetsu": "seibutsuz-kaisetsu-02.html#seibutsuz0032"
+        },
+        {
+          "n": 1069,
+          "front": "遷移における先駆種と極相の関係",
+          "back": "【生物】裸地にまず先駆種が入り、土壌や光環境が変わるにつれて種が入れ替わり、安定した極相に近づく。",
+          "kaisetsu": "seibutsuz-kaisetsu-02.html#seibutsuz0033"
+        },
+        {
+          "n": 1070,
+          "front": "自然選択が働くための3条件",
+          "back": "【生物】個体間に変異があり、その変異が遺伝し、生存・繁殖に差が生じることが自然選択の条件になる。",
+          "kaisetsu": "seibutsuz-kaisetsu-02.html#seibutsuz0034"
+        },
+        {
+          "n": 1071,
+          "front": "種分化と生殖的隔離の関係",
+          "back": "【生物】集団が地理的・生態的に隔離されて遺伝的交流が途絶えると、やがて交配できない別種になる。",
+          "kaisetsu": "seibutsuz-kaisetsu-02.html#seibutsuz0035"
+        },
+        {
+          "n": 1072,
+          "front": "伴性遺伝の家系図の読み方",
+          "back": "【生物】X染色体上の劣性遺伝では、男性に表現型が現れやすく、母親から息子へ伝わる型が見られる。",
+          "kaisetsu": "seibutsuz-kaisetsu-02.html#seibutsuz0036"
+        },
+        {
+          "n": 1073,
+          "front": "連鎖と組換え価の求め方",
+          "back": "【生物】同じ染色体上の遺伝子は一緒に伝わりやすいが、交差で組換えが起こる。組換え価は組換え型の割合。",
+          "kaisetsu": "seibutsuz-kaisetsu-02.html#seibutsuz0037"
+        },
+        {
+          "n": 1074,
+          "front": "DNA量のグラフで細胞周期の期を判定する方法",
+          "back": "【生物】S期にDNAが複製されて量が2倍になり、分裂期に分配されて元の量に戻る。",
+          "kaisetsu": "seibutsuz-kaisetsu-02.html#seibutsuz0038"
+        },
+        {
+          "n": 1075,
+          "front": "原形質分離と浸透圧の関係",
+          "back": "【生物】高張液に入れると水が細胞外へ出て原形質が細胞壁から離れる。等張では変化しない。",
+          "kaisetsu": "seibutsuz-kaisetsu-02.html#seibutsuz0039"
+        },
+        {
+          "n": 1076,
+          "front": "体温調節における視床下部の役割",
+          "back": "【生物】視床下部が体温の変化を感知し、発汗・血管の拡張や収縮、ふるえなどで体温を調節する。",
+          "kaisetsu": "seibutsuz-kaisetsu-02.html#seibutsuz0040"
+        },
+        {
+          "n": 1077,
+          "front": "気孔の開閉と孔辺細胞の膨圧の関係",
+          "back": "【生物】孔辺細胞にカリウムイオンが入って水が流入し膨らむと気孔が開き、逆で閉じる。",
+          "kaisetsu": "seibutsuz-kaisetsu-02.html#seibutsuz0041"
+        },
+        {
+          "n": 1078,
+          "front": "オーキシンの極性輸送と屈性",
+          "back": "【生物】オーキシンは茎の先端から基部へ一方向に運ばれ、分布の偏りが光屈性や重力屈性を起こす。",
+          "kaisetsu": "seibutsuz-kaisetsu-02.html#seibutsuz0042"
+        },
+        {
+          "n": 1079,
+          "front": "外来種が生態系に与える影響の評価方法",
+          "back": "【生物】捕食・競争・交雑・病気の持ち込みなど、影響の経路を分けて評価する。",
+          "kaisetsu": "seibutsuz-kaisetsu-02.html#seibutsuz0043"
+        },
+        {
+          "n": 1080,
+          "front": "遺伝子・種・生態系で捉える生物多様性の3レベル",
+          "back": "【生物】遺伝子の多様性・種の多様性・生態系の多様性の3レベルで捉える。",
+          "kaisetsu": "seibutsuz-kaisetsu-02.html#seibutsuz0044"
+        },
+        {
+          "n": 1081,
+          "front": "ゲノム編集と遺伝子組換えの違い",
+          "back": "【生物】遺伝子組換えは外来遺伝子を導入し、ゲノム編集は標的配列を切断して変異を起こす技術。",
+          "kaisetsu": "seibutsuz-kaisetsu-02.html#seibutsuz0045"
+        },
+        {
+          "n": 1082,
+          "front": "iPS細胞と分化の初期化",
+          "back": "【生物】体細胞に特定の因子を導入すると多能性をもつiPS細胞になり、さまざまな細胞へ分化できる。",
+          "kaisetsu": "seibutsuz-kaisetsu-02.html#seibutsuz0046"
+        },
+        {
+          "n": 1083,
+          "front": "血液凝固の仕組みとフィブリン形成",
+          "back": "【生物】傷口で血小板が集まり、凝固因子の連鎖反応でフィブリノーゲンがフィブリンに変わって血栓を作る。",
+          "kaisetsu": "seibutsuz-kaisetsu-02.html#seibutsuz0047"
+        },
+        {
+          "n": 1084,
+          "front": "肝臓の働き（解毒・貯蔵・胆汁生成）",
+          "back": "【生物】肝臓は有害物質の解毒、グリコーゲンの貯蔵、胆汁の生成、尿素の合成など多様な働きをする。",
+          "kaisetsu": "seibutsuz-kaisetsu-02.html#seibutsuz0048"
+        },
+        {
+          "n": 1085,
+          "front": "分子系統樹の読み方と分岐の意味",
+          "back": "【生物】DNAやタンパク質の配列の違いから系統関係を推定し、分岐点は共通祖先を表す。",
+          "kaisetsu": "seibutsuz-kaisetsu-02.html#seibutsuz0049"
+        },
+        {
+          "n": 1086,
+          "front": "窒素循環における硝化・脱窒の役割",
+          "back": "【生物】土壌細菌がアンモニウムイオンを硝酸イオンに変える硝化と、窒素ガスに戻す脱窒が循環を担う。",
+          "kaisetsu": "seibutsuz-kaisetsu-02.html#seibutsuz0050"
+        },
+        {
+          "n": 1087,
+          "front": "標識再捕法の前提条件",
+          "back": "【生物】標識が個体の生存や捕獲されやすさに影響せず、集団への出入りがないことが前提になる。",
+          "kaisetsu": "seibutsuz-kaisetsu-02.html#seibutsuz0051"
+        },
+        {
+          "n": 1088,
+          "front": "コドラート法で植生を調べる方法",
+          "back": "【生物】一定面積の区画を複数設けて種と被度を記録し、全体の植生を推定する。",
+          "kaisetsu": "seibutsuz-kaisetsu-02.html#seibutsuz0052"
+        },
+        {
+          "n": 1089,
+          "front": "ハーディー・ワインベルグ平衡が成り立つ条件",
+          "back": "【生物】集団が大きく、交配がランダムで、選択・突然変異・移入がないとき遺伝子頻度は世代を経ても変わらない。",
+          "kaisetsu": "seibutsuz-kaisetsu-02.html#seibutsuz0053"
+        },
+        {
+          "n": 1090,
+          "front": "ハーディー・ワインベルグ平衡の遺伝子型頻度の計算：対立遺伝子頻度p＝0.6の集団",
+          "back": "【生物】遺伝子型頻度はAA 0.36・Aa 0.48・aa 0.16。",
+          "kaisetsu": "seibutsuz-kaisetsu-02.html#seibutsuz0054"
+        },
+        {
+          "n": 1091,
+          "front": "ハーディー・ワインベルグ平衡の遺伝子型頻度の計算：対立遺伝子頻度p＝0.7の集団",
+          "back": "【生物】遺伝子型頻度はAA 0.49・Aa 0.42・aa 0.09。",
+          "kaisetsu": "seibutsuz-kaisetsu-02.html#seibutsuz0055"
+        },
+        {
+          "n": 1092,
+          "front": "ハーディー・ワインベルグ平衡の遺伝子型頻度の計算：対立遺伝子頻度p＝0.5の集団",
+          "back": "【生物】遺伝子型頻度はAA 0.25・Aa 0.50・aa 0.25。",
+          "kaisetsu": "seibutsuz-kaisetsu-02.html#seibutsuz0056"
+        },
+        {
+          "n": 1093,
+          "front": "ハーディー・ワインベルグ平衡の遺伝子型頻度の計算：対立遺伝子頻度p＝0.8の集団",
+          "back": "【生物】遺伝子型頻度はAA 0.64・Aa 0.32・aa 0.04。",
+          "kaisetsu": "seibutsuz-kaisetsu-02.html#seibutsuz0057"
+        },
+        {
+          "n": 1094,
+          "front": "ハーディー・ワインベルグ平衡の遺伝子型頻度の計算：対立遺伝子頻度p＝0.9の集団",
+          "back": "【生物】遺伝子型頻度はAA 0.81・Aa 0.18・aa 0.01。",
+          "kaisetsu": "seibutsuz-kaisetsu-02.html#seibutsuz0058"
+        },
+        {
+          "n": 1095,
+          "front": "標識再捕法による個体数推定の計算（前提確認つき）：標識50個体を放し、再捕獲100個体中10個体が標識",
+          "back": "【生物】推定個体数は500個体。",
+          "kaisetsu": "seibutsuz-kaisetsu-02.html#seibutsuz0059"
+        },
+        {
+          "n": 1096,
+          "front": "標識再捕法による個体数推定の計算（前提確認つき）：標識100個体を放し、再捕獲200個体中20個体が標識",
+          "back": "【生物】推定個体数は1000個体。",
+          "kaisetsu": "seibutsuz-kaisetsu-02.html#seibutsuz0060"
+        },
+        {
+          "n": 1097,
+          "front": "標識再捕法による個体数推定の計算（前提確認つき）：標識30個体を放し、再捕獲90個体中9個体が標識",
+          "back": "【生物】推定個体数は300個体。",
+          "kaisetsu": "seibutsuz-kaisetsu-03.html#seibutsuz0061"
+        },
+        {
+          "n": 1098,
+          "front": "標識再捕法による個体数推定の計算（前提確認つき）：標識80個体を放し、再捕獲160個体中16個体が標識",
+          "back": "【生物】推定個体数は800個体。",
+          "kaisetsu": "seibutsuz-kaisetsu-03.html#seibutsuz0062"
+        },
+        {
+          "n": 1099,
+          "front": "標識再捕法による個体数推定の計算（前提確認つき）：標識20個体を放し、再捕獲50個体中5個体が標識",
+          "back": "【生物】推定個体数は200個体。",
+          "kaisetsu": "seibutsuz-kaisetsu-03.html#seibutsuz0063"
+        },
+        {
+          "n": 1100,
+          "front": "真の光合成速度の計算：見かけの光合成速度10・呼吸速度2（任意単位）のとき",
+          "back": "【生物】真の光合成速度は12（任意単位）。",
+          "kaisetsu": "seibutsuz-kaisetsu-03.html#seibutsuz0064"
+        },
+        {
+          "n": 1101,
+          "front": "真の光合成速度の計算：見かけの光合成速度15・呼吸速度3（任意単位）のとき",
+          "back": "【生物】真の光合成速度は18（任意単位）。",
+          "kaisetsu": "seibutsuz-kaisetsu-03.html#seibutsuz0065"
+        },
+        {
+          "n": 1102,
+          "front": "真の光合成速度の計算：見かけの光合成速度8・呼吸速度4（任意単位）のとき",
+          "back": "【生物】真の光合成速度は12（任意単位）。",
+          "kaisetsu": "seibutsuz-kaisetsu-03.html#seibutsuz0066"
+        },
+        {
+          "n": 1103,
+          "front": "真の光合成速度の計算：見かけの光合成速度20・呼吸速度5（任意単位）のとき",
+          "back": "【生物】真の光合成速度は25（任意単位）。",
+          "kaisetsu": "seibutsuz-kaisetsu-03.html#seibutsuz0067"
+        },
+        {
+          "n": 1104,
+          "front": "真の光合成速度の計算：見かけの光合成速度12・呼吸速度2（任意単位）のとき",
+          "back": "【生物】真の光合成速度は14（任意単位）。",
+          "kaisetsu": "seibutsuz-kaisetsu-03.html#seibutsuz0068"
+        },
+        {
+          "n": 1105,
+          "front": "組換え価の計算：組換え型が10個体・総数100個体の検定交雑",
+          "back": "【生物】組換え価は10%。",
+          "kaisetsu": "seibutsuz-kaisetsu-03.html#seibutsuz0069"
+        },
+        {
+          "n": 1106,
+          "front": "組換え価の計算：組換え型が25個体・総数100個体の検定交雑",
+          "back": "【生物】組換え価は25%。",
+          "kaisetsu": "seibutsuz-kaisetsu-03.html#seibutsuz0070"
+        },
+        {
+          "n": 1107,
+          "front": "組換え価の計算：組換え型が5個体・総数50個体の検定交雑",
+          "back": "【生物】組換え価は10%。",
+          "kaisetsu": "seibutsuz-kaisetsu-03.html#seibutsuz0071"
+        },
+        {
+          "n": 1108,
+          "front": "組換え価の計算：組換え型が40個体・総数200個体の検定交雑",
+          "back": "【生物】組換え価は20%。",
+          "kaisetsu": "seibutsuz-kaisetsu-03.html#seibutsuz0072"
+        },
+        {
+          "n": 1109,
+          "front": "組換え価の計算：組換え型が15個体・総数60個体の検定交雑",
+          "back": "【生物】組換え価は25%。",
+          "kaisetsu": "seibutsuz-kaisetsu-03.html#seibutsuz0073"
+        },
+        {
+          "n": 1110,
+          "front": "分離比から期待個体数を求める計算：ヘテロ個体同士の交雑で子が100個体",
+          "back": "【生物】顕性形質は約75個体、潜性形質は約25個体が期待される。",
+          "kaisetsu": "seibutsuz-kaisetsu-03.html#seibutsuz0074"
+        },
+        {
+          "n": 1111,
+          "front": "分離比から期待個体数を求める計算：ヘテロ個体同士の交雑で子が200個体",
+          "back": "【生物】顕性形質は約150個体、潜性形質は約50個体が期待される。",
+          "kaisetsu": "seibutsuz-kaisetsu-03.html#seibutsuz0075"
+        },
+        {
+          "n": 1112,
+          "front": "分離比から期待個体数を求める計算：ヘテロ個体同士の交雑で子が400個体",
+          "back": "【生物】顕性形質は約300個体、潜性形質は約100個体が期待される。",
+          "kaisetsu": "seibutsuz-kaisetsu-03.html#seibutsuz0076"
+        },
+        {
+          "n": 1113,
+          "front": "分離比から期待個体数を求める計算：ヘテロ個体同士の交雑で子が80個体",
+          "back": "【生物】顕性形質は約60個体、潜性形質は約20個体が期待される。",
+          "kaisetsu": "seibutsuz-kaisetsu-03.html#seibutsuz0077"
+        },
+        {
+          "n": 1114,
+          "front": "分離比から期待個体数を求める計算：ヘテロ個体同士の交雑で子が160個体",
+          "back": "【生物】顕性形質は約120個体、潜性形質は約40個体が期待される。",
+          "kaisetsu": "seibutsuz-kaisetsu-03.html#seibutsuz0078"
+        },
+        {
+          "n": 1115,
+          "front": "生態系のエネルギー効率の計算（栄養段階）：摂食量1000から生産量100が得られた栄養段階",
+          "back": "【生物】エネルギー効率は10%。",
+          "kaisetsu": "seibutsuz-kaisetsu-03.html#seibutsuz0079"
+        },
+        {
+          "n": 1116,
+          "front": "生態系のエネルギー効率の計算（栄養段階）：摂食量500から生産量50が得られた栄養段階",
+          "back": "【生物】エネルギー効率は10%。",
+          "kaisetsu": "seibutsuz-kaisetsu-03.html#seibutsuz0080"
+        },
+        {
+          "n": 1117,
+          "front": "生態系のエネルギー効率の計算（栄養段階）：摂食量1000から生産量200が得られた栄養段階",
+          "back": "【生物】エネルギー効率は20%。",
+          "kaisetsu": "seibutsuz-kaisetsu-03.html#seibutsuz0081"
+        },
+        {
+          "n": 1118,
+          "front": "生態系のエネルギー効率の計算（栄養段階）：摂食量300から生産量30が得られた栄養段階",
+          "back": "【生物】エネルギー効率は10%。",
+          "kaisetsu": "seibutsuz-kaisetsu-03.html#seibutsuz0082"
+        },
+        {
+          "n": 1119,
+          "front": "生態系のエネルギー効率の計算（栄養段階）：摂食量400から生産量80が得られた栄養段階",
+          "back": "【生物】エネルギー効率は20%。",
+          "kaisetsu": "seibutsuz-kaisetsu-03.html#seibutsuz0083"
+        },
+        {
+          "n": 1120,
+          "front": "細胞周期とDNA量の変化の計算：G1期のDNA量を2とする細胞がS期を終えたとき",
+          "back": "【生物】DNA量は4になる。",
+          "kaisetsu": "seibutsuz-kaisetsu-03.html#seibutsuz0084"
+        },
+        {
+          "n": 1121,
+          "front": "細胞周期とDNA量の変化の計算：G1期のDNA量を4とする細胞がS期を終えたとき",
+          "back": "【生物】DNA量は8になる。",
+          "kaisetsu": "seibutsuz-kaisetsu-03.html#seibutsuz0085"
+        },
+        {
+          "n": 1122,
+          "front": "細胞周期とDNA量の変化の計算：G1期のDNA量を1とする細胞がS期を終えたとき",
+          "back": "【生物】DNA量は2になる。",
+          "kaisetsu": "seibutsuz-kaisetsu-03.html#seibutsuz0086"
+        },
+        {
+          "n": 1123,
+          "front": "細胞周期とDNA量の変化の計算：G1期のDNA量を8とする細胞がS期を終えたとき",
+          "back": "【生物】DNA量は16になる。",
+          "kaisetsu": "seibutsuz-kaisetsu-03.html#seibutsuz0087"
+        },
+        {
+          "n": 1124,
+          "front": "細胞周期とDNA量の変化の計算：G1期のDNA量を6とする細胞がS期を終えたとき",
+          "back": "【生物】DNA量は12になる。",
+          "kaisetsu": "seibutsuz-kaisetsu-03.html#seibutsuz0088"
+        },
+        {
+          "n": 1125,
+          "front": "コドラート法による個体数推定の計算：1m²区画に15個体、全体100m²",
+          "back": "【生物】推定個体数は1500個体。",
+          "kaisetsu": "seibutsuz-kaisetsu-03.html#seibutsuz0089"
+        },
+        {
+          "n": 1126,
+          "front": "コドラート法による個体数推定の計算：4m²区画に40個体、全体200m²",
+          "back": "【生物】推定個体数は2000個体。",
+          "kaisetsu": "seibutsuz-kaisetsu-03.html#seibutsuz0090"
+        },
+        {
+          "n": 1127,
+          "front": "コドラート法による個体数推定の計算：0.5m²区画に8個体、全体50m²",
+          "back": "【生物】推定個体数は800個体。",
+          "kaisetsu": "seibutsuz-kaisetsu-04.html#seibutsuz0091"
+        },
+        {
+          "n": 1128,
+          "front": "コドラート法による個体数推定の計算：2m²区画に30個体、全体80m²",
+          "back": "【生物】推定個体数は1200個体。",
+          "kaisetsu": "seibutsuz-kaisetsu-04.html#seibutsuz0092"
+        },
+        {
+          "n": 1129,
+          "front": "コドラート法による個体数推定の計算：10m²区画に120個体、全体500m²",
+          "back": "【生物】推定個体数は6000個体。",
+          "kaisetsu": "seibutsuz-kaisetsu-04.html#seibutsuz0093"
+        },
+        {
+          "n": 1130,
+          "front": "減数分裂後の染色体数の計算（配偶子）：体細胞の染色体数が46本の生物",
+          "back": "【生物】配偶子の染色体数は23本。",
+          "kaisetsu": "seibutsuz-kaisetsu-04.html#seibutsuz0094"
+        },
+        {
+          "n": 1131,
+          "front": "減数分裂後の染色体数の計算（配偶子）：体細胞の染色体数が20本の生物",
+          "back": "【生物】配偶子の染色体数は10本。",
+          "kaisetsu": "seibutsuz-kaisetsu-04.html#seibutsuz0095"
+        },
+        {
+          "n": 1132,
+          "front": "減数分裂後の染色体数の計算（配偶子）：体細胞の染色体数が8本の生物",
+          "back": "【生物】配偶子の染色体数は4本。",
+          "kaisetsu": "seibutsuz-kaisetsu-04.html#seibutsuz0096"
+        },
+        {
+          "n": 1133,
+          "front": "減数分裂後の染色体数の計算（配偶子）：体細胞の染色体数が14本の生物",
+          "back": "【生物】配偶子の染色体数は7本。",
+          "kaisetsu": "seibutsuz-kaisetsu-04.html#seibutsuz0097"
+        },
+        {
+          "n": 1134,
+          "front": "減数分裂後の染色体数の計算（配偶子）：体細胞の染色体数が38本の生物",
+          "back": "【生物】配偶子の染色体数は19本。",
+          "kaisetsu": "seibutsuz-kaisetsu-04.html#seibutsuz0098"
+        },
+        {
+          "n": 1135,
+          "front": "酵素反応速度と温度の関係の読み取り計算：温度10℃で酵素反応速度が基準の2倍のとき",
+          "back": "【生物】10℃上昇で約2倍になるQ10の目安と比べ、10℃での2倍は温度依存性の表れである。",
+          "kaisetsu": "seibutsuz-kaisetsu-04.html#seibutsuz0099"
+        },
+        {
+          "n": 1136,
+          "front": "酵素反応速度と温度の関係の読み取り計算：温度20℃で酵素反応速度が基準の4倍のとき",
+          "back": "【生物】10℃上昇で約2倍になるQ10の目安と比べ、20℃での4倍は温度依存性の表れである。",
+          "kaisetsu": "seibutsuz-kaisetsu-04.html#seibutsuz0100"
+        },
+        {
+          "n": 1137,
+          "front": "酵素反応速度と温度の関係の読み取り計算：温度0℃で酵素反応速度が基準の1倍のとき",
+          "back": "【生物】10℃上昇で約2倍になるQ10の目安と比べ、0℃での1倍は温度依存性の表れである。",
+          "kaisetsu": "seibutsuz-kaisetsu-04.html#seibutsuz0101"
+        },
+        {
+          "n": 1138,
+          "front": "酵素反応速度と温度の関係の読み取り計算：温度30℃で酵素反応速度が基準の8倍のとき",
+          "back": "【生物】10℃上昇で約2倍になるQ10の目安と比べ、30℃での8倍は温度依存性の表れである。",
+          "kaisetsu": "seibutsuz-kaisetsu-04.html#seibutsuz0102"
+        },
+        {
+          "n": 1139,
+          "front": "酵素反応速度と温度の関係の読み取り計算：温度15℃で酵素反応速度が基準の3倍のとき",
+          "back": "【生物】10℃上昇で約2倍になるQ10の目安と比べ、15℃での3倍は温度依存性の表れである。",
+          "kaisetsu": "seibutsuz-kaisetsu-04.html#seibutsuz0103"
+        },
+        {
+          "n": 1140,
+          "front": "血液型O型の頻度の計算：対立遺伝子頻度がI^A=0.3・i=0.6の集団でO型の頻度",
+          "back": "【生物】O型の頻度は0.6²＝0.36。",
+          "kaisetsu": "seibutsuz-kaisetsu-04.html#seibutsuz0104"
+        },
+        {
+          "n": 1141,
+          "front": "血液型O型の頻度の計算：対立遺伝子頻度がI^A=0.2・i=0.6の集団でO型の頻度",
+          "back": "【生物】O型の頻度は0.6²＝0.36。",
+          "kaisetsu": "seibutsuz-kaisetsu-04.html#seibutsuz0105"
+        },
+        {
+          "n": 1142,
+          "front": "血液型O型の頻度の計算：対立遺伝子頻度がI^A=0.4・i=0.5の集団でO型の頻度",
+          "back": "【生物】O型の頻度は0.5²＝0.25。",
+          "kaisetsu": "seibutsuz-kaisetsu-04.html#seibutsuz0106"
+        },
+        {
+          "n": 1143,
+          "front": "血液型O型の頻度の計算：対立遺伝子頻度がI^A=0.25・i=0.6の集団でO型の頻度",
+          "back": "【生物】O型の頻度は0.6²＝0.36。",
+          "kaisetsu": "seibutsuz-kaisetsu-04.html#seibutsuz0107"
+        },
+        {
+          "n": 1144,
+          "front": "血液型O型の頻度の計算：対立遺伝子頻度がI^A=0.1・i=0.8の集団でO型の頻度",
+          "back": "【生物】O型の頻度は0.8²＝0.64。",
+          "kaisetsu": "seibutsuz-kaisetsu-04.html#seibutsuz0108"
         }
       ]
     },
@@ -114269,6 +123303,648 @@ window.JUKEN_WORDBOOK_DATA = {
           "front": "露点の目安の計算：気温10℃・相対湿度70%の空気を冷やしたとき",
           "back": "【地学】相対湿度70%の空気は、冷やされて飽和に達する露点は約5℃で、この温度まで冷やすと結露が始まる。",
           "kaisetsu": "chigakuy-kaisetsu-08.html#chigakuy0216"
+        },
+        {
+          "n": 1039,
+          "front": "鉱床の成因（マグマ・熱水・堆積）の区別",
+          "back": "【地学】鉱床はマグマの冷却、熱水による沈殿、堆積による濃集など成因が分かれ、産状から推定する。",
+          "kaisetsu": "chigakuz-kaisetsu-01.html#chigakuz0001"
+        },
+        {
+          "n": 1040,
+          "front": "人類の進化と地質年代の対応",
+          "back": "【地学】人類の出現は新生代第四紀の出来事で、氷期・間氷期の気候変動の中で進化が進んだ。",
+          "kaisetsu": "chigakuz-kaisetsu-01.html#chigakuz0002"
+        },
+        {
+          "n": 1041,
+          "front": "地質図から走向を読み取る方法",
+          "back": "【地学】同じ地層境界線上で標高の等しい2点を結ぶ直線の方位が走向になる。等高線との交点を使う。",
+          "kaisetsu": "chigakuz-kaisetsu-01.html#chigakuz0003"
+        },
+        {
+          "n": 1042,
+          "front": "地質図から断層の活動時期を判断する方法",
+          "back": "【地学】断層が切っている地層より新しく、断層を覆う地層より古い時期に活動したと判断する。",
+          "kaisetsu": "chigakuz-kaisetsu-01.html#chigakuz0004"
+        },
+        {
+          "n": 1043,
+          "front": "地衡流が等圧線に沿って流れる理由",
+          "back": "【地学】気圧傾度力とコリオリ力がつり合うと、風や海流は等圧線・等高線にほぼ平行に流れる。",
+          "kaisetsu": "chigakuz-kaisetsu-01.html#chigakuz0005"
+        },
+        {
+          "n": 1044,
+          "front": "恒星の視線速度をスペクトルのずれから求める方法",
+          "back": "【地学】暗線の波長のずれ（ドップラー効果）から、星が近づくか遠ざかるかとその速さを求める。",
+          "kaisetsu": "chigakuz-kaisetsu-01.html#chigakuz0006"
+        },
+        {
+          "n": 1045,
+          "front": "地史をタイムスケールで捉える方法",
+          "back": "【地学】地球の歴史は46億年で、生命の出現や大量絶滅などの事件を地質年代の区分に位置づけて理解する。",
+          "kaisetsu": "chigakuz-kaisetsu-01.html#chigakuz0007"
+        },
+        {
+          "n": 1046,
+          "front": "大気の大循環と貿易風・偏西風の成因",
+          "back": "【地学】赤道で上昇した空気が亜熱帯で下降する循環などが、貿易風や偏西風の帯を作る。",
+          "kaisetsu": "chigakuz-kaisetsu-01.html#chigakuz0008"
+        },
+        {
+          "n": 1047,
+          "front": "写真や観測データから現象を読み取る手順",
+          "back": "【地学】撮影時刻・場所・縮尺・方位を確認し、写っている特徴を既知の現象と対応づける。",
+          "kaisetsu": "chigakuz-kaisetsu-01.html#chigakuz0009"
+        },
+        {
+          "n": 1048,
+          "front": "鉱物の晶出順序を結晶の形から推定する方法",
+          "back": "【地学】自形の結晶は先に晶出し、他形の鉱物は後から隙間を埋めて晶出したと考えられる。",
+          "kaisetsu": "chigakuz-kaisetsu-01.html#chigakuz0010"
+        },
+        {
+          "n": 1049,
+          "front": "震央距離と震源距離の区別",
+          "back": "【地学】震央距離は地表での距離、震源距離は震源までの直線距離で、深さがある分だけ震源距離が長い。",
+          "kaisetsu": "chigakuz-kaisetsu-01.html#chigakuz0011"
+        },
+        {
+          "n": 1050,
+          "front": "走時曲線から震源の深さを求める方法",
+          "back": "【地学】P波とS波の到達時刻の差と走時曲線の形から、震源距離と深さを推定する。",
+          "kaisetsu": "chigakuz-kaisetsu-01.html#chigakuz0012"
+        },
+        {
+          "n": 1051,
+          "front": "地磁気の逆転が海洋底に記録される仕組み",
+          "back": "【地学】海嶺で冷えて固まる玄武岩が当時の地磁気の向きを記録し、縞状の磁気異常として残る。",
+          "kaisetsu": "chigakuz-kaisetsu-01.html#chigakuz0013"
+        },
+        {
+          "n": 1052,
+          "front": "重力異常とアイソスタシーの関係",
+          "back": "【地学】山脈の下では地殻が厚く根を張るため、重力異常の分布から地下構造を推定できる。",
+          "kaisetsu": "chigakuz-kaisetsu-01.html#chigakuz0014"
+        },
+        {
+          "n": 1053,
+          "front": "火山噴出物の種類と噴火様式の関係",
+          "back": "【地学】粘性の低いマグマは溶岩流、粘性の高いマグマは爆発的噴火で火砕物を多く出す。",
+          "kaisetsu": "chigakuz-kaisetsu-01.html#chigakuz0015"
+        },
+        {
+          "n": 1054,
+          "front": "変成岩の種類と変成作用の条件",
+          "back": "【地学】広域変成作用では圧力と温度で鉱物が変わり、接触変成作用ではマグマの熱で周囲が変成する。",
+          "kaisetsu": "chigakuz-kaisetsu-01.html#chigakuz0016"
+        },
+        {
+          "n": 1055,
+          "front": "堆積岩の組織から堆積環境を推定する方法",
+          "back": "【地学】粒径のそろい方や層理・化石から、水流の強さや堆積した場所の環境を推定する。",
+          "kaisetsu": "chigakuz-kaisetsu-01.html#chigakuz0017"
+        },
+        {
+          "n": 1056,
+          "front": "大量絶滅と地質境界の証拠",
+          "back": "【地学】白亜紀末の境界ではイリジウム濃集層などが隕石衝突の証拠とされ、恐竜などの絶滅と結びつけられる。",
+          "kaisetsu": "chigakuz-kaisetsu-01.html#chigakuz0018"
+        },
+        {
+          "n": 1057,
+          "front": "気温減率と大気の安定度の判定",
+          "back": "【地学】気温の減率が乾燥断熱減率より大きいと不安定で対流が起こりやすい。",
+          "kaisetsu": "chigakuz-kaisetsu-01.html#chigakuz0019"
+        },
+        {
+          "n": 1058,
+          "front": "前線の種類と天気の変化の対応",
+          "back": "【地学】温暖前線では広い範囲で穏やかな雨、寒冷前線では狭い範囲で強い雨が降りやすい。",
+          "kaisetsu": "chigakuz-kaisetsu-01.html#chigakuz0020"
+        },
+        {
+          "n": 1059,
+          "front": "台風の構造と発達・衰弱の条件",
+          "back": "【地学】台風は暖かい海面からの水蒸気の供給で発達し、上陸や冷たい海面で衰弱する。",
+          "kaisetsu": "chigakuz-kaisetsu-01.html#chigakuz0021"
+        },
+        {
+          "n": 1060,
+          "front": "エルニーニョ現象と世界各地の気候への影響",
+          "back": "【地学】太平洋赤道域の海面水温が高くなるエルニーニョでは、大気循環が変わり各地の天候に影響が出る。",
+          "kaisetsu": "chigakuz-kaisetsu-01.html#chigakuz0022"
+        },
+        {
+          "n": 1061,
+          "front": "海洋深層循環と熱・物質の輸送",
+          "back": "【地学】高緯度で冷えて沈んだ海水が深層を巡り、熱や二酸化炭素を運ぶ大規模な循環がある。",
+          "kaisetsu": "chigakuz-kaisetsu-01.html#chigakuz0023"
+        },
+        {
+          "n": 1062,
+          "front": "温度躍層と海水の成層構造",
+          "back": "【地学】海面付近の混合層の下に温度が急に下がる温度躍層があり、深層は低温で安定している。",
+          "kaisetsu": "chigakuz-kaisetsu-01.html#chigakuz0024"
+        },
+        {
+          "n": 1063,
+          "front": "太陽の構造と核融合反応",
+          "back": "【地学】太陽中心部では水素の核融合でヘリウムができ、エネルギーが放射と対流で表面へ運ばれる。",
+          "kaisetsu": "chigakuz-kaisetsu-01.html#chigakuz0025"
+        },
+        {
+          "n": 1064,
+          "front": "恒星のHR図と進化の読み方",
+          "back": "【地学】HR図では主系列星が斜めの帯を作り、巨星や白色矮星が別の位置に分布する。",
+          "kaisetsu": "chigakuz-kaisetsu-01.html#chigakuz0026"
+        },
+        {
+          "n": 1065,
+          "front": "宇宙膨張とハッブルの法則",
+          "back": "【地学】遠い銀河ほど速く遠ざかり、後退速度は距離に比例する。これが宇宙膨張の証拠になる。",
+          "kaisetsu": "chigakuz-kaisetsu-01.html#chigakuz0027"
+        },
+        {
+          "n": 1066,
+          "front": "宇宙背景放射の温度と晴れ上がりの関係",
+          "back": "【地学】宇宙全体からほぼ一様に届くマイクロ波は、初期の高温状態が冷えた名残と考えられる。",
+          "kaisetsu": "chigakuz-kaisetsu-01.html#chigakuz0028"
+        },
+        {
+          "n": 1067,
+          "front": "系外惑星の検出方法（視線速度法・トランジット法）",
+          "back": "【地学】恒星のふらつきや、惑星が前を横切るときの減光から系外惑星を検出する。",
+          "kaisetsu": "chigakuz-kaisetsu-01.html#chigakuz0029"
+        },
+        {
+          "n": 1068,
+          "front": "潮汐が月と太陽の引力で起こる仕組み",
+          "back": "【地学】月の引力の差（起潮力）で海水が膨らみ、地球の自転により1日にほぼ2回の満潮が起こる。",
+          "kaisetsu": "chigakuz-kaisetsu-01.html#chigakuz0030"
+        },
+        {
+          "n": 1069,
+          "front": "食が起こる時期が限られる軌道面の傾きの理由",
+          "back": "【地学】月の軌道面が地球の公転面に対して傾いているため、食は交点付近でしか起こらない。",
+          "kaisetsu": "chigakuz-kaisetsu-02.html#chigakuz0031"
+        },
+        {
+          "n": 1070,
+          "front": "年周視差で星までの距離を測る方法",
+          "back": "【地学】地球の公転による星の見かけの位置のずれから距離を求め、視差1秒角が1パーセクに対応する。",
+          "kaisetsu": "chigakuz-kaisetsu-02.html#chigakuz0032"
+        },
+        {
+          "n": 1071,
+          "front": "銀河の種類と銀河系の構造",
+          "back": "【地学】銀河は渦巻銀河・楕円銀河・不規則銀河などに分類され、銀河系は棒渦巻銀河と考えられている。",
+          "kaisetsu": "chigakuz-kaisetsu-02.html#chigakuz0033"
+        },
+        {
+          "n": 1072,
+          "front": "中性子星とブラックホールの形成条件",
+          "back": "【地学】大質量星の超新星爆発の後に、質量に応じて中性子星やブラックホールが残る。",
+          "kaisetsu": "chigakuz-kaisetsu-02.html#chigakuz0034"
+        },
+        {
+          "n": 1073,
+          "front": "太陽系形成の標準モデル",
+          "back": "【地学】原始太陽系円盤の中で微惑星が集まって惑星ができ、内側は岩石惑星、外側はガス惑星になった。",
+          "kaisetsu": "chigakuz-kaisetsu-02.html#chigakuz0035"
+        },
+        {
+          "n": 1074,
+          "front": "プレート境界の3種類と地形・地震の対応",
+          "back": "【地学】発散境界では海嶺、収束境界では海溝や山脈、すれ違い境界ではトランスフォーム断層ができる。",
+          "kaisetsu": "chigakuz-kaisetsu-02.html#chigakuz0036"
+        },
+        {
+          "n": 1075,
+          "front": "ホットスポットと火山列の形成",
+          "back": "【地学】マントル深部からの上昇流の上にプレートが移動すると、火山列ができてプレート運動の向きが分かる。",
+          "kaisetsu": "chigakuz-kaisetsu-02.html#chigakuz0037"
+        },
+        {
+          "n": 1076,
+          "front": "オゾン層の形成と紫外線の吸収",
+          "back": "【地学】成層圏のオゾンが紫外線を吸収して地表の生物を守り、成層圏の温度上昇の原因にもなる。",
+          "kaisetsu": "chigakuz-kaisetsu-02.html#chigakuz0038"
+        },
+        {
+          "n": 1077,
+          "front": "フェーン現象で風下側が高温乾燥になる仕組み",
+          "back": "【地学】山を越える空気が風上側で雨を降らせ、風下側で断熱圧縮により気温が上がる。",
+          "kaisetsu": "chigakuz-kaisetsu-02.html#chigakuz0039"
+        },
+        {
+          "n": 1078,
+          "front": "海流の向きとコリオリ力・風の関係",
+          "back": "【地学】表層海流は風に駆動され、コリオリ力で曲げられて大洋規模の循環を作る。",
+          "kaisetsu": "chigakuz-kaisetsu-02.html#chigakuz0040"
+        },
+        {
+          "n": 1079,
+          "front": "風化・侵食・運搬・堆積のつながり",
+          "back": "【地学】岩石が風化して砕け、流水などに侵食・運搬されて堆積し、やがて堆積岩になる。",
+          "kaisetsu": "chigakuz-kaisetsu-02.html#chigakuz0041"
+        },
+        {
+          "n": 1080,
+          "front": "示準化石と示相化石の使い分け",
+          "back": "【地学】示準化石は生存期間が短く分布が広い生物で年代決定に、示相化石は環境推定に使う。",
+          "kaisetsu": "chigakuz-kaisetsu-02.html#chigakuz0042"
+        },
+        {
+          "n": 1081,
+          "front": "天気図から低気圧の発達を読み取る方法",
+          "back": "【地学】等圧線の間隔と中心気圧の変化から、風の強さと低気圧の発達・衰弱を判断する。",
+          "kaisetsu": "chigakuz-kaisetsu-02.html#chigakuz0043"
+        },
+        {
+          "n": 1082,
+          "front": "地震の震度とマグニチュードの違い",
+          "back": "【地学】マグニチュードは地震そのものの規模、震度は各地点での揺れの強さで、震源からの距離や地盤で変わる。",
+          "kaisetsu": "chigakuz-kaisetsu-02.html#chigakuz0044"
+        },
+        {
+          "n": 1083,
+          "front": "恒星の日周運動と年周運動の区別",
+          "back": "【地学】日周運動は地球の自転、年周運動は公転による見かけの動きで、星座の季節変化は公転による。",
+          "kaisetsu": "chigakuz-kaisetsu-02.html#chigakuz0045"
+        },
+        {
+          "n": 1084,
+          "front": "月の形から南中時刻を推定する方法",
+          "back": "【地学】新月は昼に南中して見えず、満月は夕方に東から昇って真夜中に南中する。",
+          "kaisetsu": "chigakuz-kaisetsu-02.html#chigakuz0046"
+        },
+        {
+          "n": 1085,
+          "front": "地球内部構造を地震波から推定する方法",
+          "back": "【地学】P波とS波の速度変化や、S波が伝わらない領域から、核が液体の外核をもつことなどが推定される。",
+          "kaisetsu": "chigakuz-kaisetsu-02.html#chigakuz0047"
+        },
+        {
+          "n": 1086,
+          "front": "造山運動と褶曲・断層の形成",
+          "back": "【地学】プレートの衝突による圧縮で地層が褶曲し、断層が生じて山脈が形成される。",
+          "kaisetsu": "chigakuz-kaisetsu-02.html#chigakuz0048"
+        },
+        {
+          "n": 1087,
+          "front": "日本の四季の天気と気団の関係",
+          "back": "【地学】冬はシベリア気団、夏は太平洋高気圧、梅雨はオホーツク海高気圧と太平洋高気圧の境界で天気が決まる。",
+          "kaisetsu": "chigakuz-kaisetsu-02.html#chigakuz0049"
+        },
+        {
+          "n": 1088,
+          "front": "津波の発生と浅水での増幅",
+          "back": "【地学】海底の地殻変動で海水全体が動いて津波が発生し、水深が浅くなると速度が落ちて波高が増す。",
+          "kaisetsu": "chigakuz-kaisetsu-02.html#chigakuz0050"
+        },
+        {
+          "n": 1089,
+          "front": "氷期・間氷期と海水準の変化",
+          "back": "【地学】氷期には大陸氷床に水が固定されて海水準が下がり、間氷期には上昇する。",
+          "kaisetsu": "chigakuz-kaisetsu-02.html#chigakuz0051"
+        },
+        {
+          "n": 1090,
+          "front": "観測データのグラフから傾向と異常値を読む方法",
+          "back": "【地学】時系列グラフで季節変化や長期的傾向を分け、異常値が観測誤差か現象かを検討する。",
+          "kaisetsu": "chigakuz-kaisetsu-02.html#chigakuz0052"
+        },
+        {
+          "n": 1091,
+          "front": "震央距離と震源距離の計算：震央距離30km・震源の深さ40kmのとき震源距離",
+          "back": "【地学】震源距離は√(30²+40²)＝50km。",
+          "kaisetsu": "chigakuz-kaisetsu-02.html#chigakuz0053"
+        },
+        {
+          "n": 1092,
+          "front": "震央距離と震源距離の計算：震央距離60km・震源の深さ80kmのとき震源距離",
+          "back": "【地学】震源距離は√(60²+80²)＝100km。",
+          "kaisetsu": "chigakuz-kaisetsu-02.html#chigakuz0054"
+        },
+        {
+          "n": 1093,
+          "front": "震央距離と震源距離の計算：震央距離90km・震源の深さ120kmのとき震源距離",
+          "back": "【地学】震源距離は√(90²+120²)＝150km。",
+          "kaisetsu": "chigakuz-kaisetsu-02.html#chigakuz0055"
+        },
+        {
+          "n": 1094,
+          "front": "震央距離と震源距離の計算：震央距離12km・震源の深さ16kmのとき震源距離",
+          "back": "【地学】震源距離は√(12²+16²)＝20km。",
+          "kaisetsu": "chigakuz-kaisetsu-02.html#chigakuz0056"
+        },
+        {
+          "n": 1095,
+          "front": "震央距離と震源距離の計算：震央距離150km・震源の深さ200kmのとき震源距離",
+          "back": "【地学】震源距離は√(150²+200²)＝250km。",
+          "kaisetsu": "chigakuz-kaisetsu-02.html#chigakuz0057"
+        },
+        {
+          "n": 1096,
+          "front": "初期微動継続時間から震源距離を推定する計算：初期微動継続時間4秒のとき（大森公式の目安）",
+          "back": "【地学】震源距離は約32kmと推定される。",
+          "kaisetsu": "chigakuz-kaisetsu-02.html#chigakuz0058"
+        },
+        {
+          "n": 1097,
+          "front": "初期微動継続時間から震源距離を推定する計算：初期微動継続時間6秒のとき（大森公式の目安）",
+          "back": "【地学】震源距離は約48kmと推定される。",
+          "kaisetsu": "chigakuz-kaisetsu-02.html#chigakuz0059"
+        },
+        {
+          "n": 1098,
+          "front": "初期微動継続時間から震源距離を推定する計算：初期微動継続時間10秒のとき（大森公式の目安）",
+          "back": "【地学】震源距離は約80kmと推定される。",
+          "kaisetsu": "chigakuz-kaisetsu-02.html#chigakuz0060"
+        },
+        {
+          "n": 1099,
+          "front": "初期微動継続時間から震源距離を推定する計算：初期微動継続時間12秒のとき（大森公式の目安）",
+          "back": "【地学】震源距離は約96kmと推定される。",
+          "kaisetsu": "chigakuz-kaisetsu-03.html#chigakuz0061"
+        },
+        {
+          "n": 1100,
+          "front": "初期微動継続時間から震源距離を推定する計算：初期微動継続時間20秒のとき（大森公式の目安）",
+          "back": "【地学】震源距離は約160kmと推定される。",
+          "kaisetsu": "chigakuz-kaisetsu-03.html#chigakuz0062"
+        },
+        {
+          "n": 1101,
+          "front": "ウィーンの変位則で恒星の表面温度を求める計算：最大強度の波長500nmの恒星",
+          "back": "【地学】表面温度は約5800K。",
+          "kaisetsu": "chigakuz-kaisetsu-03.html#chigakuz0063"
+        },
+        {
+          "n": 1102,
+          "front": "ウィーンの変位則で恒星の表面温度を求める計算：最大強度の波長600nmの恒星",
+          "back": "【地学】表面温度は約4833K。",
+          "kaisetsu": "chigakuz-kaisetsu-03.html#chigakuz0064"
+        },
+        {
+          "n": 1103,
+          "front": "ウィーンの変位則で恒星の表面温度を求める計算：最大強度の波長400nmの恒星",
+          "back": "【地学】表面温度は約7250K。",
+          "kaisetsu": "chigakuz-kaisetsu-03.html#chigakuz0065"
+        },
+        {
+          "n": 1104,
+          "front": "ウィーンの変位則で恒星の表面温度を求める計算：最大強度の波長700nmの恒星",
+          "back": "【地学】表面温度は約4143K。",
+          "kaisetsu": "chigakuz-kaisetsu-03.html#chigakuz0066"
+        },
+        {
+          "n": 1105,
+          "front": "ウィーンの変位則で恒星の表面温度を求める計算：最大強度の波長300nmの恒星",
+          "back": "【地学】表面温度は約9667K。",
+          "kaisetsu": "chigakuz-kaisetsu-03.html#chigakuz0067"
+        },
+        {
+          "n": 1106,
+          "front": "相対湿度から水蒸気量を求める計算：気温20℃・飽和水蒸気量17.3g/m³・相対湿度50%のとき",
+          "back": "【地学】水蒸気量は8.65g/m³。",
+          "kaisetsu": "chigakuz-kaisetsu-03.html#chigakuz0068"
+        },
+        {
+          "n": 1107,
+          "front": "相対湿度から水蒸気量を求める計算：気温30℃・飽和水蒸気量30.4g/m³・相対湿度60%のとき",
+          "back": "【地学】水蒸気量は18.2g/m³。",
+          "kaisetsu": "chigakuz-kaisetsu-03.html#chigakuz0069"
+        },
+        {
+          "n": 1108,
+          "front": "相対湿度から水蒸気量を求める計算：気温10℃・飽和水蒸気量9.4g/m³・相対湿度70%のとき",
+          "back": "【地学】水蒸気量は6.58g/m³。",
+          "kaisetsu": "chigakuz-kaisetsu-03.html#chigakuz0070"
+        },
+        {
+          "n": 1109,
+          "front": "相対湿度から水蒸気量を求める計算：気温25℃・飽和水蒸気量23.0g/m³・相対湿度80%のとき",
+          "back": "【地学】水蒸気量は18.4g/m³。",
+          "kaisetsu": "chigakuz-kaisetsu-03.html#chigakuz0071"
+        },
+        {
+          "n": 1110,
+          "front": "相対湿度から水蒸気量を求める計算：気温15℃・飽和水蒸気量12.8g/m³・相対湿度40%のとき",
+          "back": "【地学】水蒸気量は5.12g/m³。",
+          "kaisetsu": "chigakuz-kaisetsu-03.html#chigakuz0072"
+        },
+        {
+          "n": 1111,
+          "front": "ケプラーの法則で公転周期を求める計算：軌道長半径1天文単位の惑星",
+          "back": "【地学】公転周期は1年。",
+          "kaisetsu": "chigakuz-kaisetsu-03.html#chigakuz0073"
+        },
+        {
+          "n": 1112,
+          "front": "ケプラーの法則で公転周期を求める計算：軌道長半径4天文単位の惑星",
+          "back": "【地学】公転周期は8年。",
+          "kaisetsu": "chigakuz-kaisetsu-03.html#chigakuz0074"
+        },
+        {
+          "n": 1113,
+          "front": "ケプラーの法則で公転周期を求める計算：軌道長半径9天文単位の惑星",
+          "back": "【地学】公転周期は27年。",
+          "kaisetsu": "chigakuz-kaisetsu-03.html#chigakuz0075"
+        },
+        {
+          "n": 1114,
+          "front": "ケプラーの法則で公転周期を求める計算：軌道長半径0.25天文単位の惑星",
+          "back": "【地学】公転周期は0.125年。",
+          "kaisetsu": "chigakuz-kaisetsu-03.html#chigakuz0076"
+        },
+        {
+          "n": 1115,
+          "front": "ケプラーの法則で公転周期を求める計算：軌道長半径16天文単位の惑星",
+          "back": "【地学】公転周期は64年。",
+          "kaisetsu": "chigakuz-kaisetsu-03.html#chigakuz0077"
+        },
+        {
+          "n": 1116,
+          "front": "星の等級と明るさの比の計算：1等星と6等星の明るさの比",
+          "back": "【地学】等級差5で明るさは約100倍違う。",
+          "kaisetsu": "chigakuz-kaisetsu-03.html#chigakuz0078"
+        },
+        {
+          "n": 1117,
+          "front": "星の等級と明るさの比の計算：2等星と7等星の明るさの比",
+          "back": "【地学】等級差5で明るさは約100倍違う。",
+          "kaisetsu": "chigakuz-kaisetsu-03.html#chigakuz0079"
+        },
+        {
+          "n": 1118,
+          "front": "星の等級と明るさの比の計算：0等星と5等星の明るさの比",
+          "back": "【地学】等級差5で明るさは約100倍違う。",
+          "kaisetsu": "chigakuz-kaisetsu-03.html#chigakuz0080"
+        },
+        {
+          "n": 1119,
+          "front": "星の等級と明るさの比の計算：3等星と8等星の明るさの比",
+          "back": "【地学】等級差5で明るさは約100倍違う。",
+          "kaisetsu": "chigakuz-kaisetsu-03.html#chigakuz0081"
+        },
+        {
+          "n": 1120,
+          "front": "星の等級と明るさの比の計算：-1等星と4等星の明るさの比",
+          "back": "【地学】等級差5で明るさは約100倍違う。",
+          "kaisetsu": "chigakuz-kaisetsu-03.html#chigakuz0082"
+        },
+        {
+          "n": 1121,
+          "front": "南中高度の計算（季節変化）：北緯35度・夏至の太陽",
+          "back": "【地学】南中高度は約78.4度。",
+          "kaisetsu": "chigakuz-kaisetsu-03.html#chigakuz0083"
+        },
+        {
+          "n": 1122,
+          "front": "南中高度の計算（季節変化）：北緯35度・冬至の太陽",
+          "back": "【地学】南中高度は約31.6度。",
+          "kaisetsu": "chigakuz-kaisetsu-03.html#chigakuz0084"
+        },
+        {
+          "n": 1123,
+          "front": "南中高度の計算（季節変化）：北緯35度・春分・秋分の太陽",
+          "back": "【地学】南中高度は約55.0度。",
+          "kaisetsu": "chigakuz-kaisetsu-03.html#chigakuz0085"
+        },
+        {
+          "n": 1124,
+          "front": "南中高度の計算（季節変化）：北緯45度・夏至の太陽",
+          "back": "【地学】南中高度は約68.4度。",
+          "kaisetsu": "chigakuz-kaisetsu-03.html#chigakuz0086"
+        },
+        {
+          "n": 1125,
+          "front": "南中高度の計算（季節変化）：北緯30度・冬至の太陽",
+          "back": "【地学】南中高度は約36.6度。",
+          "kaisetsu": "chigakuz-kaisetsu-03.html#chigakuz0087"
+        },
+        {
+          "n": 1126,
+          "front": "放射年代測定の計算：カリウム40の割合が当初の50%の岩石（半減期12.5億年）",
+          "back": "【地学】年代は約12.5億年。",
+          "kaisetsu": "chigakuz-kaisetsu-03.html#chigakuz0088"
+        },
+        {
+          "n": 1127,
+          "front": "放射年代測定の計算：カリウム40の割合が当初の25%の岩石（半減期12.5億年）",
+          "back": "【地学】年代は約25.0億年。",
+          "kaisetsu": "chigakuz-kaisetsu-03.html#chigakuz0089"
+        },
+        {
+          "n": 1128,
+          "front": "放射年代測定の計算：カリウム40の割合が当初の12.5%の岩石（半減期12.5億年）",
+          "back": "【地学】年代は約37.5億年。",
+          "kaisetsu": "chigakuz-kaisetsu-03.html#chigakuz0090"
+        },
+        {
+          "n": 1129,
+          "front": "放射年代測定の計算：カリウム40の割合が当初の6.25%の岩石（半減期12.5億年）",
+          "back": "【地学】年代は約50.0億年。",
+          "kaisetsu": "chigakuz-kaisetsu-04.html#chigakuz0091"
+        },
+        {
+          "n": 1130,
+          "front": "放射年代測定の計算：カリウム40の割合が当初の70.7%の岩石（半減期12.5億年）",
+          "back": "【地学】年代は約6.3億年。",
+          "kaisetsu": "chigakuz-kaisetsu-04.html#chigakuz0092"
+        },
+        {
+          "n": 1131,
+          "front": "海流による移動距離の計算：流速2m/sの海流に24時間流された物体",
+          "back": "【地学】移動距離は約173km。",
+          "kaisetsu": "chigakuz-kaisetsu-04.html#chigakuz0093"
+        },
+        {
+          "n": 1132,
+          "front": "海流による移動距離の計算：流速1m/sの海流に48時間流された物体",
+          "back": "【地学】移動距離は約173km。",
+          "kaisetsu": "chigakuz-kaisetsu-04.html#chigakuz0094"
+        },
+        {
+          "n": 1133,
+          "front": "海流による移動距離の計算：流速3m/sの海流に12時間流された物体",
+          "back": "【地学】移動距離は約130km。",
+          "kaisetsu": "chigakuz-kaisetsu-04.html#chigakuz0095"
+        },
+        {
+          "n": 1134,
+          "front": "海流による移動距離の計算：流速0.5m/sの海流に72時間流された物体",
+          "back": "【地学】移動距離は約130km。",
+          "kaisetsu": "chigakuz-kaisetsu-04.html#chigakuz0096"
+        },
+        {
+          "n": 1135,
+          "front": "海流による移動距離の計算：流速4m/sの海流に6時間流された物体",
+          "back": "【地学】移動距離は約86.4km。",
+          "kaisetsu": "chigakuz-kaisetsu-04.html#chigakuz0097"
+        },
+        {
+          "n": 1136,
+          "front": "津波の速度の計算：水深100mの海域を進む津波（g=9.8）",
+          "back": "【地学】津波の速度は約31m/s。",
+          "kaisetsu": "chigakuz-kaisetsu-04.html#chigakuz0098"
+        },
+        {
+          "n": 1137,
+          "front": "津波の速度の計算：水深400mの海域を進む津波（g=9.8）",
+          "back": "【地学】津波の速度は約63m/s。",
+          "kaisetsu": "chigakuz-kaisetsu-04.html#chigakuz0099"
+        },
+        {
+          "n": 1138,
+          "front": "津波の速度の計算：水深900mの海域を進む津波（g=9.8）",
+          "back": "【地学】津波の速度は約94m/s。",
+          "kaisetsu": "chigakuz-kaisetsu-04.html#chigakuz0100"
+        },
+        {
+          "n": 1139,
+          "front": "津波の速度の計算：水深2500mの海域を進む津波（g=9.8）",
+          "back": "【地学】津波の速度は約157m/s。",
+          "kaisetsu": "chigakuz-kaisetsu-04.html#chigakuz0101"
+        },
+        {
+          "n": 1140,
+          "front": "津波の速度の計算：水深10000mの海域を進む津波（g=9.8）",
+          "back": "【地学】津波の速度は約313m/s。",
+          "kaisetsu": "chigakuz-kaisetsu-04.html#chigakuz0102"
+        },
+        {
+          "n": 1141,
+          "front": "パーセクから光年への換算の計算：1パーセクの距離",
+          "back": "【地学】約3.26光年。",
+          "kaisetsu": "chigakuz-kaisetsu-04.html#chigakuz0103"
+        },
+        {
+          "n": 1142,
+          "front": "パーセクから光年への換算の計算：10パーセクの距離",
+          "back": "【地学】約32.6光年。",
+          "kaisetsu": "chigakuz-kaisetsu-04.html#chigakuz0104"
+        },
+        {
+          "n": 1143,
+          "front": "パーセクから光年への換算の計算：100パーセクの距離",
+          "back": "【地学】約326光年。",
+          "kaisetsu": "chigakuz-kaisetsu-04.html#chigakuz0105"
+        },
+        {
+          "n": 1144,
+          "front": "パーセクから光年への換算の計算：3パーセクの距離",
+          "back": "【地学】約9.78光年。",
+          "kaisetsu": "chigakuz-kaisetsu-04.html#chigakuz0106"
+        },
+        {
+          "n": 1145,
+          "front": "パーセクから光年への換算の計算：30パーセクの距離",
+          "back": "【地学】約97.8光年。",
+          "kaisetsu": "chigakuz-kaisetsu-04.html#chigakuz0107"
         }
       ]
     },
@@ -128920,6 +138596,1595 @@ window.JUKEN_WORDBOOK_DATA = {
           "ipa": "ˈtsvɪŋənt ɛɐ̯ˈfɔʁdɐlɪç",
           "back": "絶対に必要な。例：Weitere Maßnahmen sind zwingend erforderlich.（さらなる措置が絶対に必要だ。）",
           "kaisetsu": "doitsugoy-kaisetsu-25.html#doitsugoy0731"
+        },
+        {
+          "n": 2093,
+          "front": "das Abo",
+          "ipa": "ˈaːbo",
+          "back": "定期購読、サブスクリプション。例：Ich habe mein Abo gekündigt.（定期購読を解約した。）",
+          "kaisetsu": "doitsugoz-kaisetsu-01.html#doitsugoz0001"
+        },
+        {
+          "n": 2094,
+          "front": "der Akku",
+          "ipa": "ˈakʊ",
+          "back": "充電池、バッテリー。例：Der Akku ist fast leer.（バッテリーはほぼ空だ。）",
+          "kaisetsu": "doitsugoz-kaisetsu-01.html#doitsugoz0002"
+        },
+        {
+          "n": 2095,
+          "front": "bzw.",
+          "ipa": "beːtsetˈvaɪ̯",
+          "back": "あるいは、それぞれ（beziehungsweise）。例：Kinder bzw. Jugendliche zahlen weniger.（子ども、あるいは青少年は料金が安い。）",
+          "kaisetsu": "doitsugoz-kaisetsu-01.html#doitsugoz0003"
+        },
+        {
+          "n": 2096,
+          "front": "ca.",
+          "ipa": "ˈtsɪʁka",
+          "back": "およそ、約（circa）。例：Der Weg dauert ca. zehn Minuten.（その道は約10分かかる。）",
+          "kaisetsu": "doitsugoz-kaisetsu-01.html#doitsugoz0004"
+        },
+        {
+          "n": 2097,
+          "front": "d.h.",
+          "ipa": "das haɪ̯st",
+          "back": "すなわち（das heißt）。例：Er ist krank, d.h. er bleibt zu Hause.（彼は病気だ、すなわち家にいる。）",
+          "kaisetsu": "doitsugoz-kaisetsu-01.html#doitsugoz0005"
+        },
+        {
+          "n": 2098,
+          "front": "das Erdgeschoss",
+          "ipa": "ˈeːɐ̯tɡəʃɔs",
+          "back": "1階（地上階）。例：Die Küche ist im Erdgeschoss.（台所は1階にある。）",
+          "kaisetsu": "doitsugoz-kaisetsu-01.html#doitsugoz0006"
+        },
+        {
+          "n": 2099,
+          "front": "das Obergeschoss",
+          "ipa": "ˈoːbɐɡəʃɔs",
+          "back": "上階。例：Die Zimmer sind im Obergeschoss.（部屋は上階にある。）",
+          "kaisetsu": "doitsugoz-kaisetsu-01.html#doitsugoz0007"
+        },
+        {
+          "n": 2100,
+          "front": "der Lkw",
+          "ipa": "ɛlkaːˈveː",
+          "back": "トラック。例：Der Lkw fährt auf der Autobahn.（トラックが高速道路を走っている。）",
+          "kaisetsu": "doitsugoz-kaisetsu-01.html#doitsugoz0008"
+        },
+        {
+          "n": 2101,
+          "front": "usw.",
+          "ipa": "ʊnt zoː ˈvaɪ̯tɐ",
+          "back": "など（und so weiter）。例：Wir kaufen Brot, Milch usw.（パンや牛乳などを買う。）",
+          "kaisetsu": "doitsugoz-kaisetsu-01.html#doitsugoz0009"
+        },
+        {
+          "n": 2102,
+          "front": "die WG",
+          "ipa": "veːˈɡeː",
+          "back": "シェアハウス、共同住居。例：Sie wohnt in einer WG.（彼女はシェアハウスに住んでいる。）",
+          "kaisetsu": "doitsugoz-kaisetsu-01.html#doitsugoz0010"
+        },
+        {
+          "n": 2103,
+          "front": "ankreuzen",
+          "ipa": "ˈanˌkʁɔʏ̯tsn̩",
+          "back": "（選択肢に）印をつける。例：Kreuzen Sie die richtige Antwort an.（正しい答えに印をつけてください。）",
+          "kaisetsu": "doitsugoz-kaisetsu-01.html#doitsugoz0011"
+        },
+        {
+          "n": 2104,
+          "front": "der Antwortbogen",
+          "ipa": "ˈantvɔʁtˌboːɡn̩",
+          "back": "解答用紙。例：Tragen Sie die Antworten auf den Antwortbogen ein.（答えを解答用紙に記入してください。）",
+          "kaisetsu": "doitsugoz-kaisetsu-01.html#doitsugoz0012"
+        },
+        {
+          "n": 2105,
+          "front": "die Anzeige",
+          "ipa": "ˈanˌtsaɪ̯ɡə",
+          "back": "広告、掲示、通知。例：Ich habe die Anzeige in der Zeitung gelesen.（新聞の広告を読んだ。）",
+          "kaisetsu": "doitsugoz-kaisetsu-01.html#doitsugoz0013"
+        },
+        {
+          "n": 2106,
+          "front": "die Aussage",
+          "ipa": "ˈaʊ̯sˌzaːɡə",
+          "back": "発言、陳述、内容。例：Seine Aussage war klar.（彼の発言は明確だった。）",
+          "kaisetsu": "doitsugoz-kaisetsu-01.html#doitsugoz0014"
+        },
+        {
+          "n": 2107,
+          "front": "die Durchsage",
+          "ipa": "ˈdʊʁçˌzaːɡə",
+          "back": "アナウンス、放送。例：Bitte hören Sie auf die Durchsage.（アナウンスをお聞きください。）",
+          "kaisetsu": "doitsugoz-kaisetsu-01.html#doitsugoz0015"
+        },
+        {
+          "n": 2108,
+          "front": "die Einleitung",
+          "ipa": "ˈaɪ̯nˌlaɪ̯tʊŋ",
+          "back": "序論、導入。例：Die Einleitung ist kurz.（序論は短い。）",
+          "kaisetsu": "doitsugoz-kaisetsu-01.html#doitsugoz0016"
+        },
+        {
+          "n": 2109,
+          "front": "die Folie",
+          "ipa": "ˈfoːli̯ə",
+          "back": "スライド、透明シート。例：Die nächste Folie zeigt ein Diagramm.（次のスライドは図表を示す。）",
+          "kaisetsu": "doitsugoz-kaisetsu-01.html#doitsugoz0017"
+        },
+        {
+          "n": 2110,
+          "front": "das Hilfsmittel",
+          "ipa": "ˈhɪlfsˌmɪtl̩",
+          "back": "補助手段、道具。例：Ein Wörterbuch ist ein nützliches Hilfsmittel.（辞書は役立つ補助手段だ。）",
+          "kaisetsu": "doitsugoz-kaisetsu-01.html#doitsugoz0018"
+        },
+        {
+          "n": 2111,
+          "front": "der Kommentar",
+          "ipa": "kɔmɛnˈtaːɐ̯",
+          "back": "コメント、解説。例：Er schrieb einen kurzen Kommentar.（彼は短いコメントを書いた。）",
+          "kaisetsu": "doitsugoz-kaisetsu-01.html#doitsugoz0019"
+        },
+        {
+          "n": 2112,
+          "front": "der Moderator",
+          "ipa": "modəˈʁaːtoːɐ̯",
+          "back": "司会者。例：Der Moderator stellte die Gäste vor.（司会者はゲストを紹介した。）",
+          "kaisetsu": "doitsugoz-kaisetsu-01.html#doitsugoz0020"
+        },
+        {
+          "n": 2113,
+          "front": "die Präsentation",
+          "ipa": "pʁezɛntaˈtsi̯oːn",
+          "back": "発表、プレゼンテーション。例：Die Präsentation beginnt um zehn Uhr.（発表は10時に始まる。）",
+          "kaisetsu": "doitsugoz-kaisetsu-01.html#doitsugoz0021"
+        },
+        {
+          "n": 2114,
+          "front": "die Rückmeldung",
+          "ipa": "ˈʁʏkˌmɛldʊŋ",
+          "back": "フィードバック、返答。例：Ich warte auf deine Rückmeldung.（君の返答を待っている。）",
+          "kaisetsu": "doitsugoz-kaisetsu-01.html#doitsugoz0022"
+        },
+        {
+          "n": 2115,
+          "front": "die Struktur",
+          "ipa": "ʃtʁʊkˈtuːɐ̯",
+          "back": "構造、構成。例：Die Struktur des Textes ist klar.（文章の構成は明確だ。）",
+          "kaisetsu": "doitsugoz-kaisetsu-01.html#doitsugoz0023"
+        },
+        {
+          "n": 2116,
+          "front": "die Krippe",
+          "ipa": "ˈkʁɪpə",
+          "back": "保育園（乳幼児向け）。例：Das Baby geht in die Krippe.（赤ちゃんは保育園に通っている。）",
+          "kaisetsu": "doitsugoz-kaisetsu-01.html#doitsugoz0024"
+        },
+        {
+          "n": 2117,
+          "front": "der Kindergarten",
+          "ipa": "ˈkɪndɐˌɡaʁtn̩",
+          "back": "幼稚園・保育園。例：Mein Sohn ist im Kindergarten.（息子は幼稚園にいる。）",
+          "kaisetsu": "doitsugoz-kaisetsu-01.html#doitsugoz0025"
+        },
+        {
+          "n": 2118,
+          "front": "die Grundschule",
+          "ipa": "ˈɡʁʊntˌʃuːlə",
+          "back": "小学校。例：Sie besucht die Grundschule.（彼女は小学校に通っている。）",
+          "kaisetsu": "doitsugoz-kaisetsu-01.html#doitsugoz0026"
+        },
+        {
+          "n": 2119,
+          "front": "die Gesamtschule",
+          "ipa": "ɡəˈzamtˌʃuːlə",
+          "back": "総合学校。例：Er wechselt auf eine Gesamtschule.（彼は総合学校に転校する。）",
+          "kaisetsu": "doitsugoz-kaisetsu-01.html#doitsugoz0027"
+        },
+        {
+          "n": 2120,
+          "front": "die Berufsschule",
+          "ipa": "bəˈʁuːfsˌʃuːlə",
+          "back": "職業学校。例：Auszubildende gehen zur Berufsschule.（研修生は職業学校に通う。）",
+          "kaisetsu": "doitsugoz-kaisetsu-01.html#doitsugoz0028"
+        },
+        {
+          "n": 2121,
+          "front": "das Gymnasium",
+          "ipa": "ɡʏmˈnaːzi̯ʊm",
+          "back": "ギムナジウム（進学校）。例：Sie macht am Gymnasium Abitur.（彼女はギムナジウムでアビトゥーアを受ける。）",
+          "kaisetsu": "doitsugoz-kaisetsu-01.html#doitsugoz0029"
+        },
+        {
+          "n": 2122,
+          "front": "die Fachhochschule",
+          "ipa": "ˈfaxhoːxˌʃuːlə",
+          "back": "応用科学大学。例：Er studiert an einer Fachhochschule.（彼は応用科学大学で学ぶ。）",
+          "kaisetsu": "doitsugoz-kaisetsu-01.html#doitsugoz0030"
+        },
+        {
+          "n": 2123,
+          "front": "die Volkshochschule",
+          "ipa": "ˈfɔlkshoːxˌʃuːlə",
+          "back": "市民大学、成人教育機関。例：Ich lerne Spanisch an der Volkshochschule.（市民大学でスペイン語を学ぶ。）",
+          "kaisetsu": "doitsugoz-kaisetsu-02.html#doitsugoz0031"
+        },
+        {
+          "n": 2124,
+          "front": "die Philosophie",
+          "ipa": "filozoˈfiː",
+          "back": "哲学。例：Sie studiert Philosophie.（彼女は哲学を専攻している。）",
+          "kaisetsu": "doitsugoz-kaisetsu-02.html#doitsugoz0032"
+        },
+        {
+          "n": 2125,
+          "front": "befriedigend",
+          "ipa": "bəˈfʁiːdɪɡn̩t",
+          "back": "満足できる（成績3）。例：Seine Note war befriedigend.（彼の成績は「良（3）」だった。）",
+          "kaisetsu": "doitsugoz-kaisetsu-02.html#doitsugoz0033"
+        },
+        {
+          "n": 2126,
+          "front": "mangelhaft",
+          "ipa": "ˈmaŋl̩haft",
+          "back": "不十分な（成績5）。例：Die Arbeit war mangelhaft.（その仕事は不十分だった。）",
+          "kaisetsu": "doitsugoz-kaisetsu-02.html#doitsugoz0034"
+        },
+        {
+          "n": 2127,
+          "front": "ungenügend",
+          "ipa": "ˈʊnɡəˌnyːɡn̩t",
+          "back": "不十分な（成績6）。例：Seine Leistung war ungenügend.（彼の出来は不十分だった。）",
+          "kaisetsu": "doitsugoz-kaisetsu-02.html#doitsugoz0035"
+        },
+        {
+          "n": 2128,
+          "front": "der Norden",
+          "ipa": "ˈnɔʁdn̩",
+          "back": "北、北部。例：Im Norden ist es kälter.（北部はより寒い。）",
+          "kaisetsu": "doitsugoz-kaisetsu-02.html#doitsugoz0036"
+        },
+        {
+          "n": 2129,
+          "front": "nördlich",
+          "ipa": "ˈnœʁtlɪç",
+          "back": "北の、北へ。例：Die Stadt liegt nördlich von Berlin.（その市はベルリンの北にある。）",
+          "kaisetsu": "doitsugoz-kaisetsu-02.html#doitsugoz0037"
+        },
+        {
+          "n": 2130,
+          "front": "der Osten",
+          "ipa": "ˈɔstn̩",
+          "back": "東、東部。例：Die Sonne geht im Osten auf.（太陽は東から昇る。）",
+          "kaisetsu": "doitsugoz-kaisetsu-02.html#doitsugoz0038"
+        },
+        {
+          "n": 2131,
+          "front": "östlich",
+          "ipa": "ˈœstlɪç",
+          "back": "東の、東へ。例：Das Dorf liegt östlich des Flusses.（村は川の東にある。）",
+          "kaisetsu": "doitsugoz-kaisetsu-02.html#doitsugoz0039"
+        },
+        {
+          "n": 2132,
+          "front": "der Süden",
+          "ipa": "ˈzyːdn̩",
+          "back": "南、南部。例：Im Süden scheint die Sonne.（南部では太陽が照っている。）",
+          "kaisetsu": "doitsugoz-kaisetsu-02.html#doitsugoz0040"
+        },
+        {
+          "n": 2133,
+          "front": "südlich",
+          "ipa": "ˈzyːtlɪç",
+          "back": "南の、南へ。例：Wir fahren südlich von München.（ミュンヘンの南を走る。）",
+          "kaisetsu": "doitsugoz-kaisetsu-02.html#doitsugoz0041"
+        },
+        {
+          "n": 2134,
+          "front": "der Westen",
+          "ipa": "ˈvɛstn̩",
+          "back": "西、西部。例：Im Westen regnet es oft.（西部ではよく雨が降る。）",
+          "kaisetsu": "doitsugoz-kaisetsu-02.html#doitsugoz0042"
+        },
+        {
+          "n": 2135,
+          "front": "westlich",
+          "ipa": "ˈvɛstlɪç",
+          "back": "西の、西へ。例：Der Park liegt westlich der Schule.（公園は学校の西にある。）",
+          "kaisetsu": "doitsugoz-kaisetsu-02.html#doitsugoz0043"
+        },
+        {
+          "n": 2136,
+          "front": "der Bund",
+          "ipa": "bʊnt",
+          "back": "連邦、同盟。例：Der Bund fördert das Projekt.（連邦がその事業を支援する。）",
+          "kaisetsu": "doitsugoz-kaisetsu-02.html#doitsugoz0044"
+        },
+        {
+          "n": 2137,
+          "front": "der Bundeskanzler",
+          "ipa": "ˈbʊndəsˌkantslɐ",
+          "back": "連邦首相。例：Der Bundeskanzler hält eine Rede.（連邦首相が演説する。）",
+          "kaisetsu": "doitsugoz-kaisetsu-02.html#doitsugoz0045"
+        },
+        {
+          "n": 2138,
+          "front": "das Bundesland",
+          "ipa": "ˈbʊndəsˌlant",
+          "back": "連邦州。例：Bayern ist ein Bundesland.（バイエルンは連邦州の一つだ。）",
+          "kaisetsu": "doitsugoz-kaisetsu-02.html#doitsugoz0046"
+        },
+        {
+          "n": 2139,
+          "front": "der Bundestag",
+          "ipa": "ˈbʊndəsˌtaːk",
+          "back": "連邦議会。例：Der Bundestag beschließt das Gesetz.（連邦議会が法律を可決する。）",
+          "kaisetsu": "doitsugoz-kaisetsu-02.html#doitsugoz0047"
+        },
+        {
+          "n": 2140,
+          "front": "der Bürgermeister",
+          "ipa": "ˈbʏʁɡɐˌmaɪ̯stɐ",
+          "back": "市長。例：Der Bürgermeister eröffnet das Fest.（市長が祭りを開会する。）",
+          "kaisetsu": "doitsugoz-kaisetsu-02.html#doitsugoz0048"
+        },
+        {
+          "n": 2141,
+          "front": "demokratisch",
+          "ipa": "demoˈkʁaːtɪʃ",
+          "back": "民主的な。例：Das Land ist demokratisch.（その国は民主的だ。）",
+          "kaisetsu": "doitsugoz-kaisetsu-02.html#doitsugoz0049"
+        },
+        {
+          "n": 2142,
+          "front": "konservativ",
+          "ipa": "kɔnzɛʁvaˈtiːf",
+          "back": "保守的な。例：Er hat konservative Ansichten.（彼は保守的な見方を持つ。）",
+          "kaisetsu": "doitsugoz-kaisetsu-02.html#doitsugoz0050"
+        },
+        {
+          "n": 2143,
+          "front": "liberal",
+          "ipa": "libəˈʁaːl",
+          "back": "自由主義的な、寛容な。例：Sie ist sehr liberal.（彼女はとても寛容だ。）",
+          "kaisetsu": "doitsugoz-kaisetsu-02.html#doitsugoz0051"
+        },
+        {
+          "n": 2144,
+          "front": "das Parlament",
+          "ipa": "paʁlaˈmɛnt",
+          "back": "議会。例：Das Parlament diskutiert den Haushalt.（議会が予算を議論する。）",
+          "kaisetsu": "doitsugoz-kaisetsu-02.html#doitsugoz0052"
+        },
+        {
+          "n": 2145,
+          "front": "staatlich",
+          "ipa": "ˈʃtaːtlɪç",
+          "back": "国家の、国立の。例：Das ist eine staatliche Schule.（それは公立学校だ。）",
+          "kaisetsu": "doitsugoz-kaisetsu-02.html#doitsugoz0053"
+        },
+        {
+          "n": 2146,
+          "front": "die Fliege",
+          "ipa": "ˈfliːɡə",
+          "back": "ハエ、蝶ネクタイ。例：Eine Fliege sitzt auf dem Tisch.（ハエが机の上にいる。）",
+          "kaisetsu": "doitsugoz-kaisetsu-02.html#doitsugoz0054"
+        },
+        {
+          "n": 2147,
+          "front": "die Giraffe",
+          "ipa": "ɡiˈʁafə",
+          "back": "キリン。例：Die Giraffe hat einen langen Hals.（キリンは長い首を持つ。）",
+          "kaisetsu": "doitsugoz-kaisetsu-02.html#doitsugoz0055"
+        },
+        {
+          "n": 2148,
+          "front": "das Insekt",
+          "ipa": "ɪnˈzɛkt",
+          "back": "昆虫。例：Dieses Insekt ist sehr klein.（この昆虫はとても小さい。）",
+          "kaisetsu": "doitsugoz-kaisetsu-02.html#doitsugoz0056"
+        },
+        {
+          "n": 2149,
+          "front": "das Krokodil",
+          "ipa": "kʁokoˈdiːl",
+          "back": "ワニ。例：Das Krokodil liegt am Fluss.（ワニが川辺に横たわる。）",
+          "kaisetsu": "doitsugoz-kaisetsu-02.html#doitsugoz0057"
+        },
+        {
+          "n": 2150,
+          "front": "die Mücke",
+          "ipa": "ˈmʏkə",
+          "back": "蚊、小さな虫。例：Eine Mücke hat mich gestochen.（蚊に刺された。）",
+          "kaisetsu": "doitsugoz-kaisetsu-02.html#doitsugoz0058"
+        },
+        {
+          "n": 2151,
+          "front": "der Pinguin",
+          "ipa": "ˈpɪŋɡuˌiːn",
+          "back": "ペンギン。例：Der Pinguin kann nicht fliegen.（ペンギンは飛べない。）",
+          "kaisetsu": "doitsugoz-kaisetsu-02.html#doitsugoz0059"
+        },
+        {
+          "n": 2152,
+          "front": "die Schildkröte",
+          "ipa": "ˈʃɪltˌkʁøːtə",
+          "back": "亀。例：Die Schildkröte bewegt sich langsam.（亀はゆっくり動く。）",
+          "kaisetsu": "doitsugoz-kaisetsu-02.html#doitsugoz0060"
+        },
+        {
+          "n": 2153,
+          "front": "der Babysitter",
+          "ipa": "ˈbeːbiˌzɪtɐ",
+          "back": "ベビーシッター。例：Wir suchen einen Babysitter.（ベビーシッターを探している。）",
+          "kaisetsu": "doitsugoz-kaisetsu-03.html#doitsugoz0061"
+        },
+        {
+          "n": 2154,
+          "front": "die Band",
+          "ipa": "bɛnt",
+          "back": "バンド（音楽）。例：Die Band spielt heute Abend.（バンドは今夜演奏する。）",
+          "kaisetsu": "doitsugoz-kaisetsu-03.html#doitsugoz0062"
+        },
+        {
+          "n": 2155,
+          "front": "die Bar",
+          "ipa": "baːɐ̯",
+          "back": "バー。例：Wir treffen uns in einer Bar.（バーで会おう。）",
+          "kaisetsu": "doitsugoz-kaisetsu-03.html#doitsugoz0063"
+        },
+        {
+          "n": 2156,
+          "front": "der Bikini",
+          "ipa": "biˈkiːni",
+          "back": "ビキニ。例：Sie trägt einen roten Bikini.（彼女は赤いビキニを着ている。）",
+          "kaisetsu": "doitsugoz-kaisetsu-03.html#doitsugoz0064"
+        },
+        {
+          "n": 2157,
+          "front": "der Blog",
+          "ipa": "blɔk",
+          "back": "ブログ。例：Er schreibt einen Blog über Reisen.（彼は旅行ブログを書いている。）",
+          "kaisetsu": "doitsugoz-kaisetsu-03.html#doitsugoz0065"
+        },
+        {
+          "n": 2158,
+          "front": "bloggen",
+          "ipa": "ˈblɔɡn̩",
+          "back": "ブログを書く。例：Sie bloggt über Essen.（彼女は食べ物についてブログを書く。）",
+          "kaisetsu": "doitsugoz-kaisetsu-03.html#doitsugoz0066"
+        },
+        {
+          "n": 2159,
+          "front": "das Camp",
+          "ipa": "kɛmp",
+          "back": "キャンプ場、合宿。例：Die Kinder sind im Camp.（子どもたちはキャンプにいる。）",
+          "kaisetsu": "doitsugoz-kaisetsu-03.html#doitsugoz0067"
+        },
+        {
+          "n": 2160,
+          "front": "campen",
+          "ipa": "ˈkɛmpn̩",
+          "back": "キャンプする。例：Wir campen am See.（湖のそばでキャンプする。）",
+          "kaisetsu": "doitsugoz-kaisetsu-03.html#doitsugoz0068"
+        },
+        {
+          "n": 2161,
+          "front": "chatten",
+          "ipa": "ˈtʃɛtn̩",
+          "back": "チャットする。例：Sie chattet mit ihren Freunden.（彼女は友人とチャットする。）",
+          "kaisetsu": "doitsugoz-kaisetsu-03.html#doitsugoz0069"
+        },
+        {
+          "n": 2162,
+          "front": "der Chip",
+          "ipa": "tʃɪp",
+          "back": "チップ、ICチップ。例：Der Chip ist im Handy.（チップは携帯電話の中にある。）",
+          "kaisetsu": "doitsugoz-kaisetsu-03.html#doitsugoz0070"
+        },
+        {
+          "n": 2163,
+          "front": "die City",
+          "ipa": "ˈsɪti",
+          "back": "市中心部。例：Die Geschäfte sind in der City.（店は市中心部にある。）",
+          "kaisetsu": "doitsugoz-kaisetsu-03.html#doitsugoz0071"
+        },
+        {
+          "n": 2164,
+          "front": "der Club",
+          "ipa": "klʊp",
+          "back": "クラブ。例：Er ist Mitglied in einem Club.（彼はクラブの会員だ。）",
+          "kaisetsu": "doitsugoz-kaisetsu-03.html#doitsugoz0072"
+        },
+        {
+          "n": 2165,
+          "front": "cool",
+          "ipa": "kuːl",
+          "back": "かっこいい、冷静な。例：Das ist ein cooles Lied.（それはかっこいい曲だ。）",
+          "kaisetsu": "doitsugoz-kaisetsu-03.html#doitsugoz0073"
+        },
+        {
+          "n": 2166,
+          "front": "das E-Bike",
+          "ipa": "ˈiːˌbaɪ̯k",
+          "back": "電動自転車。例：Sie fährt mit dem E-Bike zur Arbeit.（彼女は電動自転車で仕事に行く。）",
+          "kaisetsu": "doitsugoz-kaisetsu-03.html#doitsugoz0074"
+        },
+        {
+          "n": 2167,
+          "front": "das E-Book",
+          "ipa": "ˈiːˌbʊk",
+          "back": "電子書籍。例：Ich lese ein E-Book.（電子書籍を読んでいる。）",
+          "kaisetsu": "doitsugoz-kaisetsu-03.html#doitsugoz0075"
+        },
+        {
+          "n": 2168,
+          "front": "der Fan",
+          "ipa": "fɛn",
+          "back": "ファン。例：Er ist ein großer Fußballfan.（彼は大のサッカーファンだ。）",
+          "kaisetsu": "doitsugoz-kaisetsu-03.html#doitsugoz0076"
+        },
+        {
+          "n": 2169,
+          "front": "das Festival",
+          "ipa": "ˈfɛstɪvl̩",
+          "back": "フェスティバル、祭典。例：Das Festival dauert drei Tage.（フェスティバルは3日間続く。）",
+          "kaisetsu": "doitsugoz-kaisetsu-03.html#doitsugoz0077"
+        },
+        {
+          "n": 2170,
+          "front": "die Fitness",
+          "ipa": "ˈfɪtnɛs",
+          "back": "体力、フィットネス。例：Fitness ist ihm wichtig.（フィットネスは彼にとって重要だ。）",
+          "kaisetsu": "doitsugoz-kaisetsu-03.html#doitsugoz0078"
+        },
+        {
+          "n": 2171,
+          "front": "global",
+          "ipa": "ɡloˈbaːl",
+          "back": "世界的な、全体の。例：Das ist ein globales Problem.（それは世界的な問題だ。）",
+          "kaisetsu": "doitsugoz-kaisetsu-03.html#doitsugoz0079"
+        },
+        {
+          "n": 2172,
+          "front": "googeln",
+          "ipa": "ˈɡuːɡl̩n",
+          "back": "ググる、検索する。例：Ich google die Adresse.（住所を検索する。）",
+          "kaisetsu": "doitsugoz-kaisetsu-03.html#doitsugoz0080"
+        },
+        {
+          "n": 2173,
+          "front": "der Hit",
+          "ipa": "hɪt",
+          "back": "ヒット曲。例：Das Lied ist ein Hit.（その曲はヒット曲だ。）",
+          "kaisetsu": "doitsugoz-kaisetsu-03.html#doitsugoz0081"
+        },
+        {
+          "n": 2174,
+          "front": "die Homepage",
+          "ipa": "ˈhoːmˌpeːtʃ",
+          "back": "ホームページ。例：Die Homepage wurde erneuert.（ホームページが更新された。）",
+          "kaisetsu": "doitsugoz-kaisetsu-03.html#doitsugoz0082"
+        },
+        {
+          "n": 2175,
+          "front": "der Jazz",
+          "ipa": "dʒɛs",
+          "back": "ジャズ。例：Sie hört gern Jazz.（彼女はジャズをよく聴く。）",
+          "kaisetsu": "doitsugoz-kaisetsu-03.html#doitsugoz0083"
+        },
+        {
+          "n": 2176,
+          "front": "jobben",
+          "ipa": "ˈdʒɔbn̩",
+          "back": "アルバイトをする。例：Studenten jobben oft im Café.（学生はよくカフェでアルバイトをする。）",
+          "kaisetsu": "doitsugoz-kaisetsu-03.html#doitsugoz0084"
+        },
+        {
+          "n": 2177,
+          "front": "der Ketchup",
+          "ipa": "ˈkɛtʃap",
+          "back": "ケチャップ。例：Möchtest du Ketchup zu den Pommes?（フライドポテトにケチャップはいる？）",
+          "kaisetsu": "doitsugoz-kaisetsu-03.html#doitsugoz0085"
+        },
+        {
+          "n": 2178,
+          "front": "der Laptop",
+          "ipa": "ˈlɛptɔp",
+          "back": "ノートパソコン。例：Mein Laptop ist kaputt.（ノートパソコンが壊れた。）",
+          "kaisetsu": "doitsugoz-kaisetsu-03.html#doitsugoz0086"
+        },
+        {
+          "n": 2179,
+          "front": "der Link",
+          "ipa": "lɪŋk",
+          "back": "リンク。例：Klick auf den Link!（リンクをクリックして！）",
+          "kaisetsu": "doitsugoz-kaisetsu-03.html#doitsugoz0087"
+        },
+        {
+          "n": 2180,
+          "front": "mailen",
+          "ipa": "ˈmeːlən",
+          "back": "メールする。例：Ich maile dir die Datei.（ファイルをメールするね。）",
+          "kaisetsu": "doitsugoz-kaisetsu-03.html#doitsugoz0088"
+        },
+        {
+          "n": 2181,
+          "front": "der Manager",
+          "ipa": "ˈmɛnɪdʒɐ",
+          "back": "マネージャー、経営者。例：Der Manager leitet das Team.（マネージャーがチームを率いる。）",
+          "kaisetsu": "doitsugoz-kaisetsu-03.html#doitsugoz0089"
+        },
+        {
+          "n": 2182,
+          "front": "online",
+          "ipa": "ˈɔnlaɪ̯n",
+          "back": "オンラインで。例：Der Kurs findet online statt.（講座はオンラインで行われる。）",
+          "kaisetsu": "doitsugoz-kaisetsu-03.html#doitsugoz0090"
+        },
+        {
+          "n": 2183,
+          "front": "die Plattform",
+          "ipa": "ˈplatˌfɔʁm",
+          "back": "プラットフォーム、ホーム。例：Die Plattform ist voller Menschen.（ホームは人でいっぱいだ。）",
+          "kaisetsu": "doitsugoz-kaisetsu-04.html#doitsugoz0091"
+        },
+        {
+          "n": 2184,
+          "front": "das Poster",
+          "ipa": "ˈpoːstɐ",
+          "back": "ポスター。例：An der Wand hängt ein Poster.（壁にポスターが掛かっている。）",
+          "kaisetsu": "doitsugoz-kaisetsu-04.html#doitsugoz0092"
+        },
+        {
+          "n": 2185,
+          "front": "das Puzzle",
+          "ipa": "ˈpʊzl̩",
+          "back": "パズル。例：Die Kinder machen ein Puzzle.（子どもたちはパズルをしている。）",
+          "kaisetsu": "doitsugoz-kaisetsu-04.html#doitsugoz0093"
+        },
+        {
+          "n": 2186,
+          "front": "das Sandwich",
+          "ipa": "ˈsɛntvɪtʃ",
+          "back": "サンドイッチ。例：Zum Mittag esse ich ein Sandwich.（昼食にサンドイッチを食べる。）",
+          "kaisetsu": "doitsugoz-kaisetsu-04.html#doitsugoz0094"
+        },
+        {
+          "n": 2187,
+          "front": "die Show",
+          "ipa": "ʃoː",
+          "back": "ショー、番組。例：Die Show beginnt um acht.（ショーは8時に始まる。）",
+          "kaisetsu": "doitsugoz-kaisetsu-04.html#doitsugoz0095"
+        },
+        {
+          "n": 2188,
+          "front": "das Smartphone",
+          "ipa": "ˈsmaːɐ̯tfoːn",
+          "back": "スマートフォン。例：Er schaut ständig aufs Smartphone.（彼は絶えずスマホを見ている。）",
+          "kaisetsu": "doitsugoz-kaisetsu-04.html#doitsugoz0096"
+        },
+        {
+          "n": 2189,
+          "front": "der Snack",
+          "ipa": "snɛk",
+          "back": "軽食、スナック。例：Ein Snack zwischendurch tut gut.（合間の軽食はいいものだ。）",
+          "kaisetsu": "doitsugoz-kaisetsu-04.html#doitsugoz0097"
+        },
+        {
+          "n": 2190,
+          "front": "die Software",
+          "ipa": "ˈsɔftvɛːɐ̯",
+          "back": "ソフトウェア。例：Die Software muss aktualisiert werden.（ソフトウェアを更新しなければならない。）",
+          "kaisetsu": "doitsugoz-kaisetsu-04.html#doitsugoz0098"
+        },
+        {
+          "n": 2191,
+          "front": "der Song",
+          "ipa": "sɔŋ",
+          "back": "歌、曲。例：Dieser Song gefällt mir.（この曲が気に入っている。）",
+          "kaisetsu": "doitsugoz-kaisetsu-04.html#doitsugoz0099"
+        },
+        {
+          "n": 2192,
+          "front": "das Steak",
+          "ipa": "steːk",
+          "back": "ステーキ。例：Er bestellt ein Steak.（彼はステーキを注文する。）",
+          "kaisetsu": "doitsugoz-kaisetsu-04.html#doitsugoz0100"
+        },
+        {
+          "n": 2193,
+          "front": "surfen",
+          "ipa": "ˈsœʁfn̩",
+          "back": "サーフィンする、ネットサーフィンする。例：Sie surft im Internet.（彼女はネットサーフィンをする。）",
+          "kaisetsu": "doitsugoz-kaisetsu-04.html#doitsugoz0101"
+        },
+        {
+          "n": 2194,
+          "front": "der Swimmingpool",
+          "ipa": "ˈsvɪmɪŋˌpuːl",
+          "back": "プール。例：Das Hotel hat einen Swimmingpool.（ホテルにはプールがある。）",
+          "kaisetsu": "doitsugoz-kaisetsu-04.html#doitsugoz0102"
+        },
+        {
+          "n": 2195,
+          "front": "das Taxi",
+          "ipa": "ˈtaksi",
+          "back": "タクシー。例：Wir nehmen ein Taxi zum Bahnhof.（駅までタクシーに乗る。）",
+          "kaisetsu": "doitsugoz-kaisetsu-04.html#doitsugoz0103"
+        },
+        {
+          "n": 2196,
+          "front": "das Team",
+          "ipa": "tiːm",
+          "back": "チーム。例：Unser Team arbeitet gut zusammen.（私たちのチームはよく協力する。）",
+          "kaisetsu": "doitsugoz-kaisetsu-04.html#doitsugoz0104"
+        },
+        {
+          "n": 2197,
+          "front": "der Terminal",
+          "ipa": "ˈtœʁmɪnaːl",
+          "back": "ターミナル。例：Der Flug startet am Terminal 2.（便は第2ターミナルから出発する。）",
+          "kaisetsu": "doitsugoz-kaisetsu-04.html#doitsugoz0105"
+        },
+        {
+          "n": 2198,
+          "front": "die Tour",
+          "ipa": "tuːɐ̯",
+          "back": "ツアー、旅行、巡回。例：Die Tour durch die Stadt war schön.（市内ツアーは素敵だった。）",
+          "kaisetsu": "doitsugoz-kaisetsu-04.html#doitsugoz0106"
+        },
+        {
+          "n": 2199,
+          "front": "der Trend",
+          "ipa": "tʁɛnt",
+          "back": "傾向、流行。例：Der Trend geht zu kleinen Wohnungen.（小さな住居への傾向がある。）",
+          "kaisetsu": "doitsugoz-kaisetsu-04.html#doitsugoz0107"
+        },
+        {
+          "n": 2200,
+          "front": "das T-Shirt",
+          "ipa": "ˈtiːˌʃœʁt",
+          "back": "Tシャツ。例：Er trägt ein weißes T-Shirt.（彼は白いTシャツを着ている。）",
+          "kaisetsu": "doitsugoz-kaisetsu-04.html#doitsugoz0108"
+        },
+        {
+          "n": 2201,
+          "front": "abholen",
+          "ipa": "ˈapˌhoːlən",
+          "back": "迎えに行く、取りに行く。例：Ich hole dich am Bahnhof ab.（駅に君を迎えに行く。）",
+          "kaisetsu": "doitsugoz-kaisetsu-04.html#doitsugoz0109"
+        },
+        {
+          "n": 2202,
+          "front": "abschicken",
+          "ipa": "ˈapˌʃɪkn̩",
+          "back": "発送する、送信する。例：Sie schickt den Brief heute ab.（彼女は今日手紙を発送する。）",
+          "kaisetsu": "doitsugoz-kaisetsu-04.html#doitsugoz0110"
+        },
+        {
+          "n": 2203,
+          "front": "anbieten",
+          "ipa": "ˈanˌbiːtn̩",
+          "back": "申し出る、提供する。例：Er bietet mir Hilfe an.（彼は私に助けを申し出る。）",
+          "kaisetsu": "doitsugoz-kaisetsu-04.html#doitsugoz0111"
+        },
+        {
+          "n": 2204,
+          "front": "ändern",
+          "ipa": "ˈɛndɐn",
+          "back": "変える、変更する。例：Wir müssen den Plan ändern.（計画を変更しなければならない。）",
+          "kaisetsu": "doitsugoz-kaisetsu-04.html#doitsugoz0112"
+        },
+        {
+          "n": 2205,
+          "front": "ausfüllen",
+          "ipa": "ˈaʊ̯sˌfʏlən",
+          "back": "記入する。例：Füllen Sie das Formular aus.（用紙に記入してください。）",
+          "kaisetsu": "doitsugoz-kaisetsu-04.html#doitsugoz0113"
+        },
+        {
+          "n": 2206,
+          "front": "ausleihen",
+          "ipa": "ˈaʊ̯sˌlaɪ̯ən",
+          "back": "借りる、貸し出す。例：Ich leihe mir ein Buch aus.（本を借りる。）",
+          "kaisetsu": "doitsugoz-kaisetsu-04.html#doitsugoz0114"
+        },
+        {
+          "n": 2207,
+          "front": "baden",
+          "ipa": "ˈbaːdn̩",
+          "back": "入浴する、水浴びする。例：Die Kinder baden im See.（子どもたちは湖で泳ぐ。）",
+          "kaisetsu": "doitsugoz-kaisetsu-04.html#doitsugoz0115"
+        },
+        {
+          "n": 2208,
+          "front": "basteln",
+          "ipa": "ˈbastl̩n",
+          "back": "工作する、手作りする。例：Wir basteln Karten für Weihnachten.（クリスマスカードを手作りする。）",
+          "kaisetsu": "doitsugoz-kaisetsu-04.html#doitsugoz0116"
+        },
+        {
+          "n": 2209,
+          "front": "beantworten",
+          "ipa": "bəˈantvɔʁtn̩",
+          "back": "答える。例：Beantworte bitte meine Frage.（私の質問に答えてください。）",
+          "kaisetsu": "doitsugoz-kaisetsu-04.html#doitsugoz0117"
+        },
+        {
+          "n": 2210,
+          "front": "bemerken",
+          "ipa": "bəˈmɛʁkn̩",
+          "back": "気づく、述べる。例：Hast du den Fehler bemerkt?（間違いに気づいた？）",
+          "kaisetsu": "doitsugoz-kaisetsu-04.html#doitsugoz0118"
+        },
+        {
+          "n": 2211,
+          "front": "beraten",
+          "ipa": "bəˈʁaːtn̩",
+          "back": "助言する、相談に乗る。例：Sie berät Kunden im Geschäft.（彼女は店で客に助言する。）",
+          "kaisetsu": "doitsugoz-kaisetsu-04.html#doitsugoz0119"
+        },
+        {
+          "n": 2212,
+          "front": "besichtigen",
+          "ipa": "bəˈzɪçtɪɡn̩",
+          "back": "見学する、見物する。例：Wir besichtigen das Schloss.（城を見学する。）",
+          "kaisetsu": "doitsugoz-kaisetsu-04.html#doitsugoz0120"
+        },
+        {
+          "n": 2213,
+          "front": "betreten",
+          "ipa": "bəˈtʁeːtn̩",
+          "back": "入る、踏み入れる。例：Betreten Sie den Raum bitte nicht.（部屋に入らないでください。）",
+          "kaisetsu": "doitsugoz-kaisetsu-05.html#doitsugoz0121"
+        },
+        {
+          "n": 2214,
+          "front": "sich bewerben",
+          "ipa": "zɪç bəˈvɛʁbn̩",
+          "back": "応募する。例：Sie bewirbt sich um die Stelle.（彼女はその職に応募する。）",
+          "kaisetsu": "doitsugoz-kaisetsu-05.html#doitsugoz0122"
+        },
+        {
+          "n": 2215,
+          "front": "bieten",
+          "ipa": "ˈbiːtn̩",
+          "back": "提供する、提示する。例：Das Hotel bietet Frühstück.（ホテルは朝食を提供する。）",
+          "kaisetsu": "doitsugoz-kaisetsu-05.html#doitsugoz0123"
+        },
+        {
+          "n": 2216,
+          "front": "duschen",
+          "ipa": "ˈdʊʃn̩",
+          "back": "シャワーを浴びる。例：Ich dusche jeden Morgen.（毎朝シャワーを浴びる。）",
+          "kaisetsu": "doitsugoz-kaisetsu-05.html#doitsugoz0124"
+        },
+        {
+          "n": 2217,
+          "front": "empfehlen",
+          "ipa": "ɛmˈpfeːlən",
+          "back": "勧める。例：Ich empfehle dir dieses Buch.（この本を君に勧める。）",
+          "kaisetsu": "doitsugoz-kaisetsu-05.html#doitsugoz0125"
+        },
+        {
+          "n": 2218,
+          "front": "entfernen",
+          "ipa": "ɛntˈfɛʁnən",
+          "back": "取り除く、遠ざける。例：Entferne den Fleck aus dem Hemd.（シャツのシミを取り除いて。）",
+          "kaisetsu": "doitsugoz-kaisetsu-05.html#doitsugoz0126"
+        },
+        {
+          "n": 2219,
+          "front": "erleben",
+          "ipa": "ɛɐ̯ˈleːbn̩",
+          "back": "体験する。例：Wir haben viel erlebt.（私たちは多くを体験した。）",
+          "kaisetsu": "doitsugoz-kaisetsu-05.html#doitsugoz0127"
+        },
+        {
+          "n": 2220,
+          "front": "feiern",
+          "ipa": "ˈfaɪ̯ɐn",
+          "back": "祝う、パーティーをする。例：Wir feiern ihren Geburtstag.（彼女の誕生日を祝う。）",
+          "kaisetsu": "doitsugoz-kaisetsu-05.html#doitsugoz0128"
+        },
+        {
+          "n": 2221,
+          "front": "frieren",
+          "ipa": "ˈfʁiːʁən",
+          "back": "寒がる、凍る。例：Mir ist kalt, ich friere.（寒くて震える。）",
+          "kaisetsu": "doitsugoz-kaisetsu-05.html#doitsugoz0129"
+        },
+        {
+          "n": 2222,
+          "front": "funktionieren",
+          "ipa": "fʊŋktsi̯oˈniːʁən",
+          "back": "機能する、うまくいく。例：Das Handy funktioniert nicht.（携帯が動かない。）",
+          "kaisetsu": "doitsugoz-kaisetsu-05.html#doitsugoz0130"
+        },
+        {
+          "n": 2223,
+          "front": "gefallen",
+          "ipa": "ɡəˈfalən",
+          "back": "気に入る。例：Das Bild gefällt mir.（その絵が気に入っている。）",
+          "kaisetsu": "doitsugoz-kaisetsu-05.html#doitsugoz0131"
+        },
+        {
+          "n": 2224,
+          "front": "genießen",
+          "ipa": "ɡəˈniːsn̩",
+          "back": "楽しむ、味わう。例：Genieße deinen Urlaub!（休暇を楽しんで！）",
+          "kaisetsu": "doitsugoz-kaisetsu-05.html#doitsugoz0132"
+        },
+        {
+          "n": 2225,
+          "front": "sich gewöhnen",
+          "ipa": "zɪç ɡəˈvøːnən",
+          "back": "慣れる。例：Ich gewöhne mich an das Wetter.（天気に慣れてきた。）",
+          "kaisetsu": "doitsugoz-kaisetsu-05.html#doitsugoz0133"
+        },
+        {
+          "n": 2226,
+          "front": "gießen",
+          "ipa": "ˈɡiːsn̩",
+          "back": "注ぐ、水をやる。例：Sie gießt die Blumen.（彼女は花に水をやる。）",
+          "kaisetsu": "doitsugoz-kaisetsu-05.html#doitsugoz0134"
+        },
+        {
+          "n": 2227,
+          "front": "gratulieren",
+          "ipa": "ɡʁatʊˈliːʁən",
+          "back": "祝う、おめでとうと言う。例：Ich gratuliere dir zum Geburtstag.（誕生日おめでとう。）",
+          "kaisetsu": "doitsugoz-kaisetsu-05.html#doitsugoz0135"
+        },
+        {
+          "n": 2228,
+          "front": "grillen",
+          "ipa": "ˈɡʁɪlən",
+          "back": "グリルする、バーベキューする。例：Wir grillen im Garten.（庭でバーベキューをする。）",
+          "kaisetsu": "doitsugoz-kaisetsu-05.html#doitsugoz0136"
+        },
+        {
+          "n": 2229,
+          "front": "handeln",
+          "ipa": "ˈhandl̩n",
+          "back": "行動する、取引する、扱う。例：Der Film handelt von Liebe.（映画は愛を扱っている。）",
+          "kaisetsu": "doitsugoz-kaisetsu-05.html#doitsugoz0137"
+        },
+        {
+          "n": 2230,
+          "front": "heizen",
+          "ipa": "ˈhaɪ̯tsn̩",
+          "back": "暖房する、温める。例：Wir heizen mit Gas.（ガスで暖房する。）",
+          "kaisetsu": "doitsugoz-kaisetsu-05.html#doitsugoz0138"
+        },
+        {
+          "n": 2231,
+          "front": "herunterladen",
+          "ipa": "hɛˈʁʊntɐˌlaːdn̩",
+          "back": "ダウンロードする。例：Lade die Datei herunter.（ファイルをダウンロードして。）",
+          "kaisetsu": "doitsugoz-kaisetsu-05.html#doitsugoz0139"
+        },
+        {
+          "n": 2232,
+          "front": "holen",
+          "ipa": "ˈhoːlən",
+          "back": "取ってくる、呼ぶ。例：Hol bitte Wasser aus der Küche.（台所から水を持ってきて。）",
+          "kaisetsu": "doitsugoz-kaisetsu-05.html#doitsugoz0140"
+        },
+        {
+          "n": 2233,
+          "front": "impfen",
+          "ipa": "ˈɪmpfn̩",
+          "back": "予防接種する。例：Der Arzt impft das Kind.（医師が子どもに予防接種する。）",
+          "kaisetsu": "doitsugoz-kaisetsu-05.html#doitsugoz0141"
+        },
+        {
+          "n": 2234,
+          "front": "informieren",
+          "ipa": "ɪnfɔʁˈmiːʁən",
+          "back": "知らせる、情報を得る。例：Informiere dich über den Kurs.（講座について調べて。）",
+          "kaisetsu": "doitsugoz-kaisetsu-05.html#doitsugoz0142"
+        },
+        {
+          "n": 2235,
+          "front": "kennenlernen",
+          "ipa": "ˈkɛnənˌlɛʁnən",
+          "back": "知り合う、知るようになる。例：Ich möchte dich kennenlernen.（君と知り合いたい。）",
+          "kaisetsu": "doitsugoz-kaisetsu-05.html#doitsugoz0143"
+        },
+        {
+          "n": 2236,
+          "front": "klingeln",
+          "ipa": "ˈklɪŋl̩n",
+          "back": "ベルが鳴る、鳴らす。例：Es klingelt an der Tür.（玄関のベルが鳴っている。）",
+          "kaisetsu": "doitsugoz-kaisetsu-05.html#doitsugoz0144"
+        },
+        {
+          "n": 2237,
+          "front": "klopfen",
+          "ipa": "ˈklɔpfn̩",
+          "back": "ノックする、たたく。例：Jemand klopft an die Tür.（誰かがドアをノックする。）",
+          "kaisetsu": "doitsugoz-kaisetsu-05.html#doitsugoz0145"
+        },
+        {
+          "n": 2238,
+          "front": "korrigieren",
+          "ipa": "kɔʁiˈɡiːʁən",
+          "back": "訂正する。例：Korrigiere bitte die Fehler.（間違いを訂正してください。）",
+          "kaisetsu": "doitsugoz-kaisetsu-05.html#doitsugoz0146"
+        },
+        {
+          "n": 2239,
+          "front": "kündigen",
+          "ipa": "ˈkʏndɪɡn̩",
+          "back": "解約する、退職・解雇する。例：Er kündigt seinen Job.（彼は仕事を辞める。）",
+          "kaisetsu": "doitsugoz-kaisetsu-05.html#doitsugoz0147"
+        },
+        {
+          "n": 2240,
+          "front": "laden",
+          "ipa": "ˈlaːdn̩",
+          "back": "積む、充電する、招く。例：Ich lade mein Handy.（携帯を充電する。）",
+          "kaisetsu": "doitsugoz-kaisetsu-05.html#doitsugoz0148"
+        },
+        {
+          "n": 2241,
+          "front": "lauten",
+          "ipa": "ˈlaʊ̯tn̩",
+          "back": "〜という文面である。例：Die Antwort lautet: Ja.（答えは「はい」だ。）",
+          "kaisetsu": "doitsugoz-kaisetsu-05.html#doitsugoz0149"
+        },
+        {
+          "n": 2242,
+          "front": "markieren",
+          "ipa": "maʁˈkiːʁən",
+          "back": "印をつける、強調する。例：Markiere die wichtigen Wörter.（重要な語に印をつけて。）",
+          "kaisetsu": "doitsugoz-kaisetsu-05.html#doitsugoz0150"
+        },
+        {
+          "n": 2243,
+          "front": "mitbringen",
+          "ipa": "ˈmɪtˌbʁɪŋən",
+          "back": "持ってくる。例：Bring bitte Brot mit.（パンを買ってきて。）",
+          "kaisetsu": "doitsugoz-kaisetsu-06.html#doitsugoz0151"
+        },
+        {
+          "n": 2244,
+          "front": "mitmachen",
+          "ipa": "ˈmɪtˌmaxn̩",
+          "back": "参加する、一緒にする。例：Machst du beim Spiel mit?（ゲームに参加する？）",
+          "kaisetsu": "doitsugoz-kaisetsu-06.html#doitsugoz0152"
+        },
+        {
+          "n": 2245,
+          "front": "mitteilen",
+          "ipa": "ˈmɪtˌtaɪ̯lən",
+          "back": "知らせる、伝える。例：Teile mir deine Adresse mit.（住所を教えて。）",
+          "kaisetsu": "doitsugoz-kaisetsu-06.html#doitsugoz0153"
+        },
+        {
+          "n": 2246,
+          "front": "nähen",
+          "ipa": "ˈnɛːən",
+          "back": "縫う。例：Sie näht ein Kleid.（彼女はドレスを縫う。）",
+          "kaisetsu": "doitsugoz-kaisetsu-06.html#doitsugoz0154"
+        },
+        {
+          "n": 2247,
+          "front": "notieren",
+          "ipa": "noˈtiːʁən",
+          "back": "メモする、記録する。例：Notiere die Telefonnummer.（電話番号をメモして。）",
+          "kaisetsu": "doitsugoz-kaisetsu-06.html#doitsugoz0155"
+        },
+        {
+          "n": 2248,
+          "front": "packen",
+          "ipa": "ˈpakn̩",
+          "back": "詰める、荷造りする、つかむ。例：Ich packe meinen Koffer.（スーツケースに荷物を詰める。）",
+          "kaisetsu": "doitsugoz-kaisetsu-06.html#doitsugoz0156"
+        },
+        {
+          "n": 2249,
+          "front": "parken",
+          "ipa": "ˈpaʁkn̩",
+          "back": "駐車する。例：Hier darf man nicht parken.（ここに駐車してはいけない。）",
+          "kaisetsu": "doitsugoz-kaisetsu-06.html#doitsugoz0157"
+        },
+        {
+          "n": 2250,
+          "front": "passen",
+          "ipa": "ˈpasn̩",
+          "back": "合う、似合う、都合がいい。例：Passt dir der Termin?（その日程で都合いい？）",
+          "kaisetsu": "doitsugoz-kaisetsu-06.html#doitsugoz0158"
+        },
+        {
+          "n": 2251,
+          "front": "pflegen",
+          "ipa": "ˈpfleːɡn̩",
+          "back": "世話する、手入れする。例：Sie pflegt ihre kranke Mutter.（彼女は病気の母を介護する。）",
+          "kaisetsu": "doitsugoz-kaisetsu-06.html#doitsugoz0159"
+        },
+        {
+          "n": 2252,
+          "front": "rauchen",
+          "ipa": "ˈʁaʊ̯xn̩",
+          "back": "喫煙する、煙が出る。例：Hier darf man nicht rauchen.（ここでは喫煙できない。）",
+          "kaisetsu": "doitsugoz-kaisetsu-06.html#doitsugoz0160"
+        },
+        {
+          "n": 2253,
+          "front": "reagieren",
+          "ipa": "ʁeaˈɡiːʁən",
+          "back": "反応する。例：Er reagierte schnell.（彼は速く反応した。）",
+          "kaisetsu": "doitsugoz-kaisetsu-06.html#doitsugoz0161"
+        },
+        {
+          "n": 2254,
+          "front": "reden",
+          "ipa": "ˈʁeːdn̩",
+          "back": "話す、語る。例：Wir reden über das Problem.（問題について話す。）",
+          "kaisetsu": "doitsugoz-kaisetsu-06.html#doitsugoz0162"
+        },
+        {
+          "n": 2255,
+          "front": "regnen",
+          "ipa": "ˈʁeːɡnən",
+          "back": "雨が降る。例：Es regnet heute.（今日は雨が降っている。）",
+          "kaisetsu": "doitsugoz-kaisetsu-06.html#doitsugoz0163"
+        },
+        {
+          "n": 2256,
+          "front": "reinigen",
+          "ipa": "ˈʁaɪ̯nɪɡn̩",
+          "back": "清掃する。例：Reinige bitte die Küche.（台所を掃除してください。）",
+          "kaisetsu": "doitsugoz-kaisetsu-06.html#doitsugoz0164"
+        },
+        {
+          "n": 2257,
+          "front": "reisen",
+          "ipa": "ˈʁaɪ̯zn̩",
+          "back": "旅行する。例：Sie reist durch Europa.（彼女はヨーロッパを旅行する。）",
+          "kaisetsu": "doitsugoz-kaisetsu-06.html#doitsugoz0165"
+        },
+        {
+          "n": 2258,
+          "front": "reiten",
+          "ipa": "ˈʁaɪ̯tn̩",
+          "back": "馬に乗る。例：Er reitet gern.（彼は乗馬が好きだ。）",
+          "kaisetsu": "doitsugoz-kaisetsu-06.html#doitsugoz0166"
+        },
+        {
+          "n": 2259,
+          "front": "schaden",
+          "ipa": "ˈʃaːdn̩",
+          "back": "害になる。例：Rauchen schadet der Gesundheit.（喫煙は健康に害がある。）",
+          "kaisetsu": "doitsugoz-kaisetsu-06.html#doitsugoz0167"
+        },
+        {
+          "n": 2260,
+          "front": "schalten",
+          "ipa": "ˈʃaltn̩",
+          "back": "切り替える、つける。例：Schalte das Licht aus.（電気を消して。）",
+          "kaisetsu": "doitsugoz-kaisetsu-06.html#doitsugoz0168"
+        },
+        {
+          "n": 2261,
+          "front": "schätzen",
+          "ipa": "ˈʃɛtsn̩",
+          "back": "見積もる、評価する。例：Ich schätze, er ist 30.（彼は30歳くらいだと思う。）",
+          "kaisetsu": "doitsugoz-kaisetsu-06.html#doitsugoz0169"
+        },
+        {
+          "n": 2262,
+          "front": "schieben",
+          "ipa": "ˈʃiːbn̩",
+          "back": "押す。例：Schiebe den Tisch zur Wand.（机を壁の方へ押して。）",
+          "kaisetsu": "doitsugoz-kaisetsu-06.html#doitsugoz0170"
+        },
+        {
+          "n": 2263,
+          "front": "schlagen",
+          "ipa": "ˈʃlaːɡn̩",
+          "back": "打つ、たたく、勝つ。例：Das Herz schlägt schnell.（心臓が速く打つ。）",
+          "kaisetsu": "doitsugoz-kaisetsu-06.html#doitsugoz0171"
+        },
+        {
+          "n": 2264,
+          "front": "schneien",
+          "ipa": "ˈʃnaɪ̯ən",
+          "back": "雪が降る。例：Es schneit im Winter.（冬に雪が降る。）",
+          "kaisetsu": "doitsugoz-kaisetsu-06.html#doitsugoz0172"
+        },
+        {
+          "n": 2265,
+          "front": "schütteln",
+          "ipa": "ˈʃʏtl̩n",
+          "back": "振る、揺らす。例：Schüttle die Flasche gut.（瓶をよく振って。）",
+          "kaisetsu": "doitsugoz-kaisetsu-06.html#doitsugoz0173"
+        },
+        {
+          "n": 2266,
+          "front": "schwitzen",
+          "ipa": "ˈʃvɪtsn̩",
+          "back": "汗をかく。例：Beim Sport schwitze ich.（運動すると汗をかく。）",
+          "kaisetsu": "doitsugoz-kaisetsu-06.html#doitsugoz0174"
+        },
+        {
+          "n": 2267,
+          "front": "segeln",
+          "ipa": "ˈzeːɡl̩n",
+          "back": "帆走する、セーリングする。例：Wir segeln auf dem See.（湖でセーリングする。）",
+          "kaisetsu": "doitsugoz-kaisetsu-06.html#doitsugoz0175"
+        },
+        {
+          "n": 2268,
+          "front": "servieren",
+          "ipa": "zɛʁˈviːʁən",
+          "back": "給仕する、出す。例：Der Kellner serviert das Essen.（ウェイターが食事を出す。）",
+          "kaisetsu": "doitsugoz-kaisetsu-06.html#doitsugoz0176"
+        },
+        {
+          "n": 2269,
+          "front": "sorgen",
+          "ipa": "ˈzɔʁɡn̩",
+          "back": "世話する、心配する。例：Sorge für deine Gesundheit.（健康に気をつけて。）",
+          "kaisetsu": "doitsugoz-kaisetsu-06.html#doitsugoz0177"
+        },
+        {
+          "n": 2270,
+          "front": "spazieren gehen",
+          "ipa": "ʃpaˈtsiːʁən ˈɡeːən",
+          "back": "散歩する。例：Gehen wir spazieren?（散歩しようか？）",
+          "kaisetsu": "doitsugoz-kaisetsu-06.html#doitsugoz0178"
+        },
+        {
+          "n": 2271,
+          "front": "spenden",
+          "ipa": "ˈʃpɛndn̩",
+          "back": "寄付する。例：Sie spendet Geld für Kinder.（彼女は子どものために寄付する。）",
+          "kaisetsu": "doitsugoz-kaisetsu-06.html#doitsugoz0179"
+        },
+        {
+          "n": 2272,
+          "front": "spülen",
+          "ipa": "ˈʃpyːlən",
+          "back": "洗う、すすぐ。例：Ich spüle das Geschirr.（食器を洗う。）",
+          "kaisetsu": "doitsugoz-kaisetsu-06.html#doitsugoz0180"
+        },
+        {
+          "n": 2273,
+          "front": "stattfinden",
+          "ipa": "ˈʃtatˌfɪndn̩",
+          "back": "行われる、開催される。例：Das Konzert findet morgen statt.（コンサートは明日行われる。）",
+          "kaisetsu": "doitsugoz-kaisetsu-07.html#doitsugoz0181"
+        },
+        {
+          "n": 2274,
+          "front": "stören",
+          "ipa": "ˈʃtøːʁən",
+          "back": "邪魔する、妨げる。例：Störe ich gerade?（今お邪魔ですか？）",
+          "kaisetsu": "doitsugoz-kaisetsu-07.html#doitsugoz0182"
+        },
+        {
+          "n": 2275,
+          "front": "telefonieren",
+          "ipa": "telefoˈniːʁən",
+          "back": "電話する。例：Ich telefoniere mit meiner Mutter.（母と電話する。）",
+          "kaisetsu": "doitsugoz-kaisetsu-07.html#doitsugoz0183"
+        },
+        {
+          "n": 2276,
+          "front": "testen",
+          "ipa": "ˈtɛstn̩",
+          "back": "テストする、試す。例：Teste das neue Programm.（新しいプログラムを試して。）",
+          "kaisetsu": "doitsugoz-kaisetsu-07.html#doitsugoz0184"
+        },
+        {
+          "n": 2277,
+          "front": "treten",
+          "ipa": "ˈtʁeːtn̩",
+          "back": "踏む、入る、蹴る。例：Tritt nicht auf den Rasen.（芝生を踏まないで。）",
+          "kaisetsu": "doitsugoz-kaisetsu-07.html#doitsugoz0185"
+        },
+        {
+          "n": 2278,
+          "front": "trocknen",
+          "ipa": "ˈtʁɔknən",
+          "back": "乾く、乾かす。例：Die Wäsche trocknet draußen.（洗濯物が外で乾く。）",
+          "kaisetsu": "doitsugoz-kaisetsu-07.html#doitsugoz0186"
+        },
+        {
+          "n": 2279,
+          "front": "überweisen",
+          "ipa": "yːbɐˈvaɪ̯zn̩",
+          "back": "振り込む、紹介する。例：Ich überweise das Geld heute.（今日お金を振り込む。）",
+          "kaisetsu": "doitsugoz-kaisetsu-07.html#doitsugoz0187"
+        },
+        {
+          "n": 2280,
+          "front": "verbrauchen",
+          "ipa": "fɛɐ̯ˈbʁaʊ̯xn̩",
+          "back": "消費する。例：Das Auto verbraucht viel Benzin.（車はガソリンを多く消費する。）",
+          "kaisetsu": "doitsugoz-kaisetsu-07.html#doitsugoz0188"
+        },
+        {
+          "n": 2281,
+          "front": "verlassen",
+          "ipa": "fɛɐ̯ˈlasn̩",
+          "back": "去る、頼る。例：Er verlässt die Stadt morgen.（彼は明日市を去る。）",
+          "kaisetsu": "doitsugoz-kaisetsu-07.html#doitsugoz0189"
+        },
+        {
+          "n": 2282,
+          "front": "verletzen",
+          "ipa": "fɛɐ̯ˈlɛtsn̩",
+          "back": "傷つける。例：Er hat sich am Arm verletzt.（彼は腕を傷つけた。）",
+          "kaisetsu": "doitsugoz-kaisetsu-07.html#doitsugoz0190"
+        },
+        {
+          "n": 2283,
+          "front": "vermissen",
+          "ipa": "fɛɐ̯ˈmɪsn̩",
+          "back": "恋しく思う、見当たらない。例：Ich vermisse meine Familie.（家族が恋しい。）",
+          "kaisetsu": "doitsugoz-kaisetsu-07.html#doitsugoz0191"
+        },
+        {
+          "n": 2284,
+          "front": "verpassen",
+          "ipa": "fɛɐ̯ˈpasn̩",
+          "back": "乗り遅れる、逃す。例：Wir haben den Zug verpasst.（電車に乗り遅れた。）",
+          "kaisetsu": "doitsugoz-kaisetsu-07.html#doitsugoz0192"
+        },
+        {
+          "n": 2285,
+          "front": "verstecken",
+          "ipa": "fɛɐ̯ˈʃtɛkn̩",
+          "back": "隠す。例：Kinder verstecken sich im Garten.（子どもが庭に隠れる。）",
+          "kaisetsu": "doitsugoz-kaisetsu-07.html#doitsugoz0193"
+        },
+        {
+          "n": 2286,
+          "front": "vertrauen",
+          "ipa": "fɛɐ̯ˈtʁaʊ̯ən",
+          "back": "信頼する。例：Ich vertraue dir.（君を信頼する。）",
+          "kaisetsu": "doitsugoz-kaisetsu-07.html#doitsugoz0194"
+        },
+        {
+          "n": 2287,
+          "front": "verzeihen",
+          "ipa": "fɛɐ̯ˈtsaɪ̯ən",
+          "back": "許す。例：Verzeih mir bitte.（どうか許して。）",
+          "kaisetsu": "doitsugoz-kaisetsu-07.html#doitsugoz0195"
+        },
+        {
+          "n": 2288,
+          "front": "wechseln",
+          "ipa": "ˈvɛksl̩n",
+          "back": "変える、両替する、乗り換える。例：Ich wechsle Geld am Flughafen.（空港で両替する。）",
+          "kaisetsu": "doitsugoz-kaisetsu-07.html#doitsugoz0196"
+        },
+        {
+          "n": 2289,
+          "front": "wünschen",
+          "ipa": "ˈvʏnʃn̩",
+          "back": "願う、望む。例：Ich wünsche dir viel Glück.（君の幸運を願う。）",
+          "kaisetsu": "doitsugoz-kaisetsu-07.html#doitsugoz0197"
+        },
+        {
+          "n": 2290,
+          "front": "zahlen",
+          "ipa": "ˈtsaːlən",
+          "back": "支払う。例：Zahlen Sie bar oder mit Karte?（現金ですか、カードですか？）",
+          "kaisetsu": "doitsugoz-kaisetsu-07.html#doitsugoz0198"
+        },
+        {
+          "n": 2291,
+          "front": "zittern",
+          "ipa": "ˈtsɪtɐn",
+          "back": "震える。例：Er zittert vor Kälte.（彼は寒さで震える。）",
+          "kaisetsu": "doitsugoz-kaisetsu-07.html#doitsugoz0199"
+        },
+        {
+          "n": 2292,
+          "front": "zubereiten",
+          "ipa": "ˈtsuːbəˌʁaɪ̯tn̩",
+          "back": "用意する、調理する。例：Sie bereitet das Essen zu.（彼女は食事を用意する。）",
+          "kaisetsu": "doitsugoz-kaisetsu-07.html#doitsugoz0200"
+        },
+        {
+          "n": 2293,
+          "front": "zuhören",
+          "ipa": "ˈtsuːˌhøːʁən",
+          "back": "耳を傾ける。例：Höre mir bitte zu.（私の話を聞いてください。）",
+          "kaisetsu": "doitsugoz-kaisetsu-07.html#doitsugoz0201"
+        },
+        {
+          "n": 2294,
+          "front": "zumachen",
+          "ipa": "ˈtsuːˌmaxn̩",
+          "back": "閉める。例：Mach bitte das Fenster zu.（窓を閉めて。）",
+          "kaisetsu": "doitsugoz-kaisetsu-07.html#doitsugoz0202"
+        },
+        {
+          "n": 2295,
+          "front": "zurückgeben",
+          "ipa": "tsuˈʁʏkˌɡeːbn̩",
+          "back": "返す。例：Gib das Buch zurück.（本を返して。）",
+          "kaisetsu": "doitsugoz-kaisetsu-07.html#doitsugoz0203"
+        },
+        {
+          "n": 2296,
+          "front": "zurückkommen",
+          "ipa": "tsuˈʁʏkˌkɔmən",
+          "back": "戻ってくる。例：Wann kommst du zurück?（いつ戻ってくるの？）",
+          "kaisetsu": "doitsugoz-kaisetsu-07.html#doitsugoz0204"
+        },
+        {
+          "n": 2297,
+          "front": "zusammenarbeiten",
+          "ipa": "tsuˈzamənˌʔaʁbaɪ̯tn̩",
+          "back": "協力する。例：Wir arbeiten gut zusammen.（私たちはよく協力する。）",
+          "kaisetsu": "doitsugoz-kaisetsu-07.html#doitsugoz0205"
+        },
+        {
+          "n": 2298,
+          "front": "das Untergeschoss",
+          "ipa": "ˈʊntɐɡəʃɔs",
+          "back": "地下階。例：Die Garage ist im Untergeschoss.（駐車場は地下階にある。）",
+          "kaisetsu": "doitsugoz-kaisetsu-07.html#doitsugoz0206"
+        },
+        {
+          "n": 2299,
+          "front": "der ICE",
+          "ipa": "iːtseːˈʔeː",
+          "back": "高速列車ICE。例：Der ICE fährt nach Berlin.（ICEはベルリンへ行く。）",
+          "kaisetsu": "doitsugoz-kaisetsu-07.html#doitsugoz0207"
+        },
+        {
+          "n": 2300,
+          "front": "das Kfz",
+          "ipa": "kaːʔɛfˈtset",
+          "back": "自動車（略語）。例：Jedes Kfz braucht ein Kennzeichen.（すべての自動車にはナンバーが必要だ。）",
+          "kaisetsu": "doitsugoz-kaisetsu-07.html#doitsugoz0208"
+        },
+        {
+          "n": 2301,
+          "front": "der PC",
+          "ipa": "peːˈtseː",
+          "back": "パソコン。例：Mein PC ist neu.（私のパソコンは新しい。）",
+          "kaisetsu": "doitsugoz-kaisetsu-07.html#doitsugoz0209"
+        },
+        {
+          "n": 2302,
+          "front": "vgl.",
+          "ipa": "fɛɐ̯ˈɡlaɪ̯çə",
+          "back": "参照（vergleiche）。例：Vgl. Seite 10.（10ページを参照。）",
+          "kaisetsu": "doitsugoz-kaisetsu-07.html#doitsugoz0210"
+        },
+        {
+          "n": 2303,
+          "front": "das WC",
+          "ipa": "veːˈtseː",
+          "back": "トイレ。例：Wo ist das WC?（トイレはどこですか？）",
+          "kaisetsu": "doitsugoz-kaisetsu-08.html#doitsugoz0211"
+        },
+        {
+          "n": 2304,
+          "front": "z.B.",
+          "ipa": "tsum ˈbaɪ̯ʃpiːl",
+          "back": "例えば（zum Beispiel）。例：Viele Tiere, z.B. Hunde, leben hier.（犬など多くの動物がここに住む。）",
+          "kaisetsu": "doitsugoz-kaisetsu-08.html#doitsugoz0212"
+        },
+        {
+          "n": 2305,
+          "front": "der Chatroom",
+          "ipa": "ˈtʃɛtʁuːm",
+          "back": "チャットルーム。例：Sie treffen sich im Chatroom.（チャットルームで会う。）",
+          "kaisetsu": "doitsugoz-kaisetsu-08.html#doitsugoz0213"
+        },
+        {
+          "n": 2306,
+          "front": "die Cola",
+          "ipa": "ˈkoːla",
+          "back": "コーラ。例：Möchtest du eine Cola?（コーラがほしい？）",
+          "kaisetsu": "doitsugoz-kaisetsu-08.html#doitsugoz0214"
+        },
+        {
+          "n": 2307,
+          "front": "das Fax",
+          "ipa": "faks",
+          "back": "ファクス。例：Schicken Sie bitte ein Fax.（ファクスを送ってください。）",
+          "kaisetsu": "doitsugoz-kaisetsu-08.html#doitsugoz0215"
+        },
+        {
+          "n": 2308,
+          "front": "der Hamburger",
+          "ipa": "ˈhambʊʁɡɐ",
+          "back": "ハンバーガー、ハンブルク市民。例：Er isst einen Hamburger.（彼はハンバーガーを食べる。）",
+          "kaisetsu": "doitsugoz-kaisetsu-08.html#doitsugoz0216"
+        },
+        {
+          "n": 2309,
+          "front": "der Job",
+          "ipa": "dʒɔp",
+          "back": "仕事、アルバイト。例：Sie sucht einen Job.（彼女は仕事を探している。）",
+          "kaisetsu": "doitsugoz-kaisetsu-08.html#doitsugoz0217"
+        },
+        {
+          "n": 2310,
+          "front": "der Killer",
+          "ipa": "ˈkɪlɐ",
+          "back": "殺し屋。例：Der Film handelt von einem Killer.（映画は殺し屋を扱う。）",
+          "kaisetsu": "doitsugoz-kaisetsu-08.html#doitsugoz0218"
+        },
+        {
+          "n": 2311,
+          "front": "das Mountainbike",
+          "ipa": "ˈmaʊ̯ntn̩baɪ̯k",
+          "back": "マウンテンバイク。例：Er fährt Mountainbike im Wald.（彼は森でマウンテンバイクに乗る。）",
+          "kaisetsu": "doitsugoz-kaisetsu-08.html#doitsugoz0219"
+        },
+        {
+          "n": 2312,
+          "front": "der Spot",
+          "ipa": "spɔt",
+          "back": "CM、スポット広告。例：Der Spot dauert dreißig Sekunden.（CMは30秒続く。）",
+          "kaisetsu": "doitsugoz-kaisetsu-08.html#doitsugoz0220"
+        },
+        {
+          "n": 2313,
+          "front": "twittern",
+          "ipa": "ˈtvɪtɐn",
+          "back": "ツイートする。例：Sie twittert über Politik.（彼女は政治についてツイートする。）",
+          "kaisetsu": "doitsugoz-kaisetsu-08.html#doitsugoz0221"
+        },
+        {
+          "n": 2314,
+          "front": "das Modul",
+          "ipa": "moˈduːl",
+          "back": "モジュール、単位科目。例：Dieses Modul dauert ein Semester.（この科目は1学期続く。）",
+          "kaisetsu": "doitsugoz-kaisetsu-08.html#doitsugoz0222"
+        },
+        {
+          "n": 2315,
+          "front": "der Punkt",
+          "ipa": "pʊŋkt",
+          "back": "点、ポイント、句点。例：Du hast zehn Punkte.（君は10点取った。）",
+          "kaisetsu": "doitsugoz-kaisetsu-08.html#doitsugoz0223"
+        },
+        {
+          "n": 2316,
+          "front": "der Textaufbau",
+          "ipa": "ˈtɛkstˌʔaʊ̯fbaʊ̯",
+          "back": "文章構成。例：Der Textaufbau ist logisch.（文章構成は論理的だ。）",
+          "kaisetsu": "doitsugoz-kaisetsu-08.html#doitsugoz0224"
+        },
+        {
+          "n": 2317,
+          "front": "die Mittelschule",
+          "ipa": "ˈmɪtl̩ˌʃuːlə",
+          "back": "中学校（州により）。例：Er geht auf die Mittelschule.（彼は中学校に通う。）",
+          "kaisetsu": "doitsugoz-kaisetsu-08.html#doitsugoz0225"
+        },
+        {
+          "n": 2318,
+          "front": "die Realschule",
+          "ipa": "ʁeˈaːlˌʃuːlə",
+          "back": "実科学校。例：Sie besucht die Realschule.（彼女は実科学校に通う。）",
+          "kaisetsu": "doitsugoz-kaisetsu-08.html#doitsugoz0226"
+        },
+        {
+          "n": 2319,
+          "front": "die Sonderschule",
+          "ipa": "ˈzɔndɐˌʃuːlə",
+          "back": "特別支援学校。例：Die Sonderschule hilft Kindern.（特別支援学校は子どもを支援する。）",
+          "kaisetsu": "doitsugoz-kaisetsu-08.html#doitsugoz0227"
         }
       ]
     },
@@ -143613,6 +154878,2155 @@ window.JUKEN_WORDBOOK_DATA = {
           "ipa": "ɛks.tʁɛm",
           "back": "極端な、極限。例：Une chaleur extrême survient.（極端な暑さが起こる。）",
           "kaisetsu": "furansugoy-kaisetsu-26.html#furansugoy0759"
+        },
+        {
+          "n": 2099,
+          "front": "l'abri",
+          "ipa": "a.bʁi",
+          "back": "避難所、雨宿り場所。例：Nous cherchons un abri contre la pluie.（雨を避ける場所を探している。）",
+          "kaisetsu": "furansugoz-kaisetsu-01.html#furansugoz0001"
+        },
+        {
+          "n": 2100,
+          "front": "l'acier",
+          "ipa": "a.sje",
+          "back": "鋼、鉄鋼。例：La porte est en acier.（ドアは鋼製だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-01.html#furansugoz0002"
+        },
+        {
+          "n": 2101,
+          "front": "l'acte",
+          "ipa": "akt",
+          "back": "行為、幕。例：C'est un acte courageux.（それは勇敢な行為だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-01.html#furansugoz0003"
+        },
+        {
+          "n": 2102,
+          "front": "l'adolescent",
+          "ipa": "a.dɔ.le.sɑ̃",
+          "back": "青少年（男性）。例：Cet adolescent aime le sport.（この少年はスポーツが好きだ。）",
+          "kaisetsu": "furansugoz-kaisetsu-01.html#furansugoz0004"
+        },
+        {
+          "n": 2103,
+          "front": "l'adversaire",
+          "ipa": "ad.vɛʁ.sɛʁ",
+          "back": "相手、敵対者。例：Notre adversaire est fort.（私たちの相手は強い。）",
+          "kaisetsu": "furansugoz-kaisetsu-01.html#furansugoz0005"
+        },
+        {
+          "n": 2104,
+          "front": "l'aigle",
+          "ipa": "ɛɡl",
+          "back": "鷲。例：L'aigle vole très haut.（鷲はとても高く飛ぶ。）",
+          "kaisetsu": "furansugoz-kaisetsu-01.html#furansugoz0006"
+        },
+        {
+          "n": 2105,
+          "front": "l'aise",
+          "ipa": "ɛz",
+          "back": "くつろぎ、気楽さ。例：Mets-toi à ton aise.（くつろいで。）",
+          "kaisetsu": "furansugoz-kaisetsu-01.html#furansugoz0007"
+        },
+        {
+          "n": 2106,
+          "front": "l'aliment",
+          "ipa": "a.li.mɑ̃",
+          "back": "食品、栄養物。例：Le riz est un aliment de base.（米は主食だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-01.html#furansugoz0008"
+        },
+        {
+          "n": 2107,
+          "front": "l'allergie",
+          "ipa": "a.lɛʁ.ʒi",
+          "back": "アレルギー。例：J'ai une allergie au pollen.（花粉アレルギーがある。）",
+          "kaisetsu": "furansugoz-kaisetsu-01.html#furansugoz0009"
+        },
+        {
+          "n": 2108,
+          "front": "l'ambiance",
+          "ipa": "ɑ̃.bjɑ̃s",
+          "back": "雰囲気。例：L'ambiance du café est calme.（カフェの雰囲気は穏やかだ。）",
+          "kaisetsu": "furansugoz-kaisetsu-01.html#furansugoz0010"
+        },
+        {
+          "n": 2109,
+          "front": "l'ancêtre",
+          "ipa": "ɑ̃.sɛtʁ",
+          "back": "祖先。例：Nos ancêtres vivaient ici.（私たちの祖先はここに住んでいた。）",
+          "kaisetsu": "furansugoz-kaisetsu-01.html#furansugoz0011"
+        },
+        {
+          "n": 2110,
+          "front": "l'anneau",
+          "ipa": "a.no",
+          "back": "輪、指輪。例：Elle porte un anneau en or.（彼女は金の指輪をしている。）",
+          "kaisetsu": "furansugoz-kaisetsu-01.html#furansugoz0012"
+        },
+        {
+          "n": 2111,
+          "front": "l'annuaire",
+          "ipa": "a.nɥɛʁ",
+          "back": "電話帳、名簿。例：Cherche son numéro dans l'annuaire.（電話帳で彼の番号を探して。）",
+          "kaisetsu": "furansugoz-kaisetsu-01.html#furansugoz0013"
+        },
+        {
+          "n": 2112,
+          "front": "l'antenne",
+          "ipa": "ɑ̃.tɛn",
+          "back": "アンテナ、触角。例：L'antenne est sur le toit.（アンテナは屋根の上にある。）",
+          "kaisetsu": "furansugoz-kaisetsu-01.html#furansugoz0014"
+        },
+        {
+          "n": 2113,
+          "front": "l'apparence",
+          "ipa": "a.pa.ʁɑ̃s",
+          "back": "外見、見かけ。例：L'apparence peut tromper.（見かけは当てにならないことがある。）",
+          "kaisetsu": "furansugoz-kaisetsu-01.html#furansugoz0015"
+        },
+        {
+          "n": 2114,
+          "front": "l'applaudissement",
+          "ipa": "a.plo.dis.mɑ̃",
+          "back": "拍手喝采。例：Les applaudissements durent longtemps.（拍手が長く続く。）",
+          "kaisetsu": "furansugoz-kaisetsu-01.html#furansugoz0016"
+        },
+        {
+          "n": 2115,
+          "front": "l'arbitre",
+          "ipa": "aʁ.bitʁ",
+          "back": "審判、仲裁者。例：L'arbitre siffle la fin du match.（審判が試合終了の笛を吹く。）",
+          "kaisetsu": "furansugoz-kaisetsu-01.html#furansugoz0017"
+        },
+        {
+          "n": 2116,
+          "front": "l'arc",
+          "ipa": "aʁk",
+          "back": "弓、アーチ、弧。例：Il tire à l'arc.（彼は弓を引く。）",
+          "kaisetsu": "furansugoz-kaisetsu-01.html#furansugoz0018"
+        },
+        {
+          "n": 2117,
+          "front": "l'arnaque",
+          "ipa": "aʁ.nak",
+          "back": "詐欺、ぼったくり。例：Ce prix, c'est une arnaque !（この値段はぼったくりだ！）",
+          "kaisetsu": "furansugoz-kaisetsu-01.html#furansugoz0019"
+        },
+        {
+          "n": 2118,
+          "front": "l'ascenseur",
+          "ipa": "a.sɑ̃.sœʁ",
+          "back": "エレベーター。例：L'ascenseur est en panne.（エレベーターが故障している。）",
+          "kaisetsu": "furansugoz-kaisetsu-01.html#furansugoz0020"
+        },
+        {
+          "n": 2119,
+          "front": "l'assistant",
+          "ipa": "a.sis.tɑ̃",
+          "back": "助手、アシスタント。例：L'assistant prépare les documents.（助手が書類を準備する。）",
+          "kaisetsu": "furansugoz-kaisetsu-01.html#furansugoz0021"
+        },
+        {
+          "n": 2120,
+          "front": "l'atout",
+          "ipa": "a.tu",
+          "back": "切り札、強み。例：Sa patience est un atout.（彼の忍耐は強みだ。）",
+          "kaisetsu": "furansugoz-kaisetsu-01.html#furansugoz0022"
+        },
+        {
+          "n": 2121,
+          "front": "l'avantage",
+          "ipa": "a.vɑ̃.taʒ",
+          "back": "利点、優位。例：Cet avantage est important.（この利点は重要だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-01.html#furansugoz0023"
+        },
+        {
+          "n": 2122,
+          "front": "l'aventure",
+          "ipa": "a.vɑ̃.tyʁ",
+          "back": "冒険。例：Ce voyage est une aventure.（この旅行は冒険だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-01.html#furansugoz0024"
+        },
+        {
+          "n": 2123,
+          "front": "le badge",
+          "ipa": "badʒ",
+          "back": "バッジ、入館証。例：Porte ton badge à l'entrée.（入口で入館証を着けて。）",
+          "kaisetsu": "furansugoz-kaisetsu-01.html#furansugoz0025"
+        },
+        {
+          "n": 2124,
+          "front": "la bagarre",
+          "ipa": "ba.ɡaʁ",
+          "back": "喧嘩、乱闘。例：Une bagarre a éclaté dans la rue.（通りで喧嘩が起きた。）",
+          "kaisetsu": "furansugoz-kaisetsu-01.html#furansugoz0026"
+        },
+        {
+          "n": 2125,
+          "front": "la balance",
+          "ipa": "ba.lɑ̃s",
+          "back": "秤、バランス、収支。例：Monte sur la balance.（体重計に乗って。）",
+          "kaisetsu": "furansugoz-kaisetsu-01.html#furansugoz0027"
+        },
+        {
+          "n": 2126,
+          "front": "le ballet",
+          "ipa": "ba.lɛ",
+          "back": "バレエ。例：Elle danse dans un ballet.（彼女はバレエで踊る。）",
+          "kaisetsu": "furansugoz-kaisetsu-01.html#furansugoz0028"
+        },
+        {
+          "n": 2127,
+          "front": "le barrage",
+          "ipa": "ba.ʁaʒ",
+          "back": "ダム、封鎖、検問。例：Le barrage retient l'eau.（ダムが水をせき止める。）",
+          "kaisetsu": "furansugoz-kaisetsu-01.html#furansugoz0029"
+        },
+        {
+          "n": 2128,
+          "front": "le bec",
+          "ipa": "bɛk",
+          "back": "くちばし。例：L'oiseau ouvre le bec.（鳥がくちばしを開ける。）",
+          "kaisetsu": "furansugoz-kaisetsu-01.html#furansugoz0030"
+        },
+        {
+          "n": 2129,
+          "front": "le bénévole",
+          "ipa": "be.ne.vɔl",
+          "back": "ボランティア。例：Elle est bénévole à l'hôpital.（彼女は病院でボランティアをしている。）",
+          "kaisetsu": "furansugoz-kaisetsu-02.html#furansugoz0031"
+        },
+        {
+          "n": 2130,
+          "front": "le berceau",
+          "ipa": "bɛʁ.so",
+          "back": "ゆりかご、発祥地。例：Le bébé dort dans son berceau.（赤ちゃんがゆりかごで眠る。）",
+          "kaisetsu": "furansugoz-kaisetsu-02.html#furansugoz0032"
+        },
+        {
+          "n": 2131,
+          "front": "le bijou",
+          "ipa": "bi.ʒu",
+          "back": "宝石、宝飾品。例：Ce bijou est en argent.（この宝飾品は銀製だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-02.html#furansugoz0033"
+        },
+        {
+          "n": 2132,
+          "front": "le billard",
+          "ipa": "bi.jaʁ",
+          "back": "ビリヤード。例：Ils jouent au billard.（彼らはビリヤードをする。）",
+          "kaisetsu": "furansugoz-kaisetsu-02.html#furansugoz0034"
+        },
+        {
+          "n": 2133,
+          "front": "le bonheur",
+          "ipa": "bɔ.nœʁ",
+          "back": "幸福、幸せ。例：Le bonheur est simple.（幸福はシンプルだ。）",
+          "kaisetsu": "furansugoz-kaisetsu-02.html#furansugoz0035"
+        },
+        {
+          "n": 2134,
+          "front": "le bonhomme",
+          "ipa": "bɔ.nɔm",
+          "back": "小さな男の子、人形（口語）。例：Le bonhomme de neige fond.（雪だるまが溶ける。）",
+          "kaisetsu": "furansugoz-kaisetsu-02.html#furansugoz0036"
+        },
+        {
+          "n": 2135,
+          "front": "le bonus",
+          "ipa": "bɔ.nys",
+          "back": "ボーナス、特典。例：Il a reçu un bonus.（彼はボーナスを受け取った。）",
+          "kaisetsu": "furansugoz-kaisetsu-02.html#furansugoz0037"
+        },
+        {
+          "n": 2136,
+          "front": "la borne",
+          "ipa": "bɔʁn",
+          "back": "境界標、充電スタンド、端末。例：La borne de recharge est libre.（充電スタンドが空いている。）",
+          "kaisetsu": "furansugoz-kaisetsu-02.html#furansugoz0038"
+        },
+        {
+          "n": 2137,
+          "front": "la bosse",
+          "ipa": "bɔs",
+          "back": "こぶ、でこぼこ。例：Il a une bosse sur le front.（額にこぶがある。）",
+          "kaisetsu": "furansugoz-kaisetsu-02.html#furansugoz0039"
+        },
+        {
+          "n": 2138,
+          "front": "la boue",
+          "ipa": "bu",
+          "back": "泥。例：La boue colle aux chaussures.（泥が靴にくっつく。）",
+          "kaisetsu": "furansugoz-kaisetsu-02.html#furansugoz0040"
+        },
+        {
+          "n": 2139,
+          "front": "la boulette",
+          "ipa": "bu.lɛt",
+          "back": "小さな団子、へま（口語）。例：J'ai fait une boulette.（へまをしてしまった。）",
+          "kaisetsu": "furansugoz-kaisetsu-02.html#furansugoz0041"
+        },
+        {
+          "n": 2140,
+          "front": "le boulot",
+          "ipa": "bu.lo",
+          "back": "仕事（口語）。例：J'ai quitté mon boulot.（仕事を辞めた。）",
+          "kaisetsu": "furansugoz-kaisetsu-02.html#furansugoz0042"
+        },
+        {
+          "n": 2141,
+          "front": "le bouquin",
+          "ipa": "bu.kɛ̃",
+          "back": "本（口語）。例：Je lis un bouquin intéressant.（面白い本を読んでいる。）",
+          "kaisetsu": "furansugoz-kaisetsu-02.html#furansugoz0043"
+        },
+        {
+          "n": 2142,
+          "front": "le bricolage",
+          "ipa": "bʁi.kɔ.laʒ",
+          "back": "日曜大工、手芸。例：Le bricolage est son passe-temps.（日曜大工が彼の趣味だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-02.html#furansugoz0044"
+        },
+        {
+          "n": 2143,
+          "front": "le brouillard",
+          "ipa": "bʁu.jaʁ",
+          "back": "霧。例：Le brouillard couvre la route.（霧が道路を覆う。）",
+          "kaisetsu": "furansugoz-kaisetsu-02.html#furansugoz0045"
+        },
+        {
+          "n": 2144,
+          "front": "le buisson",
+          "ipa": "bɥi.sɔ̃",
+          "back": "茂み、低木。例：Le chat se cache dans le buisson.（猫が茂みに隠れる。）",
+          "kaisetsu": "furansugoz-kaisetsu-02.html#furansugoz0046"
+        },
+        {
+          "n": 2145,
+          "front": "le bulletin",
+          "ipa": "byl.tɛ̃",
+          "back": "公報、成績表、天気予報。例：Le bulletin météo annonce de la pluie.（天気予報は雨を告げる。）",
+          "kaisetsu": "furansugoz-kaisetsu-02.html#furansugoz0047"
+        },
+        {
+          "n": 2146,
+          "front": "le câble",
+          "ipa": "kɑbl",
+          "back": "ケーブル、電線。例：J'ai oublié mon câble.（ケーブルを忘れた。）",
+          "kaisetsu": "furansugoz-kaisetsu-02.html#furansugoz0048"
+        },
+        {
+          "n": 2147,
+          "front": "le cadet",
+          "ipa": "ka.dɛ",
+          "back": "弟、年下の子。例：C'est mon frère cadet.（彼は私の弟だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-02.html#furansugoz0049"
+        },
+        {
+          "n": 2148,
+          "front": "le cadre",
+          "ipa": "kɑdʁ",
+          "back": "枠、額、幹部、環境。例：Le cadre est au mur.（額が壁に掛かっている。）",
+          "kaisetsu": "furansugoz-kaisetsu-02.html#furansugoz0050"
+        },
+        {
+          "n": 2149,
+          "front": "le calendrier",
+          "ipa": "ka.lɑ̃.dʁi.je",
+          "back": "カレンダー、日程。例：Note la date sur le calendrier.（カレンダーに日付を書いて。）",
+          "kaisetsu": "furansugoz-kaisetsu-02.html#furansugoz0051"
+        },
+        {
+          "n": 2150,
+          "front": "le camarade",
+          "ipa": "ka.ma.ʁad",
+          "back": "仲間、同級生。例：Notre camarade lit un roman.（仲間が小説を読んでいる。）",
+          "kaisetsu": "furansugoz-kaisetsu-02.html#furansugoz0052"
+        },
+        {
+          "n": 2151,
+          "front": "le camp",
+          "ipa": "kɑ̃",
+          "back": "キャンプ、陣営。例：Les enfants sont au camp d'été.（子どもたちは夏キャンプにいる。）",
+          "kaisetsu": "furansugoz-kaisetsu-02.html#furansugoz0053"
+        },
+        {
+          "n": 2152,
+          "front": "le campus",
+          "ipa": "kɑ̃.pys",
+          "back": "キャンパス。例：Le campus est grand.（キャンパスは広い。）",
+          "kaisetsu": "furansugoz-kaisetsu-02.html#furansugoz0054"
+        },
+        {
+          "n": 2153,
+          "front": "le cancer",
+          "ipa": "kɑ̃.sɛʁ",
+          "back": "がん。例：Le cancer est une maladie grave.（がんは重い病気だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-02.html#furansugoz0055"
+        },
+        {
+          "n": 2154,
+          "front": "le candidat",
+          "ipa": "kɑ̃.di.da",
+          "back": "候補者、受験者。例：Chaque candidat passe un examen.（各受験者が試験を受ける。）",
+          "kaisetsu": "furansugoz-kaisetsu-02.html#furansugoz0056"
+        },
+        {
+          "n": 2155,
+          "front": "le caractère",
+          "ipa": "ka.ʁak.tɛʁ",
+          "back": "性格、文字、特徴。例：Elle a un caractère doux.（彼女は穏やかな性格だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-02.html#furansugoz0057"
+        },
+        {
+          "n": 2156,
+          "front": "la casserole",
+          "ipa": "kas.ʁɔl",
+          "back": "鍋、片手鍋。例：La soupe est dans la casserole.（スープは鍋の中にある。）",
+          "kaisetsu": "furansugoz-kaisetsu-02.html#furansugoz0058"
+        },
+        {
+          "n": 2157,
+          "front": "la catégorie",
+          "ipa": "ka.te.ɡɔ.ʁi",
+          "back": "範疇、カテゴリー。例：Ils sont dans la même catégorie.（彼らは同じカテゴリーにいる。）",
+          "kaisetsu": "furansugoz-kaisetsu-02.html#furansugoz0059"
+        },
+        {
+          "n": 2158,
+          "front": "la célébration",
+          "ipa": "se.le.bʁa.sjɔ̃",
+          "back": "祝典、お祝い。例：La célébration commence à midi.（祝典は正午に始まる。）",
+          "kaisetsu": "furansugoz-kaisetsu-02.html#furansugoz0060"
+        },
+        {
+          "n": 2159,
+          "front": "la célébrité",
+          "ipa": "se.le.bʁi.te",
+          "back": "有名人、名声。例：C'est une célébrité du cinéma.（映画の有名人だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-03.html#furansugoz0061"
+        },
+        {
+          "n": 2160,
+          "front": "la cellule",
+          "ipa": "sɛ.lyl",
+          "back": "細胞、独房、電池セル。例：La cellule est l'unité du vivant.（細胞は生物の単位だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-03.html#furansugoz0062"
+        },
+        {
+          "n": 2161,
+          "front": "la centaine",
+          "ipa": "sɑ̃.tɛn",
+          "back": "百ほど。例：Une centaine de personnes sont venues.（百人ほどの人が来た。）",
+          "kaisetsu": "furansugoz-kaisetsu-03.html#furansugoz0063"
+        },
+        {
+          "n": 2162,
+          "front": "la céréale",
+          "ipa": "se.ʁe.al",
+          "back": "穀物、シリアル。例：Le blé est une céréale.（小麦は穀物だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-03.html#furansugoz0064"
+        },
+        {
+          "n": 2163,
+          "front": "la cérémonie",
+          "ipa": "se.ʁe.mɔ.ni",
+          "back": "式典、儀式。例：La cérémonie a lieu demain.（式典は明日行われる。）",
+          "kaisetsu": "furansugoz-kaisetsu-03.html#furansugoz0065"
+        },
+        {
+          "n": 2164,
+          "front": "le cerf",
+          "ipa": "sɛʁ",
+          "back": "鹿（雄）。例：Le cerf vit dans la forêt.（鹿は森に住む。）",
+          "kaisetsu": "furansugoz-kaisetsu-03.html#furansugoz0066"
+        },
+        {
+          "n": 2165,
+          "front": "le chagrin",
+          "ipa": "ʃa.ɡʁɛ̃",
+          "back": "悲しみ、つらさ。例：Il a du chagrin.（彼は悲しんでいる。）",
+          "kaisetsu": "furansugoz-kaisetsu-03.html#furansugoz0067"
+        },
+        {
+          "n": 2166,
+          "front": "la chaîne",
+          "ipa": "ʃɛn",
+          "back": "鎖、チャンネル、チェーン。例：Change de chaîne, s'il te plaît.（チャンネルを変えて。）",
+          "kaisetsu": "furansugoz-kaisetsu-03.html#furansugoz0068"
+        },
+        {
+          "n": 2167,
+          "front": "le changement",
+          "ipa": "ʃɑ̃ʒ.mɑ̃",
+          "back": "変化、変更。例：Le changement est nécessaire.（変化が必要だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-03.html#furansugoz0069"
+        },
+        {
+          "n": 2168,
+          "front": "la chapelle",
+          "ipa": "ʃa.pɛl",
+          "back": "礼拝堂、小教会。例：La chapelle est très ancienne.（礼拝堂はとても古い。）",
+          "kaisetsu": "furansugoz-kaisetsu-03.html#furansugoz0070"
+        },
+        {
+          "n": 2169,
+          "front": "la charge",
+          "ipa": "ʃaʁʒ",
+          "back": "負担、荷物、充電、職務。例：C'est une lourde charge.（それは重い負担だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-03.html#furansugoz0071"
+        },
+        {
+          "n": 2170,
+          "front": "le chargement",
+          "ipa": "ʃaʁʒ.mɑ̃",
+          "back": "積み込み、荷物、読み込み。例：Le chargement prend du temps.（読み込みに時間がかかる。）",
+          "kaisetsu": "furansugoz-kaisetsu-03.html#furansugoz0072"
+        },
+        {
+          "n": 2171,
+          "front": "le chargeur",
+          "ipa": "ʃaʁ.ʒœʁ",
+          "back": "充電器。例：Mon chargeur est cassé.（充電器が壊れた。）",
+          "kaisetsu": "furansugoz-kaisetsu-03.html#furansugoz0073"
+        },
+        {
+          "n": 2172,
+          "front": "le chariot",
+          "ipa": "ʃa.ʁjo",
+          "back": "カート、台車。例：Prends un chariot à l'entrée.（入口でカートを取って。）",
+          "kaisetsu": "furansugoz-kaisetsu-03.html#furansugoz0074"
+        },
+        {
+          "n": 2173,
+          "front": "le charme",
+          "ipa": "ʃaʁm",
+          "back": "魅力。例：Ce village a beaucoup de charme.（この村には魅力がたくさんある。）",
+          "kaisetsu": "furansugoz-kaisetsu-03.html#furansugoz0075"
+        },
+        {
+          "n": 2174,
+          "front": "la cheville",
+          "ipa": "ʃə.vij",
+          "back": "足首。例：J'ai mal à la cheville.（足首が痛い。）",
+          "kaisetsu": "furansugoz-kaisetsu-03.html#furansugoz0076"
+        },
+        {
+          "n": 2175,
+          "front": "le choc",
+          "ipa": "ʃɔk",
+          "back": "衝撃、ショック。例：Le choc a été violent.（衝撃は激しかった。）",
+          "kaisetsu": "furansugoz-kaisetsu-03.html#furansugoz0077"
+        },
+        {
+          "n": 2176,
+          "front": "la chorale",
+          "ipa": "kɔ.ʁal",
+          "back": "合唱団、合唱。例：Elle chante dans une chorale.（彼女は合唱団で歌う。）",
+          "kaisetsu": "furansugoz-kaisetsu-03.html#furansugoz0078"
+        },
+        {
+          "n": 2177,
+          "front": "abandonner",
+          "ipa": "a.bɑ̃.dɔ.ne",
+          "back": "見捨てる、放棄する。例：Il abandonne son projet.（彼は計画を放棄する。）",
+          "kaisetsu": "furansugoz-kaisetsu-03.html#furansugoz0079"
+        },
+        {
+          "n": 2178,
+          "front": "adoucir",
+          "ipa": "a.du.siʁ",
+          "back": "和らげる、柔らかくする。例：Un sourire adoucit l'atmosphère.（微笑みが雰囲気を和らげる。）",
+          "kaisetsu": "furansugoz-kaisetsu-03.html#furansugoz0080"
+        },
+        {
+          "n": 2179,
+          "front": "afficher",
+          "ipa": "a.fi.ʃe",
+          "back": "掲示する、表示する。例：On affiche les résultats demain.（明日結果を掲示する。）",
+          "kaisetsu": "furansugoz-kaisetsu-03.html#furansugoz0081"
+        },
+        {
+          "n": 2180,
+          "front": "agacer",
+          "ipa": "a.ɡa.se",
+          "back": "いらだたせる。例：Ce bruit m'agace.（この音にいらだつ。）",
+          "kaisetsu": "furansugoz-kaisetsu-03.html#furansugoz0082"
+        },
+        {
+          "n": 2181,
+          "front": "applaudir",
+          "ipa": "a.plo.diʁ",
+          "back": "拍手する、称賛する。例：Le public applaudit les acteurs.（観客が俳優に拍手する。）",
+          "kaisetsu": "furansugoz-kaisetsu-03.html#furansugoz0083"
+        },
+        {
+          "n": 2182,
+          "front": "apprécier",
+          "ipa": "a.pʁe.sje",
+          "back": "評価する、好む。例：J'apprécie ton aide.（君の助けをありがたく思う。）",
+          "kaisetsu": "furansugoz-kaisetsu-03.html#furansugoz0084"
+        },
+        {
+          "n": 2183,
+          "front": "appuyer",
+          "ipa": "a.pɥi.je",
+          "back": "押す、支える。例：Appuie sur le bouton.（ボタンを押して。）",
+          "kaisetsu": "furansugoz-kaisetsu-03.html#furansugoz0085"
+        },
+        {
+          "n": 2184,
+          "front": "arracher",
+          "ipa": "a.ʁa.ʃe",
+          "back": "引き抜く、もぎ取る。例：Il arrache une page du cahier.（彼はノートのページを引き抜く。）",
+          "kaisetsu": "furansugoz-kaisetsu-03.html#furansugoz0086"
+        },
+        {
+          "n": 2185,
+          "front": "atterrir",
+          "ipa": "a.te.ʁiʁ",
+          "back": "着陸する。例：L'avion va atterrir bientôt.（飛行機はまもなく着陸する。）",
+          "kaisetsu": "furansugoz-kaisetsu-03.html#furansugoz0087"
+        },
+        {
+          "n": 2186,
+          "front": "attirer",
+          "ipa": "a.ti.ʁe",
+          "back": "引きつける、招く。例：Ce musée attire beaucoup de visiteurs.（この博物館は多くの訪問者を引きつける。）",
+          "kaisetsu": "furansugoz-kaisetsu-03.html#furansugoz0088"
+        },
+        {
+          "n": 2187,
+          "front": "avouer",
+          "ipa": "a.vwe",
+          "back": "告白する、認める。例：Il a avoué son erreur.（彼は間違いを認めた。）",
+          "kaisetsu": "furansugoz-kaisetsu-03.html#furansugoz0089"
+        },
+        {
+          "n": 2188,
+          "front": "balader",
+          "ipa": "ba.la.de",
+          "back": "散歩に連れて行く、ぶらつく。例：Je balade mon chien.（犬を散歩させる。）",
+          "kaisetsu": "furansugoz-kaisetsu-03.html#furansugoz0090"
+        },
+        {
+          "n": 2189,
+          "front": "balancer",
+          "ipa": "ba.lɑ̃.se",
+          "back": "揺らす、投げる（口語）。例：Ne balance pas le bateau.（船を揺らさないで。）",
+          "kaisetsu": "furansugoz-kaisetsu-04.html#furansugoz0091"
+        },
+        {
+          "n": 2190,
+          "front": "bénéficier",
+          "ipa": "be.ne.fi.sje",
+          "back": "恩恵を受ける。例：Ils bénéficient d'une aide.（彼らは援助を受けている。）",
+          "kaisetsu": "furansugoz-kaisetsu-04.html#furansugoz0092"
+        },
+        {
+          "n": 2191,
+          "front": "blesser",
+          "ipa": "ble.se",
+          "back": "傷つける。例：Il s'est blessé au genou.（彼は膝をけがした。）",
+          "kaisetsu": "furansugoz-kaisetsu-04.html#furansugoz0093"
+        },
+        {
+          "n": 2192,
+          "front": "boucler",
+          "ipa": "bu.kle",
+          "back": "締める、終える、巻く。例：Boucle ta ceinture.（シートベルトを締めて。）",
+          "kaisetsu": "furansugoz-kaisetsu-04.html#furansugoz0094"
+        },
+        {
+          "n": 2193,
+          "front": "camper",
+          "ipa": "kɑ̃.pe",
+          "back": "キャンプする。例：Nous campons près du lac.（湖の近くでキャンプする。）",
+          "kaisetsu": "furansugoz-kaisetsu-04.html#furansugoz0095"
+        },
+        {
+          "n": 2194,
+          "front": "caresser",
+          "ipa": "ka.ʁɛ.se",
+          "back": "なでる、愛撫する。例：Elle caresse le chat.（彼女は猫をなでる。）",
+          "kaisetsu": "furansugoz-kaisetsu-04.html#furansugoz0096"
+        },
+        {
+          "n": 2195,
+          "front": "célébrer",
+          "ipa": "se.le.bʁe",
+          "back": "祝う。例：Nous célébrons son anniversaire.（彼の誕生日を祝う。）",
+          "kaisetsu": "furansugoz-kaisetsu-04.html#furansugoz0097"
+        },
+        {
+          "n": 2196,
+          "front": "cesser",
+          "ipa": "sɛ.se",
+          "back": "やめる、止む。例：La pluie a cessé.（雨が止んだ。）",
+          "kaisetsu": "furansugoz-kaisetsu-04.html#furansugoz0098"
+        },
+        {
+          "n": 2197,
+          "front": "charger",
+          "ipa": "ʃaʁ.ʒe",
+          "back": "積む、充電する、任せる。例：Je charge mon téléphone.（携帯を充電する。）",
+          "kaisetsu": "furansugoz-kaisetsu-04.html#furansugoz0099"
+        },
+        {
+          "n": 2198,
+          "front": "choper",
+          "ipa": "ʃɔ.pe",
+          "back": "つかまえる、拾う（口語）。例：Il a chopé un rhume.（彼は風邪を引いた。）",
+          "kaisetsu": "furansugoz-kaisetsu-04.html#furansugoz0100"
+        },
+        {
+          "n": 2199,
+          "front": "choquer",
+          "ipa": "ʃɔ.ke",
+          "back": "衝撃を与える、驚かせる。例：Cette nouvelle m'a choqué.（その知らせに衝撃を受けた。）",
+          "kaisetsu": "furansugoz-kaisetsu-04.html#furansugoz0101"
+        },
+        {
+          "n": 2200,
+          "front": "adresser",
+          "ipa": "a.dʁɛ.se",
+          "back": "宛てる、向ける。例：Adresse ta lettre au directeur.（手紙を校長宛てにして。）",
+          "kaisetsu": "furansugoz-kaisetsu-04.html#furansugoz0102"
+        },
+        {
+          "n": 2201,
+          "front": "amuser",
+          "ipa": "a.my.ze",
+          "back": "楽しませる。例：Ce film m'amuse beaucoup.（この映画はとても面白い。）",
+          "kaisetsu": "furansugoz-kaisetsu-04.html#furansugoz0103"
+        },
+        {
+          "n": 2202,
+          "front": "apercevoir",
+          "ipa": "a.pɛʁ.sə.vwaʁ",
+          "back": "見かける、気づく。例：J'aperçois la tour au loin.（遠くに塔が見える。）",
+          "kaisetsu": "furansugoz-kaisetsu-04.html#furansugoz0104"
+        },
+        {
+          "n": 2203,
+          "front": "approcher",
+          "ipa": "a.pʁɔ.ʃe",
+          "back": "近づく、近づける。例：Approche-toi de la fenêtre.（窓に近づいて。）",
+          "kaisetsu": "furansugoz-kaisetsu-04.html#furansugoz0105"
+        },
+        {
+          "n": 2204,
+          "front": "assister",
+          "ipa": "a.sis.te",
+          "back": "出席する、手伝う。例：J'assiste au cours de français.（フランス語の授業に出席する。）",
+          "kaisetsu": "furansugoz-kaisetsu-04.html#furansugoz0106"
+        },
+        {
+          "n": 2205,
+          "front": "attacher",
+          "ipa": "a.ta.ʃe",
+          "back": "結ぶ、留める、愛着を持つ。例：Attache ta ceinture.（シートベルトを締めて。）",
+          "kaisetsu": "furansugoz-kaisetsu-04.html#furansugoz0107"
+        },
+        {
+          "n": 2206,
+          "front": "battre",
+          "ipa": "batʁ",
+          "back": "打つ、負かす、鼓動する。例：Notre équipe a battu l'adversaire.（私たちのチームが相手を負かした。）",
+          "kaisetsu": "furansugoz-kaisetsu-04.html#furansugoz0108"
+        },
+        {
+          "n": 2207,
+          "front": "cacher",
+          "ipa": "ka.ʃe",
+          "back": "隠す。例：Cache le cadeau dans l'armoire.（贈り物を戸棚に隠して。）",
+          "kaisetsu": "furansugoz-kaisetsu-04.html#furansugoz0109"
+        },
+        {
+          "n": 2208,
+          "front": "chasser",
+          "ipa": "ʃa.se",
+          "back": "狩る、追い払う。例：Le chat chasse les souris.（猫がネズミを狩る。）",
+          "kaisetsu": "furansugoz-kaisetsu-04.html#furansugoz0110"
+        },
+        {
+          "n": 2209,
+          "front": "chauffer",
+          "ipa": "ʃo.fe",
+          "back": "暖める、暖房する。例：Le soleil chauffe la pièce.（太陽が部屋を暖める。）",
+          "kaisetsu": "furansugoz-kaisetsu-04.html#furansugoz0111"
+        },
+        {
+          "n": 2210,
+          "front": "coller",
+          "ipa": "kɔ.le",
+          "back": "貼る、くっつく。例：Colle l'affiche au mur.（ポスターを壁に貼って。）",
+          "kaisetsu": "furansugoz-kaisetsu-04.html#furansugoz0112"
+        },
+        {
+          "n": 2211,
+          "front": "concentrer",
+          "ipa": "kɔ̃.sɑ̃.tʁe",
+          "back": "集中させる。例：Concentre-toi sur le texte.（文章に集中して。）",
+          "kaisetsu": "furansugoz-kaisetsu-04.html#furansugoz0113"
+        },
+        {
+          "n": 2212,
+          "front": "conduire",
+          "ipa": "kɔ̃.dɥiʁ",
+          "back": "運転する、導く。例：Elle conduit prudemment.（彼女は慎重に運転する。）",
+          "kaisetsu": "furansugoz-kaisetsu-04.html#furansugoz0114"
+        },
+        {
+          "n": 2213,
+          "front": "consister",
+          "ipa": "kɔ̃.sis.te",
+          "back": "〜から成る。例：Le repas consiste en trois plats.（食事は三品から成る。）",
+          "kaisetsu": "furansugoz-kaisetsu-04.html#furansugoz0115"
+        },
+        {
+          "n": 2214,
+          "front": "continuer",
+          "ipa": "kɔ̃.ti.nɥe",
+          "back": "続ける、続く。例：Continue ton travail.（仕事を続けて。）",
+          "kaisetsu": "furansugoz-kaisetsu-04.html#furansugoz0116"
+        },
+        {
+          "n": 2215,
+          "front": "contribuer",
+          "ipa": "kɔ̃.tʁi.bɥe",
+          "back": "貢献する、寄与する。例：Chacun contribue au projet.（各人が事業に貢献する。）",
+          "kaisetsu": "furansugoz-kaisetsu-04.html#furansugoz0117"
+        },
+        {
+          "n": 2216,
+          "front": "convenir",
+          "ipa": "kɔ̃v.niʁ",
+          "back": "合う、ふさわしい、合意する。例：Cette date me convient.（この日付で都合がいい。）",
+          "kaisetsu": "furansugoz-kaisetsu-04.html#furansugoz0118"
+        },
+        {
+          "n": 2217,
+          "front": "craindre",
+          "ipa": "kʁɛ̃dʁ",
+          "back": "恐れる。例：Je crains de me tromper.（間違えるのが怖い。）",
+          "kaisetsu": "furansugoz-kaisetsu-04.html#furansugoz0119"
+        },
+        {
+          "n": 2218,
+          "front": "croiser",
+          "ipa": "kʁwa.ze",
+          "back": "交差する、すれ違う。例：Je l'ai croisé dans la rue.（通りで彼とすれ違った。）",
+          "kaisetsu": "furansugoz-kaisetsu-04.html#furansugoz0120"
+        },
+        {
+          "n": 2219,
+          "front": "cuire",
+          "ipa": "kɥiʁ",
+          "back": "火を通す、焼く、煮る。例：Fais cuire le riz.（ご飯を炊いて。）",
+          "kaisetsu": "furansugoz-kaisetsu-05.html#furansugoz0121"
+        },
+        {
+          "n": 2220,
+          "front": "cultiver",
+          "ipa": "kyl.ti.ve",
+          "back": "栽培する、養う。例：Ils cultivent des légumes.（野菜を栽培する。）",
+          "kaisetsu": "furansugoz-kaisetsu-05.html#furansugoz0122"
+        },
+        {
+          "n": 2221,
+          "front": "dater",
+          "ipa": "da.te",
+          "back": "日付を書く、〜にさかのぼる。例：Ce château date du Moyen Âge.（この城は中世にさかのぼる。）",
+          "kaisetsu": "furansugoz-kaisetsu-05.html#furansugoz0123"
+        },
+        {
+          "n": 2222,
+          "front": "débarrasser",
+          "ipa": "de.ba.ʁa.se",
+          "back": "片づける、取り除く。例：Débarrasse la table.（食卓を片づけて。）",
+          "kaisetsu": "furansugoz-kaisetsu-05.html#furansugoz0124"
+        },
+        {
+          "n": 2223,
+          "front": "débrouiller",
+          "ipa": "de.bʁu.je",
+          "back": "切り抜ける、解きほぐす。例：Débrouille-toi tout seul.（一人で何とかして。）",
+          "kaisetsu": "furansugoz-kaisetsu-05.html#furansugoz0125"
+        },
+        {
+          "n": 2224,
+          "front": "décorer",
+          "ipa": "de.kɔ.ʁe",
+          "back": "飾る。例：Ils décorent la salle.（部屋を飾る。）",
+          "kaisetsu": "furansugoz-kaisetsu-05.html#furansugoz0126"
+        },
+        {
+          "n": 2225,
+          "front": "déguster",
+          "ipa": "de.ɡys.te",
+          "back": "味わう。例：Déguste ce fromage.（このチーズを味わって。）",
+          "kaisetsu": "furansugoz-kaisetsu-05.html#furansugoz0127"
+        },
+        {
+          "n": 2226,
+          "front": "délaisser",
+          "ipa": "de.lɛ.se",
+          "back": "見捨てる、放っておく。例：Ne délaisse pas tes études.（勉強を放っておかないで。）",
+          "kaisetsu": "furansugoz-kaisetsu-05.html#furansugoz0128"
+        },
+        {
+          "n": 2227,
+          "front": "désirer",
+          "ipa": "de.zi.ʁe",
+          "back": "望む、欲する。例：Que désirez-vous ?（何をご希望ですか？）",
+          "kaisetsu": "furansugoz-kaisetsu-05.html#furansugoz0129"
+        },
+        {
+          "n": 2228,
+          "front": "détester",
+          "ipa": "de.tɛs.te",
+          "back": "大嫌いである。例：Je déteste le bruit.（騒音が大嫌いだ。）",
+          "kaisetsu": "furansugoz-kaisetsu-05.html#furansugoz0130"
+        },
+        {
+          "n": 2229,
+          "front": "deviner",
+          "ipa": "də.vi.ne",
+          "back": "推測する、言い当てる。例：Devine qui vient.（誰が来るか当てて。）",
+          "kaisetsu": "furansugoz-kaisetsu-05.html#furansugoz0131"
+        },
+        {
+          "n": 2230,
+          "front": "digérer",
+          "ipa": "di.ʒe.ʁe",
+          "back": "消化する。例：Je digère mal le lait.（牛乳の消化が悪い。）",
+          "kaisetsu": "furansugoz-kaisetsu-05.html#furansugoz0132"
+        },
+        {
+          "n": 2231,
+          "front": "disposer",
+          "ipa": "dis.po.ze",
+          "back": "配置する、自由に使える。例：Je dispose de peu de temps.（使える時間は少ない。）",
+          "kaisetsu": "furansugoz-kaisetsu-05.html#furansugoz0133"
+        },
+        {
+          "n": 2232,
+          "front": "douter",
+          "ipa": "du.te",
+          "back": "疑う。例：Je doute de sa réponse.（彼の答えを疑う。）",
+          "kaisetsu": "furansugoz-kaisetsu-05.html#furansugoz0134"
+        },
+        {
+          "n": 2233,
+          "front": "échapper",
+          "ipa": "e.ʃa.pe",
+          "back": "逃れる、免れる。例：Il échappe au danger.（彼は危険を免れる。）",
+          "kaisetsu": "furansugoz-kaisetsu-05.html#furansugoz0135"
+        },
+        {
+          "n": 2234,
+          "front": "effacer",
+          "ipa": "e.fa.se",
+          "back": "消す。例：Efface le tableau.（黒板を消して。）",
+          "kaisetsu": "furansugoz-kaisetsu-05.html#furansugoz0136"
+        },
+        {
+          "n": 2235,
+          "front": "emballer",
+          "ipa": "ɑ̃.ba.le",
+          "back": "包む、梱包する。例：Emballe le cadeau.（贈り物を包んで。）",
+          "kaisetsu": "furansugoz-kaisetsu-05.html#furansugoz0137"
+        },
+        {
+          "n": 2236,
+          "front": "embrasser",
+          "ipa": "ɑ̃.bʁa.se",
+          "back": "抱擁する、キスする。例：Elle embrasse sa mère.（彼女は母にキスする。）",
+          "kaisetsu": "furansugoz-kaisetsu-05.html#furansugoz0138"
+        },
+        {
+          "n": 2237,
+          "front": "emmener",
+          "ipa": "ɑ̃m.ne",
+          "back": "連れて行く。例：Emmène les enfants au parc.（子どもを公園に連れて行って。）",
+          "kaisetsu": "furansugoz-kaisetsu-05.html#furansugoz0139"
+        },
+        {
+          "n": 2238,
+          "front": "emporter",
+          "ipa": "ɑ̃.pɔʁ.te",
+          "back": "持ち去る、テイクアウトする。例：J'emporte mon déjeuner.（昼食を持って行く。）",
+          "kaisetsu": "furansugoz-kaisetsu-05.html#furansugoz0140"
+        },
+        {
+          "n": 2239,
+          "front": "endormir",
+          "ipa": "ɑ̃.dɔʁ.miʁ",
+          "back": "眠らせる。例：La musique m'endort.（音楽で眠くなる。）",
+          "kaisetsu": "furansugoz-kaisetsu-05.html#furansugoz0141"
+        },
+        {
+          "n": 2240,
+          "front": "enlever",
+          "ipa": "ɑ̃l.ve",
+          "back": "取り除く、脱ぐ。例：Enlève ton manteau.（コートを脱いで。）",
+          "kaisetsu": "furansugoz-kaisetsu-05.html#furansugoz0142"
+        },
+        {
+          "n": 2241,
+          "front": "ennuyer",
+          "ipa": "ɑ̃.nɥi.je",
+          "back": "退屈させる、困らせる。例：Ce cours m'ennuie.（この授業は退屈だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-05.html#furansugoz0143"
+        },
+        {
+          "n": 2242,
+          "front": "enregistrer",
+          "ipa": "ɑ̃.ʁə.ʒis.tʁe",
+          "back": "記録する、録音する、登録する。例：Enregistre ton message.（メッセージを録音して。）",
+          "kaisetsu": "furansugoz-kaisetsu-05.html#furansugoz0144"
+        },
+        {
+          "n": 2243,
+          "front": "enrichir",
+          "ipa": "ɑ̃.ʁi.ʃiʁ",
+          "back": "豊かにする。例：La lecture enrichit l'esprit.（読書は精神を豊かにする。）",
+          "kaisetsu": "furansugoz-kaisetsu-05.html#furansugoz0145"
+        },
+        {
+          "n": 2244,
+          "front": "enseigner",
+          "ipa": "ɑ̃.sɛ.ɲe",
+          "back": "教える。例：Elle enseigne le français.（彼女はフランス語を教える。）",
+          "kaisetsu": "furansugoz-kaisetsu-05.html#furansugoz0146"
+        },
+        {
+          "n": 2245,
+          "front": "entamer",
+          "ipa": "ɑ̃.ta.me",
+          "back": "始める、切り取る。例：Entamons la discussion.（議論を始めよう。）",
+          "kaisetsu": "furansugoz-kaisetsu-05.html#furansugoz0147"
+        },
+        {
+          "n": 2246,
+          "front": "entourer",
+          "ipa": "ɑ̃.tu.ʁe",
+          "back": "取り囲む。例：Les arbres entourent la maison.（木が家を取り囲む。）",
+          "kaisetsu": "furansugoz-kaisetsu-05.html#furansugoz0148"
+        },
+        {
+          "n": 2247,
+          "front": "entraîner",
+          "ipa": "ɑ̃.tʁɛ.ne",
+          "back": "訓練する、引き起こす、連れて行く。例：Le sport entraîne le corps.（スポーツは体を鍛える。）",
+          "kaisetsu": "furansugoz-kaisetsu-05.html#furansugoz0149"
+        },
+        {
+          "n": 2248,
+          "front": "entreprendre",
+          "ipa": "ɑ̃.tʁə.pʁɑ̃dʁ",
+          "back": "着手する、企てる。例：Ils entreprennent un voyage.（旅行に着手する。）",
+          "kaisetsu": "furansugoz-kaisetsu-05.html#furansugoz0150"
+        },
+        {
+          "n": 2249,
+          "front": "entretenir",
+          "ipa": "ɑ̃.tʁə.tə.niʁ",
+          "back": "維持する、整備する、会話する。例：Entretiens ton vélo.（自転車を整備して。）",
+          "kaisetsu": "furansugoz-kaisetsu-06.html#furansugoz0151"
+        },
+        {
+          "n": 2250,
+          "front": "envahir",
+          "ipa": "ɑ̃.va.iʁ",
+          "back": "侵入する、占領する。例：La foule envahit la place.（群衆が広場に押し寄せる。）",
+          "kaisetsu": "furansugoz-kaisetsu-06.html#furansugoz0152"
+        },
+        {
+          "n": 2251,
+          "front": "envelopper",
+          "ipa": "ɑ̃v.lɔ.pe",
+          "back": "包む。例：Enveloppe le livre dans du papier.（本を紙で包んで。）",
+          "kaisetsu": "furansugoz-kaisetsu-06.html#furansugoz0153"
+        },
+        {
+          "n": 2252,
+          "front": "envisager",
+          "ipa": "ɑ̃.vi.za.ʒe",
+          "back": "検討する、思い描く。例：J'envisage de déménager.（引っ越しを検討している。）",
+          "kaisetsu": "furansugoz-kaisetsu-06.html#furansugoz0154"
+        },
+        {
+          "n": 2253,
+          "front": "épargner",
+          "ipa": "e.paʁ.ɲe",
+          "back": "貯める、節約する、免除する。例：Épargne pour l'avenir.（将来のために貯めて。）",
+          "kaisetsu": "furansugoz-kaisetsu-06.html#furansugoz0155"
+        },
+        {
+          "n": 2254,
+          "front": "épeler",
+          "ipa": "e.pə.le",
+          "back": "つづりを言う。例：Épelle ton nom.（名前のつづりを言って。）",
+          "kaisetsu": "furansugoz-kaisetsu-06.html#furansugoz0156"
+        },
+        {
+          "n": 2255,
+          "front": "éplucher",
+          "ipa": "e.ply.ʃe",
+          "back": "皮をむく。例：Épluche les pommes de terre.（じゃがいもの皮をむいて。）",
+          "kaisetsu": "furansugoz-kaisetsu-06.html#furansugoz0157"
+        },
+        {
+          "n": 2256,
+          "front": "épuiser",
+          "ipa": "e.pɥi.ze",
+          "back": "使い果たす、疲れ果てさせる。例：Ce travail m'épuise.（この仕事で疲れ果てる。）",
+          "kaisetsu": "furansugoz-kaisetsu-06.html#furansugoz0158"
+        },
+        {
+          "n": 2257,
+          "front": "équilibrer",
+          "ipa": "e.ki.li.bʁe",
+          "back": "釣り合わせる。例：Équilibre ton alimentation.（食事のバランスを取って。）",
+          "kaisetsu": "furansugoz-kaisetsu-06.html#furansugoz0159"
+        },
+        {
+          "n": 2258,
+          "front": "équiper",
+          "ipa": "e.ki.pe",
+          "back": "装備する、備える。例：Équipe-toi pour la randonnée.（ハイキングの装備をして。）",
+          "kaisetsu": "furansugoz-kaisetsu-06.html#furansugoz0160"
+        },
+        {
+          "n": 2259,
+          "front": "errer",
+          "ipa": "ɛ.ʁe",
+          "back": "さまよう、間違える。例：Il erre dans la ville.（彼は市内をさまよう。）",
+          "kaisetsu": "furansugoz-kaisetsu-06.html#furansugoz0161"
+        },
+        {
+          "n": 2260,
+          "front": "escalader",
+          "ipa": "ɛs.ka.la.de",
+          "back": "登る、よじ登る。例：Ils escaladent la montagne.（山を登る。）",
+          "kaisetsu": "furansugoz-kaisetsu-06.html#furansugoz0162"
+        },
+        {
+          "n": 2261,
+          "front": "essuyer",
+          "ipa": "ɛ.sɥi.je",
+          "back": "拭く。例：Essuie la table.（机を拭いて。）",
+          "kaisetsu": "furansugoz-kaisetsu-06.html#furansugoz0163"
+        },
+        {
+          "n": 2262,
+          "front": "estimer",
+          "ipa": "ɛs.ti.me",
+          "back": "見積もる、評価する、みなす。例：J'estime le prix à cent euros.（価格を100ユーロと見積もる。）",
+          "kaisetsu": "furansugoz-kaisetsu-06.html#furansugoz0164"
+        },
+        {
+          "n": 2263,
+          "front": "établir",
+          "ipa": "e.ta.bliʁ",
+          "back": "設立する、確立する、作成する。例：Établis un plan.（計画を立てて。）",
+          "kaisetsu": "furansugoz-kaisetsu-06.html#furansugoz0165"
+        },
+        {
+          "n": 2264,
+          "front": "étaler",
+          "ipa": "e.ta.le",
+          "back": "広げる、塗る。例：Étale le beurre sur le pain.（パンにバターを塗って。）",
+          "kaisetsu": "furansugoz-kaisetsu-06.html#furansugoz0166"
+        },
+        {
+          "n": 2265,
+          "front": "étendre",
+          "ipa": "e.tɑ̃dʁ",
+          "back": "広げる、伸ばす、干す。例：Étends le linge dehors.（洗濯物を外に干して。）",
+          "kaisetsu": "furansugoz-kaisetsu-06.html#furansugoz0167"
+        },
+        {
+          "n": 2266,
+          "front": "éternuer",
+          "ipa": "e.tɛʁ.nɥe",
+          "back": "くしゃみをする。例：Il éternue souvent au printemps.（彼は春によくくしゃみをする。）",
+          "kaisetsu": "furansugoz-kaisetsu-06.html#furansugoz0168"
+        },
+        {
+          "n": 2267,
+          "front": "étonner",
+          "ipa": "e.tɔ.ne",
+          "back": "驚かせる。例：Ta réponse m'étonne.（君の答えに驚く。）",
+          "kaisetsu": "furansugoz-kaisetsu-06.html#furansugoz0169"
+        },
+        {
+          "n": 2268,
+          "front": "étouffer",
+          "ipa": "e.tu.fe",
+          "back": "窒息させる、蒸し暑い。例：La chaleur m'étouffe.（暑さで息苦しい。）",
+          "kaisetsu": "furansugoz-kaisetsu-06.html#furansugoz0170"
+        },
+        {
+          "n": 2269,
+          "front": "évacuer",
+          "ipa": "e.va.kɥe",
+          "back": "避難させる、排出する。例：On évacue le bâtiment.（建物から避難させる。）",
+          "kaisetsu": "furansugoz-kaisetsu-06.html#furansugoz0171"
+        },
+        {
+          "n": 2270,
+          "front": "évaluer",
+          "ipa": "e.va.lɥe",
+          "back": "評価する、見積もる。例：Évalue ton niveau.（君のレベルを評価して。）",
+          "kaisetsu": "furansugoz-kaisetsu-06.html#furansugoz0172"
+        },
+        {
+          "n": 2271,
+          "front": "éveiller",
+          "ipa": "e.vɛ.je",
+          "back": "目覚めさせる、喚起する。例：Ce livre éveille ma curiosité.（この本は好奇心を喚起する。）",
+          "kaisetsu": "furansugoz-kaisetsu-06.html#furansugoz0173"
+        },
+        {
+          "n": 2272,
+          "front": "éviter",
+          "ipa": "e.vi.te",
+          "back": "避ける。例：Évite les erreurs.（間違いを避けて。）",
+          "kaisetsu": "furansugoz-kaisetsu-06.html#furansugoz0174"
+        },
+        {
+          "n": 2273,
+          "front": "évoluer",
+          "ipa": "e.vɔ.lɥe",
+          "back": "進化する、発展する、変化する。例：La société évolue vite.（社会は速く変化する。）",
+          "kaisetsu": "furansugoz-kaisetsu-06.html#furansugoz0175"
+        },
+        {
+          "n": 2274,
+          "front": "exclure",
+          "ipa": "ɛks.klyʁ",
+          "back": "排除する、除く。例：On exclut cette possibilité.（この可能性を除く。）",
+          "kaisetsu": "furansugoz-kaisetsu-06.html#furansugoz0176"
+        },
+        {
+          "n": 2275,
+          "front": "excuser",
+          "ipa": "ɛks.ky.ze",
+          "back": "許す、言い訳する。例：Excusez-moi, où est la gare ?（すみません、駅はどこですか？）",
+          "kaisetsu": "furansugoz-kaisetsu-06.html#furansugoz0177"
+        },
+        {
+          "n": 2276,
+          "front": "exercer",
+          "ipa": "ɛɡ.zɛʁ.se",
+          "back": "行使する、職業を営む、練習させる。例：Il exerce le métier de médecin.（彼は医師の職を営む。）",
+          "kaisetsu": "furansugoz-kaisetsu-06.html#furansugoz0178"
+        },
+        {
+          "n": 2277,
+          "front": "expédier",
+          "ipa": "ɛks.pe.dje",
+          "back": "発送する。例：Expédie le colis aujourd'hui.（今日小包を発送して。）",
+          "kaisetsu": "furansugoz-kaisetsu-06.html#furansugoz0179"
+        },
+        {
+          "n": 2278,
+          "front": "expérimenter",
+          "ipa": "ɛks.pe.ʁi.mɑ̃.te",
+          "back": "実験する、体験する。例：Ils expérimentent une méthode.（方法を実験する。）",
+          "kaisetsu": "furansugoz-kaisetsu-06.html#furansugoz0180"
+        },
+        {
+          "n": 2279,
+          "front": "exploiter",
+          "ipa": "ɛks.plwa.te",
+          "back": "利用する、開発する、搾取する。例：On exploite cette ressource.（この資源を開発する。）",
+          "kaisetsu": "furansugoz-kaisetsu-07.html#furansugoz0181"
+        },
+        {
+          "n": 2280,
+          "front": "explorer",
+          "ipa": "ɛks.plɔ.ʁe",
+          "back": "探検する、調べる。例：Explore la ville à pied.（徒歩で市を探検して。）",
+          "kaisetsu": "furansugoz-kaisetsu-07.html#furansugoz0182"
+        },
+        {
+          "n": 2281,
+          "front": "exploser",
+          "ipa": "ɛks.plo.ze",
+          "back": "爆発する、急増する。例：Les prix explosent.（価格が急騰する。）",
+          "kaisetsu": "furansugoz-kaisetsu-07.html#furansugoz0183"
+        },
+        {
+          "n": 2282,
+          "front": "exporter",
+          "ipa": "ɛks.pɔʁ.te",
+          "back": "輸出する。例：Le pays exporte du vin.（その国はワインを輸出する。）",
+          "kaisetsu": "furansugoz-kaisetsu-07.html#furansugoz0184"
+        },
+        {
+          "n": 2283,
+          "front": "exposer",
+          "ipa": "ɛks.po.ze",
+          "back": "展示する、さらす、述べる。例：Le musée expose des tableaux.（博物館が絵を展示する。）",
+          "kaisetsu": "furansugoz-kaisetsu-07.html#furansugoz0185"
+        },
+        {
+          "n": 2284,
+          "front": "faciliter",
+          "ipa": "fa.si.li.te",
+          "back": "容易にする。例：Ce guide facilite le voyage.（このガイドが旅行を容易にする。）",
+          "kaisetsu": "furansugoz-kaisetsu-07.html#furansugoz0186"
+        },
+        {
+          "n": 2285,
+          "front": "faiblir",
+          "ipa": "fɛ.bliʁ",
+          "back": "弱まる。例：Le vent faiblit.（風が弱まる。）",
+          "kaisetsu": "furansugoz-kaisetsu-07.html#furansugoz0187"
+        },
+        {
+          "n": 2286,
+          "front": "familiariser",
+          "ipa": "fa.mi.lja.ʁi.ze",
+          "back": "慣れさせる。例：Familiarise-toi avec le logiciel.（ソフトに慣れて。）",
+          "kaisetsu": "furansugoz-kaisetsu-07.html#furansugoz0188"
+        },
+        {
+          "n": 2287,
+          "front": "fatiguer",
+          "ipa": "fa.ti.ɡe",
+          "back": "疲れさせる。例：Ce voyage me fatigue.（この旅行で疲れる。）",
+          "kaisetsu": "furansugoz-kaisetsu-07.html#furansugoz0189"
+        },
+        {
+          "n": 2288,
+          "front": "favoriser",
+          "ipa": "fa.vɔ.ʁi.ze",
+          "back": "促す、優遇する。例：Le soleil favorise la croissance.（太陽が成長を促す。）",
+          "kaisetsu": "furansugoz-kaisetsu-07.html#furansugoz0190"
+        },
+        {
+          "n": 2289,
+          "front": "féliciter",
+          "ipa": "fe.li.si.te",
+          "back": "祝う、称賛する。例：Je te félicite pour ton succès.（成功おめでとう。）",
+          "kaisetsu": "furansugoz-kaisetsu-07.html#furansugoz0191"
+        },
+        {
+          "n": 2290,
+          "front": "fêter",
+          "ipa": "fɛ.te",
+          "back": "祝う。例：Nous fêtons son anniversaire.（彼の誕生日を祝う。）",
+          "kaisetsu": "furansugoz-kaisetsu-07.html#furansugoz0192"
+        },
+        {
+          "n": 2291,
+          "front": "feuilleter",
+          "ipa": "fœj.te",
+          "back": "めくる、ぱらぱら読む。例：Feuillette ce magazine.（この雑誌をぱらぱら見て。）",
+          "kaisetsu": "furansugoz-kaisetsu-07.html#furansugoz0193"
+        },
+        {
+          "n": 2292,
+          "front": "figurer",
+          "ipa": "fi.ɡy.ʁe",
+          "back": "載っている、表す、登場する。例：Ton nom figure sur la liste.（君の名前がリストに載っている。）",
+          "kaisetsu": "furansugoz-kaisetsu-07.html#furansugoz0194"
+        },
+        {
+          "n": 2293,
+          "front": "filtrer",
+          "ipa": "fil.tʁe",
+          "back": "ろ過する、選別する。例：Filtre l'eau avant de boire.（飲む前に水をろ過して。）",
+          "kaisetsu": "furansugoz-kaisetsu-07.html#furansugoz0195"
+        },
+        {
+          "n": 2294,
+          "front": "financer",
+          "ipa": "fi.nɑ̃.se",
+          "back": "資金を出す。例：La ville finance le projet.（市が事業に資金を出す。）",
+          "kaisetsu": "furansugoz-kaisetsu-07.html#furansugoz0196"
+        },
+        {
+          "n": 2295,
+          "front": "fixer",
+          "ipa": "fik.se",
+          "back": "固定する、決める、見つめる。例：Fixe une date.（日付を決めて。）",
+          "kaisetsu": "furansugoz-kaisetsu-07.html#furansugoz0197"
+        },
+        {
+          "n": 2296,
+          "front": "flatter",
+          "ipa": "fla.te",
+          "back": "お世辞を言う、くすぐる。例：Ne me flatte pas.（お世辞を言わないで。）",
+          "kaisetsu": "furansugoz-kaisetsu-07.html#furansugoz0198"
+        },
+        {
+          "n": 2297,
+          "front": "fléchir",
+          "ipa": "fle.ʃiʁ",
+          "back": "曲げる、弱まる、和らぐ。例：Ne fléchis pas devant la difficulté.（困難に屈しないで。）",
+          "kaisetsu": "furansugoz-kaisetsu-07.html#furansugoz0199"
+        },
+        {
+          "n": 2298,
+          "front": "fleurir",
+          "ipa": "flœ.ʁiʁ",
+          "back": "花が咲く、栄える。例：Les cerisiers fleurissent au printemps.（桜が春に咲く。）",
+          "kaisetsu": "furansugoz-kaisetsu-07.html#furansugoz0200"
+        },
+        {
+          "n": 2299,
+          "front": "flotter",
+          "ipa": "flɔ.te",
+          "back": "浮く、漂う。例：Le bateau flotte sur l'eau.（船が水に浮く。）",
+          "kaisetsu": "furansugoz-kaisetsu-07.html#furansugoz0201"
+        },
+        {
+          "n": 2300,
+          "front": "fonctionner",
+          "ipa": "fɔ̃k.sjɔ.ne",
+          "back": "機能する、動く。例：La machine ne fonctionne pas.（機械が動かない。）",
+          "kaisetsu": "furansugoz-kaisetsu-07.html#furansugoz0202"
+        },
+        {
+          "n": 2301,
+          "front": "fonder",
+          "ipa": "fɔ̃.de",
+          "back": "設立する、基礎づける。例：Ils fondent une école.（学校を設立する。）",
+          "kaisetsu": "furansugoz-kaisetsu-07.html#furansugoz0203"
+        },
+        {
+          "n": 2302,
+          "front": "forcer",
+          "ipa": "fɔʁ.se",
+          "back": "強いる、無理に開ける。例：Ne force pas la porte.（ドアを無理に開けないで。）",
+          "kaisetsu": "furansugoz-kaisetsu-07.html#furansugoz0204"
+        },
+        {
+          "n": 2303,
+          "front": "former",
+          "ipa": "fɔʁ.me",
+          "back": "形成する、訓練する。例：Forme une phrase.（文を作って。）",
+          "kaisetsu": "furansugoz-kaisetsu-07.html#furansugoz0205"
+        },
+        {
+          "n": 2304,
+          "front": "formuler",
+          "ipa": "fɔʁ.my.le",
+          "back": "言い表す、定式化する。例：Formule ta question clairement.（質問を明確に言い表して。）",
+          "kaisetsu": "furansugoz-kaisetsu-07.html#furansugoz0206"
+        },
+        {
+          "n": 2305,
+          "front": "fournir",
+          "ipa": "fuʁ.niʁ",
+          "back": "供給する、提供する。例：Fournis les documents nécessaires.（必要な書類を提供して。）",
+          "kaisetsu": "furansugoz-kaisetsu-07.html#furansugoz0207"
+        },
+        {
+          "n": 2306,
+          "front": "franchir",
+          "ipa": "fʁɑ̃.ʃiʁ",
+          "back": "越える、渡る。例：Franchis la rivière par le pont.（橋で川を渡って。）",
+          "kaisetsu": "furansugoz-kaisetsu-07.html#furansugoz0208"
+        },
+        {
+          "n": 2307,
+          "front": "fréquenter",
+          "ipa": "fʁe.kɑ̃.te",
+          "back": "通う、付き合う。例：Elle fréquente cette école.（彼女はこの学校に通う。）",
+          "kaisetsu": "furansugoz-kaisetsu-07.html#furansugoz0209"
+        },
+        {
+          "n": 2308,
+          "front": "frotter",
+          "ipa": "fʁɔ.te",
+          "back": "こする、磨く。例：Frotte tes mains pour te réchauffer.（手をこすって温めて。）",
+          "kaisetsu": "furansugoz-kaisetsu-07.html#furansugoz0210"
+        },
+        {
+          "n": 2309,
+          "front": "fuir",
+          "ipa": "fɥiʁ",
+          "back": "逃げる、避ける。例：Il fuit le danger.（彼は危険から逃げる。）",
+          "kaisetsu": "furansugoz-kaisetsu-08.html#furansugoz0211"
+        },
+        {
+          "n": 2310,
+          "front": "fumer",
+          "ipa": "fy.me",
+          "back": "喫煙する、煙が出る。例：Il est interdit de fumer ici.（ここでは喫煙禁止だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-08.html#furansugoz0212"
+        },
+        {
+          "n": 2311,
+          "front": "fusionner",
+          "ipa": "fy.zjɔ.ne",
+          "back": "合併する、融合する。例：Les deux entreprises fusionnent.（二社が合併する。）",
+          "kaisetsu": "furansugoz-kaisetsu-08.html#furansugoz0213"
+        },
+        {
+          "n": 2312,
+          "front": "garantir",
+          "ipa": "ɡa.ʁɑ̃.tiʁ",
+          "back": "保証する。例：Je garantis la qualité.（品質を保証する。）",
+          "kaisetsu": "furansugoz-kaisetsu-08.html#furansugoz0214"
+        },
+        {
+          "n": 2313,
+          "front": "garder",
+          "ipa": "ɡaʁ.de",
+          "back": "保つ、守る、預かる。例：Garde ce secret.（この秘密を守って。）",
+          "kaisetsu": "furansugoz-kaisetsu-08.html#furansugoz0215"
+        },
+        {
+          "n": 2314,
+          "front": "garer",
+          "ipa": "ɡa.ʁe",
+          "back": "駐車する。例：Gare la voiture ici.（ここに車を駐車して。）",
+          "kaisetsu": "furansugoz-kaisetsu-08.html#furansugoz0216"
+        },
+        {
+          "n": 2315,
+          "front": "gâter",
+          "ipa": "ɡa.te",
+          "back": "台無しにする、甘やかす。例：La pluie gâte la fête.（雨が祭りを台無しにする。）",
+          "kaisetsu": "furansugoz-kaisetsu-08.html#furansugoz0217"
+        },
+        {
+          "n": 2316,
+          "front": "geler",
+          "ipa": "ʒə.le",
+          "back": "凍る、凍らせる。例：L'eau gèle en hiver.（水は冬に凍る。）",
+          "kaisetsu": "furansugoz-kaisetsu-08.html#furansugoz0218"
+        },
+        {
+          "n": 2317,
+          "front": "gêner",
+          "ipa": "ʒɛ.ne",
+          "back": "邪魔する、困らせる。例：Le bruit me gêne.（騒音が邪魔だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-08.html#furansugoz0219"
+        },
+        {
+          "n": 2318,
+          "front": "généraliser",
+          "ipa": "ʒe.ne.ʁa.li.ze",
+          "back": "一般化する、広める。例：Ne généralise pas trop vite.（あまり速く一般化しないで。）",
+          "kaisetsu": "furansugoz-kaisetsu-08.html#furansugoz0220"
+        },
+        {
+          "n": 2319,
+          "front": "générer",
+          "ipa": "ʒe.ne.ʁe",
+          "back": "生み出す、発生させる。例：Ce projet génère des emplois.（この事業は雇用を生む。）",
+          "kaisetsu": "furansugoz-kaisetsu-08.html#furansugoz0221"
+        },
+        {
+          "n": 2320,
+          "front": "gérer",
+          "ipa": "ʒe.ʁe",
+          "back": "管理する、経営する。例：Elle gère le budget.（彼女は予算を管理する。）",
+          "kaisetsu": "furansugoz-kaisetsu-08.html#furansugoz0222"
+        },
+        {
+          "n": 2321,
+          "front": "glisser",
+          "ipa": "ɡli.se",
+          "back": "滑る、滑らせる、差し込む。例：Attention, le sol glisse.（注意、床が滑る。）",
+          "kaisetsu": "furansugoz-kaisetsu-08.html#furansugoz0223"
+        },
+        {
+          "n": 2322,
+          "front": "gonfler",
+          "ipa": "ɡɔ̃.fle",
+          "back": "膨らませる、腫れる。例：Gonfle le ballon.（風船を膨らませて。）",
+          "kaisetsu": "furansugoz-kaisetsu-08.html#furansugoz0224"
+        },
+        {
+          "n": 2323,
+          "front": "gouverner",
+          "ipa": "ɡu.vɛʁ.ne",
+          "back": "統治する、操縦する。例：Le roi gouverne le pays.（王が国を統治する。）",
+          "kaisetsu": "furansugoz-kaisetsu-08.html#furansugoz0225"
+        },
+        {
+          "n": 2324,
+          "front": "graver",
+          "ipa": "ɡʁa.ve",
+          "back": "刻む。例：Grave ton nom ici.（ここに名前を刻んで。）",
+          "kaisetsu": "furansugoz-kaisetsu-08.html#furansugoz0226"
+        },
+        {
+          "n": 2325,
+          "front": "griller",
+          "ipa": "ɡʁi.je",
+          "back": "焼く、グリルする。例：Grille le poisson.（魚を焼いて。）",
+          "kaisetsu": "furansugoz-kaisetsu-08.html#furansugoz0227"
+        },
+        {
+          "n": 2326,
+          "front": "gronder",
+          "ipa": "ɡʁɔ̃.de",
+          "back": "叱る、うなる。例：Ne gronde pas l'enfant.（子どもを叱らないで。）",
+          "kaisetsu": "furansugoz-kaisetsu-08.html#furansugoz0228"
+        },
+        {
+          "n": 2327,
+          "front": "guérir",
+          "ipa": "ɡe.ʁiʁ",
+          "back": "治る、治す。例：Elle guérit lentement.（彼女はゆっくり回復する。）",
+          "kaisetsu": "furansugoz-kaisetsu-08.html#furansugoz0229"
+        },
+        {
+          "n": 2328,
+          "front": "l'abandon",
+          "ipa": "a.bɑ̃.dɔ̃",
+          "back": "放棄、見捨てること。例：L'abandon du projet est décidé.（事業の放棄が決まった。）",
+          "kaisetsu": "furansugoz-kaisetsu-08.html#furansugoz0230"
+        },
+        {
+          "n": 2329,
+          "front": "abondant",
+          "ipa": "a.bɔ̃.dɑ̃",
+          "back": "豊富な。例：Le poisson est abondant ici.（魚はここに豊富だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-08.html#furansugoz0231"
+        },
+        {
+          "n": 2330,
+          "front": "l'abord",
+          "ipa": "a.bɔʁ",
+          "back": "接近、まず最初に（句で）。例：D'abord, écoute-moi.（まず私の話を聞いて。）",
+          "kaisetsu": "furansugoz-kaisetsu-08.html#furansugoz0232"
+        },
+        {
+          "n": 2331,
+          "front": "abordable",
+          "ipa": "a.bɔʁ.dabl",
+          "back": "手頃な、近づきやすい。例：Le logement abordable manque.（手頃な住宅が不足している。）",
+          "kaisetsu": "furansugoz-kaisetsu-08.html#furansugoz0233"
+        },
+        {
+          "n": 2332,
+          "front": "absolu",
+          "ipa": "ap.sɔ.ly",
+          "back": "絶対的な、完全な。例：C'est un pouvoir absolu.（それは絶対的な権力だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-08.html#furansugoz0234"
+        },
+        {
+          "n": 2333,
+          "front": "absolument",
+          "ipa": "ap.sɔ.ly.mɑ̃",
+          "back": "絶対に、完全に。例：Je suis absolument d'accord.（絶対に賛成だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-08.html#furansugoz0235"
+        },
+        {
+          "n": 2334,
+          "front": "absurde",
+          "ipa": "ap.syʁd",
+          "back": "ばかげた、不条理な。例：Cette règle est absurde.（この規則はばかげている。）",
+          "kaisetsu": "furansugoz-kaisetsu-08.html#furansugoz0236"
+        },
+        {
+          "n": 2335,
+          "front": "l'abus",
+          "ipa": "a.by",
+          "back": "乱用、行き過ぎ。例：C'est un abus de pouvoir.（それは権力の乱用だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-08.html#furansugoz0237"
+        },
+        {
+          "n": 2336,
+          "front": "l'académie",
+          "ipa": "a.ka.de.mi",
+          "back": "学士院、学区。例：L'académie organise les examens.（学区が試験を運営する。）",
+          "kaisetsu": "furansugoz-kaisetsu-08.html#furansugoz0238"
+        },
+        {
+          "n": 2337,
+          "front": "l'acceptation",
+          "ipa": "ak.sɛp.ta.sjɔ̃",
+          "back": "受諾、受け入れ。例：L'acceptation du cadeau la touche.（贈り物の受諾が彼女を感動させる。）",
+          "kaisetsu": "furansugoz-kaisetsu-08.html#furansugoz0239"
+        },
+        {
+          "n": 2338,
+          "front": "accessible",
+          "ipa": "ak.sɛ.sibl",
+          "back": "近づける、利用できる。例：Le musée est accessible en bus.（博物館はバスで行きやすい。）",
+          "kaisetsu": "furansugoz-kaisetsu-08.html#furansugoz0240"
+        },
+        {
+          "n": 2339,
+          "front": "l'accessoire",
+          "ipa": "ak.sɛ.swaʁ",
+          "back": "付属品、アクセサリー。例：Cet accessoire est utile.（この付属品は役立つ。）",
+          "kaisetsu": "furansugoz-kaisetsu-09.html#furansugoz0241"
+        },
+        {
+          "n": 2340,
+          "front": "acclamer",
+          "ipa": "a.kla.me",
+          "back": "歓呼する、喝采する。例：La foule acclame le chanteur.（群衆が歌手を歓呼する。）",
+          "kaisetsu": "furansugoz-kaisetsu-09.html#furansugoz0242"
+        },
+        {
+          "n": 2341,
+          "front": "l'accouchement",
+          "ipa": "a.kuʃ.mɑ̃",
+          "back": "出産。例：L'accouchement s'est bien passé.（出産は順調だった。）",
+          "kaisetsu": "furansugoz-kaisetsu-09.html#furansugoz0243"
+        },
+        {
+          "n": 2342,
+          "front": "accoucher",
+          "ipa": "a.ku.ʃe",
+          "back": "出産する。例：Elle va accoucher en mai.（彼女は5月に出産する。）",
+          "kaisetsu": "furansugoz-kaisetsu-09.html#furansugoz0244"
+        },
+        {
+          "n": 2343,
+          "front": "l'acheteur",
+          "ipa": "aʃ.tœʁ",
+          "back": "買い手、購入者。例：J'ai trouvé un acheteur.（買い手を見つけた。）",
+          "kaisetsu": "furansugoz-kaisetsu-09.html#furansugoz0245"
+        },
+        {
+          "n": 2344,
+          "front": "activer",
+          "ipa": "ak.ti.ve",
+          "back": "作動させる、有効化する。例：Active le mode silencieux.（サイレントモードを有効にして。）",
+          "kaisetsu": "furansugoz-kaisetsu-09.html#furansugoz0246"
+        },
+        {
+          "n": 2345,
+          "front": "l'actualité",
+          "ipa": "ak.tɥa.li.te",
+          "back": "時事、ニュース、現状。例：Je suis l'actualité chaque matin.（毎朝ニュースを追う。）",
+          "kaisetsu": "furansugoz-kaisetsu-09.html#furansugoz0247"
+        },
+        {
+          "n": 2346,
+          "front": "actuellement",
+          "ipa": "ak.tɥɛl.mɑ̃",
+          "back": "現在、今のところ。例：Où es-tu actuellement ?（今どこにいるの？）",
+          "kaisetsu": "furansugoz-kaisetsu-09.html#furansugoz0248"
+        },
+        {
+          "n": 2347,
+          "front": "adapter",
+          "ipa": "a.dap.te",
+          "back": "適応させる、合わせる。例：Adapte ton texte au public.（文章を聴衆に合わせて。）",
+          "kaisetsu": "furansugoz-kaisetsu-09.html#furansugoz0249"
+        },
+        {
+          "n": 2348,
+          "front": "l'adepte",
+          "ipa": "a.dɛpt",
+          "back": "信奉者、愛好者。例：C'est un adepte du sport.（彼はスポーツ愛好者だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-09.html#furansugoz0250"
+        },
+        {
+          "n": 2349,
+          "front": "admirer",
+          "ipa": "ad.mi.ʁe",
+          "back": "感心する、称賛する。例：J'admire ton courage.（君の勇気に感心する。）",
+          "kaisetsu": "furansugoz-kaisetsu-09.html#furansugoz0251"
+        },
+        {
+          "n": 2350,
+          "front": "aérien",
+          "ipa": "a.e.ʁjɛ̃",
+          "back": "空の、航空の。例：Le trafic aérien augmente.（航空交通が増えている。）",
+          "kaisetsu": "furansugoz-kaisetsu-09.html#furansugoz0252"
+        },
+        {
+          "n": 2351,
+          "front": "affiner",
+          "ipa": "a.fi.ne",
+          "back": "洗練する、磨く。例：Affine ton style.（文体を磨いて。）",
+          "kaisetsu": "furansugoz-kaisetsu-09.html#furansugoz0253"
+        },
+        {
+          "n": 2352,
+          "front": "affreux",
+          "ipa": "a.fʁø",
+          "back": "ひどい、恐ろしい。例：Quel temps affreux !（なんてひどい天気だ！）",
+          "kaisetsu": "furansugoz-kaisetsu-09.html#furansugoz0254"
+        },
+        {
+          "n": 2353,
+          "front": "afin de",
+          "ipa": "a.fɛ̃ də",
+          "back": "〜するために。例：Il étudie afin de réussir.（成功するために勉強する。）",
+          "kaisetsu": "furansugoz-kaisetsu-09.html#furansugoz0255"
+        },
+        {
+          "n": 2354,
+          "front": "l'agent",
+          "ipa": "a.ʒɑ̃",
+          "back": "職員、代理人、要員。例：Elle est agent immobilier.（彼女は不動産業者だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-09.html#furansugoz0256"
+        },
+        {
+          "n": 2355,
+          "front": "agressif",
+          "ipa": "a.ɡʁɛ.sif",
+          "back": "攻撃的な。例：Son ton est agressif.（彼の口調は攻撃的だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-09.html#furansugoz0257"
+        },
+        {
+          "n": 2356,
+          "front": "ailleurs",
+          "ipa": "a.jœʁ",
+          "back": "ほかの場所に、ほかに。例：Allons ailleurs.（ほかの場所へ行こう。）",
+          "kaisetsu": "furansugoz-kaisetsu-09.html#furansugoz0258"
+        },
+        {
+          "n": 2357,
+          "front": "aimable",
+          "ipa": "ɛ.mabl",
+          "back": "親切な、愛想のよい。例：Elle est très aimable.（彼女はとても親切だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-09.html#furansugoz0259"
+        },
+        {
+          "n": 2358,
+          "front": "l'aîné",
+          "ipa": "ɛ.ne",
+          "back": "年長者、長男。例：Mon frère aîné habite à Paris.（兄はパリに住んでいる。）",
+          "kaisetsu": "furansugoz-kaisetsu-09.html#furansugoz0260"
+        },
+        {
+          "n": 2359,
+          "front": "ainsi",
+          "ipa": "ɛ̃.si",
+          "back": "このように、したがって。例：Ainsi, tout est clair.（したがって、すべて明確だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-09.html#furansugoz0261"
+        },
+        {
+          "n": 2360,
+          "front": "l'aire",
+          "ipa": "ɛʁ",
+          "back": "区域、面積、巣。例：L'aire de jeux est fermée.（遊び場は閉まっている。）",
+          "kaisetsu": "furansugoz-kaisetsu-09.html#furansugoz0262"
+        },
+        {
+          "n": 2361,
+          "front": "l'alerte",
+          "ipa": "a.lɛʁt",
+          "back": "警報、警告。例：L'alerte météo est orange.（気象警報はオレンジだ。）",
+          "kaisetsu": "furansugoz-kaisetsu-09.html#furansugoz0263"
+        },
+        {
+          "n": 2362,
+          "front": "allergique",
+          "ipa": "a.lɛʁ.ʒik",
+          "back": "アレルギーのある。例：Je suis allergique au lait.（牛乳アレルギーがある。）",
+          "kaisetsu": "furansugoz-kaisetsu-09.html#furansugoz0264"
+        },
+        {
+          "n": 2363,
+          "front": "l'amant",
+          "ipa": "a.mɑ̃",
+          "back": "恋人（男性）。例：C'est son amant.（彼は彼女の恋人だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-09.html#furansugoz0265"
+        },
+        {
+          "n": 2364,
+          "front": "l'amateur",
+          "ipa": "a.ma.tœʁ",
+          "back": "愛好者、アマチュア。例：C'est un amateur de musique.（彼は音楽愛好者だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-09.html#furansugoz0266"
+        },
+        {
+          "n": 2365,
+          "front": "amical",
+          "ipa": "a.mi.kal",
+          "back": "友好的な。例：Il a un ton amical.（彼は友好的な口調だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-09.html#furansugoz0267"
+        },
+        {
+          "n": 2366,
+          "front": "amoureux",
+          "ipa": "a.mu.ʁø",
+          "back": "恋している。例：Il est amoureux d'elle.（彼は彼女に恋している。）",
+          "kaisetsu": "furansugoz-kaisetsu-09.html#furansugoz0268"
+        },
+        {
+          "n": 2367,
+          "front": "l'amusement",
+          "ipa": "a.myz.mɑ̃",
+          "back": "楽しみ、娯楽。例：L'amusement est important.（楽しみは重要だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-09.html#furansugoz0269"
+        },
+        {
+          "n": 2368,
+          "front": "anormal",
+          "ipa": "a.nɔʁ.mal",
+          "back": "異常な。例：Ce bruit est anormal.（この音は異常だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-09.html#furansugoz0270"
+        },
+        {
+          "n": 2369,
+          "front": "apparent",
+          "ipa": "a.pa.ʁɑ̃",
+          "back": "見かけの、明らかな。例：Son calme est apparent.（彼の冷静さは見かけだ。）",
+          "kaisetsu": "furansugoz-kaisetsu-10.html#furansugoz0271"
+        },
+        {
+          "n": 2370,
+          "front": "l'arsenal",
+          "ipa": "aʁ.sə.nal",
+          "back": "兵器庫、備蓄。例：L'arsenal est fermé au public.（兵器庫は一般に閉ざされている。）",
+          "kaisetsu": "furansugoz-kaisetsu-10.html#furansugoz0272"
+        },
+        {
+          "n": 2371,
+          "front": "articuler",
+          "ipa": "aʁ.ti.ky.le",
+          "back": "はっきり発音する、組み立てる。例：Articule bien chaque mot.（各語をはっきり発音して。）",
+          "kaisetsu": "furansugoz-kaisetsu-10.html#furansugoz0273"
+        },
+        {
+          "n": 2372,
+          "front": "aspirer",
+          "ipa": "as.pi.ʁe",
+          "back": "吸い込む、切望する。例：Il aspire à réussir.（彼は成功を切望する。）",
+          "kaisetsu": "furansugoz-kaisetsu-10.html#furansugoz0274"
+        },
+        {
+          "n": 2373,
+          "front": "l'associé",
+          "ipa": "a.sɔ.sje",
+          "back": "共同経営者、提携者。例：Mon associé gère les ventes.（共同経営者が販売を管理する。）",
+          "kaisetsu": "furansugoz-kaisetsu-10.html#furansugoz0275"
+        },
+        {
+          "n": 2374,
+          "front": "attaché",
+          "ipa": "a.ta.ʃe",
+          "back": "愛着のある、留められた。例：Elle est attachée à sa ville.（彼女は自分の町に愛着がある。）",
+          "kaisetsu": "furansugoz-kaisetsu-10.html#furansugoz0276"
+        },
+        {
+          "n": 2375,
+          "front": "attentif",
+          "ipa": "a.tɑ̃.tif",
+          "back": "注意深い。例：Sois attentif en classe.（授業で注意深くして。）",
+          "kaisetsu": "furansugoz-kaisetsu-10.html#furansugoz0277"
+        },
+        {
+          "n": 2376,
+          "front": "attirant",
+          "ipa": "a.ti.ʁɑ̃",
+          "back": "魅力的な。例：Ce travail est attirant.（この仕事は魅力的だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-10.html#furansugoz0278"
+        },
+        {
+          "n": 2377,
+          "front": "aucun",
+          "ipa": "o.kœ̃",
+          "back": "一つも〜ない、どんな〜も。例：Aucun problème !（問題ない！）",
+          "kaisetsu": "furansugoz-kaisetsu-10.html#furansugoz0279"
+        },
+        {
+          "n": 2378,
+          "front": "auprès de",
+          "ipa": "o.pʁɛ də",
+          "back": "〜のそばに、〜のもとで。例：Il travaille auprès des enfants.（彼は子どものそばで働く。）",
+          "kaisetsu": "furansugoz-kaisetsu-10.html#furansugoz0280"
+        },
+        {
+          "n": 2379,
+          "front": "auquel",
+          "ipa": "o.kɛl",
+          "back": "〜に（関係代名詞）。例：C'est le projet auquel je pense.（それは私が考えている事業だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-10.html#furansugoz0281"
+        },
+        {
+          "n": 2380,
+          "front": "autant",
+          "ipa": "o.tɑ̃",
+          "back": "同じだけ、それほど。例：Il travaille autant que moi.（彼は私と同じだけ働く。）",
+          "kaisetsu": "furansugoz-kaisetsu-10.html#furansugoz0282"
+        },
+        {
+          "n": 2381,
+          "front": "aveugle",
+          "ipa": "a.vœɡl",
+          "back": "盲目の、盲目的な。例：Il est aveugle de naissance.（彼は生まれつき盲目だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-10.html#furansugoz0283"
+        },
+        {
+          "n": 2382,
+          "front": "banal",
+          "ipa": "ba.nal",
+          "back": "平凡な、ありふれた。例：C'est une histoire banale.（ありふれた話だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-10.html#furansugoz0284"
+        },
+        {
+          "n": 2383,
+          "front": "barrer",
+          "ipa": "ba.ʁe",
+          "back": "ふさぐ、線を引いて消す。例：Barre la mauvaise réponse.（間違った答えに線を引いて。）",
+          "kaisetsu": "furansugoz-kaisetsu-10.html#furansugoz0285"
+        },
+        {
+          "n": 2384,
+          "front": "le battant",
+          "ipa": "ba.tɑ̃",
+          "back": "闘志のある人、扉の開き戸。例：C'est un battant.（彼は闘志のある人だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-10.html#furansugoz0286"
+        },
+        {
+          "n": 2385,
+          "front": "le bazar",
+          "ipa": "ba.zaʁ",
+          "back": "バザー、散らかり（口語）。例：Quel bazar dans ta chambre !（君の部屋はなんて散らかっているんだ！）",
+          "kaisetsu": "furansugoz-kaisetsu-10.html#furansugoz0287"
+        },
+        {
+          "n": 2386,
+          "front": "le bien-être",
+          "ipa": "bjɛ̃.nɛtʁ",
+          "back": "幸福感、安らぎ。例：Le bien-être des élèves compte.（生徒の幸福感が重要だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-10.html#furansugoz0288"
+        },
+        {
+          "n": 2387,
+          "front": "la bouffe",
+          "ipa": "buf",
+          "back": "食べ物（口語）。例：La bouffe est prête.（食べ物が用意できた。）",
+          "kaisetsu": "furansugoz-kaisetsu-10.html#furansugoz0289"
+        },
+        {
+          "n": 2388,
+          "front": "le brin",
+          "ipa": "bʁɛ̃",
+          "back": "小枝、一本、少し。例：Un brin d'herbe pousse ici.（草が一本生えている。）",
+          "kaisetsu": "furansugoz-kaisetsu-10.html#furansugoz0290"
+        },
+        {
+          "n": 2389,
+          "front": "brusque",
+          "ipa": "bʁysk",
+          "back": "突然の、ぶっきらぼうな。例：Son départ est brusque.（彼の出発は突然だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-10.html#furansugoz0291"
+        },
+        {
+          "n": 2390,
+          "front": "brusquement",
+          "ipa": "bʁys.kə.mɑ̃",
+          "back": "突然に。例：Il est parti brusquement.（彼は突然去った。）",
+          "kaisetsu": "furansugoz-kaisetsu-10.html#furansugoz0292"
+        },
+        {
+          "n": 2391,
+          "front": "brutal",
+          "ipa": "bʁy.tal",
+          "back": "乱暴な、急激な。例：Un changement brutal arrive.（急激な変化が来る。）",
+          "kaisetsu": "furansugoz-kaisetsu-10.html#furansugoz0293"
+        },
+        {
+          "n": 2392,
+          "front": "le budget",
+          "ipa": "byd.ʒɛ",
+          "back": "予算、家計。例：Le budget est limité.（予算は限られている。）",
+          "kaisetsu": "furansugoz-kaisetsu-10.html#furansugoz0294"
+        },
+        {
+          "n": 2393,
+          "front": "la cachette",
+          "ipa": "ka.ʃɛt",
+          "back": "隠れ場所。例：La cachette est derrière l'arbre.（隠れ場所は木の後ろだ。）",
+          "kaisetsu": "furansugoz-kaisetsu-10.html#furansugoz0295"
+        },
+        {
+          "n": 2394,
+          "front": "capable",
+          "ipa": "ka.pabl",
+          "back": "できる、能力のある。例：Elle est capable de réussir.（彼女は成功できる。）",
+          "kaisetsu": "furansugoz-kaisetsu-10.html#furansugoz0296"
+        },
+        {
+          "n": 2395,
+          "front": "le carreau",
+          "ipa": "ka.ʁo",
+          "back": "タイル、窓ガラス、チェック柄。例：Le carreau est cassé.（窓ガラスが割れた。）",
+          "kaisetsu": "furansugoz-kaisetsu-10.html#furansugoz0297"
+        },
+        {
+          "n": 2396,
+          "front": "carrément",
+          "ipa": "ka.ʁe.mɑ̃",
+          "back": "はっきりと、全く（口語）。例：C'est carrément faux.（それは全く間違いだ。）",
+          "kaisetsu": "furansugoz-kaisetsu-10.html#furansugoz0298"
+        },
+        {
+          "n": 2397,
+          "front": "la cascade",
+          "ipa": "kas.kad",
+          "back": "滝、連続。例：La cascade tombe dans le lac.（滝が湖に落ちる。）",
+          "kaisetsu": "furansugoz-kaisetsu-10.html#furansugoz0299"
+        },
+        {
+          "n": 2398,
+          "front": "la caserne",
+          "ipa": "ka.zɛʁn",
+          "back": "兵舎、消防署。例：La caserne des pompiers est proche.（消防署は近い。）",
+          "kaisetsu": "furansugoz-kaisetsu-10.html#furansugoz0300"
+        },
+        {
+          "n": 2399,
+          "front": "le casino",
+          "ipa": "ka.zi.no",
+          "back": "カジノ。例：Le casino ouvre le soir.（カジノは夜に開く。）",
+          "kaisetsu": "furansugoz-kaisetsu-11.html#furansugoz0301"
+        },
+        {
+          "n": 2400,
+          "front": "certainement",
+          "ipa": "sɛʁ.tɛn.mɑ̃",
+          "back": "確かに、きっと。例：Il viendra certainement.（彼はきっと来る。）",
+          "kaisetsu": "furansugoz-kaisetsu-11.html#furansugoz0302"
+        },
+        {
+          "n": 2401,
+          "front": "certes",
+          "ipa": "sɛʁt",
+          "back": "確かに（譲歩）。例：Certes, tu as raison, mais...（確かに君は正しいが…。）",
+          "kaisetsu": "furansugoz-kaisetsu-11.html#furansugoz0303"
+        },
+        {
+          "n": 2402,
+          "front": "la cervelle",
+          "ipa": "sɛʁ.vɛl",
+          "back": "脳みそ（口語）。例：Utilise ta cervelle !（頭を使って！）",
+          "kaisetsu": "furansugoz-kaisetsu-11.html#furansugoz0304"
+        },
+        {
+          "n": 2403,
+          "front": "chanceux",
+          "ipa": "ʃɑ̃.sø",
+          "back": "運のよい。例：Tu es chanceux aujourd'hui.（今日君は運がよい。）",
+          "kaisetsu": "furansugoz-kaisetsu-11.html#furansugoz0305"
+        },
+        {
+          "n": 2404,
+          "front": "chimique",
+          "ipa": "ʃi.mik",
+          "back": "化学の。例：C'est une réaction chimique.（化学反応だ。）",
+          "kaisetsu": "furansugoz-kaisetsu-11.html#furansugoz0306"
+        },
+        {
+          "n": 2405,
+          "front": "choquant",
+          "ipa": "ʃɔ.kɑ̃",
+          "back": "衝撃的な。例：C'est choquant, non ?（衝撃的だよね？）",
+          "kaisetsu": "furansugoz-kaisetsu-11.html#furansugoz0307"
         }
       ]
     },
@@ -158089,6 +171503,2386 @@ window.JUKEN_WORDBOOK_DATA = {
           "ipa": "dǎyìn",
           "back": "プリントする。例：打印文件。（ファイルを印刷する）",
           "kaisetsu": "chugokugoy-kaisetsu-25.html#chugokugoy0730"
+        },
+        {
+          "n": 2068,
+          "front": "闹钟",
+          "ipa": "nàozhōng",
+          "back": "目覚まし時計。例：我把闹钟定在六点。（目覚ましを6時にセットした。）",
+          "kaisetsu": "chugokugoz-kaisetsu-01.html#chugokugoz0001"
+        },
+        {
+          "n": 2069,
+          "front": "牙刷",
+          "ipa": "yáshuā",
+          "back": "歯ブラシ。例：这把牙刷是新的。（この歯ブラシは新しい。）",
+          "kaisetsu": "chugokugoz-kaisetsu-01.html#chugokugoz0002"
+        },
+        {
+          "n": 2070,
+          "front": "毛巾",
+          "ipa": "máojīn",
+          "back": "タオル。例：请把毛巾递给我。（タオルを渡してください。）",
+          "kaisetsu": "chugokugoz-kaisetsu-01.html#chugokugoz0003"
+        },
+        {
+          "n": 2071,
+          "front": "肥皂",
+          "ipa": "féizào",
+          "back": "石けん。例：用肥皂洗手。（石けんで手を洗う。）",
+          "kaisetsu": "chugokugoz-kaisetsu-01.html#chugokugoz0004"
+        },
+        {
+          "n": 2072,
+          "front": "镜子",
+          "ipa": "jìngzi",
+          "back": "鏡。例：她在镜子前整理头发。（彼女は鏡の前で髪を整えた。）",
+          "kaisetsu": "chugokugoz-kaisetsu-01.html#chugokugoz0005"
+        },
+        {
+          "n": 2073,
+          "front": "枕头",
+          "ipa": "zhěntou",
+          "back": "枕。例：这个枕头太高了。（この枕は高すぎる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-01.html#chugokugoz0006"
+        },
+        {
+          "n": 2074,
+          "front": "被子",
+          "ipa": "bèizi",
+          "back": "布団・掛け布団。例：冬天要盖厚被子。（冬は厚い布団をかける。）",
+          "kaisetsu": "chugokugoz-kaisetsu-01.html#chugokugoz0007"
+        },
+        {
+          "n": 2075,
+          "front": "抽屉",
+          "ipa": "chōuti",
+          "back": "引き出し。例：钥匙放在抽屉里。（鍵は引き出しの中にある。）",
+          "kaisetsu": "chugokugoz-kaisetsu-01.html#chugokugoz0008"
+        },
+        {
+          "n": 2076,
+          "front": "阳台",
+          "ipa": "yángtái",
+          "back": "ベランダ。例：阳台上种了花。（ベランダに花を植えた。）",
+          "kaisetsu": "chugokugoz-kaisetsu-01.html#chugokugoz0009"
+        },
+        {
+          "n": 2077,
+          "front": "客厅",
+          "ipa": "kètīng",
+          "back": "リビング。例：客厅里有一张沙发。（リビングにソファがある。）",
+          "kaisetsu": "chugokugoz-kaisetsu-01.html#chugokugoz0010"
+        },
+        {
+          "n": 2078,
+          "front": "书房",
+          "ipa": "shūfáng",
+          "back": "書斎。例：他在书房看书。（彼は書斎で本を読む。）",
+          "kaisetsu": "chugokugoz-kaisetsu-01.html#chugokugoz0011"
+        },
+        {
+          "n": 2079,
+          "front": "楼上",
+          "ipa": "lóushàng",
+          "back": "上の階。例：楼上住着一家人。（上の階に一家が住んでいる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-01.html#chugokugoz0012"
+        },
+        {
+          "n": 2080,
+          "front": "楼下",
+          "ipa": "lóuxià",
+          "back": "下の階。例：楼下有一家便利店。（下の階にコンビニがある。）",
+          "kaisetsu": "chugokugoz-kaisetsu-01.html#chugokugoz0013"
+        },
+        {
+          "n": 2081,
+          "front": "旁边",
+          "ipa": "pángbiān",
+          "back": "そば・隣。例：学校旁边有公园。（学校のそばに公園がある。）",
+          "kaisetsu": "chugokugoz-kaisetsu-01.html#chugokugoz0014"
+        },
+        {
+          "n": 2082,
+          "front": "前面",
+          "ipa": "qiánmiàn",
+          "back": "前・前方。例：车站前面很热闹。（駅の前はにぎやかだ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-01.html#chugokugoz0015"
+        },
+        {
+          "n": 2083,
+          "front": "后面",
+          "ipa": "hòumiàn",
+          "back": "後ろ。例：图书馆后面是操场。（図書館の後ろは運動場だ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-01.html#chugokugoz0016"
+        },
+        {
+          "n": 2084,
+          "front": "左边",
+          "ipa": "zuǒbiān",
+          "back": "左側。例：银行在邮局左边。（銀行は郵便局の左側にある。）",
+          "kaisetsu": "chugokugoz-kaisetsu-01.html#chugokugoz0017"
+        },
+        {
+          "n": 2085,
+          "front": "右边",
+          "ipa": "yòubiān",
+          "back": "右側。例：请靠右边走。（右側を歩いてください。）",
+          "kaisetsu": "chugokugoz-kaisetsu-01.html#chugokugoz0018"
+        },
+        {
+          "n": 2086,
+          "front": "中间",
+          "ipa": "zhōngjiān",
+          "back": "真ん中。例：桌子中间放着花。（テーブルの真ん中に花がある。）",
+          "kaisetsu": "chugokugoz-kaisetsu-01.html#chugokugoz0019"
+        },
+        {
+          "n": 2087,
+          "front": "外面",
+          "ipa": "wàimiàn",
+          "back": "外。例：外面正在下雨。（外は雨が降っている。）",
+          "kaisetsu": "chugokugoz-kaisetsu-01.html#chugokugoz0020"
+        },
+        {
+          "n": 2088,
+          "front": "里面",
+          "ipa": "lǐmiàn",
+          "back": "中。例：盒子里面是礼物。（箱の中はプレゼントだ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-01.html#chugokugoz0021"
+        },
+        {
+          "n": 2089,
+          "front": "入口",
+          "ipa": "rùkǒu",
+          "back": "入口。例：入口在左边。（入口は左側にある。）",
+          "kaisetsu": "chugokugoz-kaisetsu-01.html#chugokugoz0022"
+        },
+        {
+          "n": 2090,
+          "front": "电梯",
+          "ipa": "diàntī",
+          "back": "エレベーター。例：我们坐电梯上楼。（エレベーターで上がろう。）",
+          "kaisetsu": "chugokugoz-kaisetsu-01.html#chugokugoz0023"
+        },
+        {
+          "n": 2091,
+          "front": "钱包",
+          "ipa": "qiánbāo",
+          "back": "財布。例：我的钱包不见了。（財布が見当たらない。）",
+          "kaisetsu": "chugokugoz-kaisetsu-01.html#chugokugoz0024"
+        },
+        {
+          "n": 2092,
+          "front": "背包",
+          "ipa": "bēibāo",
+          "back": "リュック。例：他背着背包去学校。（彼はリュックを背負って学校へ行く。）",
+          "kaisetsu": "chugokugoz-kaisetsu-01.html#chugokugoz0025"
+        },
+        {
+          "n": 2093,
+          "front": "围巾",
+          "ipa": "wéijīn",
+          "back": "マフラー。例：天冷了，戴上围巾吧。（寒いからマフラーをしよう。）",
+          "kaisetsu": "chugokugoz-kaisetsu-01.html#chugokugoz0026"
+        },
+        {
+          "n": 2094,
+          "front": "课程表",
+          "ipa": "kèchéngbiǎo",
+          "back": "時間割。例：课程表贴在墙上。（時間割が壁に貼ってある。）",
+          "kaisetsu": "chugokugoz-kaisetsu-01.html#chugokugoz0027"
+        },
+        {
+          "n": 2095,
+          "front": "课本",
+          "ipa": "kèběn",
+          "back": "教科書。例：请打开课本第十页。（教科書の10ページを開いてください。）",
+          "kaisetsu": "chugokugoz-kaisetsu-01.html#chugokugoz0028"
+        },
+        {
+          "n": 2096,
+          "front": "字典",
+          "ipa": "zìdiǎn",
+          "back": "字典。例：遇到生词就查字典。（知らない語は字典で引く。）",
+          "kaisetsu": "chugokugoz-kaisetsu-01.html#chugokugoz0029"
+        },
+        {
+          "n": 2097,
+          "front": "笔记本",
+          "ipa": "bǐjìběn",
+          "back": "ノート。例：我在笔记本上记笔记。（ノートにメモを取る。）",
+          "kaisetsu": "chugokugoz-kaisetsu-01.html#chugokugoz0030"
+        },
+        {
+          "n": 2098,
+          "front": "铅笔",
+          "ipa": "qiānbǐ",
+          "back": "鉛筆。例：借我一支铅笔。（鉛筆を1本貸して。）",
+          "kaisetsu": "chugokugoz-kaisetsu-02.html#chugokugoz0031"
+        },
+        {
+          "n": 2099,
+          "front": "钢笔",
+          "ipa": "gāngbǐ",
+          "back": "万年筆。例：这支钢笔很好写。（この万年筆は書きやすい。）",
+          "kaisetsu": "chugokugoz-kaisetsu-02.html#chugokugoz0032"
+        },
+        {
+          "n": 2100,
+          "front": "橡皮",
+          "ipa": "xiàngpí",
+          "back": "消しゴム。例：橡皮掉在地上了。（消しゴムが床に落ちた。）",
+          "kaisetsu": "chugokugoz-kaisetsu-02.html#chugokugoz0033"
+        },
+        {
+          "n": 2101,
+          "front": "尺子",
+          "ipa": "chǐzi",
+          "back": "定規。例：用尺子画一条线。（定規で線を引く。）",
+          "kaisetsu": "chugokugoz-kaisetsu-02.html#chugokugoz0034"
+        },
+        {
+          "n": 2102,
+          "front": "剪刀",
+          "ipa": "jiǎndāo",
+          "back": "はさみ。例：小心剪刀。（はさみに気をつけて。）",
+          "kaisetsu": "chugokugoz-kaisetsu-02.html#chugokugoz0035"
+        },
+        {
+          "n": 2103,
+          "front": "黑板",
+          "ipa": "hēibǎn",
+          "back": "黒板。例：老师在黑板上写字。（先生は黒板に字を書く。）",
+          "kaisetsu": "chugokugoz-kaisetsu-02.html#chugokugoz0036"
+        },
+        {
+          "n": 2104,
+          "front": "粉笔",
+          "ipa": "fěnbǐ",
+          "back": "チョーク。例：粉笔用完了。（チョークがなくなった。）",
+          "kaisetsu": "chugokugoz-kaisetsu-02.html#chugokugoz0037"
+        },
+        {
+          "n": 2105,
+          "front": "同桌",
+          "ipa": "tóngzhuō",
+          "back": "同級生の席の隣の人。例：我的同桌很友好。（隣の席の人は親切だ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-02.html#chugokugoz0038"
+        },
+        {
+          "n": 2106,
+          "front": "班长",
+          "ipa": "bānzhǎng",
+          "back": "学級委員長。例：班长负责通知大家。（委員長が皆に連絡する。）",
+          "kaisetsu": "chugokugoz-kaisetsu-02.html#chugokugoz0039"
+        },
+        {
+          "n": 2107,
+          "front": "校长",
+          "ipa": "xiàozhǎng",
+          "back": "校長。例：校长在会上讲话。（校長が会で話した。）",
+          "kaisetsu": "chugokugoz-kaisetsu-02.html#chugokugoz0040"
+        },
+        {
+          "n": 2108,
+          "front": "操场",
+          "ipa": "cāochǎng",
+          "back": "運動場。例：学生在操场跑步。（生徒は運動場を走る。）",
+          "kaisetsu": "chugokugoz-kaisetsu-02.html#chugokugoz0041"
+        },
+        {
+          "n": 2109,
+          "front": "宿舍",
+          "ipa": "sùshè",
+          "back": "寮。例：宿舍离教室很近。（寮は教室に近い。）",
+          "kaisetsu": "chugokugoz-kaisetsu-02.html#chugokugoz0042"
+        },
+        {
+          "n": 2110,
+          "front": "食堂",
+          "ipa": "shítáng",
+          "back": "食堂。例：中午去食堂吃饭。（昼は食堂で食べる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-02.html#chugokugoz0043"
+        },
+        {
+          "n": 2111,
+          "front": "成绩单",
+          "ipa": "chéngjìdān",
+          "back": "成績表。例：成绩单寄到家里了。（成績表が家に届いた。）",
+          "kaisetsu": "chugokugoz-kaisetsu-02.html#chugokugoz0044"
+        },
+        {
+          "n": 2112,
+          "front": "准考证",
+          "ipa": "zhǔnkǎozhèng",
+          "back": "受験票。例：考试时带准考证。（試験には受験票を持っていく。）",
+          "kaisetsu": "chugokugoz-kaisetsu-02.html#chugokugoz0045"
+        },
+        {
+          "n": 2113,
+          "front": "选修课",
+          "ipa": "xuǎnxiūkè",
+          "back": "選択科目。例：我选了音乐选修课。（音楽の選択科目を取った。）",
+          "kaisetsu": "chugokugoz-kaisetsu-02.html#chugokugoz0046"
+        },
+        {
+          "n": 2114,
+          "front": "必修课",
+          "ipa": "bìxiūkè",
+          "back": "必修科目。例：数学是必修课。（数学は必修科目だ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-02.html#chugokugoz0047"
+        },
+        {
+          "n": 2115,
+          "front": "小组讨论",
+          "ipa": "xiǎozǔ tǎolùn",
+          "back": "グループ討論。例：我们进行小组讨论。（グループ討論を行う。）",
+          "kaisetsu": "chugokugoz-kaisetsu-02.html#chugokugoz0048"
+        },
+        {
+          "n": 2116,
+          "front": "模拟考试",
+          "ipa": "mónǐ kǎoshì",
+          "back": "模擬試験。例：下周有模拟考试。（来週模試がある。）",
+          "kaisetsu": "chugokugoz-kaisetsu-02.html#chugokugoz0049"
+        },
+        {
+          "n": 2117,
+          "front": "期末考试",
+          "ipa": "qīmò kǎoshì",
+          "back": "期末試験。例：期末考试快到了。（期末試験が近い。）",
+          "kaisetsu": "chugokugoz-kaisetsu-02.html#chugokugoz0050"
+        },
+        {
+          "n": 2118,
+          "front": "补习班",
+          "ipa": "bǔxíbān",
+          "back": "塾・補習クラス。例：他周末上补习班。（彼は週末塾に通う。）",
+          "kaisetsu": "chugokugoz-kaisetsu-02.html#chugokugoz0051"
+        },
+        {
+          "n": 2119,
+          "front": "社团",
+          "ipa": "shètuán",
+          "back": "サークル・部活団体。例：她参加了合唱社团。（彼女は合唱サークルに入った。）",
+          "kaisetsu": "chugokugoz-kaisetsu-02.html#chugokugoz0052"
+        },
+        {
+          "n": 2120,
+          "front": "学生会",
+          "ipa": "xuéshenghuì",
+          "back": "生徒会・学生会。例：学生会组织活动。（学生会が活動を企画する。）",
+          "kaisetsu": "chugokugoz-kaisetsu-02.html#chugokugoz0053"
+        },
+        {
+          "n": 2121,
+          "front": "交换生",
+          "ipa": "jiāohuànshēng",
+          "back": "交換留学生。例：他是日本来的交换生。（彼は日本からの交換留学生だ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-02.html#chugokugoz0054"
+        },
+        {
+          "n": 2122,
+          "front": "开学",
+          "ipa": "kāixué",
+          "back": "新学期が始まる。例：九月一号开学。（9月1日に新学期が始まる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-02.html#chugokugoz0055"
+        },
+        {
+          "n": 2123,
+          "front": "寒假",
+          "ipa": "hánjià",
+          "back": "冬休み。例：寒假我想去旅行。（冬休みに旅行したい。）",
+          "kaisetsu": "chugokugoz-kaisetsu-02.html#chugokugoz0056"
+        },
+        {
+          "n": 2124,
+          "front": "暑假",
+          "ipa": "shǔjià",
+          "back": "夏休み。例：暑假有两个月。（夏休みは2か月ある。）",
+          "kaisetsu": "chugokugoz-kaisetsu-02.html#chugokugoz0057"
+        },
+        {
+          "n": 2125,
+          "front": "公交站",
+          "ipa": "gōngjiāozhàn",
+          "back": "バス停。例：公交站在前面。（バス停は前方にある。）",
+          "kaisetsu": "chugokugoz-kaisetsu-02.html#chugokugoz0058"
+        },
+        {
+          "n": 2126,
+          "front": "地铁站",
+          "ipa": "dìtiězhàn",
+          "back": "地下鉄駅。例：地铁站离这里不远。（地下鉄駅はここから遠くない。）",
+          "kaisetsu": "chugokugoz-kaisetsu-02.html#chugokugoz0059"
+        },
+        {
+          "n": 2127,
+          "front": "火车票",
+          "ipa": "huǒchēpiào",
+          "back": "列車の切符。例：我在网上买火车票。（ネットで列車の切符を買う。）",
+          "kaisetsu": "chugokugoz-kaisetsu-02.html#chugokugoz0060"
+        },
+        {
+          "n": 2128,
+          "front": "机票",
+          "ipa": "jīpiào",
+          "back": "航空券。例：机票已经订好了。（航空券は予約済みだ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-03.html#chugokugoz0061"
+        },
+        {
+          "n": 2129,
+          "front": "登机牌",
+          "ipa": "dēngjīpái",
+          "back": "搭乗券。例：请出示登机牌。（搭乗券を見せてください。）",
+          "kaisetsu": "chugokugoz-kaisetsu-03.html#chugokugoz0062"
+        },
+        {
+          "n": 2130,
+          "front": "安检",
+          "ipa": "ānjiǎn",
+          "back": "保安検査。例：过安检时要脱外套。（保安検査では上着を脱ぐ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-03.html#chugokugoz0063"
+        },
+        {
+          "n": 2131,
+          "front": "免税店",
+          "ipa": "miǎnshuìdiàn",
+          "back": "免税店。例：免税店在二楼。（免税店は2階にある。）",
+          "kaisetsu": "chugokugoz-kaisetsu-03.html#chugokugoz0064"
+        },
+        {
+          "n": 2132,
+          "front": "候机室",
+          "ipa": "hòujīshì",
+          "back": "搭乗待合室。例：我们在候机室等飞机。（待合室で飛行機を待つ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-03.html#chugokugoz0065"
+        },
+        {
+          "n": 2133,
+          "front": "车厢",
+          "ipa": "chēxiāng",
+          "back": "車両。例：这节车厢很安静。（この車両は静かだ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-03.html#chugokugoz0066"
+        },
+        {
+          "n": 2134,
+          "front": "卧铺",
+          "ipa": "wòpù",
+          "back": "寝台。例：我订了卧铺。（寝台を予約した。）",
+          "kaisetsu": "chugokugoz-kaisetsu-03.html#chugokugoz0067"
+        },
+        {
+          "n": 2135,
+          "front": "动车",
+          "ipa": "dòngchē",
+          "back": "高速列車（動車）。例：坐动车只要两小时。（動車で2時間だけだ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-03.html#chugokugoz0068"
+        },
+        {
+          "n": 2136,
+          "front": "长途汽车",
+          "ipa": "chángtú qìchē",
+          "back": "長距離バス。例：长途汽车八点出发。（長距離バスは8時に出発する。）",
+          "kaisetsu": "chugokugoz-kaisetsu-03.html#chugokugoz0069"
+        },
+        {
+          "n": 2137,
+          "front": "乘客",
+          "ipa": "chéngkè",
+          "back": "乗客。例：乘客请系好安全带。（乗客はシートベルトを締めてください。）",
+          "kaisetsu": "chugokugoz-kaisetsu-03.html#chugokugoz0070"
+        },
+        {
+          "n": 2138,
+          "front": "导航",
+          "ipa": "dǎoháng",
+          "back": "ナビゲーション。例：用导航找路。（ナビで道を探す。）",
+          "kaisetsu": "chugokugoz-kaisetsu-03.html#chugokugoz0071"
+        },
+        {
+          "n": 2139,
+          "front": "路标",
+          "ipa": "lùbiāo",
+          "back": "道路標識。例：看路标就不会迷路。（標識を見れば迷わない。）",
+          "kaisetsu": "chugokugoz-kaisetsu-03.html#chugokugoz0072"
+        },
+        {
+          "n": 2140,
+          "front": "指示牌",
+          "ipa": "zhǐshìpái",
+          "back": "案内板。例：指示牌上写得很清楚。（案内板に分かりやすく書いてある。）",
+          "kaisetsu": "chugokugoz-kaisetsu-03.html#chugokugoz0073"
+        },
+        {
+          "n": 2141,
+          "front": "堵车",
+          "ipa": "dǔchē",
+          "back": "渋滞する。例：路上堵车了。（道が渋滞している。）",
+          "kaisetsu": "chugokugoz-kaisetsu-03.html#chugokugoz0074"
+        },
+        {
+          "n": 2142,
+          "front": "迷路",
+          "ipa": "mílù",
+          "back": "道に迷う。例：我们在山里迷路了。（山で道に迷った。）",
+          "kaisetsu": "chugokugoz-kaisetsu-03.html#chugokugoz0075"
+        },
+        {
+          "n": 2143,
+          "front": "问路",
+          "ipa": "wènlù",
+          "back": "道を尋ねる。例：向警察问路。（警察に道を尋ねる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-03.html#chugokugoz0076"
+        },
+        {
+          "n": 2144,
+          "front": "东北",
+          "ipa": "dōngběi",
+          "back": "北東。例：学校在城市东北。（学校は市の北東にある。）",
+          "kaisetsu": "chugokugoz-kaisetsu-03.html#chugokugoz0077"
+        },
+        {
+          "n": 2145,
+          "front": "西北",
+          "ipa": "xīběi",
+          "back": "北西。例：风从西北吹来。（風は北西から吹く。）",
+          "kaisetsu": "chugokugoz-kaisetsu-03.html#chugokugoz0078"
+        },
+        {
+          "n": 2146,
+          "front": "东南",
+          "ipa": "dōngnán",
+          "back": "南東。例：东南方向有海。（南東方向に海がある。）",
+          "kaisetsu": "chugokugoz-kaisetsu-03.html#chugokugoz0079"
+        },
+        {
+          "n": 2147,
+          "front": "西南",
+          "ipa": "xīnán",
+          "back": "南西。例：西南地区多山。（南西地区は山が多い。）",
+          "kaisetsu": "chugokugoz-kaisetsu-03.html#chugokugoz0080"
+        },
+        {
+          "n": 2148,
+          "front": "前方",
+          "ipa": "qiánfāng",
+          "back": "前方。例：前方有事故。（前方で事故がある。）",
+          "kaisetsu": "chugokugoz-kaisetsu-03.html#chugokugoz0081"
+        },
+        {
+          "n": 2149,
+          "front": "安全带",
+          "ipa": "ānquándài",
+          "back": "シートベルト。例：上车先系安全带。（乗ったらまずシートベルトを締める。）",
+          "kaisetsu": "chugokugoz-kaisetsu-03.html#chugokugoz0082"
+        },
+        {
+          "n": 2150,
+          "front": "导游",
+          "ipa": "dǎoyóu",
+          "back": "ガイド。例：导游介绍景点。（ガイドが観光地を紹介する。）",
+          "kaisetsu": "chugokugoz-kaisetsu-03.html#chugokugoz0083"
+        },
+        {
+          "n": 2151,
+          "front": "景点门票",
+          "ipa": "jǐngdiǎn ménpiào",
+          "back": "観光地の入場券。例：景点门票多少钱？（入場券はいくらですか。）",
+          "kaisetsu": "chugokugoz-kaisetsu-03.html#chugokugoz0084"
+        },
+        {
+          "n": 2152,
+          "front": "纪念品",
+          "ipa": "jìniànpǐn",
+          "back": "記念品・土産。例：买些纪念品回家。（土産を買って帰る。）",
+          "kaisetsu": "chugokugoz-kaisetsu-03.html#chugokugoz0085"
+        },
+        {
+          "n": 2153,
+          "front": "明信片",
+          "ipa": "míngxìnpiàn",
+          "back": "はがき。例：我寄了一张明信片。（はがきを1枚送った。）",
+          "kaisetsu": "chugokugoz-kaisetsu-03.html#chugokugoz0086"
+        },
+        {
+          "n": 2154,
+          "front": "菜单",
+          "ipa": "càidān",
+          "back": "メニュー。例：请给我菜单。（メニューをください。）",
+          "kaisetsu": "chugokugoz-kaisetsu-03.html#chugokugoz0087"
+        },
+        {
+          "n": 2155,
+          "front": "点菜",
+          "ipa": "diǎncài",
+          "back": "注文する。例：我们开始点菜吧。（注文を始めよう。）",
+          "kaisetsu": "chugokugoz-kaisetsu-03.html#chugokugoz0088"
+        },
+        {
+          "n": 2156,
+          "front": "买单",
+          "ipa": "mǎidān",
+          "back": "会計する。例：服务员，买单。（すみません、会計をお願いします。）",
+          "kaisetsu": "chugokugoz-kaisetsu-03.html#chugokugoz0089"
+        },
+        {
+          "n": 2157,
+          "front": "结账",
+          "ipa": "jiézhàng",
+          "back": "精算する。例：结账时可以用手机支付。（精算はスマホ決済でできる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-03.html#chugokugoz0090"
+        },
+        {
+          "n": 2158,
+          "front": "打包",
+          "ipa": "dǎbāo",
+          "back": "持ち帰り用に包む。例：剩下的菜请打包。（残りの料理を包んでください。）",
+          "kaisetsu": "chugokugoz-kaisetsu-04.html#chugokugoz0091"
+        },
+        {
+          "n": 2159,
+          "front": "外卖",
+          "ipa": "wàimài",
+          "back": "出前・テイクアウト。例：今晚点外卖。（今夜は出前を頼む。）",
+          "kaisetsu": "chugokugoz-kaisetsu-04.html#chugokugoz0092"
+        },
+        {
+          "n": 2160,
+          "front": "筷子",
+          "ipa": "kuàizi",
+          "back": "箸。例：他用筷子吃面。（彼は箸で麺を食べる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-04.html#chugokugoz0093"
+        },
+        {
+          "n": 2161,
+          "front": "勺子",
+          "ipa": "sháozi",
+          "back": "スプーン。例：用勺子喝汤。（スプーンでスープを飲む。）",
+          "kaisetsu": "chugokugoz-kaisetsu-04.html#chugokugoz0094"
+        },
+        {
+          "n": 2162,
+          "front": "叉子",
+          "ipa": "chāzi",
+          "back": "フォーク。例：请给我一把叉子。（フォークをください。）",
+          "kaisetsu": "chugokugoz-kaisetsu-04.html#chugokugoz0095"
+        },
+        {
+          "n": 2163,
+          "front": "盘子",
+          "ipa": "pánzi",
+          "back": "皿。例：盘子里有水果。（皿に果物がある。）",
+          "kaisetsu": "chugokugoz-kaisetsu-04.html#chugokugoz0096"
+        },
+        {
+          "n": 2164,
+          "front": "矿泉水",
+          "ipa": "kuàngquánshuǐ",
+          "back": "ミネラルウォーター。例：买一瓶矿泉水。（ミネラルウォーターを1本買う。）",
+          "kaisetsu": "chugokugoz-kaisetsu-04.html#chugokugoz0097"
+        },
+        {
+          "n": 2165,
+          "front": "汽水",
+          "ipa": "qìshuǐ",
+          "back": "炭酸飲料。例：孩子喜欢喝汽水。（子どもは炭酸飲料が好きだ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-04.html#chugokugoz0098"
+        },
+        {
+          "n": 2166,
+          "front": "豆浆",
+          "ipa": "dòujiāng",
+          "back": "豆乳。例：早餐喝豆浆。（朝食に豆乳を飲む。）",
+          "kaisetsu": "chugokugoz-kaisetsu-04.html#chugokugoz0099"
+        },
+        {
+          "n": 2167,
+          "front": "绿茶",
+          "ipa": "lǜchá",
+          "back": "緑茶。例：我喜欢绿茶。（緑茶が好きだ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-04.html#chugokugoz0100"
+        },
+        {
+          "n": 2168,
+          "front": "红茶",
+          "ipa": "hóngchá",
+          "back": "紅茶。例：红茶加牛奶很好喝。（紅茶に牛乳を入れるとおいしい。）",
+          "kaisetsu": "chugokugoz-kaisetsu-04.html#chugokugoz0101"
+        },
+        {
+          "n": 2169,
+          "front": "面条",
+          "ipa": "miàntiáo",
+          "back": "麺。例：面条煮好了。（麺がゆであがった。）",
+          "kaisetsu": "chugokugoz-kaisetsu-04.html#chugokugoz0102"
+        },
+        {
+          "n": 2170,
+          "front": "饺子",
+          "ipa": "jiǎozi",
+          "back": "餃子。例：妈妈包饺子。（母が餃子を包む。）",
+          "kaisetsu": "chugokugoz-kaisetsu-04.html#chugokugoz0103"
+        },
+        {
+          "n": 2171,
+          "front": "包子",
+          "ipa": "bāozi",
+          "back": "肉まん・包子。例：早餐吃包子。（朝食に包子を食べる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-04.html#chugokugoz0104"
+        },
+        {
+          "n": 2172,
+          "front": "馒头",
+          "ipa": "mántou",
+          "back": "蒸しパン（饅頭）。例：馒头很软。（饅頭は柔らかい。）",
+          "kaisetsu": "chugokugoz-kaisetsu-04.html#chugokugoz0105"
+        },
+        {
+          "n": 2173,
+          "front": "粥",
+          "ipa": "zhōu",
+          "back": "おかゆ。例：生病时喝粥。（病気のときおかゆを飲む。）",
+          "kaisetsu": "chugokugoz-kaisetsu-04.html#chugokugoz0106"
+        },
+        {
+          "n": 2174,
+          "front": "炒饭",
+          "ipa": "chǎofàn",
+          "back": "チャーハン。例：炒饭加了鸡蛋。（チャーハンに卵が入っている。）",
+          "kaisetsu": "chugokugoz-kaisetsu-04.html#chugokugoz0107"
+        },
+        {
+          "n": 2175,
+          "front": "火锅",
+          "ipa": "huǒguō",
+          "back": "火鍋。例：冬天吃火锅很暖和。（冬に火鍋を食べると温まる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-04.html#chugokugoz0108"
+        },
+        {
+          "n": 2176,
+          "front": "烧烤",
+          "ipa": "shāokǎo",
+          "back": "バーベキュー・焼き物。例：周末去吃烧烤。（週末に焼き物を食べに行く。）",
+          "kaisetsu": "chugokugoz-kaisetsu-04.html#chugokugoz0109"
+        },
+        {
+          "n": 2177,
+          "front": "海鲜",
+          "ipa": "hǎixiān",
+          "back": "海鮮。例：这家店的海鲜很新鲜。（この店の海鮮は新鮮だ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-04.html#chugokugoz0110"
+        },
+        {
+          "n": 2178,
+          "front": "甜点",
+          "ipa": "tiándiǎn",
+          "back": "デザート。例：饭后吃甜点。（食後にデザートを食べる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-04.html#chugokugoz0111"
+        },
+        {
+          "n": 2179,
+          "front": "冰淇淋",
+          "ipa": "bīngqílín",
+          "back": "アイスクリーム。例：夏天吃冰淇淋。（夏にアイスを食べる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-04.html#chugokugoz0112"
+        },
+        {
+          "n": 2180,
+          "front": "口味",
+          "ipa": "kǒuwèi",
+          "back": "味の好み。例：你的口味偏辣吗？（辛い味が好みですか。）",
+          "kaisetsu": "chugokugoz-kaisetsu-04.html#chugokugoz0113"
+        },
+        {
+          "n": 2181,
+          "front": "清淡",
+          "ipa": "qīngdàn",
+          "back": "あっさりした。例：他喜欢清淡的食物。（彼はあっさりした食べ物が好きだ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-04.html#chugokugoz0114"
+        },
+        {
+          "n": 2182,
+          "front": "油腻",
+          "ipa": "yóunì",
+          "back": "脂っこい。例：这道菜太油腻了。（この料理は脂っこすぎる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-04.html#chugokugoz0115"
+        },
+        {
+          "n": 2183,
+          "front": "调料",
+          "ipa": "tiáoliào",
+          "back": "調味料。例：调料放少一点。（調味料は少なめに。）",
+          "kaisetsu": "chugokugoz-kaisetsu-04.html#chugokugoz0116"
+        },
+        {
+          "n": 2184,
+          "front": "酱油",
+          "ipa": "jiàngyóu",
+          "back": "醤油。例：加一点酱油。（醤油を少し加える。）",
+          "kaisetsu": "chugokugoz-kaisetsu-04.html#chugokugoz0117"
+        },
+        {
+          "n": 2185,
+          "front": "辣椒",
+          "ipa": "làjiāo",
+          "back": "唐辛子。例：辣椒很辣。（唐辛子は辛い。）",
+          "kaisetsu": "chugokugoz-kaisetsu-04.html#chugokugoz0118"
+        },
+        {
+          "n": 2186,
+          "front": "感冒",
+          "ipa": "gǎnmào",
+          "back": "風邪をひく。例：他感冒了，在家休息。（彼は風邪で家で休んでいる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-04.html#chugokugoz0119"
+        },
+        {
+          "n": 2187,
+          "front": "头痛",
+          "ipa": "tóutòng",
+          "back": "頭痛。例：我有点头痛。（少し頭が痛い。）",
+          "kaisetsu": "chugokugoz-kaisetsu-04.html#chugokugoz0120"
+        },
+        {
+          "n": 2188,
+          "front": "流鼻涕",
+          "ipa": "liú bítì",
+          "back": "鼻水が出る。例：感冒时会流鼻涕。（風邪では鼻水が出る。）",
+          "kaisetsu": "chugokugoz-kaisetsu-05.html#chugokugoz0121"
+        },
+        {
+          "n": 2189,
+          "front": "嗓子疼",
+          "ipa": "sǎngzi téng",
+          "back": "喉が痛い。例：我嗓子疼。（喉が痛い。）",
+          "kaisetsu": "chugokugoz-kaisetsu-05.html#chugokugoz0122"
+        },
+        {
+          "n": 2190,
+          "front": "肚子疼",
+          "ipa": "dùzi téng",
+          "back": "腹痛。例：吃太多会肚子疼。（食べ過ぎると腹が痛くなる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-05.html#chugokugoz0123"
+        },
+        {
+          "n": 2191,
+          "front": "牙疼",
+          "ipa": "yáténg",
+          "back": "歯痛。例：牙疼时去看牙医。（歯が痛いとき歯医者へ行く。）",
+          "kaisetsu": "chugokugoz-kaisetsu-05.html#chugokugoz0124"
+        },
+        {
+          "n": 2192,
+          "front": "伤口",
+          "ipa": "shāngkǒu",
+          "back": "傷口。例：伤口要保持干净。（傷口は清潔に保つ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-05.html#chugokugoz0125"
+        },
+        {
+          "n": 2193,
+          "front": "出血",
+          "ipa": "chūxuè",
+          "back": "出血する。例：伤口出血了。（傷口から出血した。）",
+          "kaisetsu": "chugokugoz-kaisetsu-05.html#chugokugoz0126"
+        },
+        {
+          "n": 2194,
+          "front": "骨折",
+          "ipa": "gǔzhé",
+          "back": "骨折。例：他摔倒后骨折了。（彼は転んで骨折した。）",
+          "kaisetsu": "chugokugoz-kaisetsu-05.html#chugokugoz0127"
+        },
+        {
+          "n": 2195,
+          "front": "扭伤",
+          "ipa": "niǔshāng",
+          "back": "捻挫。例：跑步时扭伤了脚。（走っていて足を捻挫した。）",
+          "kaisetsu": "chugokugoz-kaisetsu-05.html#chugokugoz0128"
+        },
+        {
+          "n": 2196,
+          "front": "过敏",
+          "ipa": "guòmǐn",
+          "back": "アレルギー。例：我对花粉过敏。（花粉アレルギーだ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-05.html#chugokugoz0129"
+        },
+        {
+          "n": 2197,
+          "front": "症状",
+          "ipa": "zhèngzhuàng",
+          "back": "症状。例：请说说你的症状。（症状を話してください。）",
+          "kaisetsu": "chugokugoz-kaisetsu-05.html#chugokugoz0130"
+        },
+        {
+          "n": 2198,
+          "front": "处方",
+          "ipa": "chǔfāng",
+          "back": "処方箋。例：医生开了处方。（医者が処方箋を出した。）",
+          "kaisetsu": "chugokugoz-kaisetsu-05.html#chugokugoz0131"
+        },
+        {
+          "n": 2199,
+          "front": "药片",
+          "ipa": "yàopiàn",
+          "back": "錠剤。例：一天吃三次药片。（1日3回錠剤を飲む。）",
+          "kaisetsu": "chugokugoz-kaisetsu-05.html#chugokugoz0132"
+        },
+        {
+          "n": 2200,
+          "front": "体温计",
+          "ipa": "tǐwēnjì",
+          "back": "体温計。例：用体温计量体温。（体温計で体温を測る。）",
+          "kaisetsu": "chugokugoz-kaisetsu-05.html#chugokugoz0133"
+        },
+        {
+          "n": 2201,
+          "front": "血压",
+          "ipa": "xuèyā",
+          "back": "血圧。例：他的血压有点高。（彼の血圧は少し高い。）",
+          "kaisetsu": "chugokugoz-kaisetsu-05.html#chugokugoz0134"
+        },
+        {
+          "n": 2202,
+          "front": "心跳",
+          "ipa": "xīntiào",
+          "back": "心拍。例：运动后心跳加快。（運動後心拍が速くなる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-05.html#chugokugoz0135"
+        },
+        {
+          "n": 2203,
+          "front": "失眠",
+          "ipa": "shīmián",
+          "back": "不眠。例：压力大容易失眠。（ストレスが大きいと不眠になりやすい。）",
+          "kaisetsu": "chugokugoz-kaisetsu-05.html#chugokugoz0136"
+        },
+        {
+          "n": 2204,
+          "front": "食欲",
+          "ipa": "shíyù",
+          "back": "食欲。例：今天食欲不好。（今日は食欲がない。）",
+          "kaisetsu": "chugokugoz-kaisetsu-05.html#chugokugoz0137"
+        },
+        {
+          "n": 2205,
+          "front": "健身",
+          "ipa": "jiànshēn",
+          "back": "フィットネス。例：他每周去健身。（彼は毎週ジムで運動する。）",
+          "kaisetsu": "chugokugoz-kaisetsu-05.html#chugokugoz0138"
+        },
+        {
+          "n": 2206,
+          "front": "瑜伽",
+          "ipa": "yújiā",
+          "back": "ヨガ。例：瑜伽能放松身体。（ヨガは体をリラックスさせる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-05.html#chugokugoz0139"
+        },
+        {
+          "n": 2207,
+          "front": "游泳池",
+          "ipa": "yóuyǒngchí",
+          "back": "プール。例：游泳池里人很多。（プールは人が多い。）",
+          "kaisetsu": "chugokugoz-kaisetsu-05.html#chugokugoz0140"
+        },
+        {
+          "n": 2208,
+          "front": "体育馆",
+          "ipa": "tǐyùguǎn",
+          "back": "体育館。例：比赛在体育馆举行。（試合は体育館で行われる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-05.html#chugokugoz0141"
+        },
+        {
+          "n": 2209,
+          "front": "足球场",
+          "ipa": "zúqiúchǎng",
+          "back": "サッカー場。例：足球场很大。（サッカー場は広い。）",
+          "kaisetsu": "chugokugoz-kaisetsu-05.html#chugokugoz0142"
+        },
+        {
+          "n": 2210,
+          "front": "篮球场",
+          "ipa": "lánqiúchǎng",
+          "back": "バスケットボールコート。例：篮球场上有人打球。（コートで球技をしている人がいる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-05.html#chugokugoz0143"
+        },
+        {
+          "n": 2211,
+          "front": "网球",
+          "ipa": "wǎngqiú",
+          "back": "テニス。例：周末打网球。（週末テニスをする。）",
+          "kaisetsu": "chugokugoz-kaisetsu-05.html#chugokugoz0144"
+        },
+        {
+          "n": 2212,
+          "front": "羽毛球",
+          "ipa": "yǔmáoqiú",
+          "back": "バドミントン。例：她羽毛球打得很好。（彼女はバドミントンが上手だ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-05.html#chugokugoz0145"
+        },
+        {
+          "n": 2213,
+          "front": "乒乓球",
+          "ipa": "pīngpāngqiú",
+          "back": "卓球。例：乒乓球是中国的国球。（卓球は中国の国技とされる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-05.html#chugokugoz0146"
+        },
+        {
+          "n": 2214,
+          "front": "排球",
+          "ipa": "páiqiú",
+          "back": "バレーボール。例：排球比赛很精彩。（バレーの試合は見応えがある。）",
+          "kaisetsu": "chugokugoz-kaisetsu-05.html#chugokugoz0147"
+        },
+        {
+          "n": 2215,
+          "front": "滑雪",
+          "ipa": "huáxuě",
+          "back": "スキー。例：冬天去滑雪。（冬にスキーに行く。）",
+          "kaisetsu": "chugokugoz-kaisetsu-05.html#chugokugoz0148"
+        },
+        {
+          "n": 2216,
+          "front": "登山",
+          "ipa": "dēngshān",
+          "back": "登山。例：登山要注意安全。（登山は安全に注意する。）",
+          "kaisetsu": "chugokugoz-kaisetsu-05.html#chugokugoz0149"
+        },
+        {
+          "n": 2217,
+          "front": "露营",
+          "ipa": "lùyíng",
+          "back": "キャンプ。例：我们在湖边露营。（湖のそばでキャンプした。）",
+          "kaisetsu": "chugokugoz-kaisetsu-05.html#chugokugoz0150"
+        },
+        {
+          "n": 2218,
+          "front": "价格标签",
+          "ipa": "jiàgé biāoqiān",
+          "back": "値札。例：价格标签上写着五十元。（値札に50元とある。）",
+          "kaisetsu": "chugokugoz-kaisetsu-06.html#chugokugoz0151"
+        },
+        {
+          "n": 2219,
+          "front": "打折",
+          "ipa": "dǎzhé",
+          "back": "割引する。例：这件衣服打折了。（この服は割引されている。）",
+          "kaisetsu": "chugokugoz-kaisetsu-06.html#chugokugoz0152"
+        },
+        {
+          "n": 2220,
+          "front": "会员卡",
+          "ipa": "huìyuánkǎ",
+          "back": "会員カード。例：会员卡可以积分。（会員カードでポイントがたまる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-06.html#chugokugoz0153"
+        },
+        {
+          "n": 2221,
+          "front": "积分",
+          "ipa": "jīfēn",
+          "back": "ポイント。例：积分可以换礼物。（ポイントは景品と交換できる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-06.html#chugokugoz0154"
+        },
+        {
+          "n": 2222,
+          "front": "现金",
+          "ipa": "xiànjīn",
+          "back": "現金。例：我只带了现金。（現金しか持っていない。）",
+          "kaisetsu": "chugokugoz-kaisetsu-06.html#chugokugoz0155"
+        },
+        {
+          "n": 2223,
+          "front": "银行卡",
+          "ipa": "yínhángkǎ",
+          "back": "銀行カード。例：用银行卡付款。（銀行カードで支払う。）",
+          "kaisetsu": "chugokugoz-kaisetsu-06.html#chugokugoz0156"
+        },
+        {
+          "n": 2224,
+          "front": "扫码",
+          "ipa": "sǎomǎ",
+          "back": "QRコードを読み取る。例：扫码付款很方便。（QR決済は便利だ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-06.html#chugokugoz0157"
+        },
+        {
+          "n": 2225,
+          "front": "付款",
+          "ipa": "fùkuǎn",
+          "back": "支払う。例：请在这里付款。（ここで支払ってください。）",
+          "kaisetsu": "chugokugoz-kaisetsu-06.html#chugokugoz0158"
+        },
+        {
+          "n": 2226,
+          "front": "找零",
+          "ipa": "zhǎolíng",
+          "back": "お釣りを渡す。例：这是找零，请收好。（お釣りです、受け取ってください。）",
+          "kaisetsu": "chugokugoz-kaisetsu-06.html#chugokugoz0159"
+        },
+        {
+          "n": 2227,
+          "front": "退换货",
+          "ipa": "tuìhuànhuò",
+          "back": "返品・交換。例：七天内可以退换货。（7日以内は返品・交換できる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-06.html#chugokugoz0160"
+        },
+        {
+          "n": 2228,
+          "front": "保修期",
+          "ipa": "bǎoxiūqī",
+          "back": "保証期間。例：保修期是一年。（保証期間は1年だ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-06.html#chugokugoz0161"
+        },
+        {
+          "n": 2229,
+          "front": "尺寸",
+          "ipa": "chǐcun",
+          "back": "サイズ。例：这个尺寸正合适。（このサイズがちょうど合う。）",
+          "kaisetsu": "chugokugoz-kaisetsu-06.html#chugokugoz0162"
+        },
+        {
+          "n": 2230,
+          "front": "款式",
+          "ipa": "kuǎnshì",
+          "back": "デザイン・型。例：这款式很流行。（このデザインは流行している。）",
+          "kaisetsu": "chugokugoz-kaisetsu-06.html#chugokugoz0163"
+        },
+        {
+          "n": 2231,
+          "front": "试穿",
+          "ipa": "shìchuān",
+          "back": "試着する。例：可以试穿吗？（試着できますか。）",
+          "kaisetsu": "chugokugoz-kaisetsu-06.html#chugokugoz0164"
+        },
+        {
+          "n": 2232,
+          "front": "合身",
+          "ipa": "héshēn",
+          "back": "体に合う。例：这件外套很合身。（この上着は体に合う。）",
+          "kaisetsu": "chugokugoz-kaisetsu-06.html#chugokugoz0165"
+        },
+        {
+          "n": 2233,
+          "front": "宽松",
+          "ipa": "kuānsōng",
+          "back": "ゆったりした。例：宽松的衣服更舒服。（ゆったりした服の方が楽だ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-06.html#chugokugoz0166"
+        },
+        {
+          "n": 2234,
+          "front": "新款",
+          "ipa": "xīnkuǎn",
+          "back": "新作。例：新款手机上市了。（新作スマホが発売された。）",
+          "kaisetsu": "chugokugoz-kaisetsu-06.html#chugokugoz0167"
+        },
+        {
+          "n": 2235,
+          "front": "流行",
+          "ipa": "liúxíng",
+          "back": "流行する。例：这种颜色很流行。（この色が流行している。）",
+          "kaisetsu": "chugokugoz-kaisetsu-06.html#chugokugoz0168"
+        },
+        {
+          "n": 2236,
+          "front": "专卖店",
+          "ipa": "zhuānmàidiàn",
+          "back": "専門店。例：专卖店在三楼。（専門店は3階にある。）",
+          "kaisetsu": "chugokugoz-kaisetsu-06.html#chugokugoz0169"
+        },
+        {
+          "n": 2237,
+          "front": "购物中心",
+          "ipa": "gòuwù zhōngxīn",
+          "back": "ショッピングセンター。例：购物中心周末很热闹。（週末のショッピングセンターはにぎやかだ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-06.html#chugokugoz0170"
+        },
+        {
+          "n": 2238,
+          "front": "百货公司",
+          "ipa": "bǎihuò gōngsī",
+          "back": "百貨店。例：百货公司在市中心。（百貨店は市中心にある。）",
+          "kaisetsu": "chugokugoz-kaisetsu-06.html#chugokugoz0171"
+        },
+        {
+          "n": 2239,
+          "front": "收银台",
+          "ipa": "shōuyíntái",
+          "back": "レジ。例：收银台前排队。（レジの前に並ぶ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-06.html#chugokugoz0172"
+        },
+        {
+          "n": 2240,
+          "front": "购物车",
+          "ipa": "gòuwùchē",
+          "back": "ショッピングカート。例：推着购物车买东西。（カートを押して買い物する。）",
+          "kaisetsu": "chugokugoz-kaisetsu-06.html#chugokugoz0173"
+        },
+        {
+          "n": 2241,
+          "front": "购物袋",
+          "ipa": "gòuwùdài",
+          "back": "買い物袋。例：需要购物袋吗？（買い物袋は要りますか。）",
+          "kaisetsu": "chugokugoz-kaisetsu-06.html#chugokugoz0174"
+        },
+        {
+          "n": 2242,
+          "front": "货架",
+          "ipa": "huòjià",
+          "back": "商品棚。例：货架上摆满了书。（棚に本が並んでいる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-06.html#chugokugoz0175"
+        },
+        {
+          "n": 2243,
+          "front": "面试官",
+          "ipa": "miànshìguān",
+          "back": "面接官。例：面试官问了三个问题。（面接官は3つ質問した。）",
+          "kaisetsu": "chugokugoz-kaisetsu-06.html#chugokugoz0176"
+        },
+        {
+          "n": 2244,
+          "front": "岗位",
+          "ipa": "gǎngwèi",
+          "back": "職位・ポスト。例：这个岗位需要经验。（この職位には経験が要る。）",
+          "kaisetsu": "chugokugoz-kaisetsu-06.html#chugokugoz0177"
+        },
+        {
+          "n": 2245,
+          "front": "薪资",
+          "ipa": "xīnzī",
+          "back": "給与。例：薪资按月发放。（給与は月ごとに支払われる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-06.html#chugokugoz0178"
+        },
+        {
+          "n": 2246,
+          "front": "年终奖",
+          "ipa": "niánzhōngjiǎng",
+          "back": "年末賞与。例：年终奖下个月发。（年末賞与は来月支給される。）",
+          "kaisetsu": "chugokugoz-kaisetsu-06.html#chugokugoz0179"
+        },
+        {
+          "n": 2247,
+          "front": "社保",
+          "ipa": "shèbǎo",
+          "back": "社会保険。例：公司为员工交社保。（会社は従業員の社会保険を払う。）",
+          "kaisetsu": "chugokugoz-kaisetsu-06.html#chugokugoz0180"
+        },
+        {
+          "n": 2248,
+          "front": "公积金",
+          "ipa": "gōngjījīn",
+          "back": "住宅積立金。例：公积金可以用来买房。（積立金は住宅購入に使える。）",
+          "kaisetsu": "chugokugoz-kaisetsu-07.html#chugokugoz0181"
+        },
+        {
+          "n": 2249,
+          "front": "试用期",
+          "ipa": "shìyòngqī",
+          "back": "試用期間。例：试用期是三个月。（試用期間は3か月だ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-07.html#chugokugoz0182"
+        },
+        {
+          "n": 2250,
+          "front": "转正",
+          "ipa": "zhuǎnzhèng",
+          "back": "正社員になる。例：他下个月转正。（彼は来月正社員になる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-07.html#chugokugoz0183"
+        },
+        {
+          "n": 2251,
+          "front": "升职",
+          "ipa": "shēngzhí",
+          "back": "昇進する。例：她去年升职了。（彼女は去年昇進した。）",
+          "kaisetsu": "chugokugoz-kaisetsu-07.html#chugokugoz0184"
+        },
+        {
+          "n": 2252,
+          "front": "加薪",
+          "ipa": "jiāxīn",
+          "back": "昇給。例：努力工作可能加薪。（頑張れば昇給するかもしれない。）",
+          "kaisetsu": "chugokugoz-kaisetsu-07.html#chugokugoz0185"
+        },
+        {
+          "n": 2253,
+          "front": "裁员",
+          "ipa": "cáiyuán",
+          "back": "人員削減。例：公司计划裁员。（会社は人員削減を計画している。）",
+          "kaisetsu": "chugokugoz-kaisetsu-07.html#chugokugoz0186"
+        },
+        {
+          "n": 2254,
+          "front": "股票",
+          "ipa": "gǔpiào",
+          "back": "株式。例：股票价格上涨了。（株価が上がった。）",
+          "kaisetsu": "chugokugoz-kaisetsu-07.html#chugokugoz0187"
+        },
+        {
+          "n": 2255,
+          "front": "基金",
+          "ipa": "jījīn",
+          "back": "投資信託・基金。例：他买了基金。（彼は投資信託を買った。）",
+          "kaisetsu": "chugokugoz-kaisetsu-07.html#chugokugoz0188"
+        },
+        {
+          "n": 2256,
+          "front": "理财",
+          "ipa": "lǐcái",
+          "back": "資産運用。例：理财要注意风险。（資産運用はリスクに注意する。）",
+          "kaisetsu": "chugokugoz-kaisetsu-07.html#chugokugoz0189"
+        },
+        {
+          "n": 2257,
+          "front": "存款",
+          "ipa": "cúnkuǎn",
+          "back": "預金。例：存款放在银行。（預金は銀行にある。）",
+          "kaisetsu": "chugokugoz-kaisetsu-07.html#chugokugoz0190"
+        },
+        {
+          "n": 2258,
+          "front": "取款",
+          "ipa": "qǔkuǎn",
+          "back": "引き出す。例：在自动取款机取款。（ATMでお金を引き出す。）",
+          "kaisetsu": "chugokugoz-kaisetsu-07.html#chugokugoz0191"
+        },
+        {
+          "n": 2259,
+          "front": "转账",
+          "ipa": "zhuǎnzhàng",
+          "back": "振込。例：用手机转账。（スマホで振り込む。）",
+          "kaisetsu": "chugokugoz-kaisetsu-07.html#chugokugoz0192"
+        },
+        {
+          "n": 2260,
+          "front": "汇款",
+          "ipa": "huìkuǎn",
+          "back": "送金。例：汇款到国外需要时间。（海外送金には時間がかかる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-07.html#chugokugoz0193"
+        },
+        {
+          "n": 2261,
+          "front": "还款",
+          "ipa": "huánkuǎn",
+          "back": "返済する。例：每月按时还款。（毎月期限どおり返済する。）",
+          "kaisetsu": "chugokugoz-kaisetsu-07.html#chugokugoz0194"
+        },
+        {
+          "n": 2262,
+          "front": "新闻报道",
+          "ipa": "xīnwén bàodào",
+          "back": "ニュース報道。例：新闻报道了这件事。（ニュースがこの件を報じた。）",
+          "kaisetsu": "chugokugoz-kaisetsu-07.html#chugokugoz0195"
+        },
+        {
+          "n": 2263,
+          "front": "电视节目",
+          "ipa": "diànshì jiémù",
+          "back": "テレビ番組。例：这个电视节目很有趣。（このテレビ番組は面白い。）",
+          "kaisetsu": "chugokugoz-kaisetsu-07.html#chugokugoz0196"
+        },
+        {
+          "n": 2264,
+          "front": "广播",
+          "ipa": "guǎngbō",
+          "back": "放送・ラジオ。例：早上听广播。（朝ラジオを聞く。）",
+          "kaisetsu": "chugokugoz-kaisetsu-07.html#chugokugoz0197"
+        },
+        {
+          "n": 2265,
+          "front": "在线课程",
+          "ipa": "zàixiàn kèchéng",
+          "back": "オンライン講座。例：在线课程可以回看。（オンライン講座は見直せる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-07.html#chugokugoz0198"
+        },
+        {
+          "n": 2266,
+          "front": "远程会议",
+          "ipa": "yuǎnchéng huìyì",
+          "back": "遠隔会議。例：远程会议节省时间。（遠隔会議は時間を節約する。）",
+          "kaisetsu": "chugokugoz-kaisetsu-07.html#chugokugoz0199"
+        },
+        {
+          "n": 2267,
+          "front": "视频通话",
+          "ipa": "shìpín tōnghuà",
+          "back": "ビデオ通話。例：和家人视频通话。（家族とビデオ通話する。）",
+          "kaisetsu": "chugokugoz-kaisetsu-07.html#chugokugoz0200"
+        },
+        {
+          "n": 2268,
+          "front": "智能手机",
+          "ipa": "zhìnéng shǒujī",
+          "back": "スマートフォン。例：智能手机功能很多。（スマホは機能が多い。）",
+          "kaisetsu": "chugokugoz-kaisetsu-07.html#chugokugoz0201"
+        },
+        {
+          "n": 2269,
+          "front": "平板电脑",
+          "ipa": "píngbǎn diànnǎo",
+          "back": "タブレット。例：用平板电脑看书。（タブレットで本を読む。）",
+          "kaisetsu": "chugokugoz-kaisetsu-07.html#chugokugoz0202"
+        },
+        {
+          "n": 2270,
+          "front": "打印机",
+          "ipa": "dǎyìnjī",
+          "back": "プリンター。例：打印机没纸了。（プリンターの紙がない。）",
+          "kaisetsu": "chugokugoz-kaisetsu-07.html#chugokugoz0203"
+        },
+        {
+          "n": 2271,
+          "front": "充电器",
+          "ipa": "chōngdiànqì",
+          "back": "充電器。例：充电器忘在家里了。（充電器を家に忘れた。）",
+          "kaisetsu": "chugokugoz-kaisetsu-07.html#chugokugoz0204"
+        },
+        {
+          "n": 2272,
+          "front": "无线网络",
+          "ipa": "wúxiàn wǎngluò",
+          "back": "無線ネットワーク。例：无线网络信号很好。（Wi-Fiの信号が良い。）",
+          "kaisetsu": "chugokugoz-kaisetsu-07.html#chugokugoz0205"
+        },
+        {
+          "n": 2273,
+          "front": "流量",
+          "ipa": "liúliàng",
+          "back": "通信量。例：这个月流量用完了。（今月の通信量を使い切った。）",
+          "kaisetsu": "chugokugoz-kaisetsu-07.html#chugokugoz0206"
+        },
+        {
+          "n": 2274,
+          "front": "附件",
+          "ipa": "fùjiàn",
+          "back": "添付ファイル。例：邮件附件是照片。（メール添付は写真だ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-07.html#chugokugoz0207"
+        },
+        {
+          "n": 2275,
+          "front": "下载",
+          "ipa": "xiàzài",
+          "back": "ダウンロードする。例：下载这个文件。（このファイルをダウンロードする。）",
+          "kaisetsu": "chugokugoz-kaisetsu-07.html#chugokugoz0208"
+        },
+        {
+          "n": 2276,
+          "front": "上传",
+          "ipa": "shàngchuán",
+          "back": "アップロードする。例：上传照片到网上。（写真をネットに上げる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-07.html#chugokugoz0209"
+        },
+        {
+          "n": 2277,
+          "front": "文件夹",
+          "ipa": "wénjiànjiā",
+          "back": "フォルダー。例：文件放在文件夹里。（ファイルはフォルダーにある。）",
+          "kaisetsu": "chugokugoz-kaisetsu-07.html#chugokugoz0210"
+        },
+        {
+          "n": 2278,
+          "front": "账号",
+          "ipa": "zhànghào",
+          "back": "アカウント。例：记住你的账号。（アカウントを覚えておく。）",
+          "kaisetsu": "chugokugoz-kaisetsu-08.html#chugokugoz0211"
+        },
+        {
+          "n": 2279,
+          "front": "登录",
+          "ipa": "dēnglù",
+          "back": "ログインする。例：登录后才能看。（ログイン後に見られる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-08.html#chugokugoz0212"
+        },
+        {
+          "n": 2280,
+          "front": "注册",
+          "ipa": "zhùcè",
+          "back": "登録する。例：先注册再使用。（まず登録してから使う。）",
+          "kaisetsu": "chugokugoz-kaisetsu-08.html#chugokugoz0213"
+        },
+        {
+          "n": 2281,
+          "front": "诈骗",
+          "ipa": "zhàpiàn",
+          "back": "詐欺。例：小心网络诈骗。（ネット詐欺に注意する。）",
+          "kaisetsu": "chugokugoz-kaisetsu-08.html#chugokugoz0214"
+        },
+        {
+          "n": 2282,
+          "front": "晴天",
+          "ipa": "qíngtiān",
+          "back": "晴れ。例：明天是晴天。（明日は晴れだ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-08.html#chugokugoz0215"
+        },
+        {
+          "n": 2283,
+          "front": "阴天",
+          "ipa": "yīntiān",
+          "back": "曇り。例：阴天不热。（曇りの日は暑くない。）",
+          "kaisetsu": "chugokugoz-kaisetsu-08.html#chugokugoz0216"
+        },
+        {
+          "n": 2284,
+          "front": "多云",
+          "ipa": "duōyún",
+          "back": "曇りがち。例：今天多云。（今日は曇りがちだ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-08.html#chugokugoz0217"
+        },
+        {
+          "n": 2285,
+          "front": "小雨",
+          "ipa": "xiǎoyǔ",
+          "back": "小雨。例：外面下小雨。（外は小雨だ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-08.html#chugokugoz0218"
+        },
+        {
+          "n": 2286,
+          "front": "大雨",
+          "ipa": "dàyǔ",
+          "back": "大雨。例：大雨导致堵车。（大雨で渋滞した。）",
+          "kaisetsu": "chugokugoz-kaisetsu-08.html#chugokugoz0219"
+        },
+        {
+          "n": 2287,
+          "front": "暴雨",
+          "ipa": "bàoyǔ",
+          "back": "豪雨。例：暴雨预警发布了。（豪雨警報が出された。）",
+          "kaisetsu": "chugokugoz-kaisetsu-08.html#chugokugoz0220"
+        },
+        {
+          "n": 2288,
+          "front": "雷阵雨",
+          "ipa": "léizhènyǔ",
+          "back": "雷雨。例：下午有雷阵雨。（午後雷雨がある。）",
+          "kaisetsu": "chugokugoz-kaisetsu-08.html#chugokugoz0221"
+        },
+        {
+          "n": 2289,
+          "front": "雪花",
+          "ipa": "xuěhuā",
+          "back": "雪片。例：雪花飘落下来。（雪片が舞い落ちる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-08.html#chugokugoz0222"
+        },
+        {
+          "n": 2290,
+          "front": "雾霾",
+          "ipa": "wùmái",
+          "back": "スモッグ。例：雾霾天少出门。（スモッグの日は外出を控える。）",
+          "kaisetsu": "chugokugoz-kaisetsu-08.html#chugokugoz0223"
+        },
+        {
+          "n": 2291,
+          "front": "台风",
+          "ipa": "táifēng",
+          "back": "台風。例：台风明天登陆。（台風は明日上陸する。）",
+          "kaisetsu": "chugokugoz-kaisetsu-08.html#chugokugoz0224"
+        },
+        {
+          "n": 2292,
+          "front": "垃圾分类",
+          "ipa": "lājī fēnlèi",
+          "back": "ごみ分別。例：垃圾分类很重要。（ごみ分別は重要だ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-08.html#chugokugoz0225"
+        },
+        {
+          "n": 2293,
+          "front": "低碳",
+          "ipa": "dītàn",
+          "back": "低炭素。例：低碳生活受提倡。（低炭素な生活が推奨される。）",
+          "kaisetsu": "chugokugoz-kaisetsu-08.html#chugokugoz0226"
+        },
+        {
+          "n": 2294,
+          "front": "海平面",
+          "ipa": "hǎipíngmiàn",
+          "back": "海面。例：海平面在上升。（海面が上昇している。）",
+          "kaisetsu": "chugokugoz-kaisetsu-08.html#chugokugoz0227"
+        },
+        {
+          "n": 2295,
+          "front": "防灾",
+          "ipa": "fángzāi",
+          "back": "防災。例：学校进行防灾演练。（学校で防災訓練を行う。）",
+          "kaisetsu": "chugokugoz-kaisetsu-08.html#chugokugoz0228"
+        },
+        {
+          "n": 2296,
+          "front": "演练",
+          "ipa": "yǎnliàn",
+          "back": "訓練・演習。例：消防演练每月一次。（消防訓練は月1回だ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-08.html#chugokugoz0229"
+        },
+        {
+          "n": 2297,
+          "front": "开心",
+          "ipa": "kāixīn",
+          "back": "うれしい。例：见到你很开心。（会えてうれしい。）",
+          "kaisetsu": "chugokugoz-kaisetsu-08.html#chugokugoz0230"
+        },
+        {
+          "n": 2298,
+          "front": "伤心",
+          "ipa": "shāngxīn",
+          "back": "悲しい。例：她伤心地哭了。（彼女は悲しくて泣いた。）",
+          "kaisetsu": "chugokugoz-kaisetsu-08.html#chugokugoz0231"
+        },
+        {
+          "n": 2299,
+          "front": "放松",
+          "ipa": "fàngsōng",
+          "back": "リラックスする。例：周末好好放松。（週末ゆっくりリラックスする。）",
+          "kaisetsu": "chugokugoz-kaisetsu-08.html#chugokugoz0232"
+        },
+        {
+          "n": 2300,
+          "front": "惊喜",
+          "ipa": "jīngxǐ",
+          "back": "うれしい驚き。例：这是一个惊喜。（これはうれしい驚きだ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-08.html#chugokugoz0233"
+        },
+        {
+          "n": 2301,
+          "front": "感动",
+          "ipa": "gǎndòng",
+          "back": "感動する。例：这个故事很感动人。（この話は感動的だ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-08.html#chugokugoz0234"
+        },
+        {
+          "n": 2302,
+          "front": "尴尬",
+          "ipa": "gāngà",
+          "back": "気まずい。例：气氛有点尴尬。（雰囲気が少し気まずい。）",
+          "kaisetsu": "chugokugoz-kaisetsu-08.html#chugokugoz0235"
+        },
+        {
+          "n": 2303,
+          "front": "孤独",
+          "ipa": "gūdú",
+          "back": "孤独。例：一个人住有时孤独。（一人暮らしは時々孤独だ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-08.html#chugokugoz0236"
+        },
+        {
+          "n": 2304,
+          "front": "寂寞",
+          "ipa": "jìmò",
+          "back": "寂しい。例：夜里感到寂寞。（夜寂しく感じる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-08.html#chugokugoz0237"
+        },
+        {
+          "n": 2305,
+          "front": "知足",
+          "ipa": "zhīzú",
+          "back": "足るを知る・満足する。例：知足常乐。（足るを知れば常に楽しい。）",
+          "kaisetsu": "chugokugoz-kaisetsu-08.html#chugokugoz0238"
+        },
+        {
+          "n": 2306,
+          "front": "期待",
+          "ipa": "qīdài",
+          "back": "期待する。例：我期待你的回复。（返信を期待している。）",
+          "kaisetsu": "chugokugoz-kaisetsu-08.html#chugokugoz0239"
+        },
+        {
+          "n": 2307,
+          "front": "粗心",
+          "ipa": "cūxīn",
+          "back": "不注意な。例：粗心容易出错。（不注意だと間違えやすい。）",
+          "kaisetsu": "chugokugoz-kaisetsu-08.html#chugokugoz0240"
+        },
+        {
+          "n": 2308,
+          "front": "细心",
+          "ipa": "xìxīn",
+          "back": "細心な。例：她做事很细心。（彼女は仕事が丁寧だ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-09.html#chugokugoz0241"
+        },
+        {
+          "n": 2309,
+          "front": "大胆",
+          "ipa": "dàdǎn",
+          "back": "大胆な。例：大胆尝试新方法。（新しい方法を大胆に試す。）",
+          "kaisetsu": "chugokugoz-kaisetsu-09.html#chugokugoz0242"
+        },
+        {
+          "n": 2310,
+          "front": "谦虚",
+          "ipa": "qiānxū",
+          "back": "謙虚な。例：他很谦虚。（彼は謙虚だ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-09.html#chugokugoz0243"
+        },
+        {
+          "n": 2311,
+          "front": "守信",
+          "ipa": "shǒuxìn",
+          "back": "約束を守る。例：守信的人受信任。（約束を守る人は信頼される。）",
+          "kaisetsu": "chugokugoz-kaisetsu-09.html#chugokugoz0244"
+        },
+        {
+          "n": 2312,
+          "front": "热情",
+          "ipa": "rèqíng",
+          "back": "熱心・親切。例：当地人很热情。（地元の人は親切だ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-09.html#chugokugoz0245"
+        },
+        {
+          "n": 2313,
+          "front": "冷漠",
+          "ipa": "lěngmò",
+          "back": "冷淡な。例：冷漠的态度伤人。（冷淡な態度は人を傷つける。）",
+          "kaisetsu": "chugokugoz-kaisetsu-09.html#chugokugoz0246"
+        },
+        {
+          "n": 2314,
+          "front": "自私",
+          "ipa": "zìsī",
+          "back": "利己的な。例：自私的人朋友少。（利己的な人は友達が少ない。）",
+          "kaisetsu": "chugokugoz-kaisetsu-09.html#chugokugoz0247"
+        },
+        {
+          "n": 2315,
+          "front": "无私",
+          "ipa": "wúsī",
+          "back": "無私の。例：无私的帮助令人感动。（無私の助けに感動する。）",
+          "kaisetsu": "chugokugoz-kaisetsu-09.html#chugokugoz0248"
+        },
+        {
+          "n": 2316,
+          "front": "办理",
+          "ipa": "bànlǐ",
+          "back": "手続きする。例：去银行办理业务。（銀行で手続きする。）",
+          "kaisetsu": "chugokugoz-kaisetsu-09.html#chugokugoz0249"
+        },
+        {
+          "n": 2317,
+          "front": "参观",
+          "ipa": "cānguān",
+          "back": "見学する。例：参观博物馆。（博物館を見学する。）",
+          "kaisetsu": "chugokugoz-kaisetsu-09.html#chugokugoz0250"
+        },
+        {
+          "n": 2318,
+          "front": "查看",
+          "ipa": "chákàn",
+          "back": "確認して見る。例：查看邮件。（メールを確認する。）",
+          "kaisetsu": "chugokugoz-kaisetsu-09.html#chugokugoz0251"
+        },
+        {
+          "n": 2319,
+          "front": "查找",
+          "ipa": "cházhǎo",
+          "back": "探す・調べる。例：查找资料。（資料を探す。）",
+          "kaisetsu": "chugokugoz-kaisetsu-09.html#chugokugoz0252"
+        },
+        {
+          "n": 2320,
+          "front": "错过",
+          "ipa": "cuòguò",
+          "back": "逃す。例：不要错过机会。（機会を逃すな。）",
+          "kaisetsu": "chugokugoz-kaisetsu-09.html#chugokugoz0253"
+        },
+        {
+          "n": 2321,
+          "front": "答应",
+          "ipa": "dāying",
+          "back": "承諾する。例：他答应帮忙。（彼は手伝うと承諾した。）",
+          "kaisetsu": "chugokugoz-kaisetsu-09.html#chugokugoz0254"
+        },
+        {
+          "n": 2322,
+          "front": "打工",
+          "ipa": "dǎgōng",
+          "back": "アルバイトする。例：学生假期打工。（学生は休みにアルバイトする。）",
+          "kaisetsu": "chugokugoz-kaisetsu-09.html#chugokugoz0255"
+        },
+        {
+          "n": 2323,
+          "front": "打扰",
+          "ipa": "dǎrǎo",
+          "back": "邪魔する。例：不好意思打扰了。（お邪魔してすみません。）",
+          "kaisetsu": "chugokugoz-kaisetsu-09.html#chugokugoz0256"
+        },
+        {
+          "n": 2324,
+          "front": "戴",
+          "ipa": "dài",
+          "back": "身につける（帽子・眼鏡等）。例：他戴着眼镜。（彼は眼鏡をかけている。）",
+          "kaisetsu": "chugokugoz-kaisetsu-09.html#chugokugoz0257"
+        },
+        {
+          "n": 2325,
+          "front": "赶上",
+          "ipa": "gǎnshàng",
+          "back": "追いつく・間に合う。例：赶上末班车。（終電に間に合う。）",
+          "kaisetsu": "chugokugoz-kaisetsu-09.html#chugokugoz0258"
+        },
+        {
+          "n": 2326,
+          "front": "鼓励",
+          "ipa": "gǔlì",
+          "back": "励ます。例：老师鼓励学生。（先生が生徒を励ます。）",
+          "kaisetsu": "chugokugoz-kaisetsu-09.html#chugokugoz0259"
+        },
+        {
+          "n": 2327,
+          "front": "故意",
+          "ipa": "gùyì",
+          "back": "わざと。例：他不是故意的。（彼はわざとではない。）",
+          "kaisetsu": "chugokugoz-kaisetsu-09.html#chugokugoz0260"
+        },
+        {
+          "n": 2328,
+          "front": "观看",
+          "ipa": "guānkàn",
+          "back": "観覧する。例：观看比赛。（試合を観る。）",
+          "kaisetsu": "chugokugoz-kaisetsu-09.html#chugokugoz0261"
+        },
+        {
+          "n": 2329,
+          "front": "回忆",
+          "ipa": "huíyì",
+          "back": "思い出・回想する。例：回忆童年。（子どもの頃を思い出す。）",
+          "kaisetsu": "chugokugoz-kaisetsu-09.html#chugokugoz0262"
+        },
+        {
+          "n": 2330,
+          "front": "活泼",
+          "ipa": "huópō",
+          "back": "活発な。例：孩子很活泼。（子どもは活発だ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-09.html#chugokugoz0263"
+        },
+        {
+          "n": 2331,
+          "front": "积累经验",
+          "ipa": "jīlěi jīngyàn",
+          "back": "経験を積む。例：工作中积累经验。（仕事で経験を積む。）",
+          "kaisetsu": "chugokugoz-kaisetsu-09.html#chugokugoz0264"
+        },
+        {
+          "n": 2332,
+          "front": "适应环境",
+          "ipa": "shìyìng huánjìng",
+          "back": "環境に適応する。例：很快适应环境。（すぐ環境に適応する。）",
+          "kaisetsu": "chugokugoz-kaisetsu-09.html#chugokugoz0265"
+        },
+        {
+          "n": 2333,
+          "front": "提高效率",
+          "ipa": "tígāo xiàolǜ",
+          "back": "効率を上げる。例：提高效率很重要。（効率を上げることは重要だ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-09.html#chugokugoz0266"
+        },
+        {
+          "n": 2334,
+          "front": "做出决定",
+          "ipa": "zuòchū juédìng",
+          "back": "決定を下す。例：他做出了决定。（彼は決定を下した。）",
+          "kaisetsu": "chugokugoz-kaisetsu-09.html#chugokugoz0267"
+        },
+        {
+          "n": 2335,
+          "front": "提出建议",
+          "ipa": "tíchū jiànyì",
+          "back": "提案する。例：她提出建议。（彼女が提案した。）",
+          "kaisetsu": "chugokugoz-kaisetsu-09.html#chugokugoz0268"
+        },
+        {
+          "n": 2336,
+          "front": "引起注意",
+          "ipa": "yǐnqǐ zhùyì",
+          "back": "注意を引く。例：这件事引起注意。（この件は注意を引いた。）",
+          "kaisetsu": "chugokugoz-kaisetsu-09.html#chugokugoz0269"
+        },
+        {
+          "n": 2337,
+          "front": "造成影响",
+          "ipa": "zàochéng yǐngxiǎng",
+          "back": "影響をもたらす。例：大雨造成影响。（大雨が影響をもたらした。）",
+          "kaisetsu": "chugokugoz-kaisetsu-09.html#chugokugoz0270"
+        },
+        {
+          "n": 2338,
+          "front": "发挥作用",
+          "ipa": "fāhuī zuòyòng",
+          "back": "役割を果たす。例：教育发挥作用。（教育が役割を果たす。）",
+          "kaisetsu": "chugokugoz-kaisetsu-10.html#chugokugoz0271"
+        },
+        {
+          "n": 2339,
+          "front": "按时",
+          "ipa": "ànshí",
+          "back": "時間どおりに。例：按时到校。（時間どおり登校する。）",
+          "kaisetsu": "chugokugoz-kaisetsu-10.html#chugokugoz0272"
+        },
+        {
+          "n": 2340,
+          "front": "不断",
+          "ipa": "búduàn",
+          "back": "絶えず。例：情况不断变化。（状況は絶えず変化する。）",
+          "kaisetsu": "chugokugoz-kaisetsu-10.html#chugokugoz0273"
+        },
+        {
+          "n": 2341,
+          "front": "不够",
+          "ipa": "búgòu",
+          "back": "足りない。例：时间不够。（時間が足りない。）",
+          "kaisetsu": "chugokugoz-kaisetsu-10.html#chugokugoz0274"
+        },
+        {
+          "n": 2342,
+          "front": "不管",
+          "ipa": "bùguǎn",
+          "back": "〜にかかわらず。例：不管多难都要坚持。（どれほど難しくても続ける。）",
+          "kaisetsu": "chugokugoz-kaisetsu-10.html#chugokugoz0275"
+        },
+        {
+          "n": 2343,
+          "front": "不光",
+          "ipa": "bùguāng",
+          "back": "〜だけでなく。例：不光他，我也去。（彼だけでなく私も行く。）",
+          "kaisetsu": "chugokugoz-kaisetsu-10.html#chugokugoz0276"
+        },
+        {
+          "n": 2344,
+          "front": "不论",
+          "ipa": "búlùn",
+          "back": "〜を問わず。例：不论年龄都可以参加。（年齢を問わず参加できる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-10.html#chugokugoz0277"
+        },
+        {
+          "n": 2345,
+          "front": "不满",
+          "ipa": "bùmǎn",
+          "back": "不満。例：他对结果不满。（彼は結果に不満だ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-10.html#chugokugoz0278"
+        },
+        {
+          "n": 2346,
+          "front": "重新",
+          "ipa": "chóngxīn",
+          "back": "改めて・もう一度。例：重新开始。（改めて始める。）",
+          "kaisetsu": "chugokugoz-kaisetsu-10.html#chugokugoz0279"
+        },
+        {
+          "n": 2347,
+          "front": "从此",
+          "ipa": "cóngcǐ",
+          "back": "それ以来。例：从此他更努力。（それ以来彼はより努力した。）",
+          "kaisetsu": "chugokugoz-kaisetsu-10.html#chugokugoz0280"
+        },
+        {
+          "n": 2348,
+          "front": "从来",
+          "ipa": "cónglái",
+          "back": "これまでずっと。例：我从来没去过。（行ったことがない。）",
+          "kaisetsu": "chugokugoz-kaisetsu-10.html#chugokugoz0281"
+        },
+        {
+          "n": 2349,
+          "front": "到处",
+          "ipa": "dàochù",
+          "back": "いたるところ。例：到处都是花。（いたるところ花だ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-10.html#chugokugoz0282"
+        },
+        {
+          "n": 2350,
+          "front": "多么",
+          "ipa": "duōme",
+          "back": "なんて〜な。例：多么漂亮啊！（なんてきれいなんだ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-10.html#chugokugoz0283"
+        },
+        {
+          "n": 2351,
+          "front": "赶快",
+          "ipa": "gǎnkuài",
+          "back": "急いで。例：赶快出发吧。（急いで出発しよう。）",
+          "kaisetsu": "chugokugoz-kaisetsu-10.html#chugokugoz0284"
+        },
+        {
+          "n": 2352,
+          "front": "赶紧",
+          "ipa": "gǎnjǐn",
+          "back": "急いで。例：赶紧去医院。（急いで病院へ行く。）",
+          "kaisetsu": "chugokugoz-kaisetsu-10.html#chugokugoz0285"
+        },
+        {
+          "n": 2353,
+          "front": "更加",
+          "ipa": "gèngjiā",
+          "back": "いっそう。例：更加努力。（いっそう努力する。）",
+          "kaisetsu": "chugokugoz-kaisetsu-10.html#chugokugoz0286"
+        },
+        {
+          "n": 2354,
+          "front": "故意地",
+          "ipa": "gùyì de",
+          "back": "わざと。例：他故意地迟到。（彼はわざと遅刻した。）",
+          "kaisetsu": "chugokugoz-kaisetsu-10.html#chugokugoz0287"
+        },
+        {
+          "n": 2355,
+          "front": "及时",
+          "ipa": "jíshí",
+          "back": "適時に・間に合って。例：及时发现问题。（適時に問題を見つける。）",
+          "kaisetsu": "chugokugoz-kaisetsu-10.html#chugokugoz0288"
+        },
+        {
+          "n": 2356,
+          "front": "既",
+          "ipa": "jì",
+          "back": "〜であり。例：既便宜又好吃。（安くておいしい。）",
+          "kaisetsu": "chugokugoz-kaisetsu-10.html#chugokugoz0289"
+        },
+        {
+          "n": 2357,
+          "front": "尽量",
+          "ipa": "jǐnliàng",
+          "back": "できるだけ。例：尽量早点来。（できるだけ早く来て。）",
+          "kaisetsu": "chugokugoz-kaisetsu-10.html#chugokugoz0290"
+        },
+        {
+          "n": 2358,
+          "front": "啊",
+          "ipa": "a",
+          "back": "文末の語気詞（感嘆・確認）。例：真漂亮啊！（本当にきれいだなあ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-10.html#chugokugoz0291"
+        },
+        {
+          "n": 2359,
+          "front": "爱心",
+          "ipa": "àixīn",
+          "back": "思いやり・愛情。例：他很有爱心。（彼は思いやりがある。）",
+          "kaisetsu": "chugokugoz-kaisetsu-10.html#chugokugoz0292"
+        },
+        {
+          "n": 2360,
+          "front": "办公",
+          "ipa": "bàngōng",
+          "back": "事務仕事をする。例：他在办公室办公。（彼は事務所で仕事をする。）",
+          "kaisetsu": "chugokugoz-kaisetsu-10.html#chugokugoz0293"
+        },
+        {
+          "n": 2361,
+          "front": "办事",
+          "ipa": "bànshì",
+          "back": "用事を済ませる。例：去银行办事。（銀行で用事を済ませる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-10.html#chugokugoz0294"
+        },
+        {
+          "n": 2362,
+          "front": "报考",
+          "ipa": "bàokǎo",
+          "back": "受験申込をする。例：他报考了这所大学。（彼はこの大学を受験申込した。）",
+          "kaisetsu": "chugokugoz-kaisetsu-10.html#chugokugoz0295"
+        },
+        {
+          "n": 2363,
+          "front": "抱",
+          "ipa": "bào",
+          "back": "抱く・抱える。例：妈妈抱着孩子。（母が子どもを抱いている。）",
+          "kaisetsu": "chugokugoz-kaisetsu-10.html#chugokugoz0296"
+        },
+        {
+          "n": 2364,
+          "front": "抱歉",
+          "ipa": "bàoqiàn",
+          "back": "申し訳ない。例：很抱歉，我迟到了。（遅れて申し訳ない。）",
+          "kaisetsu": "chugokugoz-kaisetsu-10.html#chugokugoz0297"
+        },
+        {
+          "n": 2365,
+          "front": "北部",
+          "ipa": "běibù",
+          "back": "北部。例：北部冬天很冷。（北部は冬寒い。）",
+          "kaisetsu": "chugokugoz-kaisetsu-10.html#chugokugoz0298"
+        },
+        {
+          "n": 2366,
+          "front": "本科",
+          "ipa": "běnkē",
+          "back": "学部課程。例：他读本科四年。（彼は学部で4年学ぶ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-10.html#chugokugoz0299"
+        },
+        {
+          "n": 2367,
+          "front": "笔试",
+          "ipa": "bǐshì",
+          "back": "筆記試験。例：笔试在上午举行。（筆記試験は午前行われる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-10.html#chugokugoz0300"
+        },
+        {
+          "n": 2368,
+          "front": "毕业生",
+          "ipa": "bìyèshēng",
+          "back": "卒業生。例：毕业生参加典礼。（卒業生が式典に参加する。）",
+          "kaisetsu": "chugokugoz-kaisetsu-11.html#chugokugoz0301"
+        },
+        {
+          "n": 2369,
+          "front": "便于",
+          "ipa": "biànyú",
+          "back": "〜に便利だ。例：便于携带。（持ち運びに便利だ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-11.html#chugokugoz0302"
+        },
+        {
+          "n": 2370,
+          "front": "表格",
+          "ipa": "biǎogé",
+          "back": "表・フォーム。例：请填写表格。（フォームに記入してください。）",
+          "kaisetsu": "chugokugoz-kaisetsu-11.html#chugokugoz0303"
+        },
+        {
+          "n": 2371,
+          "front": "表现",
+          "ipa": "biǎoxiàn",
+          "back": "表現・振る舞い。例：他的表现很好。（彼の振る舞いは良い。）",
+          "kaisetsu": "chugokugoz-kaisetsu-11.html#chugokugoz0304"
+        },
+        {
+          "n": 2372,
+          "front": "饼干",
+          "ipa": "bǐnggān",
+          "back": "ビスケット。例：吃一块饼干。（ビスケットを1枚食べる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-11.html#chugokugoz0305"
+        },
+        {
+          "n": 2373,
+          "front": "并且",
+          "ipa": "bìngqiě",
+          "back": "しかも・そして。例：便宜并且好吃。（安くてしかもおいしい。）",
+          "kaisetsu": "chugokugoz-kaisetsu-11.html#chugokugoz0306"
+        },
+        {
+          "n": 2374,
+          "front": "播放",
+          "ipa": "bōfàng",
+          "back": "放送・再生する。例：播放音乐。（音楽を再生する。）",
+          "kaisetsu": "chugokugoz-kaisetsu-11.html#chugokugoz0307"
+        },
+        {
+          "n": 2375,
+          "front": "不必",
+          "ipa": "búbì",
+          "back": "〜する必要はない。例：不必担心。（心配する必要はない。）",
+          "kaisetsu": "chugokugoz-kaisetsu-11.html#chugokugoz0308"
+        },
+        {
+          "n": 2376,
+          "front": "不便",
+          "ipa": "búbiàn",
+          "back": "不便だ。例：交通不便。（交通が不便だ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-11.html#chugokugoz0309"
+        },
+        {
+          "n": 2377,
+          "front": "不得不",
+          "ipa": "bùdébù",
+          "back": "〜せざるを得ない。例：不得不早起。（早起きせざるを得ない。）",
+          "kaisetsu": "chugokugoz-kaisetsu-11.html#chugokugoz0310"
+        },
+        {
+          "n": 2378,
+          "front": "不断地",
+          "ipa": "búduàn de",
+          "back": "絶えず。例：不断地练习。（絶えず練習する。）",
+          "kaisetsu": "chugokugoz-kaisetsu-11.html#chugokugoz0311"
+        },
+        {
+          "n": 2379,
+          "front": "茶叶",
+          "ipa": "cháyè",
+          "back": "茶葉。例：茶叶放在罐子里。（茶葉は缶の中にある。）",
+          "kaisetsu": "chugokugoz-kaisetsu-11.html#chugokugoz0312"
+        },
+        {
+          "n": 2380,
+          "front": "乘坐",
+          "ipa": "chéngzuò",
+          "back": "乗る（乗り物）。例：乘坐地铁去学校。（地下鉄に乗って学校へ行く。）",
+          "kaisetsu": "chugokugoz-kaisetsu-11.html#chugokugoz0313"
+        },
+        {
+          "n": 2381,
+          "front": "吃惊",
+          "ipa": "chījīng",
+          "back": "驚く。例：听到消息很吃惊。（知らせを聞いて驚いた。）",
+          "kaisetsu": "chugokugoz-kaisetsu-11.html#chugokugoz0314"
+        },
+        {
+          "n": 2382,
+          "front": "词语",
+          "ipa": "cíyǔ",
+          "back": "語句。例：学习新词语。（新しい語句を学ぶ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-11.html#chugokugoz0315"
+        },
+        {
+          "n": 2383,
+          "front": "此次",
+          "ipa": "cǐcì",
+          "back": "今回。例：此次活动很成功。（今回の活動は成功した。）",
+          "kaisetsu": "chugokugoz-kaisetsu-11.html#chugokugoz0316"
+        },
+        {
+          "n": 2384,
+          "front": "从中",
+          "ipa": "cóngzhōng",
+          "back": "その中から。例：从中学习经验。（その中から経験を学ぶ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-11.html#chugokugoz0317"
+        },
+        {
+          "n": 2385,
+          "front": "烦恼",
+          "ipa": "fánnǎo",
+          "back": "悩み・悩む。例：不要烦恼。（悩まないで。）",
+          "kaisetsu": "chugokugoz-kaisetsu-11.html#chugokugoz0318"
+        },
+        {
+          "n": 2386,
+          "front": "房东",
+          "ipa": "fángdōng",
+          "back": "大家。例：房东住在楼下。（大家は下の階に住んでいる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-11.html#chugokugoz0319"
+        },
+        {
+          "n": 2387,
+          "front": "分数",
+          "ipa": "fēnshù",
+          "back": "点数。例：分数提高了。（点数が上がった。）",
+          "kaisetsu": "chugokugoz-kaisetsu-11.html#chugokugoz0320"
+        },
+        {
+          "n": 2388,
+          "front": "分为",
+          "ipa": "fēnwéi",
+          "back": "〜に分ける。例：分为三组。（3組に分ける。）",
+          "kaisetsu": "chugokugoz-kaisetsu-11.html#chugokugoz0321"
+        },
+        {
+          "n": 2389,
+          "front": "丰富",
+          "ipa": "fēngfù",
+          "back": "豊富だ。例：内容很丰富。（内容が豊富だ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-11.html#chugokugoz0322"
+        },
+        {
+          "n": 2390,
+          "front": "负责人",
+          "ipa": "fùzérén",
+          "back": "責任者。例：负责人说明情况。（責任者が状況を説明する。）",
+          "kaisetsu": "chugokugoz-kaisetsu-11.html#chugokugoz0323"
+        },
+        {
+          "n": 2391,
+          "front": "复印",
+          "ipa": "fùyìn",
+          "back": "コピーする。例：复印这份资料。（この資料をコピーする。）",
+          "kaisetsu": "chugokugoz-kaisetsu-11.html#chugokugoz0324"
+        },
+        {
+          "n": 2392,
+          "front": "复杂",
+          "ipa": "fùzá",
+          "back": "複雑だ。例：问题很复杂。（問題は複雑だ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-11.html#chugokugoz0325"
+        },
+        {
+          "n": 2393,
+          "front": "干杯",
+          "ipa": "gānbēi",
+          "back": "乾杯する。例：大家干杯！（皆で乾杯しよう。）",
+          "kaisetsu": "chugokugoz-kaisetsu-11.html#chugokugoz0326"
+        },
+        {
+          "n": 2394,
+          "front": "购买",
+          "ipa": "gòumǎi",
+          "back": "購入する。例：购买门票。（入場券を購入する。）",
+          "kaisetsu": "chugokugoz-kaisetsu-11.html#chugokugoz0327"
+        },
+        {
+          "n": 2395,
+          "front": "够",
+          "ipa": "gòu",
+          "back": "足りる。例：钱够了。（お金は足りた。）",
+          "kaisetsu": "chugokugoz-kaisetsu-11.html#chugokugoz0328"
+        },
+        {
+          "n": 2396,
+          "front": "估计",
+          "ipa": "gūjì",
+          "back": "推定する。例：估计明天会下雨。（明日雨だと推定する。）",
+          "kaisetsu": "chugokugoz-kaisetsu-11.html#chugokugoz0329"
+        },
+        {
+          "n": 2397,
+          "front": "姑娘",
+          "ipa": "gūniang",
+          "back": "若い女性。例：那个姑娘是学生。（あの若い女性は学生だ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-11.html#chugokugoz0330"
+        },
+        {
+          "n": 2398,
+          "front": "公路",
+          "ipa": "gōnglù",
+          "back": "道路・公路。例：公路上车很多。（道路は車が多い。）",
+          "kaisetsu": "chugokugoz-kaisetsu-12.html#chugokugoz0331"
+        },
+        {
+          "n": 2399,
+          "front": "功课",
+          "ipa": "gōngkè",
+          "back": "宿題・勉強。例：做完功课再玩。（宿題を終えてから遊ぶ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-12.html#chugokugoz0332"
+        },
+        {
+          "n": 2400,
+          "front": "盒子",
+          "ipa": "hézi",
+          "back": "箱。例：盒子里有糖。（箱に飴がある。）",
+          "kaisetsu": "chugokugoz-kaisetsu-12.html#chugokugoz0333"
+        },
+        {
+          "n": 2401,
+          "front": "红包",
+          "ipa": "hóngbāo",
+          "back": "祝儀袋・お年玉。例：春节给红包。（春節にお年玉をあげる。）",
+          "kaisetsu": "chugokugoz-kaisetsu-12.html#chugokugoz0334"
+        },
+        {
+          "n": 2402,
+          "front": "后悔",
+          "ipa": "hòuhuǐ",
+          "back": "後悔する。例：不要后悔。（後悔しないで。）",
+          "kaisetsu": "chugokugoz-kaisetsu-12.html#chugokugoz0335"
+        },
+        {
+          "n": 2403,
+          "front": "话剧",
+          "ipa": "huàjù",
+          "back": "演劇。例：看一场话剧。（演劇を1本観る。）",
+          "kaisetsu": "chugokugoz-kaisetsu-12.html#chugokugoz0336"
+        },
+        {
+          "n": 2404,
+          "front": "环保",
+          "ipa": "huánbǎo",
+          "back": "環境保護。例：环保很重要。（環境保護は重要だ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-12.html#chugokugoz0337"
+        },
+        {
+          "n": 2405,
+          "front": "换乘",
+          "ipa": "huànchéng",
+          "back": "乗り換える。例：在这里换乘。（ここで乗り換える。）",
+          "kaisetsu": "chugokugoz-kaisetsu-12.html#chugokugoz0338"
+        },
+        {
+          "n": 2406,
+          "front": "回信",
+          "ipa": "huíxìn",
+          "back": "返信。例：收到回信了。（返信を受け取った。）",
+          "kaisetsu": "chugokugoz-kaisetsu-12.html#chugokugoz0339"
+        },
+        {
+          "n": 2407,
+          "front": "会员",
+          "ipa": "huìyuán",
+          "back": "会員。例：他是会员。（彼は会員だ。）",
+          "kaisetsu": "chugokugoz-kaisetsu-12.html#chugokugoz0340"
         }
       ]
     },
@@ -172509,6 +188303,2169 @@ window.JUKEN_WORDBOOK_DATA = {
           "ipa": "chullyeok",
           "back": "プリンターで出すこと／出力。例：파일을 출력한다.（ファイルを印刷する）",
           "kaisetsu": "kankokugoy-kaisetsu-25.html#kankokugoy0728"
+        },
+        {
+          "n": 2060,
+          "front": "알람",
+          "ipa": "allam（アッラム）",
+          "back": "目覚まし・アラーム。例：알람을 여섯 시로 맞췄어요.（目覚ましを6時に合わせた。）",
+          "kaisetsu": "kankokugoz-kaisetsu-01.html#kankokugoz0001"
+        },
+        {
+          "n": 2061,
+          "front": "칫솔",
+          "ipa": "chitsol（チッソル）",
+          "back": "歯ブラシ。例：새 칫솔을 샀어요.（新しい歯ブラシを買った。）",
+          "kaisetsu": "kankokugoz-kaisetsu-01.html#kankokugoz0002"
+        },
+        {
+          "n": 2062,
+          "front": "수건",
+          "ipa": "sugeon（スゴン）",
+          "back": "タオル。例：수건을 건네주세요.（タオルを渡してください。）",
+          "kaisetsu": "kankokugoz-kaisetsu-01.html#kankokugoz0003"
+        },
+        {
+          "n": 2063,
+          "front": "비누",
+          "ipa": "binu（ピヌ）",
+          "back": "石けん。例：비누로 손을 씻어요.（石けんで手を洗う。）",
+          "kaisetsu": "kankokugoz-kaisetsu-01.html#kankokugoz0004"
+        },
+        {
+          "n": 2064,
+          "front": "거울",
+          "ipa": "geoul（コウル）",
+          "back": "鏡。例：거울 앞에서 머리를 정리해요.（鏡の前で髪を整える。）",
+          "kaisetsu": "kankokugoz-kaisetsu-01.html#kankokugoz0005"
+        },
+        {
+          "n": 2065,
+          "front": "베개",
+          "ipa": "begae（ペゲ）",
+          "back": "枕。例：베개가 너무 높아요.（枕が高すぎる。）",
+          "kaisetsu": "kankokugoz-kaisetsu-01.html#kankokugoz0006"
+        },
+        {
+          "n": 2066,
+          "front": "이불",
+          "ipa": "ibul（イブル）",
+          "back": "布団。例：겨울에는 두꺼운 이불을 덮어요.（冬は厚い布団をかける。）",
+          "kaisetsu": "kankokugoz-kaisetsu-01.html#kankokugoz0007"
+        },
+        {
+          "n": 2067,
+          "front": "서랍",
+          "ipa": "seorap（ソラプ）",
+          "back": "引き出し。例：열쇠는 서랍 안에 있어요.（鍵は引き出しの中にある。）",
+          "kaisetsu": "kankokugoz-kaisetsu-01.html#kankokugoz0008"
+        },
+        {
+          "n": 2068,
+          "front": "베란다",
+          "ipa": "beranda（ベランダ）",
+          "back": "ベランダ。例：베란다에 꽃을 심었어요.（ベランダに花を植えた。）",
+          "kaisetsu": "kankokugoz-kaisetsu-01.html#kankokugoz0009"
+        },
+        {
+          "n": 2069,
+          "front": "거실",
+          "ipa": "geosil（コシル）",
+          "back": "リビング。例：거실에 소파가 있어요.（リビングにソファがある。）",
+          "kaisetsu": "kankokugoz-kaisetsu-01.html#kankokugoz0010"
+        },
+        {
+          "n": 2070,
+          "front": "서재",
+          "ipa": "seojae（ソジェ）",
+          "back": "書斎。例：서재에서 책을 읽어요.（書斎で本を読む。）",
+          "kaisetsu": "kankokugoz-kaisetsu-01.html#kankokugoz0011"
+        },
+        {
+          "n": 2071,
+          "front": "위층",
+          "ipa": "wicheung（ウィチュン）",
+          "back": "上の階。例：위층에 가족이 살아요.（上の階に家族が住んでいる。）",
+          "kaisetsu": "kankokugoz-kaisetsu-01.html#kankokugoz0012"
+        },
+        {
+          "n": 2072,
+          "front": "아래층",
+          "ipa": "araecheung（アレチュン）",
+          "back": "下の階。例：아래층에 편의점이 있어요.（下の階にコンビニがある。）",
+          "kaisetsu": "kankokugoz-kaisetsu-01.html#kankokugoz0013"
+        },
+        {
+          "n": 2073,
+          "front": "옆",
+          "ipa": "yeop（ヨプ）",
+          "back": "そば・隣。例：학교 옆에 공원이 있어요.（学校のそばに公園がある。）",
+          "kaisetsu": "kankokugoz-kaisetsu-01.html#kankokugoz0014"
+        },
+        {
+          "n": 2074,
+          "front": "앞",
+          "ipa": "ap（アプ）",
+          "back": "前。例：역 앞이 붐벼요.（駅前が混んでいる。）",
+          "kaisetsu": "kankokugoz-kaisetsu-01.html#kankokugoz0015"
+        },
+        {
+          "n": 2075,
+          "front": "뒤",
+          "ipa": "dwi（トゥィ）",
+          "back": "後ろ。例：도서관 뒤가 운동장이에요.（図書館の後ろが運動場だ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-01.html#kankokugoz0016"
+        },
+        {
+          "n": 2076,
+          "front": "왼쪽",
+          "ipa": "oenjjok（ウェンチョク）",
+          "back": "左側。例：은행은 우체국 왼쪽에 있어요.（銀行は郵便局の左側にある。）",
+          "kaisetsu": "kankokugoz-kaisetsu-01.html#kankokugoz0017"
+        },
+        {
+          "n": 2077,
+          "front": "오른쪽",
+          "ipa": "oreunjjok（オルンチョク）",
+          "back": "右側。例：오른쪽으로 걸어 주세요.（右側を歩いてください。）",
+          "kaisetsu": "kankokugoz-kaisetsu-01.html#kankokugoz0018"
+        },
+        {
+          "n": 2078,
+          "front": "가운데",
+          "ipa": "gaunde（カウンデ）",
+          "back": "真ん中。例：책상 가운데에 꽃이 있어요.（机の真ん中に花がある。）",
+          "kaisetsu": "kankokugoz-kaisetsu-01.html#kankokugoz0019"
+        },
+        {
+          "n": 2079,
+          "front": "밖",
+          "ipa": "bak（パク）",
+          "back": "外。例：밖에는 비가 와요.（外は雨が降っている。）",
+          "kaisetsu": "kankokugoz-kaisetsu-01.html#kankokugoz0020"
+        },
+        {
+          "n": 2080,
+          "front": "입구",
+          "ipa": "ipgu（イプク）",
+          "back": "入口。例：입구는 왼쪽에 있어요.（入口は左側にある。）",
+          "kaisetsu": "kankokugoz-kaisetsu-01.html#kankokugoz0021"
+        },
+        {
+          "n": 2081,
+          "front": "엘리베이터",
+          "ipa": "ellibeiteo（エレベーター）",
+          "back": "エレベーター。例：엘리베이터를 타고 올라가요.（エレベーターで上がる。）",
+          "kaisetsu": "kankokugoz-kaisetsu-01.html#kankokugoz0022"
+        },
+        {
+          "n": 2082,
+          "front": "지갑",
+          "ipa": "jigap（チガプ）",
+          "back": "財布。例：지갑을 잃어버렸어요.（財布をなくした。）",
+          "kaisetsu": "kankokugoz-kaisetsu-01.html#kankokugoz0023"
+        },
+        {
+          "n": 2083,
+          "front": "배낭",
+          "ipa": "baenang（ペナン）",
+          "back": "リュック。例：배낭을 메고 학교에 가요.（リュックを背負って学校へ行く。）",
+          "kaisetsu": "kankokugoz-kaisetsu-01.html#kankokugoz0024"
+        },
+        {
+          "n": 2084,
+          "front": "목도리",
+          "ipa": "mokdori（モクトリ）",
+          "back": "マフラー。例：추우니까 목도리를 하세요.（寒いからマフラーをしてください。）",
+          "kaisetsu": "kankokugoz-kaisetsu-01.html#kankokugoz0025"
+        },
+        {
+          "n": 2085,
+          "front": "교과서",
+          "ipa": "gyogwaseo（キョグァソ）",
+          "back": "教科書。例：교과서 열 쪽을 펴세요.（教科書の10ページを開いてください。）",
+          "kaisetsu": "kankokugoz-kaisetsu-01.html#kankokugoz0026"
+        },
+        {
+          "n": 2086,
+          "front": "사전",
+          "ipa": "sajeon（サジョン）",
+          "back": "辞書。例：모르는 단어는 사전에서 찾아요.（知らない語は辞書で引く。）",
+          "kaisetsu": "kankokugoz-kaisetsu-01.html#kankokugoz0027"
+        },
+        {
+          "n": 2087,
+          "front": "공책",
+          "ipa": "gongchaek（コンチェク）",
+          "back": "ノート。例：공책에 메모해요.（ノートにメモする。）",
+          "kaisetsu": "kankokugoz-kaisetsu-01.html#kankokugoz0028"
+        },
+        {
+          "n": 2088,
+          "front": "연필",
+          "ipa": "yeonpil（ヨンピル）",
+          "back": "鉛筆。例：연필 한 자루 빌려주세요.（鉛筆を1本貸してください。）",
+          "kaisetsu": "kankokugoz-kaisetsu-01.html#kankokugoz0029"
+        },
+        {
+          "n": 2089,
+          "front": "만년필",
+          "ipa": "mannyeonpil（マンニョンピル）",
+          "back": "万年筆。例：이 만년필은 쓰기 좋아요.（この万年筆は書きやすい。）",
+          "kaisetsu": "kankokugoz-kaisetsu-01.html#kankokugoz0030"
+        },
+        {
+          "n": 2090,
+          "front": "지우개",
+          "ipa": "jiugae（チウゲ）",
+          "back": "消しゴム。例：지우개가 바닥에 떨어졌어요.（消しゴムが床に落ちた。）",
+          "kaisetsu": "kankokugoz-kaisetsu-02.html#kankokugoz0031"
+        },
+        {
+          "n": 2091,
+          "front": "자",
+          "ipa": "ja（チャ）",
+          "back": "定規。例：자로 선을 그어요.（定規で線を引く。）",
+          "kaisetsu": "kankokugoz-kaisetsu-02.html#kankokugoz0032"
+        },
+        {
+          "n": 2092,
+          "front": "가위",
+          "ipa": "gawi（カウィ）",
+          "back": "はさみ。例：가위를 조심하세요.（はさみに気をつけてください。）",
+          "kaisetsu": "kankokugoz-kaisetsu-02.html#kankokugoz0033"
+        },
+        {
+          "n": 2093,
+          "front": "칠판",
+          "ipa": "chilpan（チルパン）",
+          "back": "黒板。例：선생님이 칠판에 써요.（先生が黒板に書く。）",
+          "kaisetsu": "kankokugoz-kaisetsu-02.html#kankokugoz0034"
+        },
+        {
+          "n": 2094,
+          "front": "분필",
+          "ipa": "bunpil（プンピル）",
+          "back": "チョーク。例：분필이 다 떨어졌어요.（チョークがなくなった。）",
+          "kaisetsu": "kankokugoz-kaisetsu-02.html#kankokugoz0035"
+        },
+        {
+          "n": 2095,
+          "front": "짝꿍",
+          "ipa": "jjakkung（チャックン）",
+          "back": "席の隣の人。例：짝꿍이 친절해요.（隣の席の人が親切だ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-02.html#kankokugoz0036"
+        },
+        {
+          "n": 2096,
+          "front": "반장",
+          "ipa": "banjang（パンジャン）",
+          "back": "学級委員長。例：반장이 모두에게 알려요.（委員長が皆に知らせる。）",
+          "kaisetsu": "kankokugoz-kaisetsu-02.html#kankokugoz0037"
+        },
+        {
+          "n": 2097,
+          "front": "교장",
+          "ipa": "gyojang（キョジャン）",
+          "back": "校長。例：교장이 모임에서 말했어요.（校長が会で話した。）",
+          "kaisetsu": "kankokugoz-kaisetsu-02.html#kankokugoz0038"
+        },
+        {
+          "n": 2098,
+          "front": "운동장",
+          "ipa": "undongjang（ウンドンジャン）",
+          "back": "運動場。例：학생들이 운동장에서 뛰어요.（生徒が運動場を走る。）",
+          "kaisetsu": "kankokugoz-kaisetsu-02.html#kankokugoz0039"
+        },
+        {
+          "n": 2099,
+          "front": "기숙사",
+          "ipa": "gisuksa（キスクサ）",
+          "back": "寮。例：기숙사는 교실과 가까워요.（寮は教室に近い。）",
+          "kaisetsu": "kankokugoz-kaisetsu-02.html#kankokugoz0040"
+        },
+        {
+          "n": 2100,
+          "front": "급식실",
+          "ipa": "geupsiksil（クプシクシル）",
+          "back": "給食室・食堂。例：점심은 급식실에서 먹어요.（昼は食堂で食べる。）",
+          "kaisetsu": "kankokugoz-kaisetsu-02.html#kankokugoz0041"
+        },
+        {
+          "n": 2101,
+          "front": "성적표",
+          "ipa": "seongjeokpyo（ソンジョクピョ）",
+          "back": "成績表。例：성적표가 집에 왔어요.（成績表が家に届いた。）",
+          "kaisetsu": "kankokugoz-kaisetsu-02.html#kankokugoz0042"
+        },
+        {
+          "n": 2102,
+          "front": "수험표",
+          "ipa": "suheompyo（スホンピョ）",
+          "back": "受験票。例：시험 때 수험표를 가져가세요.（試験には受験票を持っていってください。）",
+          "kaisetsu": "kankokugoz-kaisetsu-02.html#kankokugoz0043"
+        },
+        {
+          "n": 2103,
+          "front": "선택 과목",
+          "ipa": "seontaek gwamok（ソンテク クァモク）",
+          "back": "選択科目。例：음악 선택 과목을 골랐어요.（音楽の選択科目を選んだ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-02.html#kankokugoz0044"
+        },
+        {
+          "n": 2104,
+          "front": "필수 과목",
+          "ipa": "pilsu gwamok（ピルス クァモク）",
+          "back": "必修科目。例：수학은 필수 과목이에요.（数学は必修科目だ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-02.html#kankokugoz0045"
+        },
+        {
+          "n": 2105,
+          "front": "모둠 토론",
+          "ipa": "modum toron（モドゥム トロン）",
+          "back": "グループ討論。例：모둠 토론을 해요.（グループ討論をする。）",
+          "kaisetsu": "kankokugoz-kaisetsu-02.html#kankokugoz0046"
+        },
+        {
+          "n": 2106,
+          "front": "모의시험",
+          "ipa": "moui siheom（モウィ シホム）",
+          "back": "模擬試験。例：다음 주에 모의시험이 있어요.（来週模試がある。）",
+          "kaisetsu": "kankokugoz-kaisetsu-02.html#kankokugoz0047"
+        },
+        {
+          "n": 2107,
+          "front": "기말시험",
+          "ipa": "gimal siheom（キマル シホム）",
+          "back": "期末試験。例：기말시험이 가까워요.（期末試験が近い。）",
+          "kaisetsu": "kankokugoz-kaisetsu-02.html#kankokugoz0048"
+        },
+        {
+          "n": 2108,
+          "front": "학원",
+          "ipa": "hagwon（ハグォン）",
+          "back": "塾・学院。例：주말에 학원에 다녀요.（週末塾に通う。）",
+          "kaisetsu": "kankokugoz-kaisetsu-02.html#kankokugoz0049"
+        },
+        {
+          "n": 2109,
+          "front": "동아리",
+          "ipa": "dongari（トンアリ）",
+          "back": "サークル・部活。例：합창 동아리에 가입했어요.（合唱サークルに入った。）",
+          "kaisetsu": "kankokugoz-kaisetsu-02.html#kankokugoz0050"
+        },
+        {
+          "n": 2110,
+          "front": "학생회",
+          "ipa": "haksaenghoe（ハクセンフェ）",
+          "back": "生徒会・学生会。例：학생회가 행사를 준비해요.（学生会が行事を準備する。）",
+          "kaisetsu": "kankokugoz-kaisetsu-02.html#kankokugoz0051"
+        },
+        {
+          "n": 2111,
+          "front": "교환학생",
+          "ipa": "gyohwan haksaeng（キョファン ハクセン）",
+          "back": "交換留学生。例：일본에서 온 교환학생이에요.（日本から来た交換留学生だ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-02.html#kankokugoz0052"
+        },
+        {
+          "n": 2112,
+          "front": "개학",
+          "ipa": "gaehak（ケハク）",
+          "back": "新学期開始。例：구월 일일에 개학해요.（9月1日に新学期が始まる。）",
+          "kaisetsu": "kankokugoz-kaisetsu-02.html#kankokugoz0053"
+        },
+        {
+          "n": 2113,
+          "front": "겨울방학",
+          "ipa": "gyeoul banghak（キョウル パンハク）",
+          "back": "冬休み。例：겨울방학에 여행하고 싶어요.（冬休みに旅行したい。）",
+          "kaisetsu": "kankokugoz-kaisetsu-02.html#kankokugoz0054"
+        },
+        {
+          "n": 2114,
+          "front": "여름방학",
+          "ipa": "yeoreum banghak（ヨルム パンハク）",
+          "back": "夏休み。例：여름방학은 두 달이에요.（夏休みは2か月だ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-02.html#kankokugoz0055"
+        },
+        {
+          "n": 2115,
+          "front": "버스 정류장",
+          "ipa": "beoseu jeongnyujang（ポス チョンニュジャン）",
+          "back": "バス停。例：버스 정류장이 앞에 있어요.（バス停が前にある。）",
+          "kaisetsu": "kankokugoz-kaisetsu-02.html#kankokugoz0056"
+        },
+        {
+          "n": 2116,
+          "front": "지하철역",
+          "ipa": "jihacheolyeok（チハチョルリョク）",
+          "back": "地下鉄駅。例：지하철역은 여기서 멀지 않아요.（地下鉄駅はここから遠くない。）",
+          "kaisetsu": "kankokugoz-kaisetsu-02.html#kankokugoz0057"
+        },
+        {
+          "n": 2117,
+          "front": "기차표",
+          "ipa": "gichapyo（キチャピョ）",
+          "back": "列車の切符。例：인터넷으로 기차표를 사요.（ネットで列車の切符を買う。）",
+          "kaisetsu": "kankokugoz-kaisetsu-02.html#kankokugoz0058"
+        },
+        {
+          "n": 2118,
+          "front": "항공권",
+          "ipa": "hanggonggwon（ハンゴングォン）",
+          "back": "航空券。例：항공권을 예약했어요.（航空券を予約した。）",
+          "kaisetsu": "kankokugoz-kaisetsu-02.html#kankokugoz0059"
+        },
+        {
+          "n": 2119,
+          "front": "탑승권",
+          "ipa": "tapseunggwon（タプスングォン）",
+          "back": "搭乗券。例：탑승권을 보여 주세요.（搭乗券を見せてください。）",
+          "kaisetsu": "kankokugoz-kaisetsu-02.html#kankokugoz0060"
+        },
+        {
+          "n": 2120,
+          "front": "보안검색",
+          "ipa": "boan geomsaek（ポアン コムセク）",
+          "back": "保安検査。例：보안검색 때 외투를 벗어요.（保安検査では上着を脱ぐ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-03.html#kankokugoz0061"
+        },
+        {
+          "n": 2121,
+          "front": "면세점",
+          "ipa": "myeonsejeom（ミョンセジョム）",
+          "back": "免税店。例：면세점은 이 층에 있어요.（免税店は2階にある。）",
+          "kaisetsu": "kankokugoz-kaisetsu-03.html#kankokugoz0062"
+        },
+        {
+          "n": 2122,
+          "front": "대기실",
+          "ipa": "daegisil（テギシル）",
+          "back": "待合室。例：대기실에서 비행기를 기다려요.（待合室で飛行機を待つ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-03.html#kankokugoz0063"
+        },
+        {
+          "n": 2123,
+          "front": "객차",
+          "ipa": "gaekcha（ケクチャ）",
+          "back": "客車・車両。例：이 객차는 조용해요.（この車両は静かだ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-03.html#kankokugoz0064"
+        },
+        {
+          "n": 2124,
+          "front": "침대칸",
+          "ipa": "chimdaekan（チムデカン）",
+          "back": "寝台車両。例：침대칸을 예약했어요.（寝台を予約した。）",
+          "kaisetsu": "kankokugoz-kaisetsu-03.html#kankokugoz0065"
+        },
+        {
+          "n": 2125,
+          "front": "고속열차",
+          "ipa": "gosok yeolcha（コソク ヨルチャ）",
+          "back": "高速列車。例：고속열차로 두 시간 걸려요.（高速列車で2時間かかる。）",
+          "kaisetsu": "kankokugoz-kaisetsu-03.html#kankokugoz0066"
+        },
+        {
+          "n": 2126,
+          "front": "고속버스",
+          "ipa": "gosok beoseu（コソク ポス）",
+          "back": "高速バス。例：고속버스는 여덟 시에 출발해요.（高速バスは8時に出発する。）",
+          "kaisetsu": "kankokugoz-kaisetsu-03.html#kankokugoz0067"
+        },
+        {
+          "n": 2127,
+          "front": "승객",
+          "ipa": "seunggaek（スンゲク）",
+          "back": "乗客。例：승객은 안전벨트를 매세요.（乗客はシートベルトを締めてください。）",
+          "kaisetsu": "kankokugoz-kaisetsu-03.html#kankokugoz0068"
+        },
+        {
+          "n": 2128,
+          "front": "내비게이션",
+          "ipa": "naebigeisyeon（ネビゲーション）",
+          "back": "ナビゲーション。例：내비게이션으로 길을 찾아요.（ナビで道を探す。）",
+          "kaisetsu": "kankokugoz-kaisetsu-03.html#kankokugoz0069"
+        },
+        {
+          "n": 2129,
+          "front": "표지판",
+          "ipa": "pyojipan（ピョジパン）",
+          "back": "標識・案内板。例：표지판을 보면 길을 잃지 않아요.（標識を見れば迷わない。）",
+          "kaisetsu": "kankokugoz-kaisetsu-03.html#kankokugoz0070"
+        },
+        {
+          "n": 2130,
+          "front": "길이 막히다",
+          "ipa": "giri makhida（キリ マキダ）",
+          "back": "渋滞する。例：길이 막혀서 늦었어요.（渋滞で遅れた。）",
+          "kaisetsu": "kankokugoz-kaisetsu-03.html#kankokugoz0071"
+        },
+        {
+          "n": 2131,
+          "front": "길을 잃다",
+          "ipa": "gireul ilta（キルル イルタ）",
+          "back": "道に迷う。例：산에서 길을 잃었어요.（山で道に迷った。）",
+          "kaisetsu": "kankokugoz-kaisetsu-03.html#kankokugoz0072"
+        },
+        {
+          "n": 2132,
+          "front": "길을 묻다",
+          "ipa": "gireul mutda（キルル ムッタ）",
+          "back": "道を尋ねる。例：경찰에게 길을 물었어요.（警察に道を尋ねた。）",
+          "kaisetsu": "kankokugoz-kaisetsu-03.html#kankokugoz0073"
+        },
+        {
+          "n": 2133,
+          "front": "북동쪽",
+          "ipa": "bukdongjjok（プクトンチョク）",
+          "back": "北東。例：학교는 도시 북동쪽에 있어요.（学校は市の北東にある。）",
+          "kaisetsu": "kankokugoz-kaisetsu-03.html#kankokugoz0074"
+        },
+        {
+          "n": 2134,
+          "front": "북서쪽",
+          "ipa": "bukseojjok（プクソチョク）",
+          "back": "北西。例：바람이 북서쪽에서 불어요.（風が北西から吹く。）",
+          "kaisetsu": "kankokugoz-kaisetsu-03.html#kankokugoz0075"
+        },
+        {
+          "n": 2135,
+          "front": "남동쪽",
+          "ipa": "namdongjjok（ナムドンチョク）",
+          "back": "南東。例：남동쪽에 바다가 있어요.（南東に海がある。）",
+          "kaisetsu": "kankokugoz-kaisetsu-03.html#kankokugoz0076"
+        },
+        {
+          "n": 2136,
+          "front": "남서쪽",
+          "ipa": "namseojjok（ナムソチョク）",
+          "back": "南西。例：남서쪽 지역은 산이 많아요.（南西地域は山が多い。）",
+          "kaisetsu": "kankokugoz-kaisetsu-03.html#kankokugoz0077"
+        },
+        {
+          "n": 2137,
+          "front": "안전벨트",
+          "ipa": "anjeon belteu（アンジョン ベルトゥ）",
+          "back": "シートベルト。例：타면 먼저 안전벨트를 매세요.（乗ったらまずシートベルトを締めてください。）",
+          "kaisetsu": "kankokugoz-kaisetsu-03.html#kankokugoz0078"
+        },
+        {
+          "n": 2138,
+          "front": "안내원",
+          "ipa": "annaewon（アンネウォン）",
+          "back": "ガイド・案内員。例：안내원이 관광지를 소개해요.（ガイドが観光地を紹介する。）",
+          "kaisetsu": "kankokugoz-kaisetsu-03.html#kankokugoz0079"
+        },
+        {
+          "n": 2139,
+          "front": "입장권",
+          "ipa": "ipjanggwon（イプジャングォン）",
+          "back": "入場券。例：입장권이 얼마예요?（入場券はいくらですか。）",
+          "kaisetsu": "kankokugoz-kaisetsu-03.html#kankokugoz0080"
+        },
+        {
+          "n": 2140,
+          "front": "기념품",
+          "ipa": "ginyeompum（キニョムプム）",
+          "back": "記念品・土産。例：기념품을 사서 집에 가요.（土産を買って帰る。）",
+          "kaisetsu": "kankokugoz-kaisetsu-03.html#kankokugoz0081"
+        },
+        {
+          "n": 2141,
+          "front": "엽서",
+          "ipa": "yeopseo（ヨプソ）",
+          "back": "はがき。例：엽서를 한 장 보냈어요.（はがきを1枚送った。）",
+          "kaisetsu": "kankokugoz-kaisetsu-03.html#kankokugoz0082"
+        },
+        {
+          "n": 2142,
+          "front": "출구",
+          "ipa": "chulgu（チュルグ）",
+          "back": "出口。例：출구는 오른쪽에 있어요.（出口は右側にある。）",
+          "kaisetsu": "kankokugoz-kaisetsu-03.html#kankokugoz0083"
+        },
+        {
+          "n": 2143,
+          "front": "환승",
+          "ipa": "hwanseung（ファンスン）",
+          "back": "乗り換え。例：여기서 환승하세요.（ここで乗り換えてください。）",
+          "kaisetsu": "kankokugoz-kaisetsu-03.html#kankokugoz0084"
+        },
+        {
+          "n": 2144,
+          "front": "차림표",
+          "ipa": "charimpyo（チャリンピョ）",
+          "back": "メニュー。例：차림표를 주세요.（メニューをください。）",
+          "kaisetsu": "kankokugoz-kaisetsu-03.html#kankokugoz0085"
+        },
+        {
+          "n": 2145,
+          "front": "포장하다",
+          "ipa": "pojanghada（ポジャンハダ）",
+          "back": "包む・持ち帰る。例：남은 음식은 포장해 주세요.（残りの食べ物は包んでください。）",
+          "kaisetsu": "kankokugoz-kaisetsu-03.html#kankokugoz0086"
+        },
+        {
+          "n": 2146,
+          "front": "배달",
+          "ipa": "baedal（ペダル）",
+          "back": "出前・配達。例：오늘 밤 배달 음식을 시켜요.（今夜出前を頼む。）",
+          "kaisetsu": "kankokugoz-kaisetsu-03.html#kankokugoz0087"
+        },
+        {
+          "n": 2147,
+          "front": "젓가락",
+          "ipa": "jeotgarak（チョッカラク）",
+          "back": "箸。例：젓가락으로 면을 먹어요.（箸で麺を食べる。）",
+          "kaisetsu": "kankokugoz-kaisetsu-03.html#kankokugoz0088"
+        },
+        {
+          "n": 2148,
+          "front": "숟가락",
+          "ipa": "sutgarak（スッカラク）",
+          "back": "スプーン。例：숟가락으로 국을 떠요.（スプーンで汁をすくう。）",
+          "kaisetsu": "kankokugoz-kaisetsu-03.html#kankokugoz0089"
+        },
+        {
+          "n": 2149,
+          "front": "포크",
+          "ipa": "pokeu（ポク）",
+          "back": "フォーク。例：포크를 주세요.（フォークをください。）",
+          "kaisetsu": "kankokugoz-kaisetsu-03.html#kankokugoz0090"
+        },
+        {
+          "n": 2150,
+          "front": "접시",
+          "ipa": "jeopsi（チョプシ）",
+          "back": "皿。例：접시에 과일이 있어요.（皿に果物がある。）",
+          "kaisetsu": "kankokugoz-kaisetsu-04.html#kankokugoz0091"
+        },
+        {
+          "n": 2151,
+          "front": "생수",
+          "ipa": "saengsu（センス）",
+          "back": "ミネラルウォーター。例：생수 한 병을 사요.（ミネラルウォーターを1本買う。）",
+          "kaisetsu": "kankokugoz-kaisetsu-04.html#kankokugoz0092"
+        },
+        {
+          "n": 2152,
+          "front": "탄산음료",
+          "ipa": "tansan eumnyo（タンサン ウムニョ）",
+          "back": "炭酸飲料。例：아이가 탄산음료를 좋아해요.（子どもは炭酸飲料が好きだ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-04.html#kankokugoz0093"
+        },
+        {
+          "n": 2153,
+          "front": "두유",
+          "ipa": "duyu（トゥユ）",
+          "back": "豆乳。例：아침에 두유를 마셔요.（朝豆乳を飲む。）",
+          "kaisetsu": "kankokugoz-kaisetsu-04.html#kankokugoz0094"
+        },
+        {
+          "n": 2154,
+          "front": "녹차",
+          "ipa": "nokcha（ノクチャ）",
+          "back": "緑茶。例：녹차를 좋아해요.（緑茶が好きだ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-04.html#kankokugoz0095"
+        },
+        {
+          "n": 2155,
+          "front": "홍차",
+          "ipa": "hongcha（ホンチャ）",
+          "back": "紅茶。例：홍차에 우유를 넣으면 맛있어요.（紅茶に牛乳を入れるとおいしい。）",
+          "kaisetsu": "kankokugoz-kaisetsu-04.html#kankokugoz0096"
+        },
+        {
+          "n": 2156,
+          "front": "면",
+          "ipa": "myeon（ミョン）",
+          "back": "麺。例：면이 다 익었어요.（麺がゆであがった。）",
+          "kaisetsu": "kankokugoz-kaisetsu-04.html#kankokugoz0097"
+        },
+        {
+          "n": 2157,
+          "front": "만두",
+          "ipa": "mandu（マンドゥ）",
+          "back": "餃子・饅頭。例：엄마가 만두를 빚어요.（母が餃子を包む。）",
+          "kaisetsu": "kankokugoz-kaisetsu-04.html#kankokugoz0098"
+        },
+        {
+          "n": 2158,
+          "front": "찐빵",
+          "ipa": "jjinppang（チンパン）",
+          "back": "蒸しパン。例：찐빵이 부드러워요.（蒸しパンは柔らかい。）",
+          "kaisetsu": "kankokugoz-kaisetsu-04.html#kankokugoz0099"
+        },
+        {
+          "n": 2159,
+          "front": "죽",
+          "ipa": "juk（チュク）",
+          "back": "おかゆ。例：아플 때 죽을 먹어요.（病気のときおかゆを食べる。）",
+          "kaisetsu": "kankokugoz-kaisetsu-04.html#kankokugoz0100"
+        },
+        {
+          "n": 2160,
+          "front": "볶음밥",
+          "ipa": "bokkeumbap（ポックムパプ）",
+          "back": "チャーハン。例：볶음밥에 달걀이 들어 있어요.（チャーハンに卵が入っている。）",
+          "kaisetsu": "kankokugoz-kaisetsu-04.html#kankokugoz0101"
+        },
+        {
+          "n": 2161,
+          "front": "샤부샤부",
+          "ipa": "syabusyabu（シャブシャブ）",
+          "back": "しゃぶしゃぶ。例：겨울에 샤부샤부를 먹어요.（冬にしゃぶしゃぶを食べる。）",
+          "kaisetsu": "kankokugoz-kaisetsu-04.html#kankokugoz0102"
+        },
+        {
+          "n": 2162,
+          "front": "해산물",
+          "ipa": "haesanmul（ヘサンムル）",
+          "back": "海鮮・水産物。例：이 가게 해산물이 신선해요.（この店の海鮮は新鮮だ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-04.html#kankokugoz0103"
+        },
+        {
+          "n": 2163,
+          "front": "후식",
+          "ipa": "husik（フシク）",
+          "back": "デザート。例：식사 후 후식을 먹어요.（食後にデザートを食べる。）",
+          "kaisetsu": "kankokugoz-kaisetsu-04.html#kankokugoz0104"
+        },
+        {
+          "n": 2164,
+          "front": "아이스크림",
+          "ipa": "aiseukeurim（アイスクリム）",
+          "back": "アイスクリーム。例：여름에 아이스크림을 먹어요.（夏にアイスを食べる。）",
+          "kaisetsu": "kankokugoz-kaisetsu-04.html#kankokugoz0105"
+        },
+        {
+          "n": 2165,
+          "front": "입맛",
+          "ipa": "immat（イムマッ）",
+          "back": "味の好み・食欲。例：입맛이 매운 편이에요?（辛い味が好みですか。）",
+          "kaisetsu": "kankokugoz-kaisetsu-04.html#kankokugoz0106"
+        },
+        {
+          "n": 2166,
+          "front": "담백하다",
+          "ipa": "dambaekhada（タムベカダ）",
+          "back": "あっさりしている。例：담백한 음식을 좋아해요.（あっさりした食べ物が好きだ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-04.html#kankokugoz0107"
+        },
+        {
+          "n": 2167,
+          "front": "기름지다",
+          "ipa": "gireumjida（キルムジダ）",
+          "back": "脂っこい。例：이 음식은 너무 기름져요.（この食べ物は脂っこすぎる。）",
+          "kaisetsu": "kankokugoz-kaisetsu-04.html#kankokugoz0108"
+        },
+        {
+          "n": 2168,
+          "front": "양념",
+          "ipa": "yangnyeom（ヤンニョム）",
+          "back": "調味料・味付け。例：양념을 조금만 넣으세요.（調味料は少しだけ入れてください。）",
+          "kaisetsu": "kankokugoz-kaisetsu-04.html#kankokugoz0109"
+        },
+        {
+          "n": 2169,
+          "front": "간장",
+          "ipa": "ganjang（カンジャン）",
+          "back": "醤油。例：간장을 조금 넣으세요.（醤油を少し入れてください。）",
+          "kaisetsu": "kankokugoz-kaisetsu-04.html#kankokugoz0110"
+        },
+        {
+          "n": 2170,
+          "front": "고추",
+          "ipa": "gochu（コチュ）",
+          "back": "唐辛子。例：고추가 매워요.（唐辛子は辛い。）",
+          "kaisetsu": "kankokugoz-kaisetsu-04.html#kankokugoz0111"
+        },
+        {
+          "n": 2171,
+          "front": "김치",
+          "ipa": "gimchi（キムチ）",
+          "back": "キムチ。例：김치는 한국 음식이에요.（キムチは韓国の食べ物だ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-04.html#kankokugoz0112"
+        },
+        {
+          "n": 2172,
+          "front": "감기에 걸리다",
+          "ipa": "gamgie geollida（カムギエ コルリダ）",
+          "back": "風邪をひく。例：감기에 걸려서 집에서 쉬어요.（風邪をひいて家で休む。）",
+          "kaisetsu": "kankokugoz-kaisetsu-04.html#kankokugoz0113"
+        },
+        {
+          "n": 2173,
+          "front": "두통",
+          "ipa": "dutong（トゥトン）",
+          "back": "頭痛。例：두통이 조금 있어요.（少し頭痛がある。）",
+          "kaisetsu": "kankokugoz-kaisetsu-04.html#kankokugoz0114"
+        },
+        {
+          "n": 2174,
+          "front": "콧물",
+          "ipa": "konmul（コンムル）",
+          "back": "鼻水。例：감기에 걸리면 콧물이 나요.（風邪では鼻水が出る。）",
+          "kaisetsu": "kankokugoz-kaisetsu-04.html#kankokugoz0115"
+        },
+        {
+          "n": 2175,
+          "front": "목이 아프다",
+          "ipa": "mogi apeuda（モギ アプダ）",
+          "back": "喉が痛い。例：목이 아파요.（喉が痛い。）",
+          "kaisetsu": "kankokugoz-kaisetsu-04.html#kankokugoz0116"
+        },
+        {
+          "n": 2176,
+          "front": "배가 아프다",
+          "ipa": "baega apeuda（ペガ アプダ）",
+          "back": "腹が痛い。例：많이 먹으면 배가 아파요.（食べ過ぎると腹が痛くなる。）",
+          "kaisetsu": "kankokugoz-kaisetsu-04.html#kankokugoz0117"
+        },
+        {
+          "n": 2177,
+          "front": "이가 아프다",
+          "ipa": "iga apeuda（イガ アプダ）",
+          "back": "歯が痛い。例：이가 아프면 치과에 가요.（歯が痛ければ歯科へ行く。）",
+          "kaisetsu": "kankokugoz-kaisetsu-04.html#kankokugoz0118"
+        },
+        {
+          "n": 2178,
+          "front": "상처",
+          "ipa": "sangcheo（サンチョ）",
+          "back": "傷。例：상처를 깨끗이 하세요.（傷を清潔にしてください。）",
+          "kaisetsu": "kankokugoz-kaisetsu-04.html#kankokugoz0119"
+        },
+        {
+          "n": 2179,
+          "front": "피가 나다",
+          "ipa": "piga nada（ピガ ナダ）",
+          "back": "出血する。例：상처에서 피가 나요.（傷から血が出る。）",
+          "kaisetsu": "kankokugoz-kaisetsu-04.html#kankokugoz0120"
+        },
+        {
+          "n": 2180,
+          "front": "골절",
+          "ipa": "goljeol（コルジョル）",
+          "back": "骨折。例：넘어져서 골절됐어요.（転んで骨折した。）",
+          "kaisetsu": "kankokugoz-kaisetsu-05.html#kankokugoz0121"
+        },
+        {
+          "n": 2181,
+          "front": "삐다",
+          "ipa": "ppida（ピダ）",
+          "back": "捻挫する。例：뛰다가 발을 삐었어요.（走っていて足を捻挫した。）",
+          "kaisetsu": "kankokugoz-kaisetsu-05.html#kankokugoz0122"
+        },
+        {
+          "n": 2182,
+          "front": "알레르기",
+          "ipa": "allereugi（アレルギ）",
+          "back": "アレルギー。例：꽃가루 알레르기가 있어요.（花粉アレルギーがある。）",
+          "kaisetsu": "kankokugoz-kaisetsu-05.html#kankokugoz0123"
+        },
+        {
+          "n": 2183,
+          "front": "증상",
+          "ipa": "jeungsang（チュンサン）",
+          "back": "症状。例：증상을 말씀해 주세요.（症状を話してください。）",
+          "kaisetsu": "kankokugoz-kaisetsu-05.html#kankokugoz0124"
+        },
+        {
+          "n": 2184,
+          "front": "처방전",
+          "ipa": "cheobangjeon（チョバンジョン）",
+          "back": "処方箋。例：의사가 처방전을 줬어요.（医者が処方箋をくれた。）",
+          "kaisetsu": "kankokugoz-kaisetsu-05.html#kankokugoz0125"
+        },
+        {
+          "n": 2185,
+          "front": "알약",
+          "ipa": "aryak（アリャク）",
+          "back": "錠剤。例：하루에 세 번 알약을 먹어요.（1日3回錠剤を飲む。）",
+          "kaisetsu": "kankokugoz-kaisetsu-05.html#kankokugoz0126"
+        },
+        {
+          "n": 2186,
+          "front": "체온계",
+          "ipa": "cheongye（チェオンギェ）",
+          "back": "体温計。例：체온계로 열을 재요.（体温計で熱を測る。）",
+          "kaisetsu": "kankokugoz-kaisetsu-05.html#kankokugoz0127"
+        },
+        {
+          "n": 2187,
+          "front": "혈압",
+          "ipa": "hyeorap（ヒョラプ）",
+          "back": "血圧。例：혈압이 조금 높아요.（血圧が少し高い。）",
+          "kaisetsu": "kankokugoz-kaisetsu-05.html#kankokugoz0128"
+        },
+        {
+          "n": 2188,
+          "front": "심장 박동",
+          "ipa": "simjang bakdong（シムジャン パクトン）",
+          "back": "心拍。例：운동 후 심장 박동이 빨라요.（運動後心拍が速い。）",
+          "kaisetsu": "kankokugoz-kaisetsu-05.html#kankokugoz0129"
+        },
+        {
+          "n": 2189,
+          "front": "불면증",
+          "ipa": "bulmyeonjeung（プルミョンジュン）",
+          "back": "不眠症。例：스트레스가 크면 불면증이 생겨요.（ストレスが大きいと不眠になる。）",
+          "kaisetsu": "kankokugoz-kaisetsu-05.html#kankokugoz0130"
+        },
+        {
+          "n": 2190,
+          "front": "식욕",
+          "ipa": "sigyok（シギョク）",
+          "back": "食欲。例：오늘 식욕이 없어요.（今日は食欲がない。）",
+          "kaisetsu": "kankokugoz-kaisetsu-05.html#kankokugoz0131"
+        },
+        {
+          "n": 2191,
+          "front": "헬스",
+          "ipa": "helseu（ヘルス）",
+          "back": "フィットネス。例：매주 헬스를 해요.（毎週ジムで運動する。）",
+          "kaisetsu": "kankokugoz-kaisetsu-05.html#kankokugoz0132"
+        },
+        {
+          "n": 2192,
+          "front": "요가",
+          "ipa": "yoga（ヨガ）",
+          "back": "ヨガ。例：요가는 몸을 편하게 해요.（ヨガは体を楽にする。）",
+          "kaisetsu": "kankokugoz-kaisetsu-05.html#kankokugoz0133"
+        },
+        {
+          "n": 2193,
+          "front": "수영장",
+          "ipa": "suyeongjang（スヨンジャン）",
+          "back": "プール。例：수영장에 사람이 많아요.（プールに人が多い。）",
+          "kaisetsu": "kankokugoz-kaisetsu-05.html#kankokugoz0134"
+        },
+        {
+          "n": 2194,
+          "front": "체육관",
+          "ipa": "cheyukgwan（チェユククァン）",
+          "back": "体育館。例：경기는 체육관에서 열려요.（試合は体育館で行われる。）",
+          "kaisetsu": "kankokugoz-kaisetsu-05.html#kankokugoz0135"
+        },
+        {
+          "n": 2195,
+          "front": "축구장",
+          "ipa": "chukgujang（チュククジャン）",
+          "back": "サッカー場。例：축구장이 넓어요.（サッカー場は広い。）",
+          "kaisetsu": "kankokugoz-kaisetsu-05.html#kankokugoz0136"
+        },
+        {
+          "n": 2196,
+          "front": "농구장",
+          "ipa": "nonggujang（ノングジャン）",
+          "back": "バスケットボールコート。例：농구장에서 농구를 해요.（コートで球技をする。）",
+          "kaisetsu": "kankokugoz-kaisetsu-05.html#kankokugoz0137"
+        },
+        {
+          "n": 2197,
+          "front": "테니스",
+          "ipa": "teniseu（テニス）",
+          "back": "テニス。例：주말에 테니스를 쳐요.（週末テニスをする。）",
+          "kaisetsu": "kankokugoz-kaisetsu-05.html#kankokugoz0138"
+        },
+        {
+          "n": 2198,
+          "front": "배드민턴",
+          "ipa": "baedeuminteon（ペドゥミントン）",
+          "back": "バドミントン。例：배드민턴을 잘 쳐요.（バドミントンが上手だ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-05.html#kankokugoz0139"
+        },
+        {
+          "n": 2199,
+          "front": "탁구",
+          "ipa": "takgu（タック）",
+          "back": "卓球。例：탁구는 빠른 운동이에요.（卓球は速い運動だ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-05.html#kankokugoz0140"
+        },
+        {
+          "n": 2200,
+          "front": "배구",
+          "ipa": "baegu（ペグ）",
+          "back": "バレーボール。例：배구 경기가 재미있어요.（バレーの試合は面白い。）",
+          "kaisetsu": "kankokugoz-kaisetsu-05.html#kankokugoz0141"
+        },
+        {
+          "n": 2201,
+          "front": "스키",
+          "ipa": "seuki（スキ）",
+          "back": "スキー。例：겨울에 스키를 타요.（冬にスキーをする。）",
+          "kaisetsu": "kankokugoz-kaisetsu-05.html#kankokugoz0142"
+        },
+        {
+          "n": 2202,
+          "front": "등산",
+          "ipa": "deungsan（トゥンサン）",
+          "back": "登山。例：등산할 때 안전에 주의하세요.（登山では安全に注意してください。）",
+          "kaisetsu": "kankokugoz-kaisetsu-05.html#kankokugoz0143"
+        },
+        {
+          "n": 2203,
+          "front": "캠핑",
+          "ipa": "kaemping（ケンピン）",
+          "back": "キャンプ。例：호숫가에서 캠핑했어요.（湖のそばでキャンプした。）",
+          "kaisetsu": "kankokugoz-kaisetsu-05.html#kankokugoz0144"
+        },
+        {
+          "n": 2204,
+          "front": "가격표",
+          "ipa": "gagyeokpyo（カギョクピョ）",
+          "back": "値札。例：가격표에 오만 원이라고 써 있어요.（値札に5万ウォンとある。）",
+          "kaisetsu": "kankokugoz-kaisetsu-05.html#kankokugoz0145"
+        },
+        {
+          "n": 2205,
+          "front": "할인하다",
+          "ipa": "harinhada（ハリナダ）",
+          "back": "割引する。例：이 옷을 할인해요.（この服を割引している。）",
+          "kaisetsu": "kankokugoz-kaisetsu-05.html#kankokugoz0146"
+        },
+        {
+          "n": 2206,
+          "front": "회원 카드",
+          "ipa": "hoewon kadeu（フェウォン カドゥ）",
+          "back": "会員カード。例：회원 카드로 포인트를 쌓아요.（会員カードでポイントをためる。）",
+          "kaisetsu": "kankokugoz-kaisetsu-05.html#kankokugoz0147"
+        },
+        {
+          "n": 2207,
+          "front": "포인트",
+          "ipa": "pointeu（ポイントゥ）",
+          "back": "ポイント。例：포인트로 선물을 바꿔요.（ポイントを景品と交換する。）",
+          "kaisetsu": "kankokugoz-kaisetsu-05.html#kankokugoz0148"
+        },
+        {
+          "n": 2208,
+          "front": "현금",
+          "ipa": "hyeongeum（ヒョンクム）",
+          "back": "現金。例：현금만 가져왔어요.（現金だけ持ってきた。）",
+          "kaisetsu": "kankokugoz-kaisetsu-05.html#kankokugoz0149"
+        },
+        {
+          "n": 2209,
+          "front": "은행 카드",
+          "ipa": "eunhaeng kadeu（ウネン カドゥ）",
+          "back": "銀行カード。例：은행 카드로 결제해요.（銀行カードで決済する。）",
+          "kaisetsu": "kankokugoz-kaisetsu-05.html#kankokugoz0150"
+        },
+        {
+          "n": 2210,
+          "front": "결제하다",
+          "ipa": "gyeoljehada（キョルジェハダ）",
+          "back": "決済する。例：여기서 결제하세요.（ここで決済してください。）",
+          "kaisetsu": "kankokugoz-kaisetsu-06.html#kankokugoz0151"
+        },
+        {
+          "n": 2211,
+          "front": "거스름돈",
+          "ipa": "geoseureumdon（コスルムドン）",
+          "back": "お釣り。例：거스름돈을 받으세요.（お釣りを受け取ってください。）",
+          "kaisetsu": "kankokugoz-kaisetsu-06.html#kankokugoz0152"
+        },
+        {
+          "n": 2212,
+          "front": "교환하다",
+          "ipa": "gyohwanhada（キョファナダ）",
+          "back": "交換する。例：일주일 안에 교환할 수 있어요.（1週間以内に交換できる。）",
+          "kaisetsu": "kankokugoz-kaisetsu-06.html#kankokugoz0153"
+        },
+        {
+          "n": 2213,
+          "front": "보증 기간",
+          "ipa": "bojeung gigan（ポジュン キガン）",
+          "back": "保証期間。例：보증 기간은 일 년이에요.（保証期間は1年だ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-06.html#kankokugoz0154"
+        },
+        {
+          "n": 2214,
+          "front": "디자인",
+          "ipa": "dijain（デザイン）",
+          "back": "デザイン。例：이 디자인이 유행해요.（このデザインが流行している。）",
+          "kaisetsu": "kankokugoz-kaisetsu-06.html#kankokugoz0155"
+        },
+        {
+          "n": 2215,
+          "front": "입어 보다",
+          "ipa": "ibeo boda（イボ ポダ）",
+          "back": "試着する。例：입어 봐도 돼요?（試着してもいいですか。）",
+          "kaisetsu": "kankokugoz-kaisetsu-06.html#kankokugoz0156"
+        },
+        {
+          "n": 2216,
+          "front": "몸에 맞다",
+          "ipa": "mome matda（モメ マッタ）",
+          "back": "体に合う。例：이 외투가 몸에 맞아요.（この上着は体に合う。）",
+          "kaisetsu": "kankokugoz-kaisetsu-06.html#kankokugoz0157"
+        },
+        {
+          "n": 2217,
+          "front": "넉넉하다",
+          "ipa": "neongneokhada（ノンノカダ）",
+          "back": "ゆったりしている。例：넉넉한 옷이 편해요.（ゆったりした服が楽だ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-06.html#kankokugoz0158"
+        },
+        {
+          "n": 2218,
+          "front": "신제품",
+          "ipa": "sinjepum（シンジェプム）",
+          "back": "新製品。例：신제품 휴대전화가 나왔어요.（新製品の携帯が出た。）",
+          "kaisetsu": "kankokugoz-kaisetsu-06.html#kankokugoz0159"
+        },
+        {
+          "n": 2219,
+          "front": "유행하다",
+          "ipa": "yuhaenghada（ユヘンハダ）",
+          "back": "流行する。例：이 색이 유행해요.（この色が流行している。）",
+          "kaisetsu": "kankokugoz-kaisetsu-06.html#kankokugoz0160"
+        },
+        {
+          "n": 2220,
+          "front": "전문점",
+          "ipa": "jeonmunjeom（チョンムンジョム）",
+          "back": "専門店。例：전문점은 삼 층에 있어요.（専門店は3階にある。）",
+          "kaisetsu": "kankokugoz-kaisetsu-06.html#kankokugoz0161"
+        },
+        {
+          "n": 2221,
+          "front": "쇼핑몰",
+          "ipa": "syopingmol（ショピンモル）",
+          "back": "ショッピングモール。例：쇼핑몰은 주말에 붐벼요.（ショッピングモールは週末混む。）",
+          "kaisetsu": "kankokugoz-kaisetsu-06.html#kankokugoz0162"
+        },
+        {
+          "n": 2222,
+          "front": "백화점",
+          "ipa": "baekhwajeom（ペックァジョム）",
+          "back": "百貨店。例：백화점은 시내에 있어요.（百貨店は市内にある。）",
+          "kaisetsu": "kankokugoz-kaisetsu-06.html#kankokugoz0163"
+        },
+        {
+          "n": 2223,
+          "front": "계산대",
+          "ipa": "gyesandae（キェサンデ）",
+          "back": "レジ。例：계산대 앞에 줄을 서요.（レジの前に並ぶ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-06.html#kankokugoz0164"
+        },
+        {
+          "n": 2224,
+          "front": "쇼핑 카트",
+          "ipa": "syoping kateu（ショピン カトゥ）",
+          "back": "ショッピングカート。例：쇼핑 카트를 밀고 다녀요.（カートを押して回る。）",
+          "kaisetsu": "kankokugoz-kaisetsu-06.html#kankokugoz0165"
+        },
+        {
+          "n": 2225,
+          "front": "쇼핑백",
+          "ipa": "syopingbaek（ショピンペク）",
+          "back": "買い物袋。例：쇼핑백이 필요하세요?（買い物袋は要りますか。）",
+          "kaisetsu": "kankokugoz-kaisetsu-06.html#kankokugoz0166"
+        },
+        {
+          "n": 2226,
+          "front": "진열대",
+          "ipa": "jinyeoldae（チニョルデ）",
+          "back": "陳列棚。例：진열대에 책이 가득해요.（棚に本がいっぱいだ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-06.html#kankokugoz0167"
+        },
+        {
+          "n": 2227,
+          "front": "면접관",
+          "ipa": "myeonjeopgwan（ミョンジョプクァン）",
+          "back": "面接官。例：면접관이 세 가지를 물었어요.（面接官が3つ尋ねた。）",
+          "kaisetsu": "kankokugoz-kaisetsu-06.html#kankokugoz0168"
+        },
+        {
+          "n": 2228,
+          "front": "급여",
+          "ipa": "geubyeo（クビョ）",
+          "back": "給与。例：급여는 매달 나와요.（給与は毎月出る。）",
+          "kaisetsu": "kankokugoz-kaisetsu-06.html#kankokugoz0169"
+        },
+        {
+          "n": 2229,
+          "front": "복리후생",
+          "ipa": "bongni huseng（ポンニ フセン）",
+          "back": "福利厚生。例：회사 복리후생이 좋아요.（会社の福利厚生が良い。）",
+          "kaisetsu": "kankokugoz-kaisetsu-06.html#kankokugoz0170"
+        },
+        {
+          "n": 2230,
+          "front": "연말 상여",
+          "ipa": "yeonmal sangyeo（ヨンマル サンニョ）",
+          "back": "年末賞与。例：연말 상여는 다음 달에 나와요.（年末賞与は来月出る。）",
+          "kaisetsu": "kankokugoz-kaisetsu-06.html#kankokugoz0171"
+        },
+        {
+          "n": 2231,
+          "front": "사회보험",
+          "ipa": "sahoe boheom（サフェ ポホム）",
+          "back": "社会保険。例：회사가 사회보험을 내요.（会社が社会保険を払う。）",
+          "kaisetsu": "kankokugoz-kaisetsu-06.html#kankokugoz0172"
+        },
+        {
+          "n": 2232,
+          "front": "수습 기간",
+          "ipa": "suseup gigan（ススプ キガン）",
+          "back": "試用期間。例：수습 기간은 석 달이에요.（試用期間は3か月だ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-06.html#kankokugoz0173"
+        },
+        {
+          "n": 2233,
+          "front": "정규직",
+          "ipa": "jeonggyujik（チョンギュジク）",
+          "back": "正規職。例：다음 달에 정규직이 돼요.（来月正規職になる。）",
+          "kaisetsu": "kankokugoz-kaisetsu-06.html#kankokugoz0174"
+        },
+        {
+          "n": 2234,
+          "front": "승진하다",
+          "ipa": "seungjinhada（スンジナダ）",
+          "back": "昇進する。例：작년에 승진했어요.（去年昇進した。）",
+          "kaisetsu": "kankokugoz-kaisetsu-06.html#kankokugoz0175"
+        },
+        {
+          "n": 2235,
+          "front": "월급 인상",
+          "ipa": "wolgeup insang（ウォルグプ インサン）",
+          "back": "昇給。例：열심히 하면 월급 인상이 가능해요.（頑張れば昇給が可能だ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-06.html#kankokugoz0176"
+        },
+        {
+          "n": 2236,
+          "front": "정리해고",
+          "ipa": "jeongni haego（チョンニ ヘゴ）",
+          "back": "整理解雇。例：회사가 정리해고를 계획해요.（会社が人員削減を計画する。）",
+          "kaisetsu": "kankokugoz-kaisetsu-06.html#kankokugoz0177"
+        },
+        {
+          "n": 2237,
+          "front": "주식",
+          "ipa": "jusik（チュシク）",
+          "back": "株式。例：주식 가격이 올랐어요.（株価が上がった。）",
+          "kaisetsu": "kankokugoz-kaisetsu-06.html#kankokugoz0178"
+        },
+        {
+          "n": 2238,
+          "front": "펀드",
+          "ipa": "peondeu（ポンドゥ）",
+          "back": "投資信託。例：펀드를 샀어요.（投資信託を買った。）",
+          "kaisetsu": "kankokugoz-kaisetsu-06.html#kankokugoz0179"
+        },
+        {
+          "n": 2239,
+          "front": "재테크",
+          "ipa": "jaeteke（チェテク）",
+          "back": "資産運用。例：재테크는 위험에 주의해야 해요.（資産運用はリスクに注意すべきだ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-06.html#kankokugoz0180"
+        },
+        {
+          "n": 2240,
+          "front": "예금",
+          "ipa": "yegeum（イェグム）",
+          "back": "預金。例：예금은 은행에 있어요.（預金は銀行にある。）",
+          "kaisetsu": "kankokugoz-kaisetsu-07.html#kankokugoz0181"
+        },
+        {
+          "n": 2241,
+          "front": "인출하다",
+          "ipa": "inchulhada（インチュラダ）",
+          "back": "引き出す。例：현금자동입출금기에서 인출해요.（ATMで引き出す。）",
+          "kaisetsu": "kankokugoz-kaisetsu-07.html#kankokugoz0182"
+        },
+        {
+          "n": 2242,
+          "front": "송금하다",
+          "ipa": "songgeumhada（ソングマダ）",
+          "back": "送金する。例：휴대전화로 송금해요.（携帯で送金する。）",
+          "kaisetsu": "kankokugoz-kaisetsu-07.html#kankokugoz0183"
+        },
+        {
+          "n": 2243,
+          "front": "상환하다",
+          "ipa": "sanghwanhada（サンファナダ）",
+          "back": "返済する。例：매달 제때 상환해요.（毎月期限どおり返済する。）",
+          "kaisetsu": "kankokugoz-kaisetsu-07.html#kankokugoz0184"
+        },
+        {
+          "n": 2244,
+          "front": "뉴스 보도",
+          "ipa": "nyuseu bodo（ニュス ポド）",
+          "back": "ニュース報道。例：뉴스 보도가 이 일을 전했어요.（ニュース報道がこの件を伝えた。）",
+          "kaisetsu": "kankokugoz-kaisetsu-07.html#kankokugoz0185"
+        },
+        {
+          "n": 2245,
+          "front": "텔레비전 프로그램",
+          "ipa": "tellebijeon peurogeuraem（テレベジョン プログラム）",
+          "back": "テレビ番組。例：이 텔레비전 프로그램이 재미있어요.（このテレビ番組は面白い。）",
+          "kaisetsu": "kankokugoz-kaisetsu-07.html#kankokugoz0186"
+        },
+        {
+          "n": 2246,
+          "front": "방송",
+          "ipa": "bangsong（パンソン）",
+          "back": "放送。例：아침에 방송을 들어요.（朝放送を聞く。）",
+          "kaisetsu": "kankokugoz-kaisetsu-07.html#kankokugoz0187"
+        },
+        {
+          "n": 2247,
+          "front": "온라인 강의",
+          "ipa": "onrain gangeui（オンライン カンウィ）",
+          "back": "オンライン講座。例：온라인 강의는 다시 볼 수 있어요.（オンライン講座は見直せる。）",
+          "kaisetsu": "kankokugoz-kaisetsu-07.html#kankokugoz0188"
+        },
+        {
+          "n": 2248,
+          "front": "화상 회의",
+          "ipa": "hwasang hoeui（ファサン フェウィ）",
+          "back": "ビデオ会議。例：화상 회의는 시간을 아껴요.（ビデオ会議は時間を節約する。）",
+          "kaisetsu": "kankokugoz-kaisetsu-07.html#kankokugoz0189"
+        },
+        {
+          "n": 2249,
+          "front": "영상 통화",
+          "ipa": "yeongsang tonghwa（ヨンサン トンファ）",
+          "back": "ビデオ通話。例：가족과 영상 통화를 해요.（家族とビデオ通話する。）",
+          "kaisetsu": "kankokugoz-kaisetsu-07.html#kankokugoz0190"
+        },
+        {
+          "n": 2250,
+          "front": "스마트폰",
+          "ipa": "seumateupon（スマトゥポン）",
+          "back": "スマートフォン。例：스마트폰 기능이 많아요.（スマホは機能が多い。）",
+          "kaisetsu": "kankokugoz-kaisetsu-07.html#kankokugoz0191"
+        },
+        {
+          "n": 2251,
+          "front": "태블릿",
+          "ipa": "taebeullit（テブルリット）",
+          "back": "タブレット。例：태블릿으로 책을 읽어요.（タブレットで本を読む。）",
+          "kaisetsu": "kankokugoz-kaisetsu-07.html#kankokugoz0192"
+        },
+        {
+          "n": 2252,
+          "front": "프린터",
+          "ipa": "peurinteo（プリント）",
+          "back": "プリンター。例：프린터에 종이가 없어요.（プリンターに紙がない。）",
+          "kaisetsu": "kankokugoz-kaisetsu-07.html#kankokugoz0193"
+        },
+        {
+          "n": 2253,
+          "front": "충전기",
+          "ipa": "chungjeongi（チュンジョンギ）",
+          "back": "充電器。例：충전기를 집에 두고 왔어요.（充電器を家に置いてきた。）",
+          "kaisetsu": "kankokugoz-kaisetsu-07.html#kankokugoz0194"
+        },
+        {
+          "n": 2254,
+          "front": "무선 인터넷",
+          "ipa": "museon inteonet（ムソン インターネット）",
+          "back": "無線インターネット。例：무선 인터넷 신호가 좋아요.（Wi-Fiの信号が良い。）",
+          "kaisetsu": "kankokugoz-kaisetsu-07.html#kankokugoz0195"
+        },
+        {
+          "n": 2255,
+          "front": "첨부 파일",
+          "ipa": "cheombu pail（チョムブ パイル）",
+          "back": "添付ファイル。例：첨부 파일은 사진이에요.（添付ファイルは写真だ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-07.html#kankokugoz0196"
+        },
+        {
+          "n": 2256,
+          "front": "내려받다",
+          "ipa": "naeryeobatda（ネリョバッタ）",
+          "back": "ダウンロードする。例：이 파일을 내려받으세요.（このファイルをダウンロードしてください。）",
+          "kaisetsu": "kankokugoz-kaisetsu-07.html#kankokugoz0197"
+        },
+        {
+          "n": 2257,
+          "front": "올리다",
+          "ipa": "ollida（オルリダ）",
+          "back": "上げる・アップロードする。例：사진을 인터넷에 올려요.（写真をネットに上げる。）",
+          "kaisetsu": "kankokugoz-kaisetsu-07.html#kankokugoz0198"
+        },
+        {
+          "n": 2258,
+          "front": "폴더",
+          "ipa": "poldeo（ポルド）",
+          "back": "フォルダー。例：파일은 폴더 안에 있어요.（ファイルはフォルダーの中にある。）",
+          "kaisetsu": "kankokugoz-kaisetsu-07.html#kankokugoz0199"
+        },
+        {
+          "n": 2259,
+          "front": "계정",
+          "ipa": "gyejeong（キェジョン）",
+          "back": "アカウント。例：계정을 기억하세요.（アカウントを覚えてください。）",
+          "kaisetsu": "kankokugoz-kaisetsu-07.html#kankokugoz0200"
+        },
+        {
+          "n": 2260,
+          "front": "로그인",
+          "ipa": "rogeuin（ログイ）",
+          "back": "ログイン。例：로그인해야 볼 수 있어요.（ログインしないと見られない。）",
+          "kaisetsu": "kankokugoz-kaisetsu-07.html#kankokugoz0201"
+        },
+        {
+          "n": 2261,
+          "front": "가입하다",
+          "ipa": "gaiphada（カイパダ）",
+          "back": "登録・加入する。例：먼저 가입하고 사용하세요.（まず登録して使ってください。）",
+          "kaisetsu": "kankokugoz-kaisetsu-07.html#kankokugoz0202"
+        },
+        {
+          "n": 2262,
+          "front": "사기",
+          "ipa": "sagi（サギ）",
+          "back": "詐欺。例：인터넷 사기를 조심하세요.（ネット詐欺に気をつけてください。）",
+          "kaisetsu": "kankokugoz-kaisetsu-07.html#kankokugoz0203"
+        },
+        {
+          "n": 2263,
+          "front": "맑은 날",
+          "ipa": "malgeun nal（マルグン ナル）",
+          "back": "晴れた日。例：내일은 맑은 날이에요.（明日は晴れだ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-07.html#kankokugoz0204"
+        },
+        {
+          "n": 2264,
+          "front": "흐린 날",
+          "ipa": "heurin nal（フリン ナル）",
+          "back": "曇りの日。例：흐린 날은 덥지 않아요.（曇りの日は暑くない。）",
+          "kaisetsu": "kankokugoz-kaisetsu-07.html#kankokugoz0205"
+        },
+        {
+          "n": 2265,
+          "front": "구름이 많다",
+          "ipa": "gureumi manta（クルミ マンタ）",
+          "back": "雲が多い。例：오늘은 구름이 많아요.（今日は雲が多い。）",
+          "kaisetsu": "kankokugoz-kaisetsu-07.html#kankokugoz0206"
+        },
+        {
+          "n": 2266,
+          "front": "가랑비",
+          "ipa": "garangbi（カランビ）",
+          "back": "小雨。例：밖에 가랑비가 와요.（外は小雨だ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-07.html#kankokugoz0207"
+        },
+        {
+          "n": 2267,
+          "front": "폭우",
+          "ipa": "pogu（ポグ）",
+          "back": "豪雨。例：폭우 경보가 나왔어요.（豪雨警報が出た。）",
+          "kaisetsu": "kankokugoz-kaisetsu-07.html#kankokugoz0208"
+        },
+        {
+          "n": 2268,
+          "front": "소나기",
+          "ipa": "sonagi（ソナギ）",
+          "back": "にわか雨。例：오후에 소나기가 와요.（午後ににわか雨が降る。）",
+          "kaisetsu": "kankokugoz-kaisetsu-07.html#kankokugoz0209"
+        },
+        {
+          "n": 2269,
+          "front": "눈송이",
+          "ipa": "nunsongi（ヌンソンイ）",
+          "back": "雪片。例：눈송이가 떨어져요.（雪片が落ちる。）",
+          "kaisetsu": "kankokugoz-kaisetsu-07.html#kankokugoz0210"
+        },
+        {
+          "n": 2270,
+          "front": "미세먼지",
+          "ipa": "misemeonji（ミセモンジ）",
+          "back": "微細粉塵・PM2.5。例：미세먼지가 많은 날은 외출을 줄여요.（粉塵が多い日は外出を減らす。）",
+          "kaisetsu": "kankokugoz-kaisetsu-08.html#kankokugoz0211"
+        },
+        {
+          "n": 2271,
+          "front": "태풍",
+          "ipa": "taepung（テプン）",
+          "back": "台風。例：태풍이 내일 상륙해요.（台風は明日上陸する。）",
+          "kaisetsu": "kankokugoz-kaisetsu-08.html#kankokugoz0212"
+        },
+        {
+          "n": 2272,
+          "front": "분리수거",
+          "ipa": "bullisugeo（プルリスゴ）",
+          "back": "分別収集。例：분리수거가 중요해요.（分別収集は重要だ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-08.html#kankokugoz0213"
+        },
+        {
+          "n": 2273,
+          "front": "절전",
+          "ipa": "jeoljeon（チョルジョン）",
+          "back": "節電。例：절전 전등이 전기를 아껴요.（節電電球は電気を節約する。）",
+          "kaisetsu": "kankokugoz-kaisetsu-08.html#kankokugoz0214"
+        },
+        {
+          "n": 2274,
+          "front": "저탄소",
+          "ipa": "jeotanso（チョタンソ）",
+          "back": "低炭素。例：저탄소 생활을 권장해요.（低炭素な生活を推奨する。）",
+          "kaisetsu": "kankokugoz-kaisetsu-08.html#kankokugoz0215"
+        },
+        {
+          "n": 2275,
+          "front": "해수면",
+          "ipa": "haesumyeon（ヘスミョン）",
+          "back": "海面。例：해수면이 오르고 있어요.（海面が上昇している。）",
+          "kaisetsu": "kankokugoz-kaisetsu-08.html#kankokugoz0216"
+        },
+        {
+          "n": 2276,
+          "front": "방재",
+          "ipa": "bangjae（パンジェ）",
+          "back": "防災。例：학교에서 방재 훈련을 해요.（学校で防災訓練をする。）",
+          "kaisetsu": "kankokugoz-kaisetsu-08.html#kankokugoz0217"
+        },
+        {
+          "n": 2277,
+          "front": "화가 나다",
+          "ipa": "hwaga nada（ファガ ナダ）",
+          "back": "怒る。例：그는 화가 났어요.（彼は怒った。）",
+          "kaisetsu": "kankokugoz-kaisetsu-08.html#kankokugoz0218"
+        },
+        {
+          "n": 2278,
+          "front": "편안하다",
+          "ipa": "pyeonanhada（ピョナナダ）",
+          "back": "편안하다。例：주말에 편안히 쉬어요.（週末ゆっくり休む。）",
+          "kaisetsu": "kankokugoz-kaisetsu-08.html#kankokugoz0219"
+        },
+        {
+          "n": 2279,
+          "front": "깜짝 놀라다",
+          "ipa": "kkamjjak nollada（カムチャク ノルラダ）",
+          "back": "びっくりする。例：소리에 깜짝 놀랐어요.（音にびっくりした。）",
+          "kaisetsu": "kankokugoz-kaisetsu-08.html#kankokugoz0220"
+        },
+        {
+          "n": 2280,
+          "front": "감동하다",
+          "ipa": "gamdonghada（カムドンハダ）",
+          "back": "感動する。例：이 이야기에 감동했어요.（この話に感動した。）",
+          "kaisetsu": "kankokugoz-kaisetsu-08.html#kankokugoz0221"
+        },
+        {
+          "n": 2281,
+          "front": "어색하다",
+          "ipa": "eosaekhada（オセカダ）",
+          "back": "気まずい。例：분위기가 조금 어색해요.（雰囲気が少し気まずい。）",
+          "kaisetsu": "kankokugoz-kaisetsu-08.html#kankokugoz0222"
+        },
+        {
+          "n": 2282,
+          "front": "외롭다",
+          "ipa": "oeropda（ウェロプタ）",
+          "back": "寂しい・孤独だ。例：혼자 살면 가끔 외로워요.（一人暮らしは時々寂しい。）",
+          "kaisetsu": "kankokugoz-kaisetsu-08.html#kankokugoz0223"
+        },
+        {
+          "n": 2283,
+          "front": "쓸쓸하다",
+          "ipa": "sseulsseulhada（スルスルハダ）",
+          "back": "物寂しい。例：밤에 쓸쓸해요.（夜物寂しい。）",
+          "kaisetsu": "kankokugoz-kaisetsu-08.html#kankokugoz0224"
+        },
+        {
+          "n": 2284,
+          "front": "기대하다",
+          "ipa": "gidaehada（キデハダ）",
+          "back": "期待する。例：답장을 기대해요.（返信を期待している。）",
+          "kaisetsu": "kankokugoz-kaisetsu-08.html#kankokugoz0225"
+        },
+        {
+          "n": 2285,
+          "front": "덤벙대다",
+          "ipa": "deombeongdaeda（トムボンデダ）",
+          "back": "そそっかしい。例：덤벙대면 실수해요.（そそっかしいと間違える。）",
+          "kaisetsu": "kankokugoz-kaisetsu-08.html#kankokugoz0226"
+        },
+        {
+          "n": 2286,
+          "front": "꼼꼼하다",
+          "ipa": "kkomkkomhada（コムコマダ）",
+          "back": "細かい・丁寧だ。例：일을 꼼꼼히 해요.（仕事を丁寧にする。）",
+          "kaisetsu": "kankokugoz-kaisetsu-08.html#kankokugoz0227"
+        },
+        {
+          "n": 2287,
+          "front": "대담하다",
+          "ipa": "daedamhada（テダマダ）",
+          "back": "大胆だ。例：새 방법을 대담하게 시도해요.（新しい方法を大胆に試す。）",
+          "kaisetsu": "kankokugoz-kaisetsu-08.html#kankokugoz0228"
+        },
+        {
+          "n": 2288,
+          "front": "겸손하다",
+          "ipa": "gyeomsonhada（キョムソナダ）",
+          "back": "謙虚だ。例：그는 겸손해요.（彼は謙虚だ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-08.html#kankokugoz0229"
+        },
+        {
+          "n": 2289,
+          "front": "약속을 지키다",
+          "ipa": "yaksogeul jikida（ヤクソグル チキダ）",
+          "back": "約束を守る。例：약속을 지키는 사람이 신뢰받아요.（約束を守る人は信頼される。）",
+          "kaisetsu": "kankokugoz-kaisetsu-08.html#kankokugoz0230"
+        },
+        {
+          "n": 2290,
+          "front": "냉담하다",
+          "ipa": "naengdamhada（ネンダマダ）",
+          "back": "冷淡だ。例：냉담한 태도는 사람을 상처 줘요.（冷淡な態度は人を傷つける。）",
+          "kaisetsu": "kankokugoz-kaisetsu-08.html#kankokugoz0231"
+        },
+        {
+          "n": 2291,
+          "front": "이기적이다",
+          "ipa": "igijeogida（イギジョギダ）",
+          "back": "利己的だ。例：이기적인 사람은 친구가 적어요.（利己的な人は友達が少ない。）",
+          "kaisetsu": "kankokugoz-kaisetsu-08.html#kankokugoz0232"
+        },
+        {
+          "n": 2292,
+          "front": "헌신적이다",
+          "ipa": "heonsinjeogida（ホンシンジョギダ）",
+          "back": "献身的だ。例：헌신적인 도움이 감동적이에요.（献身的な助けは感動的だ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-08.html#kankokugoz0233"
+        },
+        {
+          "n": 2293,
+          "front": "처리하다",
+          "ipa": "cheorihada（チョリハダ）",
+          "back": "処理・手続きする。例：은행에서 업무를 처리해요.（銀行で業務を処理する。）",
+          "kaisetsu": "kankokugoz-kaisetsu-08.html#kankokugoz0234"
+        },
+        {
+          "n": 2294,
+          "front": "견학하다",
+          "ipa": "gyeonhakhada（キョナカダ）",
+          "back": "見学する。例：박물관을 견학해요.（博物館を見学する。）",
+          "kaisetsu": "kankokugoz-kaisetsu-08.html#kankokugoz0235"
+        },
+        {
+          "n": 2295,
+          "front": "찾아보다",
+          "ipa": "chajaboda（チャジャポダ）",
+          "back": "探して調べる。例：자료를 찾아봐요.（資料を探して調べる。）",
+          "kaisetsu": "kankokugoz-kaisetsu-08.html#kankokugoz0236"
+        },
+        {
+          "n": 2296,
+          "front": "놓치다",
+          "ipa": "nochida（ノチダ）",
+          "back": "逃す。例：기회를 놓치지 마세요.（機会を逃さないでください。）",
+          "kaisetsu": "kankokugoz-kaisetsu-08.html#kankokugoz0237"
+        },
+        {
+          "n": 2297,
+          "front": "승낙하다",
+          "ipa": "seungnakhada（スンナカダ）",
+          "back": "承諾する。例：도와주겠다고 승낙했어요.（手伝うと承諾した。）",
+          "kaisetsu": "kankokugoz-kaisetsu-08.html#kankokugoz0238"
+        },
+        {
+          "n": 2298,
+          "front": "아르바이트하다",
+          "ipa": "areubaiteuhada（アルバイトゥハダ）",
+          "back": "アルバイトする。例：학생은 방학에 아르바이트해요.（学生は休みにアルバイトする。）",
+          "kaisetsu": "kankokugoz-kaisetsu-08.html#kankokugoz0239"
+        },
+        {
+          "n": 2299,
+          "front": "방해하다",
+          "ipa": "banghaehada（パンヘハダ）",
+          "back": "邪魔する。例：죄송합니다, 방해했어요.（すみません、お邪魔しました。）",
+          "kaisetsu": "kankokugoz-kaisetsu-08.html#kankokugoz0240"
+        },
+        {
+          "n": 2300,
+          "front": "인쇄하다",
+          "ipa": "inswaehada（インスェハダ）",
+          "back": "印刷する。例：이 문서를 인쇄해요.（この文書を印刷する。）",
+          "kaisetsu": "kankokugoz-kaisetsu-09.html#kankokugoz0241"
+        },
+        {
+          "n": 2301,
+          "front": "따라잡다",
+          "ipa": "ttarajapda（タラジャプタ）",
+          "back": "追いつく。例：막차를 따라잡았어요.（終電に追いついた。）",
+          "kaisetsu": "kankokugoz-kaisetsu-09.html#kankokugoz0242"
+        },
+        {
+          "n": 2302,
+          "front": "격려하다",
+          "ipa": "gyeongnyeohada（キョンニョハダ）",
+          "back": "励ます。例：선생님이 학생을 격려해요.（先生が生徒を励ます。）",
+          "kaisetsu": "kankokugoz-kaisetsu-09.html#kankokugoz0243"
+        },
+        {
+          "n": 2303,
+          "front": "일부러",
+          "ipa": "ilbureo（イルブロ）",
+          "back": "わざと。例：일부러 그런 게 아니에요.（わざとそうしたのではない。）",
+          "kaisetsu": "kankokugoz-kaisetsu-09.html#kankokugoz0244"
+        },
+        {
+          "n": 2304,
+          "front": "관람하다",
+          "ipa": "gwallamhada（クァルラマダ）",
+          "back": "観覧する。例：경기를 관람해요.（試合を観る。）",
+          "kaisetsu": "kankokugoz-kaisetsu-09.html#kankokugoz0245"
+        },
+        {
+          "n": 2305,
+          "front": "추억하다",
+          "ipa": "chueokhada（チュオカダ）",
+          "back": "思い出す。例：어린 시절을 추억해요.（子どもの頃を思い出す。）",
+          "kaisetsu": "kankokugoz-kaisetsu-09.html#kankokugoz0246"
+        },
+        {
+          "n": 2306,
+          "front": "활발하다",
+          "ipa": "hwalbalhada（ファルバラダ）",
+          "back": "活発だ。例：아이가 활발해요.（子どもは活発だ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-09.html#kankokugoz0247"
+        },
+        {
+          "n": 2307,
+          "front": "경험을 쌓다",
+          "ipa": "gyeongheomeul ssatda（キョンホムル サッタ）",
+          "back": "経験を積む。例：일하면서 경험을 쌓아요.（働きながら経験を積む。）",
+          "kaisetsu": "kankokugoz-kaisetsu-09.html#kankokugoz0248"
+        },
+        {
+          "n": 2308,
+          "front": "환경에 적응하다",
+          "ipa": "hwangyeonge jeogeunghada（ファンギョンエ チョグンハダ）",
+          "back": "環境に適応する。例：빨리 환경에 적응해요.（すぐ環境に適応する。）",
+          "kaisetsu": "kankokugoz-kaisetsu-09.html#kankokugoz0249"
+        },
+        {
+          "n": 2309,
+          "front": "효율을 높이다",
+          "ipa": "hyoyureul nopida（ヒョユルル ノピダ）",
+          "back": "効率を上げる。例：효율을 높이는 것이 중요해요.（効率を上げることが重要だ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-09.html#kankokugoz0250"
+        },
+        {
+          "n": 2310,
+          "front": "문제를 해결하다",
+          "ipa": "munjereul haegyeolhada（ムンジェルル ヘギョラダ）",
+          "back": "問題を解決する。例：함께 문제를 해결해요.（一緒に問題を解決する。）",
+          "kaisetsu": "kankokugoz-kaisetsu-09.html#kankokugoz0251"
+        },
+        {
+          "n": 2311,
+          "front": "결정을 내리다",
+          "ipa": "gyeoljeongeul naerida（キョルジョンウル ネリダ）",
+          "back": "決定を下す。例：결정을 내렸어요.（決定を下した。）",
+          "kaisetsu": "kankokugoz-kaisetsu-09.html#kankokugoz0252"
+        },
+        {
+          "n": 2312,
+          "front": "제안하다",
+          "ipa": "jeanhada（チェアナダ）",
+          "back": "提案する。例：새 방법을 제안했어요.（新しい方法を提案した。）",
+          "kaisetsu": "kankokugoz-kaisetsu-09.html#kankokugoz0253"
+        },
+        {
+          "n": 2313,
+          "front": "주목을 끌다",
+          "ipa": "jumogeul kkeulda（チュモグル クルダ）",
+          "back": "注目を引く。例：이 일이 주목을 끌었어요.（この件が注目を引いた。）",
+          "kaisetsu": "kankokugoz-kaisetsu-09.html#kankokugoz0254"
+        },
+        {
+          "n": 2314,
+          "front": "영향을 미치다",
+          "ipa": "yeonghyangeul michida（ヨンヒャンウル ミチダ）",
+          "back": "影響を及ぼす。例：큰비가 영향을 미쳤어요.（大雨が影響を及ぼした。）",
+          "kaisetsu": "kankokugoz-kaisetsu-09.html#kankokugoz0255"
+        },
+        {
+          "n": 2315,
+          "front": "역할을 하다",
+          "ipa": "yeokhareul hada（ヨカルル ハダ）",
+          "back": "役割を果たす。例：교육이 중요한 역할을 해요.（教育が重要な役割を果たす。）",
+          "kaisetsu": "kankokugoz-kaisetsu-09.html#kankokugoz0256"
+        },
+        {
+          "n": 2316,
+          "front": "제때",
+          "ipa": "jettae（チェッテ）",
+          "back": "時間どおりに。例：제때 학교에 도착해요.（時間どおり学校に着く。）",
+          "kaisetsu": "kankokugoz-kaisetsu-09.html#kankokugoz0257"
+        },
+        {
+          "n": 2317,
+          "front": "계속해서",
+          "ipa": "gyesokhaeseo（キェソケソ）",
+          "back": "絶えず。例：상황이 계속해서 변해요.（状況が絶えず変わる。）",
+          "kaisetsu": "kankokugoz-kaisetsu-09.html#kankokugoz0258"
+        },
+        {
+          "n": 2318,
+          "front": "상관없이",
+          "ipa": "sanggwaneopsi（サングァノプシ）",
+          "back": "関係なく。例：어려움과 상관없이 계속해요.（難しさに関係なく続ける。）",
+          "kaisetsu": "kankokugoz-kaisetsu-09.html#kankokugoz0259"
+        },
+        {
+          "n": 2319,
+          "front": "나이와 관계없이",
+          "ipa": "naiwa gwangyeopsi（ナイワ クァンギェオプシ）",
+          "back": "年齢に関係なく。例：나이와 관계없이 참가할 수 있어요.（年齢に関係なく参加できる。）",
+          "kaisetsu": "kankokugoz-kaisetsu-09.html#kankokugoz0260"
+        },
+        {
+          "n": 2320,
+          "front": "불만이다",
+          "ipa": "bulmanida（プルマニダ）",
+          "back": "不満だ。例：결과에 불만이에요.（結果に不満だ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-09.html#kankokugoz0261"
+        },
+        {
+          "n": 2321,
+          "front": "그때부터",
+          "ipa": "geuttaebuteo（クッテブト）",
+          "back": "それ以来。例：그때부터 더 노력해요.（それ以来より努力する。）",
+          "kaisetsu": "kankokugoz-kaisetsu-09.html#kankokugoz0262"
+        },
+        {
+          "n": 2322,
+          "front": "한 번도",
+          "ipa": "han beondo（ハンボンド）",
+          "back": "一度も。例：한 번도 가 본 적이 없어요.（一度も行ったことがない。）",
+          "kaisetsu": "kankokugoz-kaisetsu-09.html#kankokugoz0263"
+        },
+        {
+          "n": 2323,
+          "front": "곳곳에",
+          "ipa": "gotgose（コッコセ）",
+          "back": "いたるところに。例：곳곳에 꽃이 있어요.（いたるところに花がある。）",
+          "kaisetsu": "kankokugoz-kaisetsu-09.html#kankokugoz0264"
+        },
+        {
+          "n": 2324,
+          "front": "도대체",
+          "ipa": "dodaeche（トデチェ）",
+          "back": "いったい。例：도대체 무슨 일이 있었어요?（いったい何があったのですか。）",
+          "kaisetsu": "kankokugoz-kaisetsu-09.html#kankokugoz0265"
+        },
+        {
+          "n": 2325,
+          "front": "확실히",
+          "ipa": "hwaksilhi（ファクシリ）",
+          "back": "確かに。例：그는 확실히 노력해요.（彼は確かに努力している。）",
+          "kaisetsu": "kankokugoz-kaisetsu-09.html#kankokugoz0266"
+        },
+        {
+          "n": 2326,
+          "front": "얼마나",
+          "ipa": "eolmana（オルマナ）",
+          "back": "なんて・どれほど。例：얼마나 예뻐요!（なんてきれいでしょう。）",
+          "kaisetsu": "kankokugoz-kaisetsu-09.html#kankokugoz0267"
+        },
+        {
+          "n": 2327,
+          "front": "더욱",
+          "ipa": "deouk（トウク）",
+          "back": "いっそう。例：더욱 노력해요.（いっそう努力する。）",
+          "kaisetsu": "kankokugoz-kaisetsu-09.html#kankokugoz0268"
+        },
+        {
+          "n": 2328,
+          "front": "제때에",
+          "ipa": "jettaee（チェッテエ）",
+          "back": "適時に。例：제때에 문제를 발견해요.（適時に問題を見つける。）",
+          "kaisetsu": "kankokugoz-kaisetsu-09.html#kankokugoz0269"
+        },
+        {
+          "n": 2329,
+          "front": "가능한 한",
+          "ipa": "ganeunghan han（カヌンハン ハン）",
+          "back": "できるだけ。例：가능한 한 일찍 오세요.（できるだけ早く来てください。）",
+          "kaisetsu": "kankokugoz-kaisetsu-09.html#kankokugoz0270"
+        },
+        {
+          "n": 2330,
+          "front": "과연",
+          "ipa": "gwayeon（クァヨン）",
+          "back": "果たして・いったい。例：과연 무슨 일이 있었을까요?（果たして何があったのでしょうか。）",
+          "kaisetsu": "kankokugoz-kaisetsu-10.html#kankokugoz0271"
+        },
+        {
+          "n": 2331,
+          "front": "오히려",
+          "ipa": "ohiryeo（オヒリョ）",
+          "back": "むしろ。例：오히려 반대예요.（むしろ反対だ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-10.html#kankokugoz0272"
+        },
+        {
+          "n": 2332,
+          "front": "드디어",
+          "ipa": "deudieo（トゥディオ）",
+          "back": "ついに。例：드디어 도착했어요.（ついに到着した。）",
+          "kaisetsu": "kankokugoz-kaisetsu-10.html#kankokugoz0273"
+        },
+        {
+          "n": 2333,
+          "front": "가지다",
+          "ipa": "gajida（カジダ）",
+          "back": "持つ。例：돈을 가지고 있어요?（お金を持っていますか。）",
+          "kaisetsu": "kankokugoz-kaisetsu-10.html#kankokugoz0274"
+        },
+        {
+          "n": 2334,
+          "front": "걸리다",
+          "ipa": "geollida（コルリダ）",
+          "back": "掛かる・かかる。例：벽에 그림이 걸려 있어요.（壁に絵が掛かっている。）",
+          "kaisetsu": "kankokugoz-kaisetsu-10.html#kankokugoz0275"
+        },
+        {
+          "n": 2335,
+          "front": "계시다",
+          "ipa": "gyesida（キェシダ）",
+          "back": "いらっしゃる。例：할머니는 한국에 계세요.（祖母は韓国にいます。）",
+          "kaisetsu": "kankokugoz-kaisetsu-10.html#kankokugoz0276"
+        },
+        {
+          "n": 2336,
+          "front": "고르다",
+          "ipa": "goreuda（コルダ）",
+          "back": "選ぶ。例：선물을 골랐어요.（プレゼントを選んだ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-10.html#kankokugoz0277"
+        },
+        {
+          "n": 2337,
+          "front": "나가다",
+          "ipa": "nagada（ナガダ）",
+          "back": "出かける。例：잠깐 밖에 나가요.（ちょっと外に出る。）",
+          "kaisetsu": "kankokugoz-kaisetsu-10.html#kankokugoz0278"
+        },
+        {
+          "n": 2338,
+          "front": "나다",
+          "ipa": "nada（ナダ）",
+          "back": "出る・生える。例：수염이 났어요.（ひげが生えた。）",
+          "kaisetsu": "kankokugoz-kaisetsu-10.html#kankokugoz0279"
+        },
+        {
+          "n": 2339,
+          "front": "나오다",
+          "ipa": "naoda（ナオダ）",
+          "back": "出てくる。例：밖에 나와서 기다려요.（外に出て待つ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-10.html#kankokugoz0280"
+        },
+        {
+          "n": 2340,
+          "front": "넣다",
+          "ipa": "neota（ノッタ）",
+          "back": "入れる。例：가방에 책을 넣었어요.（かばんに本を入れた。）",
+          "kaisetsu": "kankokugoz-kaisetsu-10.html#kankokugoz0281"
+        },
+        {
+          "n": 2341,
+          "front": "다녀오다",
+          "ipa": "danyeooda（タニョオダ）",
+          "back": "行ってくる。例：학교에 잘 다녀왔어요?（学校から無事帰りましたか。）",
+          "kaisetsu": "kankokugoz-kaisetsu-10.html#kankokugoz0282"
+        },
+        {
+          "n": 2342,
+          "front": "다니다",
+          "ipa": "danida（タニダ）",
+          "back": "通う。例：회사에 다녀요.（会社に勤めている。）",
+          "kaisetsu": "kankokugoz-kaisetsu-10.html#kankokugoz0283"
+        },
+        {
+          "n": 2343,
+          "front": "돌아오다",
+          "ipa": "doraoda（トラオダ）",
+          "back": "戻ってくる。例：학교에서 돌아왔어요.（学校から戻った。）",
+          "kaisetsu": "kankokugoz-kaisetsu-10.html#kankokugoz0284"
+        },
+        {
+          "n": 2344,
+          "front": "돕다",
+          "ipa": "dopda（トプタ）",
+          "back": "助ける。例：주말에 아버지를 도와요.（週末父を手伝う。）",
+          "kaisetsu": "kankokugoz-kaisetsu-10.html#kankokugoz0285"
+        },
+        {
+          "n": 2345,
+          "front": "드리다",
+          "ipa": "deurida（トゥリダ）",
+          "back": "差し上げる。例：할머니께 용돈을 드렸어요.（祖母にお小遣いを差し上げた。）",
+          "kaisetsu": "kankokugoz-kaisetsu-10.html#kankokugoz0286"
+        },
+        {
+          "n": 2346,
+          "front": "들어가다",
+          "ipa": "deureogada（トゥロガダ）",
+          "back": "入る。例：방으로 들어가요.（部屋に入る。）",
+          "kaisetsu": "kankokugoz-kaisetsu-10.html#kankokugoz0287"
+        },
+        {
+          "n": 2347,
+          "front": "들어오다",
+          "ipa": "deureooda（トゥロオダ）",
+          "back": "入ってくる。例：오늘은 일찍 들어오세요.（今日は早く帰ってきてください。）",
+          "kaisetsu": "kankokugoz-kaisetsu-10.html#kankokugoz0288"
+        },
+        {
+          "n": 2348,
+          "front": "말다",
+          "ipa": "malda（マルダ）",
+          "back": "やめる・〜しないで。例：잊지 마세요.（忘れないでください。）",
+          "kaisetsu": "kankokugoz-kaisetsu-10.html#kankokugoz0289"
+        },
+        {
+          "n": 2349,
+          "front": "맞다",
+          "ipa": "matda（マッタ）",
+          "back": "合う・正しい。例：답이 맞아요?（答えは合っていますか。）",
+          "kaisetsu": "kankokugoz-kaisetsu-10.html#kankokugoz0290"
+        },
+        {
+          "n": 2350,
+          "front": "못하다",
+          "ipa": "motada（モタダ）",
+          "back": "下手だ・できない。例：노래를 못해요.（歌が下手だ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-10.html#kankokugoz0291"
+        },
+        {
+          "n": 2351,
+          "front": "불다",
+          "ipa": "bulda（プルダ）",
+          "back": "吹く。例：바람이 많이 불어요.（風が強く吹いている。）",
+          "kaisetsu": "kankokugoz-kaisetsu-10.html#kankokugoz0292"
+        },
+        {
+          "n": 2352,
+          "front": "사귀다",
+          "ipa": "sagwida（サグィダ）",
+          "back": "付き合う・友達になる。例：친구를 많이 사귀었어요.（友達がたくさんできた。）",
+          "kaisetsu": "kankokugoz-kaisetsu-10.html#kankokugoz0293"
+        },
+        {
+          "n": 2353,
+          "front": "신다",
+          "ipa": "sinda（シンダ）",
+          "back": "履く。例：운동화를 신어요.（運動靴を履く。）",
+          "kaisetsu": "kankokugoz-kaisetsu-10.html#kankokugoz0294"
+        },
+        {
+          "n": 2354,
+          "front": "싫어하다",
+          "ipa": "sireohada（シロハダ）",
+          "back": "嫌がる。例：채소를 싫어해요.（野菜が嫌いだ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-10.html#kankokugoz0295"
+        },
+        {
+          "n": 2355,
+          "front": "알리다",
+          "ipa": "allida（アッリダ）",
+          "back": "知らせる。例：전화번호를 알려 줬어요.（電話番号を教えた。）",
+          "kaisetsu": "kankokugoz-kaisetsu-10.html#kankokugoz0296"
+        },
+        {
+          "n": 2356,
+          "front": "올라가다",
+          "ipa": "ollagada（オルラガダ）",
+          "back": "上がる・登る。例：나무에 올라갔어요.（木に登った。）",
+          "kaisetsu": "kankokugoz-kaisetsu-10.html#kankokugoz0297"
+        },
+        {
+          "n": 2357,
+          "front": "자다",
+          "ipa": "jada（チャダ）",
+          "back": "寝る。例：낮잠을 잤어요.（昼寝をした。）",
+          "kaisetsu": "kankokugoz-kaisetsu-10.html#kankokugoz0298"
+        },
+        {
+          "n": 2358,
+          "front": "잘하다",
+          "ipa": "jalhada（チャラダ）",
+          "back": "上手だ。例：노래를 잘해요.（歌が上手だ。）",
+          "kaisetsu": "kankokugoz-kaisetsu-10.html#kankokugoz0299"
+        },
+        {
+          "n": 2359,
+          "front": "잡수시다",
+          "ipa": "japsusida（チャプスシダ）",
+          "back": "召し上がる。例：저녁 잡수셨어요?（夕ご飯は召し上がりましたか。）",
+          "kaisetsu": "kankokugoz-kaisetsu-10.html#kankokugoz0300"
+        },
+        {
+          "n": 2360,
+          "front": "주무시다",
+          "ipa": "jumusida（チュムシダ）",
+          "back": "お休みになる。例：방에서 주무세요.（部屋でお休みになっています。）",
+          "kaisetsu": "kankokugoz-kaisetsu-11.html#kankokugoz0301"
+        },
+        {
+          "n": 2361,
+          "front": "지나다",
+          "ipa": "jinada（チナダ）",
+          "back": "過ぎる。例：열두 시가 지났어요.（12時を過ぎた。）",
+          "kaisetsu": "kankokugoz-kaisetsu-11.html#kankokugoz0302"
+        },
+        {
+          "n": 2362,
+          "front": "지내다",
+          "ipa": "jinaeda（チネダ）",
+          "back": "過ごす。例：요즘 잘 지내요?（最近元気にしていますか。）",
+          "kaisetsu": "kankokugoz-kaisetsu-11.html#kankokugoz0303"
+        },
+        {
+          "n": 2363,
+          "front": "찍다",
+          "ipa": "jjikda（チクタ）",
+          "back": "押す・撮る。例：도장을 찍어 주세요.（はんこを押してください。）",
+          "kaisetsu": "kankokugoz-kaisetsu-11.html#kankokugoz0304"
+        },
+        {
+          "n": 2364,
+          "front": "추다",
+          "ipa": "chuda（チュダ）",
+          "back": "踊る。例：춤을 췄어요.（踊った。）",
+          "kaisetsu": "kankokugoz-kaisetsu-11.html#kankokugoz0305"
+        },
+        {
+          "n": 2365,
+          "front": "치다",
+          "ipa": "chida（チダ）",
+          "back": "打つ。例：책상을 쳤어요.（机をたたいた。）",
+          "kaisetsu": "kankokugoz-kaisetsu-11.html#kankokugoz0306"
+        },
+        {
+          "n": 2366,
+          "front": "켜다",
+          "ipa": "kyeoda（キョダ）",
+          "back": "つける。例：불을 켜 주세요.（電気をつけてください。）",
+          "kaisetsu": "kankokugoz-kaisetsu-11.html#kankokugoz0307"
+        },
+        {
+          "n": 2367,
+          "front": "피우다",
+          "ipa": "piuda（ピウダ）",
+          "back": "咲かせる。例：꽃을 피워요.（花を咲かせる。）",
+          "kaisetsu": "kankokugoz-kaisetsu-11.html#kankokugoz0308"
+        },
+        {
+          "n": 2368,
+          "front": "하다",
+          "ipa": "hada（ハダ）",
+          "back": "する。例：아침마다 운동을 해요.（毎朝運動する。）",
+          "kaisetsu": "kankokugoz-kaisetsu-11.html#kankokugoz0309"
         }
       ]
     },
@@ -178210,6 +196167,906 @@ window.JUKEN_WORDBOOK_DATA = {
           "front": "内閣総理大臣の指名と任命",
           "back": "【公共・政治経済】内閣総理大臣は国会議員の中から国会の議決で指名され、天皇が任命する。",
           "kaisetsu": "seikeiy-kaisetsu-01.html#seikeiy0030"
+        },
+        {
+          "n": 950,
+          "front": "階級区分図の階級幅の選び方",
+          "back": "【地理】同じ統計でも階級の区切り方で濃淡の印象が変わるため、凡例の数値範囲を必ず確認して読む図である。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0001"
+        },
+        {
+          "n": 951,
+          "front": "比例記号図の円の面積比例",
+          "back": "【地理】人口や生産量を円などの記号の面積に比例させて表す主題図で、地域間の量の比較に使う。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0002"
+        },
+        {
+          "n": 952,
+          "front": "等高線の間隔と傾斜の急緩",
+          "back": "【地理】等高線の間隔が狭いほど傾斜が急で、広いほど緩やかであることを地形図から読み取る。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0003"
+        },
+        {
+          "n": 953,
+          "front": "地形図の三角点と水準点",
+          "back": "【地理】三角点は水平位置の基準、水準点は高さの基準となる測量点で、地形図に記号と標高が示される。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0004"
+        },
+        {
+          "n": 954,
+          "front": "断面図の縦横比の誇張",
+          "back": "【地理】地形断面図は起伏を見やすくするため縦の縮尺を横より大きくすることが多く、実際の傾斜より急に見える。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0005"
+        },
+        {
+          "n": 955,
+          "front": "衛星画像の可視光と赤外線",
+          "back": "【地理】可視光画像は見た目に近く、近赤外線は植生の活性や水域の判別に強いなど、波長で得られる情報が異なる。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0006"
+        },
+        {
+          "n": 956,
+          "front": "GISの空間検索と属性検索",
+          "back": "【地理】GISでは位置による検索（空間検索）と、人口や用途などの属性値による検索を組み合わせて分析できる。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0007"
+        },
+        {
+          "n": 957,
+          "front": "主題図の凡例と単位の確認",
+          "back": "【地理】主題図を読む際は凡例の単位・基準年・対象範囲を確認し、絶対量か割合かを区別する。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0008"
+        },
+        {
+          "n": 958,
+          "front": "プレート境界の三類型の地形",
+          "back": "【地理】発散境界では海嶺、収束境界では海溝・山脈、すれ違い境界では断層地形が形成される。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0009"
+        },
+        {
+          "n": 959,
+          "front": "褶曲山脈と断層山地の違い",
+          "back": "【地理】褶曲山脈は地層が圧縮され波打って隆起し、断層山地は地殻が割れてずれることで形成される。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0010"
+        },
+        {
+          "n": 960,
+          "front": "扇状地の扇頂・扇央・扇端の土地利用",
+          "back": "【地理】扇頂は谷口で水が得にくく、扇央は水が伏流し、扇端では湧水が得られるため集落や水田が立地しやすい。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0011"
+        },
+        {
+          "n": 961,
+          "front": "自然堤防と後背湿地の集落立地",
+          "back": "【地理】自然堤防は洪水時に土砂が堆積した微高地で集落や畑に適し、後背湿地は低湿で水田に利用されやすい。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0012"
+        },
+        {
+          "n": 962,
+          "front": "三角州の形成と沈降・海面変化",
+          "back": "【地理】河川が運ぶ土砂の堆積が波や潮流による除去を上回ると三角州が前進し、逆だと後退する。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0013"
+        },
+        {
+          "n": 963,
+          "front": "リアス海岸とフィヨルドの成因差",
+          "back": "【地理】リアス海岸は山地の沈水、フィヨルドは氷河が削ったU字谷への海水の侵入で形成される。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0014"
+        },
+        {
+          "n": 964,
+          "front": "砂嘴・砂州・潟湖の関係",
+          "back": "【地理】沿岸流で運ばれた砂が堆積して砂嘴や砂州ができ、その内側に潟湖（ラグーン）が形成される。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0015"
+        },
+        {
+          "n": 965,
+          "front": "カルスト地形と石灰岩の溶食",
+          "back": "【地理】石灰岩が雨水や地下水に溶かされてドリーネや鍾乳洞などのカルスト地形が形成される。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0016"
+        },
+        {
+          "n": 966,
+          "front": "氷河地形のモレーンと氷河湖",
+          "back": "【地理】氷河が運んだ土砂が堆積したモレーンや、氷河が削った窪地に水がたまった氷河湖が見られる。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0017"
+        },
+        {
+          "n": 967,
+          "front": "乾燥地形のワジと砂丘の移動",
+          "back": "【地理】ワジは普段は乾いた河道で降雨時に急な流れとなり、砂丘は風向きに応じて移動する。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0018"
+        },
+        {
+          "n": 968,
+          "front": "火山地形の溶岩台地と火砕流台地",
+          "back": "【地理】溶岩が広く流れて固まると溶岩台地、火砕流の堆積が固まるとシラス台地などの火砕流台地ができる。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0019"
+        },
+        {
+          "n": 969,
+          "front": "大気大循環と亜熱帯高圧帯",
+          "back": "【地理】赤道で上昇した空気が緯度30度付近で下降して亜熱帯高圧帯を作り、その下に乾燥地域が分布しやすい。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0020"
+        },
+        {
+          "n": 970,
+          "front": "貿易風と偏西風の向き",
+          "back": "【地理】貿易風は亜熱帯高圧帯から赤道へ、偏西風は中緯度で西から東へ吹く恒常風である。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0021"
+        },
+        {
+          "n": 971,
+          "front": "季節風（モンスーン）の交代",
+          "back": "【地理】大陸と海洋の温まり方の差で、夏は海洋から大陸へ、冬は大陸から海洋へ風向きが季節で交代する。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0022"
+        },
+        {
+          "n": 972,
+          "front": "フェーン現象と山越えの高温乾燥風",
+          "back": "【地理】湿った空気が山を越える際に雨を降らせ、反対側では高温で乾燥した風となって吹き下ろす現象である。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0023"
+        },
+        {
+          "n": 973,
+          "front": "寒流・暖流と沿岸気候",
+          "back": "【地理】暖流は沿岸を温暖湿潤にし、寒流は涼しく乾燥や霧をもたらすなど、海流は沿岸気候に影響する。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0024"
+        },
+        {
+          "n": 974,
+          "front": "雨温図からみる地中海性気候の判定",
+          "back": "【地理】夏に降水量が少なく冬に多い雨温図は地中海性気候（Cs）の特徴で、北半球と南半球で月の位置が逆になる。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0025"
+        },
+        {
+          "n": 975,
+          "front": "ステップ気候と砂漠気候の境界",
+          "back": "【地理】乾燥帯の中でも降水量がやや多く草原が広がるのがステップ気候（BS）、極端に少ないのが砂漠気候（BW）である。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0026"
+        },
+        {
+          "n": 976,
+          "front": "ツンドラ気候と氷雪気候の植生差",
+          "back": "【地理】ツンドラ（ET）は夏に地表が融けてコケや低木が育ち、氷雪（EF）は一年中氷雪に覆われ植生がほぼない。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0027"
+        },
+        {
+          "n": 977,
+          "front": "都市の気温と郊外の気温差の要因",
+          "back": "【地理】舗装や建物の蓄熱、人工排熱、緑地の少なさにより都市部は郊外より気温が高くなりやすい。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0028"
+        },
+        {
+          "n": 978,
+          "front": "エルニーニョとラニーニャの世界影響",
+          "back": "【地理】赤道太平洋の海面水温が高い状態がエルニーニョ、低い状態がラニーニャで、世界の降水や気温に影響する。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0029"
+        },
+        {
+          "n": 979,
+          "front": "熱帯雨林の成層構造と養分循環",
+          "back": "【地理】熱帯雨林は樹高の異なる層を持ち、養分の多くは植物体内と表層で速く循環するため土壌自体は痩せやすい。",
+          "kaisetsu": "chiriz-kaisetsu-01.html#chiriz0030"
+        },
+        {
+          "n": 980,
+          "front": "縄文時代の定住と竪穴住居",
+          "back": "【日本史】縄文時代には竪穴住居を中心とする集落が形成され、狩猟・採集・漁労を基盤に定住が進んだ。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0001"
+        },
+        {
+          "n": 981,
+          "front": "弥生時代の環濠集落と争い",
+          "back": "【日本史】弥生時代には防御のための環濠を巡らす集落が現れ、稲作の広がりとともに集落間の争いがあったことがうかがえる。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0002"
+        },
+        {
+          "n": 982,
+          "front": "古墳の前方後円墳とヤマト政権",
+          "back": "【日本史】前方後円墳はヤマト政権の勢力圏の広がりを示す墓制で、各地の首長が共通の墳形を採用した。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0003"
+        },
+        {
+          "n": 983,
+          "front": "大和政権の屯倉と部民制",
+          "back": "【日本史】ヤマト政権は直轄地である屯倉や、職業集団を組織する部民制を通じて支配を強めた。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0004"
+        },
+        {
+          "n": 984,
+          "front": "聖徳太子の冠位十二階と十七条憲法",
+          "back": "【日本史】冠位十二階は家柄によらず能力で人材を登用する試みで、十七条憲法は官人の心構えを示した。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0005"
+        },
+        {
+          "n": 985,
+          "front": "大化の改新と公地公民の理念",
+          "back": "【日本史】大化の改新では公地公民を掲げ、私地私民の廃止や戸籍・計帳の整備が進められた。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0006"
+        },
+        {
+          "n": 986,
+          "front": "壬申の乱と天武天皇の律令国家建設",
+          "back": "【日本史】壬申の乱に勝利した天武天皇は皇親政治を進め、律令国家の建設や国史編纂を推進した。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0007"
+        },
+        {
+          "n": 987,
+          "front": "平城京の条坊制と市",
+          "back": "【日本史】平城京は条坊制で区画され、東市・西市では官の監督のもと交易が行われた。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0008"
+        },
+        {
+          "n": 988,
+          "front": "奈良時代の仏教と鎮護国家",
+          "back": "【日本史】奈良時代には仏教が国家を守る鎮護国家の思想のもとで保護され、国分寺や東大寺が建立された。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0009"
+        },
+        {
+          "n": 989,
+          "front": "墾田永年私財法と荘園の発生",
+          "back": "【日本史】墾田永年私財法により開墾地の私有が認められ、貴族や寺社の荘園が拡大する契機となった。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0010"
+        },
+        {
+          "n": 990,
+          "front": "平安時代の摂関政治と藤原氏",
+          "back": "【日本史】藤原氏は天皇の外戚として摂政・関白の地位を独占し、摂関政治を展開した。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0011"
+        },
+        {
+          "n": 991,
+          "front": "国風文化と仮名文字の発達",
+          "back": "【日本史】遣唐使の停止後、日本の風土や生活に合った国風文化が発達し、仮名文字による文学が栄えた。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0012"
+        },
+        {
+          "n": 992,
+          "front": "武士の成長と荘園の武装",
+          "back": "【日本史】荘園や公領の管理を担う在地領主が武装し、武士として成長していった。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0013"
+        },
+        {
+          "n": 993,
+          "front": "平氏政権と日宋貿易",
+          "back": "【日本史】平清盛は太政大臣となり、日宋貿易を推進して経済的基盤を強めた。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0014"
+        },
+        {
+          "n": 994,
+          "front": "鎌倉幕府の守護・地頭の設置",
+          "back": "【日本史】源頼朝は全国に守護、国ごとに地頭を置き、軍事・警察や荘園管理を通じて支配を広げた。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0015"
+        },
+        {
+          "n": 995,
+          "front": "御恩と奉公の主従関係",
+          "back": "【日本史】将軍が御家人に領地を安堵・給与する御恩に対し、御家人は軍事奉公で応える主従関係が鎌倉幕府を支えた。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0016"
+        },
+        {
+          "n": 996,
+          "front": "御成敗式目の制定と武家法",
+          "back": "【日本史】北条泰時は御成敗式目を制定し、武家社会の慣習や道理に基づく裁判の基準を示した。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0017"
+        },
+        {
+          "n": 997,
+          "front": "元寇と御家人の窮乏",
+          "back": "【日本史】元寇の防衛に動員された御家人は、恩賞が十分でなく窮乏し、幕府への不満が高まった。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0018"
+        },
+        {
+          "n": 998,
+          "front": "南北朝の動乱と守護大名の成長",
+          "back": "【日本史】南北朝の対立の中で守護が国内の支配を強め、守護大名へと成長していった。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0019"
+        },
+        {
+          "n": 999,
+          "front": "室町幕府の管領と三管四職",
+          "back": "【日本史】室町幕府では管領が将軍を補佐し、斯波・畠山・細川の三管領家などが重職を担った。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0020"
+        },
+        {
+          "n": 1000,
+          "front": "応仁の乱と下剋上の風潮",
+          "back": "【日本史】応仁の乱で幕府の権威が低下し、実力で地位を奪う下剋上の風潮が広がった。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0021"
+        },
+        {
+          "n": 1001,
+          "front": "戦国大名の分国法と城下町",
+          "back": "【日本史】戦国大名は分国法を定め、城下町を建設して領国支配を強めた。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0022"
+        },
+        {
+          "n": 1002,
+          "front": "中世の商業と座・市",
+          "back": "【日本史】中世には定期市が発達し、同業者の組合である座が特権を持って商工業を営んだ。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0023"
+        },
+        {
+          "n": 1003,
+          "front": "鎌倉新仏教と民衆への広がり",
+          "back": "【日本史】法然・親鸞・日蓮・道元らの新仏教は、易しい教えや実践を通じて民衆へ広がった。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0024"
+        },
+        {
+          "n": 1004,
+          "front": "室町文化の北山・東山文化",
+          "back": "【日本史】北山文化は金閣に代表される公武融合の華やかさ、東山文化は銀閣に代表される侘びの美意識が特徴である。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0025"
+        },
+        {
+          "n": 1005,
+          "front": "織田信長の楽市・楽座と兵農分離",
+          "back": "【日本史】織田信長は楽市・楽座で商業を活性化し、検地や城下町集住を通じて兵農分離を進めた。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0026"
+        },
+        {
+          "n": 1006,
+          "front": "豊臣秀吉の太閤検地と刀狩",
+          "back": "【日本史】太閤検地で石高制が確立し、刀狩により農民の武装が禁止されて兵農分離が進んだ。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0027"
+        },
+        {
+          "n": 1007,
+          "front": "江戸幕府の幕藩体制と参勤交代",
+          "back": "【日本史】江戸幕府は大名を藩主として統制し、参勤交代により大名の財政と軍事力を抑えた。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0028"
+        },
+        {
+          "n": 1008,
+          "front": "鎖国政策と四つの窓口",
+          "back": "【日本史】江戸幕府は対外関係を長崎・対馬・薩摩・松前の四つの窓口に限定し、管理貿易を行った。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0029"
+        },
+        {
+          "n": 1009,
+          "front": "元禄文化と町人の経済力",
+          "back": "【日本史】元禄文化は上方を中心に町人の経済力を背景に発達し、浮世草子や人形浄瑠璃、歌舞伎が栄えた。",
+          "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0030"
+        },
+        {
+          "n": 1010,
+          "front": "シュメールの灌漑農業と神殿経済",
+          "back": "【世界史】メソポタミア南部では灌漑農業を基盤に都市国家が成立し、神殿が経済の中心となった。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0001"
+        },
+        {
+          "n": 1011,
+          "front": "アッシリアの軍事帝国と属州統治",
+          "back": "【世界史】アッシリアは強力な軍隊で西アジアを統一し、属州制や強制移住で支配を維持した。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0002"
+        },
+        {
+          "n": 1012,
+          "front": "アケメネス朝ペルシアの寛容な統治",
+          "back": "【世界史】アケメネス朝は征服地の宗教や慣習を尊重し、サトラップ（総督）を通じて広大な帝国を統治した。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0003"
+        },
+        {
+          "n": 1013,
+          "front": "ナイル川の氾濫とエジプト農業",
+          "back": "【世界史】ナイル川の定期的な氾濫が肥沃な土を運び、エジプトの農業と暦の発達を支えた。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0004"
+        },
+        {
+          "n": 1014,
+          "front": "エジプトの神権政治とピラミッド",
+          "back": "【世界史】ファラオは神の化身とされ、ピラミッドは王権の強さと来世信仰を示す巨大建造物であった。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0005"
+        },
+        {
+          "n": 1015,
+          "front": "ポリスの市民と奴隷制・女性の地位",
+          "back": "【世界史】アテネの民主政は市民の参加を広げたが、奴隷や女性、居留外国人は政治参加から排除されていた。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0006"
+        },
+        {
+          "n": 1016,
+          "front": "ペルシア戦争とアテネの海上帝国",
+          "back": "【世界史】ペルシア戦争後、アテネはデロス同盟を率いて海上帝国化し、スパルタとの対立を深めた。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0007"
+        },
+        {
+          "n": 1017,
+          "front": "アレクサンドロス大王とヘレニズム世界",
+          "back": "【世界史】アレクサンドロスの東方遠征によりギリシア文化とオリエント文化が融合するヘレニズム世界が形成された。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0008"
+        },
+        {
+          "n": 1018,
+          "front": "ローマ共和政の元老院と民会",
+          "back": "【世界史】ローマ共和政では元老院が実権を持ち、民会や護民官が平民の利益を代表する仕組みがあった。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0009"
+        },
+        {
+          "n": 1019,
+          "front": "ローマ帝国の属州統治とローマ法",
+          "back": "【世界史】ローマ帝国は属州に総督を置き、ローマ法や市民権の付与で広大な領域を統合した。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0010"
+        },
+        {
+          "n": 1020,
+          "front": "キリスト教の公認と国教化",
+          "back": "【世界史】ミラノ勅令でキリスト教が公認され、テオドシウス帝の時代に国教化された。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0011"
+        },
+        {
+          "n": 1021,
+          "front": "インダス文明の都市計画と排水設備",
+          "back": "【世界史】モヘンジョ・ダロなどインダス文明の都市は格子状の道路や排水設備を持つ計画都市であった。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0012"
+        },
+        {
+          "n": 1022,
+          "front": "ヴァルナ制とカーストの形成",
+          "back": "【世界史】古代インドではヴァルナ（四姓）が社会秩序の理念となり、職業と結びつくジャーティとともにカースト制が形成された。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0013"
+        },
+        {
+          "n": 1023,
+          "front": "マウリヤ朝のアショーカ王と仏教保護",
+          "back": "【世界史】アショーカ王はカリンガ戦争の惨禍を機に仏教に帰依し、法（ダルマ）による統治を目指した。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0014"
+        },
+        {
+          "n": 1024,
+          "front": "周の封建制と諸侯の自立",
+          "back": "【世界史】周は血縁に基づく封建制で諸侯を分封したが、次第に諸侯が自立し春秋戦国時代へ移行した。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0015"
+        },
+        {
+          "n": 1025,
+          "front": "秦の中央集権化と郡県制",
+          "back": "【世界史】秦の始皇帝は郡県制を全国に施行し、文字・度量衡・貨幣を統一して中央集権を進めた。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0016"
+        },
+        {
+          "n": 1026,
+          "front": "科挙制度の成立と官僚制",
+          "back": "【世界史】隋に始まる科挙は試験による官吏登用制度で、門閥によらない人材選抜を目指した。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0017"
+        },
+        {
+          "n": 1027,
+          "front": "冊封と朝貢貿易の仕組み",
+          "back": "【世界史】中国皇帝が周辺国の君主に称号を与える冊封と、朝貢に伴う貿易が東アジアの国際秩序を形づくった。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0018"
+        },
+        {
+          "n": 1028,
+          "front": "ベトナムの独立と中国文化の影響",
+          "back": "【世界史】ベトナムは長く中国の支配を受けた後独立したが、儒教や漢字文化の影響を強く残した。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0019"
+        },
+        {
+          "n": 1029,
+          "front": "イスラームの成立とウンマの形成",
+          "back": "【世界史】ムハンマドはメッカからメディナへ移り（ヒジュラ）、信仰共同体ウンマを形成した。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0020"
+        },
+        {
+          "n": 1030,
+          "front": "イスラーム帝国の拡大とジズヤ",
+          "back": "【世界史】イスラーム帝国は征服地の非ムスリムに人頭税ジズヤを課し、信仰の存続を認める統治を行った。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0021"
+        },
+        {
+          "n": 1031,
+          "front": "イスラーム文明の学術と翻訳活動",
+          "back": "【世界史】バグダードではギリシアやペルシアの学術書がアラビア語に翻訳され、数学・医学・天文学が発達した。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0022"
+        },
+        {
+          "n": 1032,
+          "front": "封建制の主従関係と荘園制",
+          "back": "【世界史】中世ヨーロッパでは領主と家臣の主従関係と、農奴が耕作する荘園制が社会の基盤であった。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0023"
+        },
+        {
+          "n": 1033,
+          "front": "カトリック教会の権威と叙任権闘争",
+          "back": "【世界史】中世ヨーロッパでは教皇を頂点とするカトリック教会が大きな権威を持ち、皇帝と叙任権をめぐって争った。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0024"
+        },
+        {
+          "n": 1034,
+          "front": "十字軍と東西交流の拡大",
+          "back": "【世界史】十字軍は聖地回復を目的としたが、結果として地中海貿易や東西文化交流を活発化させた。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0025"
+        },
+        {
+          "n": 1035,
+          "front": "スペイン・ポルトガルの植民地経営",
+          "back": "【世界史】スペインは中南米にエンコミエンダ制などで植民地支配を行い、銀の採掘で富を得た。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0026"
+        },
+        {
+          "n": 1036,
+          "front": "宗教改革とプロテスタントの成立",
+          "back": "【世界史】ルターの宗教改革によりプロテスタントが成立し、ヨーロッパのキリスト教世界は分裂した。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0027"
+        },
+        {
+          "n": 1037,
+          "front": "絶対王政と重商主義政策",
+          "back": "【世界史】近世ヨーロッパでは国王に権力が集中する絶対王政が成立し、重商主義政策で国富の蓄積が図られた。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0028"
+        },
+        {
+          "n": 1038,
+          "front": "イギリス革命と立憲君主制の成立",
+          "back": "【世界史】ピューリタン革命と名誉革命を経て、イギリスでは議会主権に基づく立憲君主制が成立した。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0029"
+        },
+        {
+          "n": 1039,
+          "front": "清の統治と朝貢体制の維持",
+          "back": "【世界史】清は満州人が漢人を統治する征服王朝でありながら、儒教的統治と朝貢体制を維持した。",
+          "kaisetsu": "sekaishiz-kaisetsu-01.html#sekaishiz0030"
+        },
+        {
+          "n": 1040,
+          "front": "自我同一性の拡散とモラトリアム",
+          "back": "【公共・倫理】青年期に自分が何者か分からなくなる同一性拡散を避けるため、試行錯誤の猶予期間であるモラトリアムが重要とされる。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0001"
+        },
+        {
+          "n": 1041,
+          "front": "防衛機制の合理化・投影・置換",
+          "back": "【公共・倫理】不安を避ける心の働きが防衛機制で、理由づけする合理化、自分の感情を他者に帰す投影、対象を置き換える置換などがある。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0002"
+        },
+        {
+          "n": 1042,
+          "front": "欲求階層説と自己実現",
+          "back": "【公共・倫理】マズローは人間の欲求を生理的欲求から自己実現欲求まで階層的に捉え、低次が満たされると高次が現れるとした。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0003"
+        },
+        {
+          "n": 1043,
+          "front": "認知バイアスと確証バイアス",
+          "back": "【公共・倫理】自分の考えに合う情報ばかり集める確証バイアスなど、認知の偏りが判断を誤らせることがある。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0004"
+        },
+        {
+          "n": 1044,
+          "front": "記憶の仕組みと忘却曲線",
+          "back": "【公共・倫理】記憶は感覚記憶・短期記憶・長期記憶に分けられ、復習の間隔を空けることで定着が高まる。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0005"
+        },
+        {
+          "n": 1045,
+          "front": "帰納法と演繹法の推論の違い",
+          "back": "【公共・倫理】帰納法は個別事例から一般法則を導き、演繹法は一般原理から個別結論を導く推論である。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0006"
+        },
+        {
+          "n": 1046,
+          "front": "クリティカルシンキングと根拠の吟味",
+          "back": "【公共・倫理】主張の根拠や前提を吟味し、論理の飛躍や感情的訴えを見抜く批判的思考が情報社会で求められる。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0007"
+        },
+        {
+          "n": 1047,
+          "front": "ソクラテスの無知の知と問答法",
+          "back": "【公共・倫理】ソクラテスは自分の無知を自覚すること（無知の知）を出発点に、問答を通じて真理を探求した。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0008"
+        },
+        {
+          "n": 1048,
+          "front": "プラトンのイデア論と哲人政治",
+          "back": "【公共・倫理】プラトンは感覚世界の背後に永遠不変のイデアの世界があるとし、哲人による政治を理想とした。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0009"
+        },
+        {
+          "n": 1049,
+          "front": "アリストテレスの形相と質料・中庸",
+          "back": "【公共・倫理】アリストテレスは事物を形相と質料で説明し、徳は両極端の中庸にあるとした。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0010"
+        },
+        {
+          "n": 1050,
+          "front": "ストア派の禁欲と自然に従う生き方",
+          "back": "【公共・倫理】ストア派は感情に左右されず自然の理法（ロゴス）に従って生きることを説いた。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0011"
+        },
+        {
+          "n": 1051,
+          "front": "エピクロス派の快楽主義と死の恐怖の克服",
+          "back": "【公共・倫理】エピクロスは快楽を善としたが、肉体的快楽より心の平静（アタラクシア）を重視した。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0012"
+        },
+        {
+          "n": 1052,
+          "front": "キリスト教の原罪と救済・隣人愛",
+          "back": "【公共・倫理】キリスト教は人間の原罪とイエスによる救済を説き、神への愛と隣人愛を教えの中心とする。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0013"
+        },
+        {
+          "n": 1053,
+          "front": "イスラームの六信五行と共同体",
+          "back": "【公共・倫理】イスラームでは六信（信仰箇条）と五行（礼拝・断食など）が信者の生活規範となる。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0014"
+        },
+        {
+          "n": 1054,
+          "front": "仏教の四諦・八正道と縁起",
+          "back": "【公共・倫理】仏教は苦の原因と滅苦の道を示す四諦・八正道を説き、すべてのものは縁起によって生じるとする。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0015"
+        },
+        {
+          "n": 1055,
+          "front": "儒教の仁・礼と孝の思想",
+          "back": "【公共・倫理】孔子は仁（思いやり）と礼（秩序）を説き、家族への孝を社会秩序の基礎とした。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0016"
+        },
+        {
+          "n": 1056,
+          "front": "道家の無為自然と老荘思想",
+          "back": "【公共・倫理】老子・荘子は人為を排し自然のままに生きる無為自然を説き、儒教の礼教を批判した。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0017"
+        },
+        {
+          "n": 1057,
+          "front": "ヒンドゥー教の輪廻・解脱とカースト",
+          "back": "【公共・倫理】ヒンドゥー教では輪廻転生からの解脱が目標とされ、カースト秩序と結びついてきた。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0018"
+        },
+        {
+          "n": 1058,
+          "front": "古代日本の神観念と記紀神話",
+          "back": "【公共・倫理】古事記・日本書紀の神話は天皇の由来や国土の成り立ちを語り、神道の基盤となった。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0019"
+        },
+        {
+          "n": 1059,
+          "front": "聖徳太子と仏教受容・和の精神",
+          "back": "【公共・倫理】聖徳太子は仏教を保護し、十七条憲法で和の精神を説いたとされる。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0020"
+        },
+        {
+          "n": 1060,
+          "front": "最澄と空海の天台・真言の教え",
+          "back": "【公共・倫理】最澄は天台宗で法華経を中心に一切衆生の成仏を説き、空海は真言密教で即身成仏を説いた。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0021"
+        },
+        {
+          "n": 1061,
+          "front": "法然・親鸞の浄土思想と他力本願",
+          "back": "【公共・倫理】法然は念仏による往生を説き、親鸞は阿弥陀仏の本願力に頼る他力の信仰を徹底した。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0022"
+        },
+        {
+          "n": 1062,
+          "front": "道元の只管打坐と禅の実践",
+          "back": "【公共・倫理】道元はひたすら坐禅する只管打坐を説き、修証一如の立場を示した。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0023"
+        },
+        {
+          "n": 1063,
+          "front": "日蓮の法華経信仰と立正安国論",
+          "back": "【公共・倫理】日蓮は法華経を最高の経典とし、題目を唱えることを説き、立正安国論で国家の在り方を論じた。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0024"
+        },
+        {
+          "n": 1064,
+          "front": "江戸時代の朱子学と武士の倫理",
+          "back": "【公共・倫理】朱子学は上下秩序と忠孝を重んじ、江戸幕府の官学として武士の倫理を支えた。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0025"
+        },
+        {
+          "n": 1065,
+          "front": "伊藤仁斎・荻生徂徠の古学",
+          "back": "【公共・倫理】伊藤仁斎は孔子の原典回帰を説き、荻生徂徠は経世済民の政治論を展開した。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0026"
+        },
+        {
+          "n": 1066,
+          "front": "本居宣長の国学ともののあはれ",
+          "back": "【公共・倫理】本居宣長は古事記研究を通じて日本固有の精神を探求し、もののあはれを美意識の核心とした。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0027"
+        },
+        {
+          "n": 1067,
+          "front": "福沢諭吉の独立自尊と文明論",
+          "back": "【公共・倫理】福沢諭吉は学問のすゝめで独立自尊を説き、西洋文明の導入と封建的慣習の打破を主張した。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0028"
+        },
+        {
+          "n": 1068,
+          "front": "夏目漱石・森鴎外と近代的自我",
+          "back": "【公共・倫理】明治の文学者は西洋近代と日本の伝統の間で近代的自我の確立と葛藤を描いた。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0029"
+        },
+        {
+          "n": 1069,
+          "front": "西田幾多郎の純粋経験と場所の論理",
+          "back": "【公共・倫理】西田幾多郎は主客未分の純粋経験を出発点に、場所の論理など独自の哲学を構築した。",
+          "kaisetsu": "rinriz-kaisetsu-01.html#rinriz0030"
+        },
+        {
+          "n": 1070,
+          "front": "憲法13条の個人の尊重と幸福追求権",
+          "back": "【公共・政治経済】憲法13条は個人の尊重と幸福追求権を定め、新しい人権の根拠条文とされる。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0001"
+        },
+        {
+          "n": 1071,
+          "front": "憲法14条の法の下の平等と合理的区別",
+          "back": "【公共・政治経済】憲法14条は法の下の平等を定めるが、合理的な理由のある区別は許されると解釈される。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0002"
+        },
+        {
+          "n": 1072,
+          "front": "信教の自由と政教分離原則",
+          "back": "【公共・政治経済】憲法20条は信教の自由を保障し、国が宗教活動を行うことを禁じる政教分離を定める。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0003"
+        },
+        {
+          "n": 1073,
+          "front": "生存権と朝日訴訟・プログラム規定説",
+          "back": "【公共・政治経済】憲法25条の生存権は健康で文化的な最低限度の生活を保障し、朝日訴訟でその法的性格が争われた。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0004"
+        },
+        {
+          "n": 1074,
+          "front": "財産権の保障と公共の福祉・損失補償",
+          "back": "【公共・政治経済】憲法29条は財産権を保障し、公共のために用いる場合は正当な補償が必要と定める。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0005"
+        },
+        {
+          "n": 1075,
+          "front": "憲法9条と自衛隊・安全保障法制",
+          "back": "【公共・政治経済】憲法9条は戦争放棄と戦力不保持を定め、自衛隊の合憲性や集団的自衛権の解釈が議論されてきた。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0006"
+        },
+        {
+          "n": 1076,
+          "front": "憲法改正手続きと国民投票",
+          "back": "【公共・政治経済】憲法改正には国会の総議員の3分の2以上の賛成による発議と、国民投票での過半数の承認が必要である。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0007"
+        },
+        {
+          "n": 1077,
+          "front": "国会の二院制と衆議院の優越",
+          "back": "【公共・政治経済】国会は衆議院と参議院からなり、予算や条約、内閣総理大臣の指名では衆議院が優越する。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0008"
+        },
+        {
+          "n": 1078,
+          "front": "内閣の議院内閣制と内閣不信任決議",
+          "back": "【公共・政治経済】内閣は国会の信任に基づいて存立し、衆議院の不信任決議に対して総辞職か解散を選ぶ。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0009"
+        },
+        {
+          "n": 1079,
+          "front": "司法権の独立と違憲審査制",
+          "back": "【公共・政治経済】裁判所は司法権の独立のもとで、法律などが憲法に適合するか判断する違憲審査権を持つ。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0010"
+        },
+        {
+          "n": 1080,
+          "front": "地方自治の本旨と住民自治・団体自治",
+          "back": "【公共・政治経済】地方自治は住民自治と団体自治を本旨とし、憲法92条以下で保障される。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0011"
+        },
+        {
+          "n": 1081,
+          "front": "直接請求制度と住民投票",
+          "back": "【公共・政治経済】条例制定や首長解職などを住民が直接請求でき、住民投票で意思を示す制度がある。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0012"
+        },
+        {
+          "n": 1082,
+          "front": "行政の肥大化と行政改革・規制改革",
+          "back": "【公共・政治経済】行政機能の拡大に伴い、行政改革や規制改革、民営化が進められてきた。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0013"
+        },
+        {
+          "n": 1083,
+          "front": "ドント式による比例代表の議席配分",
+          "back": "【公共・政治経済】比例代表の議席配分には各党の得票数を整数で割って商の大きい順に配分するドント式が使われる。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0014"
+        },
+        {
+          "n": 1084,
+          "front": "政党交付金と政治資金規正",
+          "back": "【公共・政治経済】政党交付金は国会議員数や得票率に応じて交付され、政治資金の透明化が政治資金規正法で図られる。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0015"
+        },
+        {
+          "n": 1085,
+          "front": "選挙権年齢の引き下げと主権者教育",
+          "back": "【公共・政治経済】選挙権年齢は18歳に引き下げられ、主権者教育の充実が求められている。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0016"
+        },
+        {
+          "n": 1086,
+          "front": "国連安全保障理事会と拒否権",
+          "back": "【公共・政治経済】安全保障理事会は国際平和の維持を担い、常任理事国5か国が拒否権を持つ。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0017"
+        },
+        {
+          "n": 1087,
+          "front": "国際法の法源と条約・慣習国際法",
+          "back": "【公共・政治経済】国際法は条約と慣習国際法を主な法源とし、国家間の合意と慣行に基づいて形成される。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0018"
+        },
+        {
+          "n": 1088,
+          "front": "核軍縮と核不拡散条約（NPT）体制",
+          "back": "【公共・政治経済】NPTは核兵器国の限定と非核兵器国の核保有禁止、平和利用を柱とする核不拡散体制である。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0019"
+        },
+        {
+          "n": 1089,
+          "front": "PKOと日本の国際平和協力",
+          "back": "【公共・政治経済】国連平和維持活動（PKO）は停戦監視や選挙支援などを行い、日本も自衛隊や文民を派遣してきた。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0020"
+        },
+        {
+          "n": 1090,
+          "front": "難民条約と難民認定・保護",
+          "back": "【公共・政治経済】難民条約は迫害を受けるおそれのある者を難民と定義し、送還禁止などの保護を定める。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0021"
+        },
+        {
+          "n": 1091,
+          "front": "需要曲線・供給曲線と市場均衡",
+          "back": "【公共・政治経済】価格が上がると需要量は減り供給量は増える傾向があり、両曲線の交点で市場均衡が決まる。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0022"
+        },
+        {
+          "n": 1092,
+          "front": "価格弾力性と売上高の増減",
+          "back": "【公共・政治経済】需要の価格弾力性が大きいと値下げで売上高が増えやすく、小さいと値上げで増えやすい。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0023"
+        },
+        {
+          "n": 1093,
+          "front": "市場の失敗と外部効果・公共財",
+          "back": "【公共・政治経済】外部効果や公共財、情報の非対称性があると市場は効率的資源配分に失敗し、政府の介入が正当化される。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0024"
+        },
+        {
+          "n": 1094,
+          "front": "独占・寡占と独占禁止法の役割",
+          "back": "【公共・政治経済】独占や寡占では価格が高止まりしやすく、独占禁止法がカルテルや不当な取引制限を規制する。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0025"
+        },
+        {
+          "n": 1095,
+          "front": "GDPと経済成長・景気循環の指標",
+          "back": "【公共・政治経済】GDPは国内で生産された付加価値の合計で、経済成長率や景気判断の中心指標である。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0026"
+        },
+        {
+          "n": 1096,
+          "front": "物価指数とインフレーション・デフレーション",
+          "back": "【公共・政治経済】消費者物価指数などで物価変動を測り、持続的な物価上昇がインフレ、下落がデフレである。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0027"
+        },
+        {
+          "n": 1097,
+          "front": "財政の三機能と自動安定化装置",
+          "back": "【公共・政治経済】財政は資源配分・所得再分配・経済安定化の機能を持ち、累進課税や失業給付は自動安定化装置として働く。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0028"
+        },
+        {
+          "n": 1098,
+          "front": "国債発行と財政の持続可能性",
+          "back": "【公共・政治経済】政府は歳出不足を国債発行で賄い、債務残高の対GDP比などが財政の持続可能性の指標となる。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0029"
+        },
+        {
+          "n": 1099,
+          "front": "日本銀行の金融政策と物価安定目標",
+          "back": "【公共・政治経済】日本銀行は物価安定を目標に政策金利や国債買い入れなどの金融政策を行う。",
+          "kaisetsu": "seikeiz-kaisetsu-01.html#seikeiz0030"
         }
       ]
     },
@@ -183497,6 +202354,696 @@ window.JUKEN_WORDBOOK_DATA = {
           "front": "星の明るさの計算（基礎）：-1等星と4等星の明るさの比",
           "back": "【地学基礎】等級差5で明るさは約100倍違う。",
           "kaisetsu": "rikakisoy-kaisetsu-06.html#rikakisoy0160"
+        },
+        {
+          "n": 881,
+          "front": "スマートフォンの加速度センサーで台車の運動を測る方法（基礎）",
+          "back": "【物理基礎】加速度センサーは加速度の時間変化を記録し、グラフの面積から速度変化が読み取れる。",
+          "kaisetsu": "rikakisoz-kaisetsu-01.html#rikakisoz0001"
+        },
+        {
+          "n": 882,
+          "front": "スマートフォンの磁場センサーで磁石の磁場を調べる方法（基礎）",
+          "back": "【物理基礎】磁場センサーは地磁気を含む磁場の大きさと向きを測り、磁石に近づくほど値が大きくなる。",
+          "kaisetsu": "rikakisoz-kaisetsu-01.html#rikakisoz0002"
+        },
+        {
+          "n": 883,
+          "front": "集団演技のウェーブを波として計算する方法（基礎）",
+          "back": "【物理基礎】人の動きが伝わる速さは、波長と振動数の積で表される。人はその場で上下するだけである。",
+          "kaisetsu": "rikakisoz-kaisetsu-01.html#rikakisoz0003"
+        },
+        {
+          "n": 884,
+          "front": "氷山が浮く割合から密度を推定する方法（基礎）",
+          "back": "【物理基礎】浮力と重力のつり合いから、水面下の体積の割合は氷と海水の密度の比で決まる。",
+          "kaisetsu": "rikakisoz-kaisetsu-01.html#rikakisoz0004"
+        },
+        {
+          "n": 885,
+          "front": "熱と電気回路の融合問題の解き方（基礎）",
+          "back": "【物理基礎】ジュール熱で発生した熱量が水や物体の温度上昇に使われる、というエネルギー収支で解く。",
+          "kaisetsu": "rikakisoz-kaisetsu-01.html#rikakisoz0005"
+        },
+        {
+          "n": 886,
+          "front": "うなりの測定にスマートフォンのアプリを使う方法（基礎）",
+          "back": "【物理基礎】2つの音の振動数の差がうなりの回数になり、アプリで音の波形や振動数を測れる。",
+          "kaisetsu": "rikakisoz-kaisetsu-01.html#rikakisoz0006"
+        },
+        {
+          "n": 887,
+          "front": "会話形式の問題で主張の正誤を判定する方法（基礎）",
+          "back": "【物理基礎】会話中の各主張を法則に照らし、条件がそろっているかを確認して正誤を判定する。",
+          "kaisetsu": "rikakisoz-kaisetsu-01.html#rikakisoz0007"
+        },
+        {
+          "n": 888,
+          "front": "力学的エネルギーが保存しない場合の熱への変換（基礎）",
+          "back": "【物理基礎】摩擦があると力学的エネルギーは減り、その分が熱エネルギーに変わる。全体のエネルギーは保存する。",
+          "kaisetsu": "rikakisoz-kaisetsu-01.html#rikakisoz0008"
+        },
+        {
+          "n": 889,
+          "front": "家庭の電気配線が並列接続である理由（基礎）",
+          "back": "【物理基礎】並列接続では各器具に同じ電圧がかかり、1つを切っても他が使える。",
+          "kaisetsu": "rikakisoz-kaisetsu-01.html#rikakisoz0009"
+        },
+        {
+          "n": 890,
+          "front": "放射線の種類と遮蔽方法の違い（基礎）",
+          "back": "【物理基礎】α線は紙、β線は薄い金属板、γ線は厚い鉛やコンクリートで遮蔽できる。透過力はこの順に強い。",
+          "kaisetsu": "rikakisoz-kaisetsu-01.html#rikakisoz0010"
+        },
+        {
+          "n": 891,
+          "front": "肥料を題材にした総合問題の読み方（基礎）",
+          "back": "【化学基礎】肥料の成分表示から窒素・リン・カリウムの含有量を読み取り、物質量の計算につなげる。",
+          "kaisetsu": "rikakisoz-kaisetsu-01.html#rikakisoz0011"
+        },
+        {
+          "n": 892,
+          "front": "物質の三態と粒子の運動の関係（基礎）",
+          "back": "【化学基礎】固体では粒子が規則正しく並んで振動し、液体では位置を変えながら、気体では自由に飛び回る。",
+          "kaisetsu": "rikakisoz-kaisetsu-01.html#rikakisoz0012"
+        },
+        {
+          "n": 893,
+          "front": "イオン結合・共有結合・金属結合の性質の比較（基礎）",
+          "back": "【化学基礎】イオン結晶は水に溶けて電気を通し、金属は自由電子で電気と熱を通し、分子結晶は融点が低い傾向がある。",
+          "kaisetsu": "rikakisoz-kaisetsu-01.html#rikakisoz0013"
+        },
+        {
+          "n": 894,
+          "front": "物質量と粒子数・質量・気体の体積の換算（基礎）",
+          "back": "【化学基礎】1molは6.0×10²³個の粒子で、質量はモル質量、気体は標準状態で22.4Lに対応する。",
+          "kaisetsu": "rikakisoz-kaisetsu-01.html#rikakisoz0014"
+        },
+        {
+          "n": 895,
+          "front": "pHと水素イオン濃度の関係（基礎）",
+          "back": "【化学基礎】pHが1小さいと水素イオン濃度は10倍になる。pH7が中性で、小さいほど酸性が強い。",
+          "kaisetsu": "rikakisoz-kaisetsu-01.html#rikakisoz0015"
+        },
+        {
+          "n": 896,
+          "front": "酸化還元反応を酸素と電子の両方で捉える方法（基礎）",
+          "back": "【化学基礎】酸素と化合するのが酸化、電子を失うのも酸化で、両方の定義は一致する。",
+          "kaisetsu": "rikakisoz-kaisetsu-01.html#rikakisoz0016"
+        },
+        {
+          "n": 897,
+          "front": "電池の仕組みとイオン化傾向の関係（基礎）",
+          "back": "【化学基礎】イオン化傾向の大きい金属が負極になり電子を放出し、回路を流れて正極へ向かう。",
+          "kaisetsu": "rikakisoz-kaisetsu-01.html#rikakisoz0017"
+        },
+        {
+          "n": 898,
+          "front": "表やグラフから計算に必要な値を読み取る方法（基礎）",
+          "back": "【化学基礎】軸・単位・目盛りを確認し、比例関係や交点から必要な値を読み取る。",
+          "kaisetsu": "rikakisoz-kaisetsu-01.html#rikakisoz0018"
+        },
+        {
+          "n": 899,
+          "front": "混合物と純物質・単体と化合物の区別（基礎）",
+          "back": "【化学基礎】混合物は複数の物質の集まり、純物質は単体と化合物に分かれる。空気は混合物、水は化合物。",
+          "kaisetsu": "rikakisoz-kaisetsu-01.html#rikakisoz0019"
+        },
+        {
+          "n": 900,
+          "front": "洗剤が油汚れを落とす仕組み（基礎）",
+          "back": "【化学基礎】界面活性剤は水になじむ部分と油になじむ部分をもち、油を包んで水中に分散させる。",
+          "kaisetsu": "rikakisoz-kaisetsu-01.html#rikakisoz0020"
+        },
+        {
+          "n": 901,
+          "front": "免疫が8年連続で出題される理由と要点（基礎）",
+          "back": "【生物基礎】自然免疫と適応免疫、抗原抗体反応、免疫記憶が中心で、実験結果の考察と組み合わされる。",
+          "kaisetsu": "rikakisoz-kaisetsu-01.html#rikakisoz0021"
+        },
+        {
+          "n": 902,
+          "front": "細胞小器官の働きと顕微鏡観察（基礎）",
+          "back": "【生物基礎】核は遺伝情報、ミトコンドリアは呼吸、葉緑体は光合成の場で、顕微鏡で細胞の構造を観察する。",
+          "kaisetsu": "rikakisoz-kaisetsu-01.html#rikakisoz0022"
+        },
+        {
+          "n": 903,
+          "front": "光合成と呼吸の物質とエネルギーの出入り（基礎）",
+          "back": "【生物基礎】光合成は光エネルギーで有機物を作り、呼吸は有機物を分解してATPを作る。両者は逆向きの物質変化。",
+          "kaisetsu": "rikakisoz-kaisetsu-01.html#rikakisoz0023"
+        },
+        {
+          "n": 904,
+          "front": "DNAからタンパク質が作られる流れ（基礎）",
+          "back": "【生物基礎】DNAの情報がRNAに転写され、リボソームでアミノ酸がつながってタンパク質になる。",
+          "kaisetsu": "rikakisoz-kaisetsu-01.html#rikakisoz0024"
+        },
+        {
+          "n": 905,
+          "front": "血糖値と体温の調節の仕組み（基礎）",
+          "back": "【生物基礎】ホルモンと自律神経の働きで、血糖値や体温などの体内環境が一定範囲に保たれる。",
+          "kaisetsu": "rikakisoz-kaisetsu-01.html#rikakisoz0025"
+        },
+        {
+          "n": 906,
+          "front": "生態系における生産者・消費者・分解者の役割（基礎）",
+          "back": "【生物基礎】生産者が有機物を作り、消費者が食べ、分解者が無機物に戻して物質が循環する。",
+          "kaisetsu": "rikakisoz-kaisetsu-01.html#rikakisoz0026"
+        },
+        {
+          "n": 907,
+          "front": "実験結果に基づいて考察する問題の解き方（基礎）",
+          "back": "【生物基礎】対照との比較、変えた条件と結果の対応を確認し、選択肢を実験結果で検証する。",
+          "kaisetsu": "rikakisoz-kaisetsu-01.html#rikakisoz0027"
+        },
+        {
+          "n": 908,
+          "front": "細胞分裂とDNA量の変化（基礎）",
+          "back": "【生物基礎】分裂前にDNAが複製されて2倍になり、分裂で分配されて元の量に戻る。",
+          "kaisetsu": "rikakisoz-kaisetsu-01.html#rikakisoz0028"
+        },
+        {
+          "n": 909,
+          "front": "遺伝子の突然変異と形質の変化（基礎）",
+          "back": "【生物基礎】DNAの塩基配列の変化でタンパク質が変わり、形質に影響が出ることがある。",
+          "kaisetsu": "rikakisoz-kaisetsu-01.html#rikakisoz0029"
+        },
+        {
+          "n": 910,
+          "front": "外来種と在来種の競争の評価（基礎）",
+          "back": "【生物基礎】外来種が在来種を捕食・競争で圧迫する経路を分けて影響を評価する。",
+          "kaisetsu": "rikakisoz-kaisetsu-01.html#rikakisoz0030"
+        },
+        {
+          "n": 911,
+          "front": "津波堆積物から過去の津波を推定する方法（基礎）",
+          "back": "【地学基礎】湖底や低地の地層に残る砂層などの津波堆積物から、過去の津波の規模や周期を推定する。",
+          "kaisetsu": "rikakisoz-kaisetsu-02.html#rikakisoz0031"
+        },
+        {
+          "n": 912,
+          "front": "宇宙の進化（ビッグバンから太陽系誕生）の流れ（基礎）",
+          "back": "【地学基礎】ビッグバンで宇宙が始まり、晴れ上がりで光が直進できるようになり、やがて星や太陽系が形成された。",
+          "kaisetsu": "rikakisoz-kaisetsu-02.html#rikakisoz0032"
+        },
+        {
+          "n": 913,
+          "front": "白亜紀末の大量絶滅の証拠（イリジウム濃集層）（基礎）",
+          "back": "【地学基礎】地層境界のイリジウム濃集層などが隕石衝突の証拠とされ、恐竜の絶滅と結びつけられる。",
+          "kaisetsu": "rikakisoz-kaisetsu-02.html#rikakisoz0033"
+        },
+        {
+          "n": 914,
+          "front": "ポンペイを埋めたベスビオ火山の噴火史の読み方（基礎）",
+          "back": "【地学基礎】史実の噴火記録と地層の堆積物の対応から、噴火の推移と火山災害の仕組みを読み取る。",
+          "kaisetsu": "rikakisoz-kaisetsu-02.html#rikakisoz0034"
+        },
+        {
+          "n": 915,
+          "front": "地球内部の構造と地震波の関係（基礎）",
+          "back": "【地学基礎】地殻・マントル・核の構造は地震波の伝わり方から推定され、外核は液体である。",
+          "kaisetsu": "rikakisoz-kaisetsu-02.html#rikakisoz0035"
+        },
+        {
+          "n": 916,
+          "front": "大気と海洋の相互作用と日本の天気（基礎）",
+          "back": "【地学基礎】海面水温や海流が大気に影響し、エルニーニョなどは日本の天候にも影響する。",
+          "kaisetsu": "rikakisoz-kaisetsu-02.html#rikakisoz0036"
+        },
+        {
+          "n": 917,
+          "front": "自然災害の予測と防災情報の読み方（基礎）",
+          "back": "【地学基礎】地震・津波・火山・豪雨の観測情報から、危険の種類と避難の判断を読み取る。",
+          "kaisetsu": "rikakisoz-kaisetsu-02.html#rikakisoz0037"
+        },
+        {
+          "n": 918,
+          "front": "太陽系の惑星の特徴の比較（基礎）",
+          "back": "【地学基礎】内側の岩石惑星と外側のガス惑星で大きさ・密度・組成が異なり、形成過程を反映する。",
+          "kaisetsu": "rikakisoz-kaisetsu-02.html#rikakisoz0038"
+        },
+        {
+          "n": 919,
+          "front": "地層の重なりと化石から年代を決める方法（基礎）",
+          "back": "【地学基礎】下の地層ほど古いという地層累重の法則と、示準化石から地層の年代を決める。",
+          "kaisetsu": "rikakisoz-kaisetsu-02.html#rikakisoz0039"
+        },
+        {
+          "n": 920,
+          "front": "雲のでき方と雨の仕組み（基礎）",
+          "back": "【地学基礎】空気が上昇して冷えると水蒸気が凝結して雲ができ、水滴が成長して雨になる。",
+          "kaisetsu": "rikakisoz-kaisetsu-02.html#rikakisoz0040"
+        },
+        {
+          "n": 921,
+          "front": "速さと移動距離の計算（基礎・日常場面）：時速15kmで20分進む自転車",
+          "back": "【物理基礎】移動距離は5km。",
+          "kaisetsu": "rikakisoz-kaisetsu-02.html#rikakisoz0041"
+        },
+        {
+          "n": 922,
+          "front": "速さと移動距離の計算（基礎・日常場面）：時速10kmで30分進む自転車",
+          "back": "【物理基礎】移動距離は5km。",
+          "kaisetsu": "rikakisoz-kaisetsu-02.html#rikakisoz0042"
+        },
+        {
+          "n": 923,
+          "front": "速さと移動距離の計算（基礎・日常場面）：時速20kmで15分進む自転車",
+          "back": "【物理基礎】移動距離は5km。",
+          "kaisetsu": "rikakisoz-kaisetsu-02.html#rikakisoz0043"
+        },
+        {
+          "n": 924,
+          "front": "速さと移動距離の計算（基礎・日常場面）：時速12kmで10分進む自転車",
+          "back": "【物理基礎】移動距離は2km。",
+          "kaisetsu": "rikakisoz-kaisetsu-02.html#rikakisoz0044"
+        },
+        {
+          "n": 925,
+          "front": "速さと移動距離の計算（基礎・日常場面）：時速18kmで20分進む自転車",
+          "back": "【物理基礎】移動距離は6km。",
+          "kaisetsu": "rikakisoz-kaisetsu-02.html#rikakisoz0045"
+        },
+        {
+          "n": 926,
+          "front": "比熱と熱量の計算（基礎・熱と電気）：質量100g・比熱4.2J/(g·K)の物質を10K温めるとき",
+          "back": "【物理基礎】必要な熱量は4200J。",
+          "kaisetsu": "rikakisoz-kaisetsu-02.html#rikakisoz0046"
+        },
+        {
+          "n": 927,
+          "front": "比熱と熱量の計算（基礎・熱と電気）：質量200g・比熱4.2J/(g·K)の物質を5K温めるとき",
+          "back": "【物理基礎】必要な熱量は4200J。",
+          "kaisetsu": "rikakisoz-kaisetsu-02.html#rikakisoz0047"
+        },
+        {
+          "n": 928,
+          "front": "比熱と熱量の計算（基礎・熱と電気）：質量50g・比熱4.2J/(g·K)の物質を20K温めるとき",
+          "back": "【物理基礎】必要な熱量は4200J。",
+          "kaisetsu": "rikakisoz-kaisetsu-02.html#rikakisoz0048"
+        },
+        {
+          "n": 929,
+          "front": "比熱と熱量の計算（基礎・熱と電気）：質量100g・比熱0.45J/(g·K)の物質を100K温めるとき",
+          "back": "【物理基礎】必要な熱量は4500J。",
+          "kaisetsu": "rikakisoz-kaisetsu-02.html#rikakisoz0049"
+        },
+        {
+          "n": 930,
+          "front": "比熱と熱量の計算（基礎・熱と電気）：質量500g・比熱4.2J/(g·K)の物質を2K温めるとき",
+          "back": "【物理基礎】必要な熱量は4200J。",
+          "kaisetsu": "rikakisoz-kaisetsu-02.html#rikakisoz0050"
+        },
+        {
+          "n": 931,
+          "front": "うなりの回数の計算（基礎・アプリ測定）：振動数440Hzと443Hzの音を同時に出すとき",
+          "back": "【物理基礎】うなりは1秒間に3回。",
+          "kaisetsu": "rikakisoz-kaisetsu-02.html#rikakisoz0051"
+        },
+        {
+          "n": 932,
+          "front": "うなりの回数の計算（基礎・アプリ測定）：振動数256Hzと253Hzの音を同時に出すとき",
+          "back": "【物理基礎】うなりは1秒間に3回。",
+          "kaisetsu": "rikakisoz-kaisetsu-02.html#rikakisoz0052"
+        },
+        {
+          "n": 933,
+          "front": "うなりの回数の計算（基礎・アプリ測定）：振動数512Hzと515Hzの音を同時に出すとき",
+          "back": "【物理基礎】うなりは1秒間に3回。",
+          "kaisetsu": "rikakisoz-kaisetsu-02.html#rikakisoz0053"
+        },
+        {
+          "n": 934,
+          "front": "うなりの回数の計算（基礎・アプリ測定）：振動数330Hzと328Hzの音を同時に出すとき",
+          "back": "【物理基礎】うなりは1秒間に2回。",
+          "kaisetsu": "rikakisoz-kaisetsu-02.html#rikakisoz0054"
+        },
+        {
+          "n": 935,
+          "front": "うなりの回数の計算（基礎・アプリ測定）：振動数1000Hzと1002Hzの音を同時に出すとき",
+          "back": "【物理基礎】うなりは1秒間に2回。",
+          "kaisetsu": "rikakisoz-kaisetsu-02.html#rikakisoz0055"
+        },
+        {
+          "n": 936,
+          "front": "電力量の計算（基礎・家庭の電気）：電力100Wの器具を60秒使うとき",
+          "back": "【物理基礎】電力量は6000J。",
+          "kaisetsu": "rikakisoz-kaisetsu-02.html#rikakisoz0056"
+        },
+        {
+          "n": 937,
+          "front": "電力量の計算（基礎・家庭の電気）：電力60Wの器具を120秒使うとき",
+          "back": "【物理基礎】電力量は7200J。",
+          "kaisetsu": "rikakisoz-kaisetsu-02.html#rikakisoz0057"
+        },
+        {
+          "n": 938,
+          "front": "電力量の計算（基礎・家庭の電気）：電力1000Wの器具を30秒使うとき",
+          "back": "【物理基礎】電力量は30000J。",
+          "kaisetsu": "rikakisoz-kaisetsu-02.html#rikakisoz0058"
+        },
+        {
+          "n": 939,
+          "front": "電力量の計算（基礎・家庭の電気）：電力40Wの器具を300秒使うとき",
+          "back": "【物理基礎】電力量は12000J。",
+          "kaisetsu": "rikakisoz-kaisetsu-02.html#rikakisoz0059"
+        },
+        {
+          "n": 940,
+          "front": "電力量の計算（基礎・家庭の電気）：電力200Wの器具を90秒使うとき",
+          "back": "【物理基礎】電力量は18000J。",
+          "kaisetsu": "rikakisoz-kaisetsu-02.html#rikakisoz0060"
+        },
+        {
+          "n": 941,
+          "front": "物質量の計算（基礎・肥料成分）：質量36g・モル質量18g/molの物質",
+          "back": "【化学基礎】物質量は2mol。",
+          "kaisetsu": "rikakisoz-kaisetsu-03.html#rikakisoz0061"
+        },
+        {
+          "n": 942,
+          "front": "物質量の計算（基礎・肥料成分）：質量44g・モル質量44g/molの物質",
+          "back": "【化学基礎】物質量は1mol。",
+          "kaisetsu": "rikakisoz-kaisetsu-03.html#rikakisoz0062"
+        },
+        {
+          "n": 943,
+          "front": "物質量の計算（基礎・肥料成分）：質量8g・モル質量2g/molの物質",
+          "back": "【化学基礎】物質量は4mol。",
+          "kaisetsu": "rikakisoz-kaisetsu-03.html#rikakisoz0063"
+        },
+        {
+          "n": 944,
+          "front": "物質量の計算（基礎・肥料成分）：質量58.5g・モル質量58.5g/molの物質",
+          "back": "【化学基礎】物質量は1mol。",
+          "kaisetsu": "rikakisoz-kaisetsu-03.html#rikakisoz0064"
+        },
+        {
+          "n": 945,
+          "front": "物質量の計算（基礎・肥料成分）：質量90g・モル質量18g/molの物質",
+          "back": "【化学基礎】物質量は5mol。",
+          "kaisetsu": "rikakisoz-kaisetsu-03.html#rikakisoz0065"
+        },
+        {
+          "n": 946,
+          "front": "pHと酸性・塩基性の判定の計算（基礎）：pH1の水溶液",
+          "back": "【化学基礎】水素イオン濃度は1e-01mol/Lで、酸性である。",
+          "kaisetsu": "rikakisoz-kaisetsu-03.html#rikakisoz0066"
+        },
+        {
+          "n": 947,
+          "front": "pHと酸性・塩基性の判定の計算（基礎）：pH3の水溶液",
+          "back": "【化学基礎】水素イオン濃度は1e-03mol/Lで、酸性である。",
+          "kaisetsu": "rikakisoz-kaisetsu-03.html#rikakisoz0067"
+        },
+        {
+          "n": 948,
+          "front": "pHと酸性・塩基性の判定の計算（基礎）：pH5の水溶液",
+          "back": "【化学基礎】水素イオン濃度は1e-05mol/Lで、酸性である。",
+          "kaisetsu": "rikakisoz-kaisetsu-03.html#rikakisoz0068"
+        },
+        {
+          "n": 949,
+          "front": "pHと酸性・塩基性の判定の計算（基礎）：pH9の水溶液",
+          "back": "【化学基礎】水素イオン濃度は1e-09mol/Lで、塩基性である。",
+          "kaisetsu": "rikakisoz-kaisetsu-03.html#rikakisoz0069"
+        },
+        {
+          "n": 950,
+          "front": "pHと酸性・塩基性の判定の計算（基礎）：pH13の水溶液",
+          "back": "【化学基礎】水素イオン濃度は1e-13mol/Lで、塩基性である。",
+          "kaisetsu": "rikakisoz-kaisetsu-03.html#rikakisoz0070"
+        },
+        {
+          "n": 951,
+          "front": "溶液中の溶質の物質量の計算（基礎・グラフ読解）：濃度0.1mol/L・体積100mLの溶液",
+          "back": "【化学基礎】溶質は0.01mol。",
+          "kaisetsu": "rikakisoz-kaisetsu-03.html#rikakisoz0071"
+        },
+        {
+          "n": 952,
+          "front": "溶液中の溶質の物質量の計算（基礎・グラフ読解）：濃度0.5mol/L・体積20mLの溶液",
+          "back": "【化学基礎】溶質は0.01mol。",
+          "kaisetsu": "rikakisoz-kaisetsu-03.html#rikakisoz0072"
+        },
+        {
+          "n": 953,
+          "front": "溶液中の溶質の物質量の計算（基礎・グラフ読解）：濃度0.01mol/L・体積500mLの溶液",
+          "back": "【化学基礎】溶質は0.005mol。",
+          "kaisetsu": "rikakisoz-kaisetsu-03.html#rikakisoz0073"
+        },
+        {
+          "n": 954,
+          "front": "溶液中の溶質の物質量の計算（基礎・グラフ読解）：濃度1mol/L・体積10mLの溶液",
+          "back": "【化学基礎】溶質は0.01mol。",
+          "kaisetsu": "rikakisoz-kaisetsu-03.html#rikakisoz0074"
+        },
+        {
+          "n": 955,
+          "front": "溶液中の溶質の物質量の計算（基礎・グラフ読解）：濃度0.2mol/L・体積50mLの溶液",
+          "back": "【化学基礎】溶質は0.01mol。",
+          "kaisetsu": "rikakisoz-kaisetsu-03.html#rikakisoz0075"
+        },
+        {
+          "n": 956,
+          "front": "化学反応式の量的関係の計算（基礎）：反応式の係数比が1:1の反応で一方を1mol使うとき他方の物質量",
+          "back": "【化学基礎】他方は1mol必要になる。",
+          "kaisetsu": "rikakisoz-kaisetsu-03.html#rikakisoz0076"
+        },
+        {
+          "n": 957,
+          "front": "化学反応式の量的関係の計算（基礎）：反応式の係数比が2:1の反応で一方を2mol使うとき他方の物質量",
+          "back": "【化学基礎】他方は1mol必要になる。",
+          "kaisetsu": "rikakisoz-kaisetsu-03.html#rikakisoz0077"
+        },
+        {
+          "n": 958,
+          "front": "化学反応式の量的関係の計算（基礎）：反応式の係数比が1:2の反応で一方を1mol使うとき他方の物質量",
+          "back": "【化学基礎】他方は2mol必要になる。",
+          "kaisetsu": "rikakisoz-kaisetsu-03.html#rikakisoz0078"
+        },
+        {
+          "n": 959,
+          "front": "化学反応式の量的関係の計算（基礎）：反応式の係数比が3:2の反応で一方を3mol使うとき他方の物質量",
+          "back": "【化学基礎】他方は2mol必要になる。",
+          "kaisetsu": "rikakisoz-kaisetsu-03.html#rikakisoz0079"
+        },
+        {
+          "n": 960,
+          "front": "化学反応式の量的関係の計算（基礎）：反応式の係数比が2:3の反応で一方を2mol使うとき他方の物質量",
+          "back": "【化学基礎】他方は3mol必要になる。",
+          "kaisetsu": "rikakisoz-kaisetsu-03.html#rikakisoz0080"
+        },
+        {
+          "n": 961,
+          "front": "顕微鏡の実長の計算（基礎・観察実験）：倍率100倍で2mmに見える細胞",
+          "back": "【生物基礎】実長は20μm。",
+          "kaisetsu": "rikakisoz-kaisetsu-03.html#rikakisoz0081"
+        },
+        {
+          "n": 962,
+          "front": "顕微鏡の実長の計算（基礎・観察実験）：倍率400倍で4mmに見える細胞",
+          "back": "【生物基礎】実長は10μm。",
+          "kaisetsu": "rikakisoz-kaisetsu-03.html#rikakisoz0082"
+        },
+        {
+          "n": 963,
+          "front": "顕微鏡の実長の計算（基礎・観察実験）：倍率40倍で1mmに見える細胞",
+          "back": "【生物基礎】実長は25μm。",
+          "kaisetsu": "rikakisoz-kaisetsu-03.html#rikakisoz0083"
+        },
+        {
+          "n": 964,
+          "front": "顕微鏡の実長の計算（基礎・観察実験）：倍率200倍で1mmに見える細胞",
+          "back": "【生物基礎】実長は5μm。",
+          "kaisetsu": "rikakisoz-kaisetsu-03.html#rikakisoz0084"
+        },
+        {
+          "n": 965,
+          "front": "顕微鏡の実長の計算（基礎・観察実験）：倍率1000倍で5mmに見える細胞",
+          "back": "【生物基礎】実長は5μm。",
+          "kaisetsu": "rikakisoz-kaisetsu-03.html#rikakisoz0085"
+        },
+        {
+          "n": 966,
+          "front": "細胞分裂の細胞数の計算（基礎）：1個の細胞が2回分裂するとき",
+          "back": "【生物基礎】細胞数は4個になる。",
+          "kaisetsu": "rikakisoz-kaisetsu-03.html#rikakisoz0086"
+        },
+        {
+          "n": 967,
+          "front": "細胞分裂の細胞数の計算（基礎）：1個の細胞が3回分裂するとき",
+          "back": "【生物基礎】細胞数は8個になる。",
+          "kaisetsu": "rikakisoz-kaisetsu-03.html#rikakisoz0087"
+        },
+        {
+          "n": 968,
+          "front": "細胞分裂の細胞数の計算（基礎）：1個の細胞が4回分裂するとき",
+          "back": "【生物基礎】細胞数は16個になる。",
+          "kaisetsu": "rikakisoz-kaisetsu-03.html#rikakisoz0088"
+        },
+        {
+          "n": 969,
+          "front": "細胞分裂の細胞数の計算（基礎）：1個の細胞が5回分裂するとき",
+          "back": "【生物基礎】細胞数は32個になる。",
+          "kaisetsu": "rikakisoz-kaisetsu-03.html#rikakisoz0089"
+        },
+        {
+          "n": 970,
+          "front": "細胞分裂の細胞数の計算（基礎）：1個の細胞が6回分裂するとき",
+          "back": "【生物基礎】細胞数は64個になる。",
+          "kaisetsu": "rikakisoz-kaisetsu-03.html#rikakisoz0090"
+        },
+        {
+          "n": 971,
+          "front": "生態系のエネルギー効率の計算（基礎）：摂食量1000から生産量100が得られた生物",
+          "back": "【生物基礎】効率は10%。",
+          "kaisetsu": "rikakisoz-kaisetsu-04.html#rikakisoz0091"
+        },
+        {
+          "n": 972,
+          "front": "生態系のエネルギー効率の計算（基礎）：摂食量500から生産量50が得られた生物",
+          "back": "【生物基礎】効率は10%。",
+          "kaisetsu": "rikakisoz-kaisetsu-04.html#rikakisoz0092"
+        },
+        {
+          "n": 973,
+          "front": "生態系のエネルギー効率の計算（基礎）：摂食量2000から生産量200が得られた生物",
+          "back": "【生物基礎】効率は10%。",
+          "kaisetsu": "rikakisoz-kaisetsu-04.html#rikakisoz0093"
+        },
+        {
+          "n": 974,
+          "front": "生態系のエネルギー効率の計算（基礎）：摂食量800から生産量80が得られた生物",
+          "back": "【生物基礎】効率は10%。",
+          "kaisetsu": "rikakisoz-kaisetsu-04.html#rikakisoz0094"
+        },
+        {
+          "n": 975,
+          "front": "生態系のエネルギー効率の計算（基礎）：摂食量300から生産量30が得られた生物",
+          "back": "【生物基礎】効率は10%。",
+          "kaisetsu": "rikakisoz-kaisetsu-04.html#rikakisoz0095"
+        },
+        {
+          "n": 976,
+          "front": "標識再捕法の計算（基礎・実験考察）：標識40個体を放し、再捕獲80個体中8個体が標識",
+          "back": "【生物基礎】推定個体数は400個体。",
+          "kaisetsu": "rikakisoz-kaisetsu-04.html#rikakisoz0096"
+        },
+        {
+          "n": 977,
+          "front": "標識再捕法の計算（基礎・実験考察）：標識60個体を放し、再捕獲120個体中12個体が標識",
+          "back": "【生物基礎】推定個体数は600個体。",
+          "kaisetsu": "rikakisoz-kaisetsu-04.html#rikakisoz0097"
+        },
+        {
+          "n": 978,
+          "front": "標識再捕法の計算（基礎・実験考察）：標識25個体を放し、再捕獲100個体中10個体が標識",
+          "back": "【生物基礎】推定個体数は250個体。",
+          "kaisetsu": "rikakisoz-kaisetsu-04.html#rikakisoz0098"
+        },
+        {
+          "n": 979,
+          "front": "標識再捕法の計算（基礎・実験考察）：標識90個体を放し、再捕獲150個体中15個体が標識",
+          "back": "【生物基礎】推定個体数は900個体。",
+          "kaisetsu": "rikakisoz-kaisetsu-04.html#rikakisoz0099"
+        },
+        {
+          "n": 980,
+          "front": "標識再捕法の計算（基礎・実験考察）：標識35個体を放し、再捕獲70個体中7個体が標識",
+          "back": "【生物基礎】推定個体数は350個体。",
+          "kaisetsu": "rikakisoz-kaisetsu-04.html#rikakisoz0100"
+        },
+        {
+          "n": 981,
+          "front": "震源距離の推定の計算（基礎・防災）：初期微動継続時間4秒のとき",
+          "back": "【地学基礎】震源距離は約32kmと推定される。",
+          "kaisetsu": "rikakisoz-kaisetsu-04.html#rikakisoz0101"
+        },
+        {
+          "n": 982,
+          "front": "震源距離の推定の計算（基礎・防災）：初期微動継続時間6秒のとき",
+          "back": "【地学基礎】震源距離は約48kmと推定される。",
+          "kaisetsu": "rikakisoz-kaisetsu-04.html#rikakisoz0102"
+        },
+        {
+          "n": 983,
+          "front": "震源距離の推定の計算（基礎・防災）：初期微動継続時間10秒のとき",
+          "back": "【地学基礎】震源距離は約80kmと推定される。",
+          "kaisetsu": "rikakisoz-kaisetsu-04.html#rikakisoz0103"
+        },
+        {
+          "n": 984,
+          "front": "震源距離の推定の計算（基礎・防災）：初期微動継続時間12秒のとき",
+          "back": "【地学基礎】震源距離は約96kmと推定される。",
+          "kaisetsu": "rikakisoz-kaisetsu-04.html#rikakisoz0104"
+        },
+        {
+          "n": 985,
+          "front": "震源距離の推定の計算（基礎・防災）：初期微動継続時間20秒のとき",
+          "back": "【地学基礎】震源距離は約160kmと推定される。",
+          "kaisetsu": "rikakisoz-kaisetsu-04.html#rikakisoz0105"
+        },
+        {
+          "n": 986,
+          "front": "湿度の計算（基礎・観測データ）：気温20℃・飽和水蒸気量17.3g/m³・相対湿度50%のとき水蒸気量",
+          "back": "【地学基礎】水蒸気量は8.65g/m³。",
+          "kaisetsu": "rikakisoz-kaisetsu-04.html#rikakisoz0106"
+        },
+        {
+          "n": 987,
+          "front": "湿度の計算（基礎・観測データ）：気温30℃・飽和水蒸気量30.4g/m³・相対湿度60%のとき水蒸気量",
+          "back": "【地学基礎】水蒸気量は18.2g/m³。",
+          "kaisetsu": "rikakisoz-kaisetsu-04.html#rikakisoz0107"
+        },
+        {
+          "n": 988,
+          "front": "湿度の計算（基礎・観測データ）：気温10℃・飽和水蒸気量9.4g/m³・相対湿度70%のとき水蒸気量",
+          "back": "【地学基礎】水蒸気量は6.58g/m³。",
+          "kaisetsu": "rikakisoz-kaisetsu-04.html#rikakisoz0108"
+        },
+        {
+          "n": 989,
+          "front": "湿度の計算（基礎・観測データ）：気温25℃・飽和水蒸気量23.0g/m³・相対湿度80%のとき水蒸気量",
+          "back": "【地学基礎】水蒸気量は18.4g/m³。",
+          "kaisetsu": "rikakisoz-kaisetsu-04.html#rikakisoz0109"
+        },
+        {
+          "n": 990,
+          "front": "湿度の計算（基礎・観測データ）：気温15℃・飽和水蒸気量12.8g/m³・相対湿度40%のとき水蒸気量",
+          "back": "【地学基礎】水蒸気量は5.12g/m³。",
+          "kaisetsu": "rikakisoz-kaisetsu-04.html#rikakisoz0110"
+        },
+        {
+          "n": 991,
+          "front": "公転周期の計算（基礎・宇宙）：軌道長半径1天文単位の惑星",
+          "back": "【地学基礎】公転周期は1年。",
+          "kaisetsu": "rikakisoz-kaisetsu-04.html#rikakisoz0111"
+        },
+        {
+          "n": 992,
+          "front": "公転周期の計算（基礎・宇宙）：軌道長半径4天文単位の惑星",
+          "back": "【地学基礎】公転周期は8年。",
+          "kaisetsu": "rikakisoz-kaisetsu-04.html#rikakisoz0112"
+        },
+        {
+          "n": 993,
+          "front": "公転周期の計算（基礎・宇宙）：軌道長半径9天文単位の惑星",
+          "back": "【地学基礎】公転周期は27年。",
+          "kaisetsu": "rikakisoz-kaisetsu-04.html#rikakisoz0113"
+        },
+        {
+          "n": 994,
+          "front": "公転周期の計算（基礎・宇宙）：軌道長半径0.25天文単位の惑星",
+          "back": "【地学基礎】公転周期は0.125年。",
+          "kaisetsu": "rikakisoz-kaisetsu-04.html#rikakisoz0114"
+        },
+        {
+          "n": 995,
+          "front": "公転周期の計算（基礎・宇宙）：軌道長半径16天文単位の惑星",
+          "back": "【地学基礎】公転周期は64年。",
+          "kaisetsu": "rikakisoz-kaisetsu-04.html#rikakisoz0115"
         }
       ]
     },
@@ -189468,6 +209015,726 @@ window.JUKEN_WORDBOOK_DATA = {
           "front": "記号Aが15%、Bが85%現れるデータにハフマン符号（A=0, B=1）を割り当てたとき、1記号あたりの平均符号長を求めよ",
           "back": "1ビット",
           "kaisetsu": "johoy-kaisetsu-08.html#johoy0232"
+        },
+        {
+          "n": 995,
+          "front": "【複合・文章題】作業量[5, 3, 4, 2]を2人に、毎回「現在の合計が最小の人」へ割り当てるプログラムを実行した。割当て順（人の番号）と最終的な各人の合計を求めよ",
+          "back": "割当て[1, 2, 2, 1]、合計[7, 7]",
+          "kaisetsu": "johoz-kaisetsu-01.html#johoz0001"
+        },
+        {
+          "n": 996,
+          "front": "【複合・文章題】作業量[7, 2, 6, 3, 4]を3人に、毎回「現在の合計が最小の人」へ割り当てるプログラムを実行した。割当て順（人の番号）と最終的な各人の合計を求めよ",
+          "back": "割当て[1, 2, 3, 2, 2]、合計[7, 9, 6]",
+          "kaisetsu": "johoz-kaisetsu-01.html#johoz0002"
+        },
+        {
+          "n": 997,
+          "front": "【複合・文章題】作業量[4, 4, 3, 3, 2]を2人に、毎回「現在の合計が最小の人」へ割り当てるプログラムを実行した。割当て順（人の番号）と最終的な各人の合計を求めよ",
+          "back": "割当て[1, 2, 1, 2, 1]、合計[9, 7]",
+          "kaisetsu": "johoz-kaisetsu-01.html#johoz0003"
+        },
+        {
+          "n": 998,
+          "front": "【複合・文章題】作業量[9, 5, 4, 4, 3, 2]を3人に、毎回「現在の合計が最小の人」へ割り当てるプログラムを実行した。割当て順（人の番号）と最終的な各人の合計を求めよ",
+          "back": "割当て[1, 2, 3, 3, 2, 2]、合計[9, 10, 8]",
+          "kaisetsu": "johoz-kaisetsu-01.html#johoz0004"
+        },
+        {
+          "n": 999,
+          "front": "【複合・文章題】配列[3, 7, 2, 7, 5]を先頭から調べ、最大値とその最初の位置（1始まり）を求めるプログラムの出力を述べよ。更新条件は「現在の最大値より大きいとき」だけとする",
+          "back": "最大値7、位置2",
+          "kaisetsu": "johoz-kaisetsu-01.html#johoz0005"
+        },
+        {
+          "n": 1000,
+          "front": "【複合・文章題】配列[10, 4, 10, 1]を先頭から調べ、最大値とその最初の位置（1始まり）を求めるプログラムの出力を述べよ。更新条件は「現在の最大値より大きいとき」だけとする",
+          "back": "最大値10、位置1",
+          "kaisetsu": "johoz-kaisetsu-01.html#johoz0006"
+        },
+        {
+          "n": 1001,
+          "front": "【複合・文章題】配列[5, 5, 5]を先頭から調べ、最大値とその最初の位置（1始まり）を求めるプログラムの出力を述べよ。更新条件は「現在の最大値より大きいとき」だけとする",
+          "back": "最大値5、位置1",
+          "kaisetsu": "johoz-kaisetsu-01.html#johoz0007"
+        },
+        {
+          "n": 1002,
+          "front": "【複合・文章題】配列[8, 2, 9, 9, 1]を先頭から調べ、最大値とその最初の位置（1始まり）を求めるプログラムの出力を述べよ。更新条件は「現在の最大値より大きいとき」だけとする",
+          "back": "最大値9、位置3",
+          "kaisetsu": "johoz-kaisetsu-01.html#johoz0008"
+        },
+        {
+          "n": 1003,
+          "front": "【複合・文章題】配列[1, 2, 2, 3, 2, 4]の中で2が現れる回数を数えるプログラム（カウンタを0で初期化し、一致するたびに1増やす）の出力を求めよ",
+          "back": "3回",
+          "kaisetsu": "johoz-kaisetsu-01.html#johoz0009"
+        },
+        {
+          "n": 1004,
+          "front": "【複合・文章題】配列[5, 1, 5, 5, 2]の中で5が現れる回数を数えるプログラム（カウンタを0で初期化し、一致するたびに1増やす）の出力を求めよ",
+          "back": "3回",
+          "kaisetsu": "johoz-kaisetsu-01.html#johoz0010"
+        },
+        {
+          "n": 1005,
+          "front": "【複合・文章題】配列[3, 3, 1, 3]の中で3が現れる回数を数えるプログラム（カウンタを0で初期化し、一致するたびに1増やす）の出力を求めよ",
+          "back": "3回",
+          "kaisetsu": "johoz-kaisetsu-01.html#johoz0011"
+        },
+        {
+          "n": 1006,
+          "front": "【複合・文章題】配列[7, 8, 7, 9, 7, 7]の中で7が現れる回数を数えるプログラム（カウンタを0で初期化し、一致するたびに1増やす）の出力を求めよ",
+          "back": "4回",
+          "kaisetsu": "johoz-kaisetsu-01.html#johoz0012"
+        },
+        {
+          "n": 1007,
+          "front": "【複合・文章題】配列[4, 8, 15, 16, 23]を先頭から順に調べる線形探索で16を探すとき、比較回数と見つかるかどうかを述べよ",
+          "back": "比較4回、見つかる",
+          "kaisetsu": "johoz-kaisetsu-01.html#johoz0013"
+        },
+        {
+          "n": 1008,
+          "front": "【複合・文章題】配列[2, 5, 9, 14]を先頭から順に調べる線形探索で7を探すとき、比較回数と見つかるかどうかを述べよ",
+          "back": "比較4回、見つからない",
+          "kaisetsu": "johoz-kaisetsu-01.html#johoz0014"
+        },
+        {
+          "n": 1009,
+          "front": "【複合・文章題】配列[10, 20, 30, 40, 50]を先頭から順に調べる線形探索で10を探すとき、比較回数と見つかるかどうかを述べよ",
+          "back": "比較1回、見つかる",
+          "kaisetsu": "johoz-kaisetsu-01.html#johoz0015"
+        },
+        {
+          "n": 1010,
+          "front": "【複合・文章題】配列[3, 6, 9, 12, 15, 18]を先頭から順に調べる線形探索で18を探すとき、比較回数と見つかるかどうかを述べよ",
+          "back": "比較6回、見つかる",
+          "kaisetsu": "johoz-kaisetsu-01.html#johoz0016"
+        },
+        {
+          "n": 1011,
+          "front": "【複合・文章題】ソート済み配列[1, 3, 5, 7, 9, 11, 13]で9を二分探索する。調べる要素の順序と比較回数を求めよ（中央は切り捨て）",
+          "back": "調べる順序[7, 11, 9]、比較3回",
+          "kaisetsu": "johoz-kaisetsu-01.html#johoz0017"
+        },
+        {
+          "n": 1012,
+          "front": "【複合・文章題】ソート済み配列[2, 4, 6, 8, 10, 12, 14, 16]で4を二分探索する。調べる要素の順序と比較回数を求めよ（中央は切り捨て）",
+          "back": "調べる順序[8, 4]、比較2回",
+          "kaisetsu": "johoz-kaisetsu-01.html#johoz0018"
+        },
+        {
+          "n": 1013,
+          "front": "【複合・文章題】ソート済み配列[5, 10, 15, 20, 25]で20を二分探索する。調べる要素の順序と比較回数を求めよ（中央は切り捨て）",
+          "back": "調べる順序[15, 20]、比較2回",
+          "kaisetsu": "johoz-kaisetsu-01.html#johoz0019"
+        },
+        {
+          "n": 1014,
+          "front": "【複合・文章題】ソート済み配列[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]で11を二分探索する。調べる要素の順序と比較回数を求めよ（中央は切り捨て）",
+          "back": "調べる順序[6, 9, 10, 11]、比較4回",
+          "kaisetsu": "johoz-kaisetsu-01.html#johoz0020"
+        },
+        {
+          "n": 1015,
+          "front": "【複合・文章題】配列[5, 2, 4, 1]をバブルソート（隣同士を比較し逆順なら交換）で昇順にするとき、交換回数と結果を求めよ",
+          "back": "交換5回、結果[1, 2, 4, 5]",
+          "kaisetsu": "johoz-kaisetsu-01.html#johoz0021"
+        },
+        {
+          "n": 1016,
+          "front": "【複合・文章題】配列[3, 1, 2]をバブルソート（隣同士を比較し逆順なら交換）で昇順にするとき、交換回数と結果を求めよ",
+          "back": "交換2回、結果[1, 2, 3]",
+          "kaisetsu": "johoz-kaisetsu-01.html#johoz0022"
+        },
+        {
+          "n": 1017,
+          "front": "【複合・文章題】配列[4, 3, 2, 1]をバブルソート（隣同士を比較し逆順なら交換）で昇順にするとき、交換回数と結果を求めよ",
+          "back": "交換6回、結果[1, 2, 3, 4]",
+          "kaisetsu": "johoz-kaisetsu-01.html#johoz0023"
+        },
+        {
+          "n": 1018,
+          "front": "【複合・文章題】配列[2, 5, 1, 4, 3]をバブルソート（隣同士を比較し逆順なら交換）で昇順にするとき、交換回数と結果を求めよ",
+          "back": "交換5回、結果[1, 2, 3, 4, 5]",
+          "kaisetsu": "johoz-kaisetsu-01.html#johoz0024"
+        },
+        {
+          "n": 1019,
+          "front": "【複合・文章題】配列[5, 2, 4, 1]を選択ソート（未整列部分の最小値を先頭と交換）で昇順にするとき、交換回数と結果を求めよ",
+          "back": "交換1回、結果[1, 2, 4, 5]",
+          "kaisetsu": "johoz-kaisetsu-01.html#johoz0025"
+        },
+        {
+          "n": 1020,
+          "front": "【複合・文章題】配列[3, 1, 2]を選択ソート（未整列部分の最小値を先頭と交換）で昇順にするとき、交換回数と結果を求めよ",
+          "back": "交換2回、結果[1, 2, 3]",
+          "kaisetsu": "johoz-kaisetsu-01.html#johoz0026"
+        },
+        {
+          "n": 1021,
+          "front": "【複合・文章題】配列[6, 4, 5, 2]を選択ソート（未整列部分の最小値を先頭と交換）で昇順にするとき、交換回数と結果を求めよ",
+          "back": "交換1回、結果[2, 4, 5, 6]",
+          "kaisetsu": "johoz-kaisetsu-01.html#johoz0027"
+        },
+        {
+          "n": 1022,
+          "front": "【複合・文章題】配列[9, 7, 8]を選択ソート（未整列部分の最小値を先頭と交換）で昇順にするとき、交換回数と結果を求めよ",
+          "back": "交換2回、結果[7, 8, 9]",
+          "kaisetsu": "johoz-kaisetsu-01.html#johoz0028"
+        },
+        {
+          "n": 1023,
+          "front": "【複合・文章題】外側3回・内側4回の二重ループの本体は合計何回実行されるか。また内側の回数が外側の変数i（1から3）に等しい場合は何回か",
+          "back": "12回、内側がi回の場合は6回",
+          "kaisetsu": "johoz-kaisetsu-01.html#johoz0029"
+        },
+        {
+          "n": 1024,
+          "front": "【複合・文章題】外側5回・内側5回の二重ループの本体は合計何回実行されるか。また内側の回数が外側の変数i（1から5）に等しい場合は何回か",
+          "back": "25回、内側がi回の場合は15回",
+          "kaisetsu": "johoz-kaisetsu-01.html#johoz0030"
+        },
+        {
+          "n": 1025,
+          "front": "【複合・文章題】外側10回・内側3回の二重ループの本体は合計何回実行されるか。また内側の回数が外側の変数i（1から10）に等しい場合は何回か",
+          "back": "30回、内側がi回の場合は55回",
+          "kaisetsu": "johoz-kaisetsu-02.html#johoz0031"
+        },
+        {
+          "n": 1026,
+          "front": "【複合・文章題】外側7回・内側6回の二重ループの本体は合計何回実行されるか。また内側の回数が外側の変数i（1から7）に等しい場合は何回か",
+          "back": "42回、内側がi回の場合は28回",
+          "kaisetsu": "johoz-kaisetsu-02.html#johoz0032"
+        },
+        {
+          "n": 1027,
+          "front": "【複合・文章題】x=1から始め、x≦10の間xを表示してxに2を足すプログラムの表示列と回数を求めよ",
+          "back": "[1, 3, 5, 7, 9]、5回",
+          "kaisetsu": "johoz-kaisetsu-02.html#johoz0033"
+        },
+        {
+          "n": 1028,
+          "front": "【複合・文章題】x=0から始め、x≦12の間xを表示してxに3を足すプログラムの表示列と回数を求めよ",
+          "back": "[0, 3, 6, 9, 12]、5回",
+          "kaisetsu": "johoz-kaisetsu-02.html#johoz0034"
+        },
+        {
+          "n": 1029,
+          "front": "【複合・文章題】x=5から始め、x≦30の間xを表示してxに5を足すプログラムの表示列と回数を求めよ",
+          "back": "[5, 10, 15, 20, 25, 30]、6回",
+          "kaisetsu": "johoz-kaisetsu-02.html#johoz0035"
+        },
+        {
+          "n": 1030,
+          "front": "【複合・文章題】x=2から始め、x≦20の間xを表示してxに4を足すプログラムの表示列と回数を求めよ",
+          "back": "[2, 6, 10, 14, 18]、5回",
+          "kaisetsu": "johoz-kaisetsu-02.html#johoz0036"
+        },
+        {
+          "n": 1031,
+          "front": "【複合・文章題】関数f(x,y)=x*x+yを定義し、f(3,4)とf(4,3)の値を求めよ。引数の順序が結果に与える影響も述べよ",
+          "back": "f(3,4)=13、f(4,3)=19",
+          "kaisetsu": "johoz-kaisetsu-02.html#johoz0037"
+        },
+        {
+          "n": 1032,
+          "front": "【複合・文章題】関数f(x,y)=x*x+yを定義し、f(5,2)とf(2,5)の値を求めよ。引数の順序が結果に与える影響も述べよ",
+          "back": "f(5,2)=27、f(2,5)=9",
+          "kaisetsu": "johoz-kaisetsu-02.html#johoz0038"
+        },
+        {
+          "n": 1033,
+          "front": "【複合・文章題】関数f(x,y)=x*x+yを定義し、f(7,7)とf(7,7)の値を求めよ。引数の順序が結果に与える影響も述べよ",
+          "back": "f(7,7)=56、f(7,7)=56",
+          "kaisetsu": "johoz-kaisetsu-02.html#johoz0039"
+        },
+        {
+          "n": 1034,
+          "front": "【複合・文章題】関数f(x,y)=x*x+yを定義し、f(10,3)とf(3,10)の値を求めよ。引数の順序が結果に与える影響も述べよ",
+          "back": "f(10,3)=103、f(3,10)=19",
+          "kaisetsu": "johoz-kaisetsu-02.html#johoz0040"
+        },
+        {
+          "n": 1035,
+          "front": "【複合・文章題】二次元配列[[1, 2, 3], [4, 5, 6]]の各行の合計と各列の合計を求めよ",
+          "back": "行の合計[6, 15]、列の合計[5, 7, 9]",
+          "kaisetsu": "johoz-kaisetsu-02.html#johoz0041"
+        },
+        {
+          "n": 1036,
+          "front": "【複合・文章題】二次元配列[[2, 2], [3, 3], [4, 4]]の各行の合計と各列の合計を求めよ",
+          "back": "行の合計[4, 6, 8]、列の合計[9, 9]",
+          "kaisetsu": "johoz-kaisetsu-02.html#johoz0042"
+        },
+        {
+          "n": 1037,
+          "front": "【複合・文章題】二次元配列[[10, 20, 30], [5, 5, 5]]の各行の合計と各列の合計を求めよ",
+          "back": "行の合計[60, 15]、列の合計[15, 25, 35]",
+          "kaisetsu": "johoz-kaisetsu-02.html#johoz0043"
+        },
+        {
+          "n": 1038,
+          "front": "【複合・文章題】二次元配列[[1, 0, 1], [0, 1, 0], [1, 1, 1]]の各行の合計と各列の合計を求めよ",
+          "back": "行の合計[2, 1, 3]、列の合計[2, 2, 2]",
+          "kaisetsu": "johoz-kaisetsu-02.html#johoz0044"
+        },
+        {
+          "n": 1039,
+          "front": "【複合・文章題】乱数の代わりにx=(5x+1) mod 16（初期値7）で10個の数を生成し、8未満を「成功」とする。生成列と成功割合を求めよ",
+          "back": "生成列[4, 5, 10, 3, 0, 1, 6, 15, 12, 13]、成功6/10=0.6",
+          "kaisetsu": "johoz-kaisetsu-02.html#johoz0045"
+        },
+        {
+          "n": 1040,
+          "front": "【複合・文章題】乱数の代わりにx=(5x+1) mod 16（初期値3）で8個の数を生成し、8未満を「成功」とする。生成列と成功割合を求めよ",
+          "back": "生成列[0, 1, 6, 15, 12, 13, 2, 11]、成功4/8=0.5",
+          "kaisetsu": "johoz-kaisetsu-02.html#johoz0046"
+        },
+        {
+          "n": 1041,
+          "front": "【複合・文章題】乱数の代わりにx=(5x+1) mod 16（初期値11）で12個の数を生成し、8未満を「成功」とする。生成列と成功割合を求めよ",
+          "back": "生成列[8, 9, 14, 7, 4, 5, 10, 3, 0, 1, 6, 15]、成功7/12=0.583",
+          "kaisetsu": "johoz-kaisetsu-02.html#johoz0047"
+        },
+        {
+          "n": 1042,
+          "front": "【複合・文章題】乱数の代わりにx=(5x+1) mod 16（初期値5）で10個の数を生成し、8未満を「成功」とする。生成列と成功割合を求めよ",
+          "back": "生成列[10, 3, 0, 1, 6, 15, 12, 13, 2, 11]、成功5/10=0.5",
+          "kaisetsu": "johoz-kaisetsu-02.html#johoz0048"
+        },
+        {
+          "n": 1043,
+          "front": "【複合・文章題】窓口1つ、1人あたり処理3分、客の到着時刻[0, 2, 3]分のとき、各客の待ち時間と最後の客の終了時刻を求めよ",
+          "back": "待ち時間[0, 1, 3]分、終了9分",
+          "kaisetsu": "johoz-kaisetsu-02.html#johoz0049"
+        },
+        {
+          "n": 1044,
+          "front": "【複合・文章題】窓口1つ、1人あたり処理2分、客の到着時刻[0, 1, 4, 5]分のとき、各客の待ち時間と最後の客の終了時刻を求めよ",
+          "back": "待ち時間[0, 1, 0, 1]分、終了8分",
+          "kaisetsu": "johoz-kaisetsu-02.html#johoz0050"
+        },
+        {
+          "n": 1045,
+          "front": "【複合・文章題】窓口1つ、1人あたり処理4分、客の到着時刻[0, 3, 6]分のとき、各客の待ち時間と最後の客の終了時刻を求めよ",
+          "back": "待ち時間[0, 1, 2]分、終了12分",
+          "kaisetsu": "johoz-kaisetsu-02.html#johoz0051"
+        },
+        {
+          "n": 1046,
+          "front": "【複合・文章題】窓口1つ、1人あたり処理3分、客の到着時刻[0, 2, 4, 6, 8]分のとき、各客の待ち時間と最後の客の終了時刻を求めよ",
+          "back": "待ち時間[0, 1, 2, 3, 4]分、終了15分",
+          "kaisetsu": "johoz-kaisetsu-02.html#johoz0052"
+        },
+        {
+          "n": 1047,
+          "front": "【複合・文章題】空のスタックに操作['push3', 'push5', 'pop', 'push2']を順に行う。取り出された値の列と、最後に残るスタック（下から順）を求めよ",
+          "back": "取り出し[5]、残り[3, 2]",
+          "kaisetsu": "johoz-kaisetsu-02.html#johoz0053"
+        },
+        {
+          "n": 1048,
+          "front": "【複合・文章題】空のスタックに操作['push1', 'push2', 'push3', 'pop', 'pop']を順に行う。取り出された値の列と、最後に残るスタック（下から順）を求めよ",
+          "back": "取り出し[3, 2]、残り[1]",
+          "kaisetsu": "johoz-kaisetsu-02.html#johoz0054"
+        },
+        {
+          "n": 1049,
+          "front": "【複合・文章題】空のスタックに操作['push9', 'pop', 'push4', 'push6']を順に行う。取り出された値の列と、最後に残るスタック（下から順）を求めよ",
+          "back": "取り出し[9]、残り[4, 6]",
+          "kaisetsu": "johoz-kaisetsu-02.html#johoz0055"
+        },
+        {
+          "n": 1050,
+          "front": "【複合・文章題】空のスタックに操作['push2', 'push7', 'pop', 'push7', 'pop']を順に行う。取り出された値の列と、最後に残るスタック（下から順）を求めよ",
+          "back": "取り出し[7, 7]、残り[2]",
+          "kaisetsu": "johoz-kaisetsu-02.html#johoz0056"
+        },
+        {
+          "n": 1051,
+          "front": "【複合・文章題】数字列[4, 9, 0, 2, 1, 3]に、左から重み3,1,3,1,…を掛けた和が10の倍数になるよう検査数字を1桁付け加える。検査数字を求めよ",
+          "back": "1",
+          "kaisetsu": "johoz-kaisetsu-02.html#johoz0057"
+        },
+        {
+          "n": 1052,
+          "front": "【複合・文章題】数字列[1, 2, 3, 4, 5, 6]に、左から重み3,1,3,1,…を掛けた和が10の倍数になるよう検査数字を1桁付け加える。検査数字を求めよ",
+          "back": "1",
+          "kaisetsu": "johoz-kaisetsu-02.html#johoz0058"
+        },
+        {
+          "n": 1053,
+          "front": "【複合・文章題】数字列[9, 9, 9, 9]に、左から重み3,1,3,1,…を掛けた和が10の倍数になるよう検査数字を1桁付け加える。検査数字を求めよ",
+          "back": "8",
+          "kaisetsu": "johoz-kaisetsu-02.html#johoz0059"
+        },
+        {
+          "n": 1054,
+          "front": "【複合・文章題】数字列[2, 0, 2, 5, 1, 2]に、左から重み3,1,3,1,…を掛けた和が10の倍数になるよう検査数字を1桁付け加える。検査数字を求めよ",
+          "back": "8",
+          "kaisetsu": "johoz-kaisetsu-02.html#johoz0060"
+        },
+        {
+          "n": 1055,
+          "front": "【複合・文章題】3個のセグメント（各点灯・消灯の2通り）で表せるパターンの総数と、全消灯を除いた数を求めよ",
+          "back": "総数8通り、全消灯を除くと7通り",
+          "kaisetsu": "johoz-kaisetsu-03.html#johoz0061"
+        },
+        {
+          "n": 1056,
+          "front": "【複合・文章題】4個のセグメント（各点灯・消灯の2通り）で表せるパターンの総数と、全消灯を除いた数を求めよ",
+          "back": "総数16通り、全消灯を除くと15通り",
+          "kaisetsu": "johoz-kaisetsu-03.html#johoz0062"
+        },
+        {
+          "n": 1057,
+          "front": "【複合・文章題】5個のセグメント（各点灯・消灯の2通り）で表せるパターンの総数と、全消灯を除いた数を求めよ",
+          "back": "総数32通り、全消灯を除くと31通り",
+          "kaisetsu": "johoz-kaisetsu-03.html#johoz0063"
+        },
+        {
+          "n": 1058,
+          "front": "【複合・文章題】7個のセグメント（各点灯・消灯の2通り）で表せるパターンの総数と、全消灯を除いた数を求めよ",
+          "back": "総数128通り、全消灯を除くと127通り",
+          "kaisetsu": "johoz-kaisetsu-03.html#johoz0064"
+        },
+        {
+          "n": 1059,
+          "front": "【複合・文章題】データ「血液型（A/B/O/AB）」の尺度水準と、その尺度で許される演算の考え方を述べよ",
+          "back": "名義尺度：分類のみで大小や差に意味がない",
+          "kaisetsu": "johoz-kaisetsu-03.html#johoz0065"
+        },
+        {
+          "n": 1060,
+          "front": "【複合・文章題】データ「テストの順位」の尺度水準と、その尺度で許される演算の考え方を述べよ",
+          "back": "順序尺度：順序には意味があるが差の大きさは等間隔でない",
+          "kaisetsu": "johoz-kaisetsu-03.html#johoz0066"
+        },
+        {
+          "n": 1061,
+          "front": "【複合・文章題】データ「気温（℃）」の尺度水準と、その尺度で許される演算の考え方を述べよ",
+          "back": "間隔尺度：差には意味があるが0は絶対的な無ではない",
+          "kaisetsu": "johoz-kaisetsu-03.html#johoz0067"
+        },
+        {
+          "n": 1062,
+          "front": "【複合・文章題】データ「身長（cm）」の尺度水準と、その尺度で許される演算の考え方を述べよ",
+          "back": "比例尺度：0が絶対的な無で比にも意味がある",
+          "kaisetsu": "johoz-kaisetsu-03.html#johoz0068"
+        },
+        {
+          "n": 1063,
+          "front": "【複合・文章題】群1は該当40人・非該当60人、群2は該当30人・非該当20人。各群の該当率を求め、人数と率のどちらで比較すべきか述べよ",
+          "back": "群1の該当率2/5、群2の該当率3/5。群の大きさが違うので率で比較する",
+          "kaisetsu": "johoz-kaisetsu-03.html#johoz0069"
+        },
+        {
+          "n": 1064,
+          "front": "【複合・文章題】群1は該当80人・非該当20人、群2は該当45人・非該当55人。各群の該当率を求め、人数と率のどちらで比較すべきか述べよ",
+          "back": "群1の該当率4/5、群2の該当率9/20。群の大きさが違うので率で比較する",
+          "kaisetsu": "johoz-kaisetsu-03.html#johoz0070"
+        },
+        {
+          "n": 1065,
+          "front": "【複合・文章題】群1は該当15人・非該当85人、群2は該当10人・非該当40人。各群の該当率を求め、人数と率のどちらで比較すべきか述べよ",
+          "back": "群1の該当率3/20、群2の該当率1/5。群の大きさが違うので率で比較する",
+          "kaisetsu": "johoz-kaisetsu-03.html#johoz0071"
+        },
+        {
+          "n": 1066,
+          "front": "【複合・文章題】群1は該当60人・非該当40人、群2は該当90人・非該当10人。各群の該当率を求め、人数と率のどちらで比較すべきか述べよ",
+          "back": "群1の該当率3/5、群2の該当率9/10。群の大きさが違うので率で比較する",
+          "kaisetsu": "johoz-kaisetsu-03.html#johoz0072"
+        },
+        {
+          "n": 1067,
+          "front": "【複合・文章題】回帰直線y=2x+10で、x=20のときの予測値と、実測値y=55に対する残差（実測-予測）を求めよ",
+          "back": "予測値50、残差5",
+          "kaisetsu": "johoz-kaisetsu-03.html#johoz0073"
+        },
+        {
+          "n": 1068,
+          "front": "【複合・文章題】回帰直線y=3x+5で、x=10のときの予測値と、実測値y=30に対する残差（実測-予測）を求めよ",
+          "back": "予測値35、残差-5",
+          "kaisetsu": "johoz-kaisetsu-03.html#johoz0074"
+        },
+        {
+          "n": 1069,
+          "front": "【複合・文章題】回帰直線y=1/2x+20で、x=40のときの予測値と、実測値y=45に対する残差（実測-予測）を求めよ",
+          "back": "予測値40、残差5",
+          "kaisetsu": "johoz-kaisetsu-03.html#johoz0075"
+        },
+        {
+          "n": 1070,
+          "front": "【複合・文章題】回帰直線y=5x-10で、x=10のときの予測値と、実測値y=35に対する残差（実測-予測）を求めよ",
+          "back": "予測値40、残差-5",
+          "kaisetsu": "johoz-kaisetsu-03.html#johoz0076"
+        },
+        {
+          "n": 1071,
+          "front": "【複合・文章題】データx=[1, 2, 3, 4]、y=[2, 4, 5, 8]の相関係数を求め、相関の向きと強さを述べよ（分散はデータ数で割る定義）",
+          "back": "r≈0.981、正の相関",
+          "kaisetsu": "johoz-kaisetsu-03.html#johoz0077"
+        },
+        {
+          "n": 1072,
+          "front": "【複合・文章題】データx=[1, 2, 3, 4, 5]、y=[5, 4, 3, 2, 1]の相関係数を求め、相関の向きと強さを述べよ（分散はデータ数で割る定義）",
+          "back": "r≈-1、負の相関",
+          "kaisetsu": "johoz-kaisetsu-03.html#johoz0078"
+        },
+        {
+          "n": 1073,
+          "front": "【複合・文章題】データx=[10, 20, 30, 40]、y=[12, 25, 31, 44]の相関係数を求め、相関の向きと強さを述べよ（分散はデータ数で割る定義）",
+          "back": "r≈0.991、正の相関",
+          "kaisetsu": "johoz-kaisetsu-03.html#johoz0079"
+        },
+        {
+          "n": 1074,
+          "front": "【複合・文章題】データx=[1, 3, 5, 7]、y=[2, 2, 6, 6]の相関係数を求め、相関の向きと強さを述べよ（分散はデータ数で割る定義）",
+          "back": "r≈0.894、正の相関",
+          "kaisetsu": "johoz-kaisetsu-03.html#johoz0080"
+        },
+        {
+          "n": 1075,
+          "front": "【複合・文章題】データ[2, 4, 5, 7, 9, 30]について、中央値・四分位範囲・外れ値の上限（Q3+1.5×四分位範囲）を求めよ（中央値で半分に分ける方式）",
+          "back": "中央値6、四分位範囲5、上限33/2",
+          "kaisetsu": "johoz-kaisetsu-03.html#johoz0081"
+        },
+        {
+          "n": 1076,
+          "front": "【複合・文章題】データ[10, 12, 13, 15, 17, 19]について、中央値・四分位範囲・外れ値の上限（Q3+1.5×四分位範囲）を求めよ（中央値で半分に分ける方式）",
+          "back": "中央値14、四分位範囲5、上限49/2",
+          "kaisetsu": "johoz-kaisetsu-03.html#johoz0082"
+        },
+        {
+          "n": 1077,
+          "front": "【複合・文章題】データ[1, 2, 3, 4, 5, 6, 100]について、中央値・四分位範囲・外れ値の上限（Q3+1.5×四分位範囲）を求めよ（中央値で半分に分ける方式）",
+          "back": "中央値4、四分位範囲7/2、上限43/4",
+          "kaisetsu": "johoz-kaisetsu-03.html#johoz0083"
+        },
+        {
+          "n": 1078,
+          "front": "【複合・文章題】データ[20, 22, 24, 26, 28, 30]について、中央値・四分位範囲・外れ値の上限（Q3+1.5×四分位範囲）を求めよ（中央値で半分に分ける方式）",
+          "back": "中央値25、四分位範囲6、上限37",
+          "kaisetsu": "johoz-kaisetsu-03.html#johoz0084"
+        },
+        {
+          "n": 1079,
+          "front": "【複合・文章題】表計算でセルB2に「=A2*$C$1」と入力し、下方向に2行コピーしたときの式を述べよ（相対参照と絶対参照）",
+          "back": "B3は=A3*$C$1、B4は=A4*$C$1",
+          "kaisetsu": "johoz-kaisetsu-03.html#johoz0085"
+        },
+        {
+          "n": 1080,
+          "front": "【複合・文章題】表計算でセルB5に「=A5*$C$1」と入力し、下方向に2行コピーしたときの式を述べよ（相対参照と絶対参照）",
+          "back": "B6は=A6*$C$1、B7は=A7*$C$1",
+          "kaisetsu": "johoz-kaisetsu-03.html#johoz0086"
+        },
+        {
+          "n": 1081,
+          "front": "【複合・文章題】表計算でセルB10に「=A10*$C$1」と入力し、下方向に2行コピーしたときの式を述べよ（相対参照と絶対参照）",
+          "back": "B11は=A11*$C$1、B12は=A12*$C$1",
+          "kaisetsu": "johoz-kaisetsu-03.html#johoz0087"
+        },
+        {
+          "n": 1082,
+          "front": "【複合・文章題】表計算でセルB3に「=A3*$C$1」と入力し、下方向に2行コピーしたときの式を述べよ（相対参照と絶対参照）",
+          "back": "B4は=A4*$C$1、B5は=A5*$C$1",
+          "kaisetsu": "johoz-kaisetsu-03.html#johoz0088"
+        },
+        {
+          "n": 1083,
+          "front": "【複合・文章題】100行の表から条件に合う30行を取り出す操作と、必要な列だけを取り出す操作の名前を述べよ。また取り出された行の割合を求めよ",
+          "back": "行の抽出は選択、列の抽出は射影。割合は3/10",
+          "kaisetsu": "johoz-kaisetsu-03.html#johoz0089"
+        },
+        {
+          "n": 1084,
+          "front": "【複合・文章題】250行の表から条件に合う80行を取り出す操作と、必要な列だけを取り出す操作の名前を述べよ。また取り出された行の割合を求めよ",
+          "back": "行の抽出は選択、列の抽出は射影。割合は8/25",
+          "kaisetsu": "johoz-kaisetsu-03.html#johoz0090"
+        },
+        {
+          "n": 1085,
+          "front": "【複合・文章題】60行の表から条件に合う15行を取り出す操作と、必要な列だけを取り出す操作の名前を述べよ。また取り出された行の割合を求めよ",
+          "back": "行の抽出は選択、列の抽出は射影。割合は1/4",
+          "kaisetsu": "johoz-kaisetsu-04.html#johoz0091"
+        },
+        {
+          "n": 1086,
+          "front": "【複合・文章題】500行の表から条件に合う125行を取り出す操作と、必要な列だけを取り出す操作の名前を述べよ。また取り出された行の割合を求めよ",
+          "back": "行の抽出は選択、列の抽出は射影。割合は1/4",
+          "kaisetsu": "johoz-kaisetsu-04.html#johoz0092"
+        },
+        {
+          "n": 1087,
+          "front": "【複合・文章題】IPv4でプレフィックス長/24のネットワークに割り当てられるホスト数の最大を求めよ（ネットワークアドレスとブロードキャストを除く）",
+          "back": "254台",
+          "kaisetsu": "johoz-kaisetsu-04.html#johoz0093"
+        },
+        {
+          "n": 1088,
+          "front": "【複合・文章題】IPv4でプレフィックス長/25のネットワークに割り当てられるホスト数の最大を求めよ（ネットワークアドレスとブロードキャストを除く）",
+          "back": "126台",
+          "kaisetsu": "johoz-kaisetsu-04.html#johoz0094"
+        },
+        {
+          "n": 1089,
+          "front": "【複合・文章題】IPv4でプレフィックス長/26のネットワークに割り当てられるホスト数の最大を求めよ（ネットワークアドレスとブロードキャストを除く）",
+          "back": "62台",
+          "kaisetsu": "johoz-kaisetsu-04.html#johoz0095"
+        },
+        {
+          "n": 1090,
+          "front": "【複合・文章題】IPv4でプレフィックス長/28のネットワークに割り当てられるホスト数の最大を求めよ（ネットワークアドレスとブロードキャストを除く）",
+          "back": "14台",
+          "kaisetsu": "johoz-kaisetsu-04.html#johoz0096"
+        },
+        {
+          "n": 1091,
+          "front": "【複合・文章題】8ビットの鍵（各ビット2通り）の組合せ総数と、1ビット増やすと総数がどう変わるか述べよ",
+          "back": "256通り、1ビット増やすと2倍",
+          "kaisetsu": "johoz-kaisetsu-04.html#johoz0097"
+        },
+        {
+          "n": 1092,
+          "front": "【複合・文章題】12ビットの鍵（各ビット2通り）の組合せ総数と、1ビット増やすと総数がどう変わるか述べよ",
+          "back": "4096通り、1ビット増やすと2倍",
+          "kaisetsu": "johoz-kaisetsu-04.html#johoz0098"
+        },
+        {
+          "n": 1093,
+          "front": "【複合・文章題】16ビットの鍵（各ビット2通り）の組合せ総数と、1ビット増やすと総数がどう変わるか述べよ",
+          "back": "65536通り、1ビット増やすと2倍",
+          "kaisetsu": "johoz-kaisetsu-04.html#johoz0099"
+        },
+        {
+          "n": 1094,
+          "front": "【複合・文章題】20ビットの鍵（各ビット2通り）の組合せ総数と、1ビット増やすと総数がどう変わるか述べよ",
+          "back": "1048576通り、1ビット増やすと2倍",
+          "kaisetsu": "johoz-kaisetsu-04.html#johoz0100"
+        },
+        {
+          "n": 1095,
+          "front": "【複合・文章題】出現確率['1/2', '1/4', '1/4']の記号に符号長[1, 2, 2]ビットを割り当てたとき、1記号あたりの平均符号長を求めよ",
+          "back": "3/2ビット",
+          "kaisetsu": "johoz-kaisetsu-04.html#johoz0101"
+        },
+        {
+          "n": 1096,
+          "front": "【複合・文章題】出現確率['1/2', '1/4', '1/8', '1/8']の記号に符号長[1, 2, 3, 3]ビットを割り当てたとき、1記号あたりの平均符号長を求めよ",
+          "back": "7/4ビット",
+          "kaisetsu": "johoz-kaisetsu-04.html#johoz0102"
+        },
+        {
+          "n": 1097,
+          "front": "【複合・文章題】出現確率['3/4', '1/4']の記号に符号長[1, 1]ビットを割り当てたとき、1記号あたりの平均符号長を求めよ",
+          "back": "1ビット",
+          "kaisetsu": "johoz-kaisetsu-04.html#johoz0103"
+        },
+        {
+          "n": 1098,
+          "front": "【複合・文章題】出現確率['1/3', '1/3', '1/3']の記号に符号長[1, 2, 2]ビットを割り当てたとき、1記号あたりの平均符号長を求めよ",
+          "back": "5/3ビット",
+          "kaisetsu": "johoz-kaisetsu-04.html#johoz0104"
+        },
+        {
+          "n": 1099,
+          "front": "【複合・文章題】640×480画素・24ビットカラー・30fpsの動画10秒のデータ量（バイト、圧縮なし）を求めよ",
+          "back": "276480000バイト（約276.48MB、1MB=10⁶バイト換算）",
+          "kaisetsu": "johoz-kaisetsu-04.html#johoz0105"
+        },
+        {
+          "n": 1100,
+          "front": "【複合・文章題】1280×720画素・24ビットカラー・30fpsの動画5秒のデータ量（バイト、圧縮なし）を求めよ",
+          "back": "414720000バイト（約414.72MB、1MB=10⁶バイト換算）",
+          "kaisetsu": "johoz-kaisetsu-04.html#johoz0106"
+        },
+        {
+          "n": 1101,
+          "front": "【複合・文章題】320×240画素・24ビットカラー・15fpsの動画20秒のデータ量（バイト、圧縮なし）を求めよ",
+          "back": "69120000バイト（約69.12MB、1MB=10⁶バイト換算）",
+          "kaisetsu": "johoz-kaisetsu-04.html#johoz0107"
+        },
+        {
+          "n": 1102,
+          "front": "【複合・文章題】1920×1080画素・24ビットカラー・60fpsの動画2秒のデータ量（バイト、圧縮なし）を求めよ",
+          "back": "746496000バイト（約746.5MB、1MB=10⁶バイト換算）",
+          "kaisetsu": "johoz-kaisetsu-04.html#johoz0108"
+        },
+        {
+          "n": 1103,
+          "front": "【複合・文章題】4個の選択肢を1列に並べたメニューで、上から順に探す前提での目的項目までの平均位置を求めよ。2列に並べた場合の利点と注意点も述べよ",
+          "back": "平均位置5/2番目。2列では行方向の移動が減るが列の選択と視線移動が増える",
+          "kaisetsu": "johoz-kaisetsu-04.html#johoz0109"
+        },
+        {
+          "n": 1104,
+          "front": "【複合・文章題】6個の選択肢を1列に並べたメニューで、上から順に探す前提での目的項目までの平均位置を求めよ。2列に並べた場合の利点と注意点も述べよ",
+          "back": "平均位置7/2番目。2列では行方向の移動が減るが列の選択と視線移動が増える",
+          "kaisetsu": "johoz-kaisetsu-04.html#johoz0110"
+        },
+        {
+          "n": 1105,
+          "front": "【複合・文章題】8個の選択肢を1列に並べたメニューで、上から順に探す前提での目的項目までの平均位置を求めよ。2列に並べた場合の利点と注意点も述べよ",
+          "back": "平均位置9/2番目。2列では行方向の移動が減るが列の選択と視線移動が増える",
+          "kaisetsu": "johoz-kaisetsu-04.html#johoz0111"
+        },
+        {
+          "n": 1106,
+          "front": "【複合・文章題】12個の選択肢を1列に並べたメニューで、上から順に探す前提での目的項目までの平均位置を求めよ。2列に並べた場合の利点と注意点も述べよ",
+          "back": "平均位置13/2番目。2列では行方向の移動が減るが列の選択と視線移動が増える",
+          "kaisetsu": "johoz-kaisetsu-04.html#johoz0112"
+        },
+        {
+          "n": 1107,
+          "front": "【複合・文章題】780円を硬貨[500, 100, 50, 10, 5, 1]で、大きい硬貨から順に使う貪欲法で表すとき、各硬貨の枚数と合計枚数を求めよ",
+          "back": "枚数[1, 2, 1, 3, 0, 0]、合計7枚",
+          "kaisetsu": "johoz-kaisetsu-04.html#johoz0113"
+        },
+        {
+          "n": 1108,
+          "front": "【複合・文章題】1234円を硬貨[1000, 500, 100, 50, 10, 5, 1]で、大きい硬貨から順に使う貪欲法で表すとき、各硬貨の枚数と合計枚数を求めよ",
+          "back": "枚数[1, 0, 2, 0, 3, 0, 4]、合計10枚",
+          "kaisetsu": "johoz-kaisetsu-04.html#johoz0114"
+        },
+        {
+          "n": 1109,
+          "front": "【複合・文章題】460円を硬貨[500, 100, 50, 10]で、大きい硬貨から順に使う貪欲法で表すとき、各硬貨の枚数と合計枚数を求めよ",
+          "back": "枚数[0, 4, 1, 1]、合計6枚",
+          "kaisetsu": "johoz-kaisetsu-04.html#johoz0115"
+        },
+        {
+          "n": 1110,
+          "front": "【複合・文章題】999円を硬貨[500, 100, 50, 10, 5, 1]で、大きい硬貨から順に使う貪欲法で表すとき、各硬貨の枚数と合計枚数を求めよ",
+          "back": "枚数[1, 4, 1, 4, 1, 4]、合計15枚",
+          "kaisetsu": "johoz-kaisetsu-04.html#johoz0116"
+        },
+        {
+          "n": 1111,
+          "front": "【複合・文章題】線形探索と二分探索で、要素数100のときの最悪比較回数の目安を述べよ。要素数を2倍にしたときの増え方も述べよ",
+          "back": "線形探索は最大100回、二分探索は約7回。2倍にすると線形は2倍、二分は約1回増える",
+          "kaisetsu": "johoz-kaisetsu-04.html#johoz0117"
+        },
+        {
+          "n": 1112,
+          "front": "【複合・文章題】線形探索と二分探索で、要素数200のときの最悪比較回数の目安を述べよ。要素数を2倍にしたときの増え方も述べよ",
+          "back": "線形探索は最大200回、二分探索は約8回。2倍にすると線形は2倍、二分は約1回増える",
+          "kaisetsu": "johoz-kaisetsu-04.html#johoz0118"
+        },
+        {
+          "n": 1113,
+          "front": "【複合・文章題】線形探索と二分探索で、要素数400のときの最悪比較回数の目安を述べよ。要素数を2倍にしたときの増え方も述べよ",
+          "back": "線形探索は最大400回、二分探索は約9回。2倍にすると線形は2倍、二分は約1回増える",
+          "kaisetsu": "johoz-kaisetsu-04.html#johoz0119"
+        },
+        {
+          "n": 1114,
+          "front": "【複合・文章題】線形探索と二分探索で、要素数800のときの最悪比較回数の目安を述べよ。要素数を2倍にしたときの増え方も述べよ",
+          "back": "線形探索は最大800回、二分探索は約10回。2倍にすると線形は2倍、二分は約1回増える",
+          "kaisetsu": "johoz-kaisetsu-04.html#johoz0120"
         }
       ]
     },
