@@ -1,11 +1,11 @@
 /* ぱぐおと受験 共通ストア
-   単語帳とゲームでコイン残高・学習統計を共有するための単一の保存先。
-   - 保存キー: paguo-juken-shared-v1（単語帳 paguo-juken-wordbook-v1 / ゲーム jukenSlotGameV1 とは別キー）
+   単語帳と相棒育成でコイン残高・学習統計を共有するための単一の保存先。
+   - 保存キー: paguo-juken-shared-v1（単語帳 paguo-juken-wordbook-v1 / 相棒育成 jukenSlotGameV1 とは別キー）
    - コイン仕様は資格・ビジと整合: 裏面を開く+1（1カード1日1回）/ 覚えた初回+2 / 1周完走+5（勉強分は1日上限50）
      ＋解説閲覧+1（1日上限10）
    - 学習統計（覚えた・解説・完走の当日分と累計、ストリーク）もここで一元管理し、
-     ゲームのミッション判定はこの統計を読む。
-   - あいことば: 単語帳 JWB1- / ゲーム JSLT1- のどちらにも shared のスナップショットを含める。
+     相棒育成のミッション判定はこの統計を読む。
+   - あいことば: 単語帳 JWB1- / 相棒育成 JSLT1- のどちらにも shared のスナップショットを含める。
      旧形式（shared を含まない平坦なセーブ）の読み込みも受け付ける（後方互換）。 */
 (function () {
   "use strict";
@@ -140,7 +140,7 @@
       S.coins -= n; save(); return true;
     },
     addCoins: function (n) { rollDay(); S.coins += n; save(); },
-    /* 旧ゲームセーブ（コイン・統計を内蔵）からの移行用。shared が無いときだけ呼ぶ */
+    /* 旧相棒育成セーブ（コイン・統計を内蔵）からの移行用。shared が無いときだけ呼ぶ */
     seedFromLegacy: function (coins, stats) {
       if (existed) return false;
       if (typeof coins === "number") S.coins = coins;

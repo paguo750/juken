@@ -18,7 +18,7 @@
      uni:"g", uniColor:"#3a3a42", hair:"spiky", hairColor:"#c9a13b", skin:"#ffd9ae", eye:"#3a2c22", acc:"earring", mouth:"grin"},
     {id:"nemu", name:"ねむ", rarity:1, type:"眠い学生", base:0.01, fav:5, growth:1.28, desc:"いつも眠そうだが、情報の授業だけ目が覚める。",
      uni:"s", uniColor:"#33506e", ribbon:"#7fa8c9", hair:"bob", hairColor:"#4a3628", skin:"#ffe9d2", eye:"#3a2c22", acc:"none", mouth:"sleepy"},
-    {id:"gen", name:"げん", rarity:1, type:"ゲーマー学生", base:0.01, fav:5, growth:1.30, desc:"ゲームで鍛えた集中力を勉強に回すと伸びる。",
+    {id:"gen", name:"げん", rarity:1, type:"ゲーマー学生", base:0.01, fav:5, growth:1.30, desc:"遊びで鍛えた集中力を勉強に回すと伸びる。",
      uni:"g", uniColor:"#2b3a55", hair:"messy", hairColor:"#3b3b4a", skin:"#ffe3c2", eye:"#3a2c22", acc:"headphones", mouth:"smile"},
     {id:"taku", name:"たく", rarity:1, type:"帰宅部学生", base:0.00, fav:1, growth:1.27, desc:"帰宅部。放課後の時間を全部勉強に使えるのが強み。",
      uni:"g", uniColor:"#44506b", hair:"buzz", hairColor:"#241d18", skin:"#ffd9ae", eye:"#3a2c22", acc:"none", mouth:"flat"},
