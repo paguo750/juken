@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ぱぐおと受験｜大学入学への総合教材（単語カード・相棒育成・入学手引き・大学紹介）</title>
 <meta name="description" content="受験対策の単語カード28,000枚以上が無料・登録不要で使える、大学入学への総合教材。一問一答の単語帳システムで効率よく勉強でき、勉強を進めるほど相棒の学生も一緒に成長します。息抜きの相棒育成「共テ満点への道」と、大学入学手引き・大学紹介まで一か所にまとめました。">
-<link rel="stylesheet" href="/style.css?v=20261211i">
+<link rel="stylesheet" href="/style.css?v=20261212a">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ぱぐおと受験","description":"大学入学への総合教材。単語カード・相棒育成・大学入学手引き・大学紹介の4本柱で、大学入学に必要なものをまとめた学習サイト。","url":"https://juken.pug-o.jp/"}</script>
 <meta name="theme-color" content="#155e86">
 <link rel="canonical" href="https://juken.pug-o.jp/">
@@ -90,8 +90,9 @@
 </div>
 <div class="kyotsu-corner">
 <h2 class="kyotsu-corner-title">共通テスト対策コーナー</h2>
-<p class="kyotsu-countdown">共通テストまであと<span id="kyotsu-days" class="kyotsu-days">--</span>日</p>
-<script>(function(){var el=document.getElementById("kyotsu-days");if(!el)return;var now=new Date();var today=new Date(now.getFullYear(),now.getMonth(),now.getDate());var start=new Date(2027,0,16);var end=new Date(2027,0,17);var days=Math.round((start-today)/86400000);var p=el.parentNode;if(days>0){el.textContent=days;}else if(today<=end){p.textContent="共通テスト当日です。落ち着いて、いってらっしゃい！";}else{p.textContent="共通テスト、おつかれさまでした。";}})();</script>
+<p class="kyotsu-countdown"><span id="kyotsu-label">共通テスト（2027年1月16日・17日）まであと</span><span id="kyotsu-days" class="kyotsu-days">--</span>日</p>
+<p class="kyotsu-countdown-next"><span id="kyotsu-label-next">来年の共通テスト（2028年1月15日・16日）まであと</span><span id="kyotsu-days-next" class="kyotsu-days-next">--</span>日</p>
+<script>(function(){var exams=[{y:2027,s:new Date(2027,0,16),e:new Date(2027,0,17),label:"2027年1月16日・17日"},{y:2028,s:new Date(2028,0,15),e:new Date(2028,0,16),label:"2028年1月15日・16日"},{y:2029,s:new Date(2029,0,13),e:new Date(2029,0,14),label:"2029年1月13日・14日（予定）"}];var now=new Date();var today=new Date(now.getFullYear(),now.getMonth(),now.getDate());var i=0;while(i<exams.length-1&&today>exams[i].e)i++;function days(d){return Math.round((d-today)/86400000);}var main=document.getElementById("kyotsu-days");var ml=document.getElementById("kyotsu-label");var next=document.getElementById("kyotsu-days-next");var nl=document.getElementById("kyotsu-label-next");if(!main||!ml)return;var cur=exams[i];if(today>=cur.s&&today<=cur.e){ml.textContent="共通テスト（"+cur.label+"）当日です。落ち着いて、いってらっしゃい！あと";main.textContent="0";}else{ml.textContent="共通テスト（"+cur.label+"）まであと";main.textContent=days(cur.s);}if(next&&nl&&exams[i+1]){var nx=exams[i+1];nl.textContent="来年の共通テスト（"+nx.label+"）まであと";next.textContent=days(nx.s);}})();</script>
 <p class="kyotsu-corner-link"><a href="/guide/kyotsu-test.html">共通テストの仕組み →</a></p>
 <p class="kyotsu-corner-sub">共通テスト全21科目の単語カード</p>
 <div class="kyotsu-subjects">
