@@ -97,6 +97,44 @@ body.fs-lock{overflow:hidden;position:fixed;width:100%}
   .wb-missions .mission.done{background:#17301f;color:#9fd3ae;border-color:#2c5a3a}
   .wb-resume button.sub{background:#1a242e;color:#bfe0f2}
 }
+
+/* 学習ダッシュボード・カード状態（2026-12-11 第1段階） */
+.wb-dash{background:#eef6fb;color:#1c2b36;border:1px solid #cfdde8;border-radius:14px;padding:12px 14px;margin:10px 0}
+.wb-dash h2{border:none;margin:0 0 8px;font-size:1.05rem;color:#155e86}
+.dash-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center}
+.dash-grid .num{font-size:1.35rem;font-weight:900;color:#155e86;line-height:1.2}
+.dash-grid .lab{font-size:.78rem;color:#5a6b78;font-weight:700}
+.dash-goal{margin:10px 0 2px;font-size:.92rem;font-weight:700}
+.dash-goal select{font-size:.95rem;padding:4px 8px;border-radius:8px;border:1px solid #cfdde8;background:#fff;color:#1c2b36}
+.dash-bar{height:12px;background:#d9e9f4;border-radius:999px;overflow:hidden;margin:6px 0}
+.dash-bar>i{display:block;height:100%;background:#1d7fb8;transition:width .3s}
+.dash-week{display:flex;align-items:flex-end;gap:6px;height:84px;margin:8px 0 2px}
+.dash-week .col{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;height:100%;justify-content:flex-end}
+.dash-week .bar{width:70%;max-width:36px;background:#1d7fb8;border-radius:6px 6px 0 0;min-height:3px}
+.dash-week .bar.today{background:#e08a1e}
+.dash-week .v{font-size:.78rem;font-weight:800;color:#155e86}
+.dash-week .d{font-size:.72rem;color:#5a6b78}
+.dash-subject{display:flex;align-items:center;gap:8px;font-size:.88rem;margin:5px 0}
+.dash-subject .name{flex:0 0 9.5em;font-weight:700}
+.dash-subject .dash-bar{flex:1;margin:0}
+.dash-subject .pct{flex:0 0 6.5em;text-align:right;color:#5a6b78;font-weight:700}
+.wb-dash details{margin-top:8px}
+.wb-dash summary{cursor:pointer;font-weight:800;color:#155e86}
+.statusrow{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin:8px 0 2px;align-items:center}
+.statusrow .lab{font-size:.85rem;font-weight:800;color:#5a6b78}
+.statusbtn{background:#fff;color:#155e86;border:2px solid #cfdde8;border-radius:999px;padding:7px 13px;font-size:.88rem;font-weight:800;cursor:pointer}
+.statusbtn[aria-pressed="true"]{background:#155e86;color:#fff;border-color:#155e86}
+.statusbtn.weak[aria-pressed="true"]{background:#c0392b;border-color:#c0392b}
+.statusbtn.mastered[aria-pressed="true"]{background:#1e7a46;border-color:#1e7a46}
+@media (prefers-color-scheme:dark){
+  .wb-dash{background:#16222c;color:#e8f1f7;border-color:#33475a}
+  .wb-dash h2,.dash-grid .num,.dash-week .v,.wb-dash summary{color:#bfe0f2}
+  .dash-grid .lab,.dash-week .d,.dash-subject .pct,.statusrow .lab{color:#a7bccb}
+  .dash-bar{background:#24384a}
+  .dash-goal select{background:#1a242e;color:#e8f1f7;border-color:#33475a}
+  .statusbtn{background:#1a242e;color:#bfe0f2;border-color:#33475a}
+  .statusbtn[aria-pressed="true"]{background:#155e86;color:#fff}
+}
 @media (prefers-color-scheme:dark){
   .stage{background:#16222c;color:#e8f1f7}
   .fs-note,.count,.small,.game-cta-note{color:#a7bccb}
@@ -159,6 +197,29 @@ body.fs-lock{overflow:hidden;position:fixed;width:100%}
   <div class="wb-missions" id="wb-missions"></div>
   <div class="wb-resume" id="wb-resume"></div>
 </section>
+
+<section class="wb-dash" id="wb-dash" aria-label="学習ダッシュボード">
+  <h2>📊 学習ダッシュボード</h2>
+  <div class="dash-grid">
+    <div><div class="num" id="dash-today-cards">0</div><div class="lab">今日のカード</div></div>
+    <div><div class="num" id="dash-today-time">0分</div><div class="lab">今日の学習時間</div></div>
+    <div><div class="num" id="dash-today-coins">0</div><div class="lab">今日のコイン</div></div>
+    <div><div class="num" id="dash-streak">0日</div><div class="lab">連続学習</div></div>
+  </div>
+  <p class="dash-goal">今日の目標 <span id="dash-goal-text"></span>
+    <select id="dash-goal-sel" aria-label="今日の目標枚数を変える">
+      <option value="10">10枚</option><option value="20">20枚</option>
+      <option value="30">30枚</option><option value="50">50枚</option><option value="100">100枚</option>
+    </select></p>
+  <div class="dash-bar" aria-hidden="true"><i id="dash-goal-bar" style="width:0%"></i></div>
+  <p class="small" id="dash-total"></p>
+  <div class="dash-week" id="dash-week" aria-label="過去7日間の学習カード数"></div>
+  <details id="dash-subjects-wrap">
+    <summary>科目別の習得率を見る</summary>
+    <div id="dash-subjects"></div>
+    <p class="small">習得率は「習得済み」にしたカードの割合です。カードの下のボタンで状態を変えられます。</p>
+  </details>
+</section>
 <div class="wb-modes">
   <button class="btn sub" id="mode-all" aria-pressed="true">全カード</button>
   <button class="btn sub" id="mode-book" aria-pressed="false">★ 自作単語帳</button>
@@ -188,8 +249,17 @@ body.fs-lock{overflow:hidden;position:fixed;width:100%}
       <button class="btn" id="flip-btn">答えを見る</button>
       <button class="btn oboeta" id="oboeta-btn">覚えた</button>
     </div>
+
+    <div class="statusrow" role="group" aria-label="このカードの状態">
+      <span class="lab">このカード：</span>
+      <button type="button" class="statusbtn" data-status="new" aria-pressed="false">未学習</button>
+      <button type="button" class="statusbtn" data-status="learning" aria-pressed="false">学習中</button>
+      <button type="button" class="statusbtn weak" data-status="weak" aria-pressed="false">苦手</button>
+      <button type="button" class="statusbtn mastered" data-status="mastered" aria-pressed="false">習得済み</button>
+    </div>
     <div class="cmdrow">
       <label class="chk"><input type="checkbox" id="unlearned-chk"> 未習得のみ</label>
+      <label class="chk"><input type="checkbox" id="weak-chk"> 苦手のみ</label>
       <label class="chk"><input type="checkbox" id="shuffle-chk"> シャッフル</label>
       <label class="chk"><input type="checkbox" id="reverse-chk"> 裏表逆転</label>
     </div>
@@ -260,7 +330,7 @@ var KEY = "paguo-juken-wordbook-v1";
 var SH = window.JukenShared;
 var DATA = window.JUKEN_WORDBOOK_DATA;
 function $(id){ return document.getElementById(id); }
-function freshWB(){ return { v:1, marks:[], known:[], rewarded:[], bookmark:{pos:0}, order:[] }; }
+function freshWB(){ return { v:1, marks:[], known:[], rewarded:[], bookmark:{pos:0}, order:[], status:{} }; }
 var WB = freshWB();
 try {
   var raw = localStorage.getItem(KEY);
@@ -366,6 +436,92 @@ function renderResumeBanner(){
     box.appendChild(t2);
   }
 }
+
+/* ---- 学習ダッシュボード・カード状態（2026-12-11 第1段階）----
+   WB.status は追加フィールド（旧セーブは {} 既定）。known と同期する。
+   学習時間は学習開始後、表示中のみ15秒ごとに加算する。 */
+if (!WB.status || typeof WB.status !== "object") WB.status = {};
+function cardStatus(ref){
+  if (WB.status[ref]) return WB.status[ref];
+  return WB.known.indexOf(ref) >= 0 ? "mastered" : "new";
+}
+function setCardStatus(ref, st, silent){
+  WB.status[ref] = st;
+  if (st === "mastered") { if (WB.known.indexOf(ref) < 0) WB.known.push(ref); }
+  else WB.known = WB.known.filter(function(r){ return r !== ref; });
+  saveWB();
+  if (!silent) {
+    var names = { new:"未学習", learning:"学習中", weak:"苦手", mastered:"習得済み" };
+    wbToast("このカードを「" + names[st] + "」にしました");
+  }
+}
+function fmtMinutes(sec){
+  if (!sec) return "0分";
+  if (sec < 60) return "1分未満";
+  var m = Math.round(sec / 60);
+  return m >= 60 ? Math.floor(m / 60) + "時間" + (m % 60) + "分" : m + "分";
+}
+var subjectTotalsCache = null;
+function renderDashboard(){
+  if (!SH.dashboard) return;
+  var d = SH.dashboard();
+  $("dash-today-cards").textContent = d.today.cards;
+  $("dash-today-time").textContent = fmtMinutes(d.today.seconds);
+  $("dash-today-coins").textContent = d.today.coins;
+  $("dash-streak").textContent = effectiveStreak(SH.stats) + "日";
+  var pct = Math.min(100, Math.round(d.today.cards / d.goalCards * 100));
+  $("dash-goal-text").textContent = d.today.cards + " / " + d.goalCards + "枚（" + pct + "%）"
+    + (d.today.cards >= d.goalCards ? " 🎉 達成！" : "");
+  $("dash-goal-bar").style.width = pct + "%";
+  var sel = $("dash-goal-sel");
+  if (sel.value !== String(d.goalCards)) sel.value = String(d.goalCards);
+  $("dash-total").textContent = "累計：カード " + d.totalCards + "枚／「覚えた」" + d.learnedTotal
+    + "回／学習した日 " + d.studyDays + "日（記録は2026年12月11日から）";
+  var max = Math.max.apply(null, d.last7.map(function(x){ return x.cards; }).concat([1]));
+  $("dash-week").innerHTML = d.last7.map(function(x, i){
+    var h = Math.max(4, Math.round(x.cards / max * 52));
+    return '<div class="col"><span class="v">' + x.cards + '</span>'
+      + '<div class="bar' + (i === 6 ? " today" : "") + '" style="height:' + h + 'px"></div>'
+      + '<span class="d">' + x.label + "</span></div>";
+  }).join("");
+  if (!subjectTotalsCache) {
+    subjectTotalsCache = {};
+    DATA.sets.forEach(function(s){
+      if (s.hidden) return;
+      var name = s.subject || s.title;
+      subjectTotalsCache[name] = (subjectTotalsCache[name] || 0) + s.cards.length;
+    });
+  }
+  var mastered = {}, weak = {};
+  Object.keys(WB.status).forEach(function(ref){
+    var info = resolve(ref); if (!info || info.set.hidden) return;
+    var name = info.set.subject || info.set.title;
+    if (WB.status[ref] === "mastered") mastered[name] = (mastered[name] || 0) + 1;
+    if (WB.status[ref] === "weak") weak[name] = (weak[name] || 0) + 1;
+  });
+  WB.known.forEach(function(ref){
+    if (WB.status[ref]) return;
+    var info = resolve(ref); if (!info || info.set.hidden) return;
+    var name = info.set.subject || info.set.title;
+    mastered[name] = (mastered[name] || 0) + 1;
+  });
+  $("dash-subjects").innerHTML = Object.keys(subjectTotalsCache).map(function(name){
+    var total = subjectTotalsCache[name], done = mastered[name] || 0;
+    var p = total ? Math.round(done / total * 100) : 0;
+    return '<div class="dash-subject"><span class="name">' + escHtml(name.replace("共通テスト ", ""))
+      + '</span><span class="dash-bar"><i style="width:' + p + '%"></i></span>'
+      + '<span class="pct">' + done + "/" + total + "（" + p + "%）"
+      + (weak[name] ? " 苦手" + weak[name] : "") + "</span></div>";
+  }).join("");
+}
+var studyStarted = false;
+setInterval(function(){
+  if (studyStarted && !document.hidden && SH.addStudySeconds) {
+    SH.addStudySeconds(15);
+    renderDashboard();
+  }
+}, 15000);
+
 var lastViewedRef = null;
 var queue = [];              // 表示順の参照リスト
 var pos = 0;
@@ -381,6 +537,9 @@ function buildQueue(){
   }
   if ($("unlearned-chk").checked) {
     refs = refs.filter(function(r){ return WB.known.indexOf(r) < 0; });
+  }
+  if ($("weak-chk") && $("weak-chk").checked) {
+    refs = refs.filter(function(r){ return cardStatus(r) === "weak"; });
   }
   if ($("shuffle-chk").checked) {
     refs = refs.slice();
@@ -405,6 +564,11 @@ function render(){
   var _eff = effectiveStreak(st);
   $("streak").textContent = _eff ? ("🔥 " + _eff + "日連続") : "";
   renderContinuity();
+  renderDashboard();
+  var _ref0 = curRef();
+  document.querySelectorAll(".statusbtn").forEach(function(b){
+    b.setAttribute("aria-pressed", _ref0 && cardStatus(_ref0) === b.getAttribute("data-status") ? "true" : "false");
+  });
   $("known-count").textContent = "覚えた " + WB.known.length + "枚／単語帳 " + WB.marks.length + "枚";
   renderBookList();
   $("mode-all").setAttribute("aria-pressed", mode === "all" ? "true" : "false");
@@ -519,6 +683,7 @@ function flip(){
   var ref = curRef(); if (!ref) return;
   flipped = !flipped;
   if (flipped) {
+    studyStarted = true;
     SH.trackOnceSession("study_start", { set_id: currentSet, mode: mode }, "paguo-juken-ga-study-start");
     saveResume();
     var paid = SH.earn("flip", { key: ref });
@@ -543,6 +708,8 @@ function move(delta){
 }
 function judge(known){
   var ref = curRef(); if (!ref) return;
+  studyStarted = true;
+  setCardStatus(ref, known ? "mastered" : "weak", true);
   if (known) {
     if (WB.known.indexOf(ref) < 0) WB.known.push(ref);
     if (WB.rewarded.indexOf(ref) < 0) {
@@ -556,7 +723,7 @@ function judge(known){
     WB.known = WB.known.filter(function(r){ return r !== ref; });
   }
   saveWB();
-  if ($("unlearned-chk").checked) buildQueue();
+  if ($("unlearned-chk").checked || ($("weak-chk") && $("weak-chk").checked)) buildQueue();
   move(1);
 }
 
@@ -651,6 +818,20 @@ $("next-btn").addEventListener("click", function(){ move(1); });
 $("mada-btn").addEventListener("click", function(){ judge(false); });
 $("oboeta-btn").addEventListener("click", function(){ judge(true); });
 $("unlearned-chk").addEventListener("change", function(){ pos = 0; flipped = false; buildQueue(); render(); });
+$("weak-chk").addEventListener("change", function(){ pos = 0; flipped = false; buildQueue(); render(); });
+document.querySelectorAll(".statusbtn").forEach(function(b){
+  b.addEventListener("click", function(){
+    var ref = curRef(); if (!ref) return;
+    setCardStatus(ref, b.getAttribute("data-status"));
+    if ($("unlearned-chk").checked || $("weak-chk").checked) buildQueue();
+    render();
+  });
+});
+$("dash-goal-sel").addEventListener("change", function(){
+  if (SH.setGoal) SH.setGoal(parseInt(this.value, 10));
+  renderDashboard();
+  wbToast("今日の目標を" + this.value + "枚にしました");
+});
 $("shuffle-chk").addEventListener("change", function(){ pos = 0; flipped = false; buildQueue(); render(); });
 $("reverse-chk").addEventListener("change", function(){ flipped = false; render(); });
 $("kaisetsu-btn").addEventListener("click", function(){

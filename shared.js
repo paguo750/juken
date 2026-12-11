@@ -29,7 +29,9 @@
         learned: 0, kaisetsu: 0, complete: 0,           // 当日分（ミッション用）
         learnedTotal: 0, kaisetsuTotal: 0, completeTotal: 0,
         marks: 0, marksMax: 0,  // 自作単語帳の★追加数（現在数と到達した最大数。ミッション判定は marksMax）
-        streak: 0, lastStudyDay: ""
+        streak: 0, lastStudyDay: "",
+        daily: {},        // 日別学習ログ "Y-M-D" -> {cards,learned,kaisetsu,complete,coins,seconds}（2026-12-11追加、直近60日）
+        goalCards: 20     // 今日の学習目標（カード枚数、2026-12-11追加）
       }
     };
   }
@@ -112,10 +114,37 @@
       S.earnStudy += paid;
     }
     S.coins += paid;
+    recordDaily(kind, paid);
     save();
     return paid;
   }
 
+
+  /* ---- 学習履歴の日別ログ（2026-12-11 第1段階）----
+     追加フィールドのみ。旧セーブ・旧あいことばは daily={} 既定で読める。
+     記録は導入日から（過去分は遡れない）。直近60日を超えた分は剪定する。 */
+  function dailyEntry() {
+    if (!S.stats.daily || typeof S.stats.daily !== "object") S.stats.daily = {};
+    var t = todayStr();
+    if (!S.stats.daily[t]) S.stats.daily[t] = { cards: 0, learned: 0, kaisetsu: 0, complete: 0, coins: 0, seconds: 0 };
+    var keys = Object.keys(S.stats.daily);
+    if (keys.length > 60) {
+      keys.sort(function (a, b) {
+        var pa = a.split("-"), pb = b.split("-");
+        return (pa[0] * 372 + pa[1] * 31 + +pa[2]) - (pb[0] * 372 + pb[1] * 31 + +pb[2]);
+      });
+      for (var i = 0; i < keys.length - 60; i++) delete S.stats.daily[keys[i]];
+    }
+    return S.stats.daily[t];
+  }
+  function recordDaily(kind, paid) {
+    var d = dailyEntry();
+    if (kind === "flip") d.cards += 1;
+    if (kind === "learned") d.learned += 1;
+    if (kind === "kaisetsu") d.kaisetsu += 1;
+    if (kind === "complete") d.complete += 1;
+    d.coins += paid || 0;
+  }
 
   /* ---- GA4 計測（2026-12-11）----
      return_visit はここで一元発火する（単語帳・相棒育成・ドリルのどこから
@@ -190,6 +219,38 @@
                flipsToday: S.flipKeys.length }; // 今日めくった枚数（カード単位で当日1回だけ数える）
     },
     earn: earn,
+    /* 学習時間の加算（単語帳で学習開始後、表示中のみ15秒ごとに呼ぶ） */
+    addStudySeconds: function (n) {
+      if (typeof n !== "number" || n <= 0) return;
+      dailyEntry().seconds += Math.min(n, 60);
+      save();
+    },
+    setGoal: function (n) {
+      if (typeof n !== "number" || n < 1 || n > 500) return;
+      S.stats.goalCards = Math.round(n); save();
+    },
+    /* 学習ダッシュボード用集計（今日・累計・過去7日） */
+    dashboard: function () {
+      rollDay();
+      var daily = (S.stats.daily && typeof S.stats.daily === "object") ? S.stats.daily : {};
+      var today = daily[todayStr()] || { cards: 0, learned: 0, kaisetsu: 0, complete: 0, coins: 0, seconds: 0 };
+      var last7 = [], totalCards = 0, studyDays = 0;
+      for (var k in daily) {
+        totalCards += daily[k].cards || 0;
+        if ((daily[k].cards || 0) > 0 || (daily[k].learned || 0) > 0) studyDays += 1;
+      }
+      for (var i = 6; i >= 0; i--) {
+        var d = new Date(); d.setDate(d.getDate() - i);
+        var key = d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate();
+        var e = daily[key] || {};
+        last7.push({ day: key, label: (d.getMonth() + 1) + "/" + d.getDate(),
+                     cards: e.cards || 0, learned: e.learned || 0,
+                     seconds: e.seconds || 0, coins: e.coins || 0 });
+      }
+      return { today: today, last7: last7, totalCards: totalCards, studyDays: studyDays,
+               goalCards: S.stats.goalCards || 20,
+               learnedTotal: S.stats.learnedTotal || 0, streak: S.stats.streak || 0 };
+    },
     track: track,
     trackOnceSession: trackOnceSession,
     /* 自作単語帳の★追加数を同期する。外しても到達記録 marksMax は減らない
