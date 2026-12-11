@@ -79,6 +79,32 @@ textarea{width:100%;box-sizing:border-box;border:1px solid #cfdde8;border-radius
 .stage.fs .flashcard{height:100%;min-height:0}
 .stage.fs .cmdarea{flex:0 0 auto}
 body.fs-lock{overflow:hidden;position:fixed;width:100%}
+/* 全画面モバイル圧縮 2026-12-12 */
+.stage.fs{padding:8px 10px calc(8px + env(safe-area-inset-bottom))}
+.stage.fs .cardbox{margin-top:40px}
+.stage.fs .flashcard{padding:38px 48px 16px}
+.stage.fs .flashcard .front{font-size:1.55rem}
+.stage.fs .flashcard .back{font-size:1.05rem;line-height:1.6}
+.stage.fs .flashcard .hint{display:none}
+.stage.fs .starbtn{padding:7px 12px;font-size:.85rem}
+.stage.fs .arrowbtn{width:40px;height:56px}
+.stage.fs #seek{height:20px!important}
+.stage.fs .count{margin:0;font-size:.85rem}
+.stage.fs .cmdrow{margin:6px 0;gap:8px}
+.stage.fs .cmdrow .btn{padding:10px 6px}
+.stage.fs .btn.kaisetsu{padding:10px 24px;font-size:1rem}
+.stage.fs .statusrow{margin:4px 0 0;gap:4px;flex-wrap:nowrap}
+.stage.fs .statusrow .lab{display:none}
+.stage.fs .statusbtn{padding:6px 10px;font-size:.82rem;white-space:nowrap}
+.stage.fs .srs-info{margin:2px 0 0;font-size:.78rem}
+.stage.fs .chk{padding:7px 10px;font-size:.88rem;gap:6px}
+.stage.fs .chk input{width:16px;height:16px}
+@media (max-height:700px){
+  .stage.fs .srs-info{display:none}
+  .stage.fs .cmdrow:last-child{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding-bottom:2px}
+  .stage.fs .flashcard .front{font-size:1.35rem}
+}
+
 
 /* 継続サポート（連続日数・今日のミッション・前回の続き）2026-12-11 */
 .wb-continue{background:#eef6fb;color:#1c2b36;border:1px solid #cfdde8;border-radius:14px;padding:10px 14px;margin:10px 0}
