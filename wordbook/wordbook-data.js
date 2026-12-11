@@ -7775,7 +7775,7 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 711,
           "front": "respondent",
-          "ipa": "/rɪˈspɒndənt/",
+          "ipa": "/rɪˈspɑːndənt/",
           "back": "回答者（アンケート・調査の）（名詞）。",
           "kaisetsu": "eigo-kaisetsu-12.html#e2001"
         }
@@ -14215,567 +14215,567 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 26,
           "front": "take",
-          "ipa": "",
+          "ipa": "/teɪk/",
           "back": "取る；時間がかかる；乗る",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s026"
         },
         {
           "n": 27,
           "front": "make",
-          "ipa": "",
+          "ipa": "/meɪk/",
           "back": "作る；〜させる；稼ぐ",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s027"
         },
         {
           "n": 28,
           "front": "work",
-          "ipa": "",
+          "ipa": "/wɜːrk/",
           "back": "働く；機能する・うまくいく；仕事",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s028"
         },
         {
           "n": 29,
           "front": "get",
-          "ipa": "",
+          "ipa": "/ɡet/",
           "back": "得る；〜になる；着く",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s029"
         },
         {
           "n": 30,
           "front": "mean",
-          "ipa": "",
+          "ipa": "/miːn/",
           "back": "意味する；意図する；平均；意地悪な",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s030"
         },
         {
           "n": 31,
           "front": "matter",
-          "ipa": "",
+          "ipa": "/ˈmætər/",
           "back": "問題・事柄；重要である",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s031"
         },
         {
           "n": 32,
           "front": "present",
-          "ipa": "",
+          "ipa": "/ˈpreznt/（名詞・形容詞） /prɪˈzent/（動詞）",
           "back": "贈り物；現在；現在の；出席している；提示する",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s032"
         },
         {
           "n": 33,
           "front": "address",
-          "ipa": "",
+          "ipa": "/ˈædres, əˈdres/（名詞）; /əˈdres/（動詞）",
           "back": "住所；対処する；演説",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s033"
         },
         {
           "n": 34,
           "front": "issue",
-          "ipa": "",
+          "ipa": "/ˈɪʃuː/",
           "back": "問題；発行する；号（雑誌）",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s034"
         },
         {
           "n": 35,
           "front": "subject",
-          "ipa": "",
+          "ipa": "/ˈsʌbdʒɪkt/（名詞・形容詞）; /səbˈdʒekt/（動詞）",
           "back": "主題；科目；対象；〜を受けさせる",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s035"
         },
         {
           "n": 36,
           "front": "account",
-          "ipa": "",
+          "ipa": "/əˈkaʊnt/",
           "back": "口座；説明",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s036"
         },
         {
           "n": 37,
           "front": "figure",
-          "ipa": "",
+          "ipa": "/ˈfɪɡjər/",
           "back": "数字；図；人物",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s037"
         },
         {
           "n": 38,
           "front": "charge",
-          "ipa": "",
+          "ipa": "/tʃɑːrdʒ/",
           "back": "料金；請求する；担当；充電する",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s038"
         },
         {
           "n": 39,
           "front": "state",
-          "ipa": "",
+          "ipa": "/steɪt/",
           "back": "状態；州；述べる",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s039"
         },
         {
           "n": 40,
           "front": "support",
-          "ipa": "",
+          "ipa": "/səˈpɔːrt/",
           "back": "支持する；裏付ける；支える",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s040"
         },
         {
           "n": 41,
           "front": "apply",
-          "ipa": "",
+          "ipa": "/əˈplaɪ/",
           "back": "申し込む；適用される；塗る",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s041"
         },
         {
           "n": 42,
           "front": "concern",
-          "ipa": "",
+          "ipa": "/kənˈsɜːrn/",
           "back": "懸念；関係する",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s042"
         },
         {
           "n": 43,
           "front": "lead",
-          "ipa": "",
+          "ipa": "/liːd/",
           "back": "導く；〜につながる；鉛",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s043"
         },
         {
           "n": 44,
           "front": "record",
-          "ipa": "",
+          "ipa": "/ˈrekərd/（名詞）・/rɪˈkɔːrd/（動詞）",
           "back": "記録；記録する",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s044"
         },
         {
           "n": 45,
           "front": "right",
-          "ipa": "",
+          "ipa": "/raɪt/",
           "back": "正しい；右；権利；すぐに",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s045"
         },
         {
           "n": 46,
           "front": "left",
-          "ipa": "",
+          "ipa": "/left/",
           "back": "左；残っている",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s046"
         },
         {
           "n": 47,
           "front": "light",
-          "ipa": "",
+          "ipa": "/laɪt/",
           "back": "光；軽い；明るい",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s047"
         },
         {
           "n": 48,
           "front": "fine",
-          "ipa": "",
+          "ipa": "/faɪn/",
           "back": "元気な；細かい；罰金",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s048"
         },
         {
           "n": 49,
           "front": "well",
-          "ipa": "",
+          "ipa": "/wel/",
           "back": "上手に；井戸；元気な",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s049"
         },
         {
           "n": 50,
           "front": "still",
-          "ipa": "",
+          "ipa": "/stɪl/",
           "back": "まだ；それでも；静かな",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s050"
         },
         {
           "n": 51,
           "front": "just",
-          "ipa": "",
+          "ipa": "/dʒʌst/",
           "back": "ちょうど；ただ〜だけ；今しがた",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s051"
         },
         {
           "n": 52,
           "front": "even",
-          "ipa": "",
+          "ipa": "/ˈiːvn/",
           "back": "〜でさえ；偶数の；平らな",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s052"
         },
         {
           "n": 53,
           "front": "own",
-          "ipa": "",
+          "ipa": "/oʊn/",
           "back": "自分の；所有する",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s053"
         },
         {
           "n": 54,
           "front": "kind",
-          "ipa": "",
+          "ipa": "/kaɪnd/",
           "back": "種類；親切な",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s054"
         },
         {
           "n": 55,
           "front": "way",
-          "ipa": "",
+          "ipa": "/weɪ/",
           "back": "方法；道；ずっと",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s055"
         },
         {
           "n": 56,
           "front": "point",
-          "ipa": "",
+          "ipa": "/pɔɪnt/",
           "back": "点；要点；指す",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s056"
         },
         {
           "n": 57,
           "front": "case",
-          "ipa": "",
+          "ipa": "/keɪs/",
           "back": "場合；事件；箱",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s057"
         },
         {
           "n": 58,
           "front": "part",
-          "ipa": "",
+          "ipa": "/pɑːrt/",
           "back": "部分；役割",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s058"
         },
         {
           "n": 59,
           "front": "place",
-          "ipa": "",
+          "ipa": "/pleɪs/",
           "back": "場所；置く",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s059"
         },
         {
           "n": 60,
           "front": "form",
-          "ipa": "",
+          "ipa": "/fɔːrm/",
           "back": "形；用紙；形成する",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s060"
         },
         {
           "n": 61,
           "front": "rate",
-          "ipa": "",
+          "ipa": "/reɪt/",
           "back": "率；料金；評価する",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s061"
         },
         {
           "n": 62,
           "front": "order",
-          "ipa": "",
+          "ipa": "/ˈɔːrdər/",
           "back": "順序；注文；命令",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s062"
         },
         {
           "n": 63,
           "front": "change",
-          "ipa": "",
+          "ipa": "/tʃeɪndʒ/",
           "back": "変化；変える；お釣り",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s063"
         },
         {
           "n": 64,
           "front": "check",
-          "ipa": "",
+          "ipa": "/tʃɛk/",
           "back": "確認する；小切手；チェック",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s064"
         },
         {
           "n": 65,
           "front": "book",
-          "ipa": "",
+          "ipa": "/bʊk/",
           "back": "本；予約する",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s065"
         },
         {
           "n": 66,
           "front": "train",
-          "ipa": "",
+          "ipa": "/treɪn/",
           "back": "電車；訓練する",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s066"
         },
         {
           "n": 67,
           "front": "watch",
-          "ipa": "",
+          "ipa": "/wɑːtʃ/",
           "back": "見る；腕時計；見守る",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s067"
         },
         {
           "n": 68,
           "front": "play",
-          "ipa": "",
+          "ipa": "/pleɪ/",
           "back": "遊ぶ；演奏する；劇",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s068"
         },
         {
           "n": 69,
           "front": "study",
-          "ipa": "",
+          "ipa": "/ˈstʌdi/",
           "back": "勉強する；研究；書斎",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s069"
         },
         {
           "n": 70,
           "front": "class",
-          "ipa": "",
+          "ipa": "/klæs/",
           "back": "授業；階級；クラス",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s070"
         },
         {
           "n": 71,
           "front": "school",
-          "ipa": "",
+          "ipa": "/skuːl/",
           "back": "学校；学派",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s071"
         },
         {
           "n": 72,
           "front": "room",
-          "ipa": "",
+          "ipa": "/ruːm/",
           "back": "部屋；余地・空間",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s072"
         },
         {
           "n": 73,
           "front": "space",
-          "ipa": "",
+          "ipa": "/speɪs/",
           "back": "空間；宇宙；余地",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s073"
         },
         {
           "n": 74,
           "front": "mind",
-          "ipa": "",
+          "ipa": "/maɪnd/",
           "back": "心；気にする",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s074"
         },
         {
           "n": 75,
           "front": "show",
-          "ipa": "",
+          "ipa": "/ʃoʊ/",
           "back": "見せる；番組；示す",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s075"
         },
         {
           "n": 76,
           "front": "plan",
-          "ipa": "",
+          "ipa": "/plæn/",
           "back": "計画；計画する",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s076"
         },
         {
           "n": 77,
           "front": "step",
-          "ipa": "",
+          "ipa": "/step/",
           "back": "一歩；段階；踏む",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s077"
         },
         {
           "n": 78,
           "front": "ask",
-          "ipa": "",
+          "ipa": "/æsk/",
           "back": "尋ねる；頼む",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s078"
         },
         {
           "n": 79,
           "front": "talk",
-          "ipa": "",
+          "ipa": "/tɔːk/",
           "back": "話す；講演",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s079"
         },
         {
           "n": 80,
           "front": "seem",
-          "ipa": "",
+          "ipa": "/siːm/",
           "back": "〜のように思える",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s080"
         },
         {
           "n": 81,
           "front": "happen",
-          "ipa": "",
+          "ipa": "/ˈhæpən/",
           "back": "起こる",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s081"
         },
         {
           "n": 82,
           "front": "enough",
-          "ipa": "",
+          "ipa": "/ɪˈnʌf/",
           "back": "十分な；十分に",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s082"
         },
         {
           "n": 83,
           "front": "example",
-          "ipa": "",
+          "ipa": "/ɪɡˈzæmpl/",
           "back": "例",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s083"
         },
         {
           "n": 84,
           "front": "interest",
-          "ipa": "",
+          "ipa": "/ˈɪntrəst/",
           "back": "興味；利息；利害",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s084"
         },
         {
           "n": 85,
           "front": "human",
-          "ipa": "",
+          "ipa": "/ˈhjuːmən/",
           "back": "人間；人間の",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s085"
         },
         {
           "n": 86,
           "front": "earth",
-          "ipa": "",
+          "ipa": "/ɜːrθ/",
           "back": "地球；土",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s086"
         },
         {
           "n": 87,
           "front": "gift",
-          "ipa": "",
+          "ipa": "/ɡɪft/",
           "back": "贈り物；才能",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s087"
         },
         {
           "n": 88,
           "front": "club",
-          "ipa": "",
+          "ipa": "/klʌb/",
           "back": "部活；クラブ",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s088"
         },
         {
           "n": 89,
           "front": "glass",
-          "ipa": "",
+          "ipa": "/ɡlæs/",
           "back": "ガラス；コップ；眼鏡（複数）",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s089"
         },
         {
           "n": 90,
           "front": "university",
-          "ipa": "",
+          "ipa": "/ˌjuːnɪˈvɜːrsəti/",
           "back": "大学",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s090"
         },
         {
           "n": 91,
           "front": "classroom",
-          "ipa": "",
+          "ipa": "/ˈklæsrʊm/",
           "back": "教室",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s091"
         },
         {
           "n": 92,
           "front": "essay",
-          "ipa": "",
+          "ipa": "/ˈeseɪ/",
           "back": "小論文・エッセイ",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s092"
         },
         {
           "n": 93,
           "front": "athlete",
-          "ipa": "",
+          "ipa": "/ˈæθliːt/",
           "back": "運動選手",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s093"
         },
         {
           "n": 94,
           "front": "tournament",
-          "ipa": "",
+          "ipa": "/ˈtʊrnəmənt/",
           "back": "大会・トーナメント",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s094"
         },
         {
           "n": 95,
           "front": "shoe",
-          "ipa": "",
+          "ipa": "/ʃuː/",
           "back": "靴",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s095"
         },
         {
           "n": 96,
           "front": "call",
-          "ipa": "",
+          "ipa": "/kɔːl/",
           "back": "呼ぶ；電話する；電話",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s096"
         },
         {
           "n": 97,
           "front": "base",
-          "ipa": "",
+          "ipa": "/beɪs/",
           "back": "基礎；拠点；〜に基づく",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s097"
         },
         {
           "n": 98,
           "front": "fly",
-          "ipa": "",
+          "ipa": "/flaɪ/",
           "back": "飛ぶ；ハエ",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s098"
         },
         {
           "n": 99,
           "front": "around",
-          "ipa": "",
+          "ipa": "/əˈraʊnd/",
           "back": "周りに；約",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s099"
         },
         {
           "n": 100,
           "front": "away",
-          "ipa": "",
+          "ipa": "/əˈweɪ/",
           "back": "離れて",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s100"
         },
         {
           "n": 101,
           "front": "something",
-          "ipa": "",
+          "ipa": "/ˈsʌmθɪŋ/",
           "back": "何か",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s101"
         },
         {
           "n": 102,
           "front": "international",
-          "ipa": "",
+          "ipa": "/ˌɪntərˈnæʃnəl/",
           "back": "国際的な",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s102"
         },
         {
           "n": 103,
           "front": "paint",
-          "ipa": "",
+          "ipa": "/peɪnt/",
           "back": "絵の具；塗る",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s103"
         },
         {
           "n": 104,
           "front": "sure",
-          "ipa": "",
+          "ipa": "/ʃʊr/",
           "back": "確かな；もちろん",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s104"
         },
         {
           "n": 105,
           "front": "sound",
-          "ipa": "",
+          "ipa": "/saʊnd/",
           "back": "音；〜に聞こえる；健全な",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s105"
         },
         {
           "n": 106,
           "front": "campus",
-          "ipa": "",
+          "ipa": "/ˈkæmpəs/",
           "back": "キャンパス・校地",
           "kaisetsu": "eigo-hojo-kaisetsu.html#s106"
         }
@@ -19616,7 +19616,7 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 114,
           "front": "余事象の確率",
-          "back": "余事象の確率は 1-（起こらない確率）。例：さいころを2回振って少なくとも1回6が出る確率は 1-(5/6)²=11/36。",
+          "back": "余事象Āの確率は P(Ā)=1-P(A)（全体1から、元の事象Aが起こる確率を引く）。例：さいころを2回振って少なくとも1回6が出る確率は 1-(5/6)²=11/36。",
           "kaisetsu": "sugaku-kaisetsu-04.html#sugaku0114"
         },
         {
@@ -32291,19 +32291,19 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 2,
           "front": "go",
-          "back": "行く（動詞）。メモ：went は go の過去形、gone は過去分詞。go up で「上がる」。。例：...Five more minutes, then I'll go.（…あと5ふんしたら、いくし）",
+          "back": "行く（動詞）。メモ：went は go の過去形、gone は過去分詞。go up で「上がる」。例：...Five more minutes, then I'll go.（…あと5ふんしたら、いくし）",
           "kaisetsu": "/english/furokyan.html"
         },
         {
           "n": 3,
           "front": "okay",
-          "back": "よい、いいよ（形容詞／感嘆詞）。メモ：文末の okay? は「〜ね？」と確認する言い方。。例：...Fine. I'll get in, okay?（…しょうがない、入りますよ）",
+          "back": "よい、いいよ（形容詞／感嘆詞）。メモ：文末の okay? は「〜ね？」と確認する言い方。例：...Fine. I'll get in, okay?（…しょうがない、入りますよ）",
           "kaisetsu": "/english/furokyan.html"
         },
         {
           "n": 4,
           "front": "paguo",
-          "back": "ぱぐお（このサイトのマスコット犬の名前）（固有名詞）。メモ：白くて丸いパグのキャラクター。しっぽが正直なのが特徴。。例：Paguo, want a treat?（ぱぐお、おやつ食べる？）",
+          "back": "ぱぐお（このサイトのマスコット犬の名前）（固有名詞）。メモ：白くて丸いパグのキャラクター。しっぽが正直なのが特徴。例：Paguo, want a treat?（ぱぐお、おやつ食べる？）",
           "kaisetsu": "/english/shippo-seijitsu.html"
         },
         {
@@ -32315,91 +32315,91 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 6,
           "front": "anything",
-          "back": "何か、（否定で）何も（代名詞）。メモ：or anything は「とか、そういうの」とぼかす言い方。。例：...It's not like I was expecting anything.（…べつに、なにも求めてないし）",
+          "back": "何か、（否定で）何も（代名詞）。メモ：or anything は「とか、そういうの」とぼかす言い方。例：...It's not like I was expecting anything.（…べつに、なにも求めてないし）",
           "kaisetsu": "/english/kaerimichi-mo-eiga.html"
         },
         {
           "n": 7,
           "front": "bad",
-          "back": "悪い（形容詞）。メモ：isn&#x27;t bad で「悪くない」。否定と合わせると褒め言葉になる。。例：...Once in a while isn't bad, I guess.（…たまには、いいし）",
+          "back": "悪い（形容詞）。メモ：isn't bad で「悪くない」。否定と合わせると褒め言葉になる。例：...Once in a while isn't bad, I guess.（…たまには、いいし）",
           "kaisetsu": "/english/osanpo-ikitakunaishi.html"
         },
         {
           "n": 8,
           "front": "care",
-          "back": "気にする、世話（する）（動詞／名詞）。メモ：I don&#x27;t care は「気にしない」。take care of 〜 は「〜の世話をする」。。例：...I don't need one. Not that I care.（…べつに、いらないし）",
+          "back": "気にする、世話（する）（動詞／名詞）。メモ：I don't care は「気にしない」。take care of 〜 は「〜の世話をする」。例：...I don't need one. Not that I care.（…べつに、いらないし）",
           "kaisetsu": "/english/shippo-seijitsu.html"
         },
         {
           "n": 9,
           "front": "get",
-          "back": "〜になる、手に入れる（動詞）。メモ：get in は「（おふろに）入る」、get late は「遅くなる」。場面で意味が変わる万能動詞。。例：...Fine. I'll get in, okay?（…しょうがない、入りますよ）",
+          "back": "〜になる、手に入れる（動詞）。メモ：get in は「（おふろに）入る」、get late は「遅くなる」。場面で意味が変わる万能動詞。例：...Fine. I'll get in, okay?（…しょうがない、入りますよ）",
           "kaisetsu": "/english/furokyan.html"
         },
         {
           "n": 10,
           "front": "time",
-          "back": "時間、〜の時間（名詞）。メモ：dinner time（ごはんの時間）のように「○○の時間」と使われることが多い。。例：Paguo, bath time.（ぱぐお、おふろ入るよ）",
+          "back": "時間、〜の時間（名詞）。メモ：dinner time（ごはんの時間）のように「○○の時間」と使われることが多い。例：Paguo, bath time.（ぱぐお、おふろ入るよ）",
           "kaisetsu": "/english/furokyan.html"
         },
         {
           "n": 11,
           "front": "wait",
-          "back": "待つ（動詞）。メモ：Just wait は「ちょっと待って」。。例：Just wait a little longer, okay?（ちょっと待っててね）",
+          "back": "待つ（動詞）。メモ：Just wait は「ちょっと待って」。例：Just wait a little longer, okay?（ちょっと待っててね）",
           "kaisetsu": "/english/gohan-mada.html"
         },
         {
           "n": 12,
           "front": "cold",
-          "back": "寒い、寒さ（形容詞／名詞）。メモ：the cold と名詞になると「寒さ」。。例：...Not a fan of the cold, that's all.（…さむいの、にがてだし）",
+          "back": "寒い、寒さ（形容詞／名詞）。メモ：the cold と名詞になると「寒さ」。例：...Not a fan of the cold, that's all.（…さむいの、にがてだし）",
           "kaisetsu": "/english/hatsuyuki-samuishi.html"
         },
         {
           "n": 13,
           "front": "day",
-          "back": "日、一日（名詞）。メモ：Tomorrow&#x27;s vet day のように「○○の日」とも使う。。例：...On rainy days, I don't go out.（…雨の日は、でない）",
+          "back": "日、一日（名詞）。メモ：Tomorrow's vet day のように「○○の日」とも使う。例：...On rainy days, I don't go out.（…雨の日は、でない）",
           "kaisetsu": "/english/ame-no-hi-wa-denai.html"
         },
         {
           "n": 14,
           "front": "fine",
-          "back": "よい、申し分ない（形容詞）。メモ：文頭の Fine. は「しょうがない、いいよ」のニュアンス。。例：...Fine. I'll get in, okay?（…しょうがない、入りますよ）",
+          "back": "よい、申し分ない（形容詞）。メモ：文頭の Fine. は「しょうがない、いいよ」のニュアンス。例：...Fine. I'll get in, okay?（…しょうがない、入りますよ）",
           "kaisetsu": "/english/furokyan.html"
         },
         {
           "n": 15,
           "front": "later",
-          "back": "あとで、〜の後（副詞）。メモ：Three hours later（3時間後）のように時間を飛ばす合図。。例：One hour later（1時間後）",
+          "back": "あとで、〜の後（副詞）。メモ：Three hours later（3時間後）のように時間を飛ばす合図。例：One hour later（1時間後）",
           "kaisetsu": "/english/furokyan.html"
         },
         {
           "n": 16,
           "front": "sleep",
-          "back": "眠る（動詞）。メモ：sleeping は sleep の進行形。。例：...I'm not checking it. And I'm sleeping just fine.（…べつに、見てないし ぐっすり眠れてるし）",
+          "back": "眠る（動詞）。メモ：sleeping は sleep の進行形。例：...I'm not checking it. And I'm sleeping just fine.（…べつに、見てないし ぐっすり眠れてるし）",
           "kaisetsu": "/english/nisa-hajimeta.html"
         },
         {
           "n": 17,
           "front": "want",
-          "back": "ほしい、〜したい（動詞）。メモ：want a treat? は「おやつ食べる？」という誘いの形。。例：Paguo, want a treat?（ぱぐお、おやつ食べる？）",
+          "back": "ほしい、〜したい（動詞）。メモ：want a treat? は「おやつ食べる？」という誘いの形。例：Paguo, want a treat?（ぱぐお、おやつ食べる？）",
           "kaisetsu": "/english/shippo-seijitsu.html"
         },
         {
           "n": 18,
           "front": "already",
-          "back": "もう、すでに（副詞）。メモ：It&#x27;s already gone は「もう無くなった」。。例：...It's already gone.（…もう、ないし）",
+          "back": "もう、すでに（副詞）。メモ：It's already gone は「もう無くなった」。例：...It's already gone.（…もう、ないし）",
           "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
         },
         {
           "n": 19,
           "front": "big",
-          "back": "大きい（形容詞）。メモ：a big cleanup は「大掃除」。。例：We're doing a big cleanup today.（今日は大掃除するよ）",
+          "back": "大きい（形容詞）。メモ：a big cleanup は「大掃除」。例：We're doing a big cleanup today.（今日は大掃除するよ）",
           "kaisetsu": "/english/osoji-kara-kakurerushi.html"
         },
         {
           "n": 20,
           "front": "do",
-          "back": "する（動詞）。メモ：We&#x27;re doing 〜 は「〜をしているところ」。。例：...It does look good on me, though.（…似合ってるし）",
+          "back": "する（動詞）。メモ：We're doing 〜 は「〜をしているところ」。例：...It does look good on me, though.（…似合ってるし）",
           "kaisetsu": "/english/muffler-makaretashi.html"
         },
         {
@@ -32411,25 +32411,25 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 22,
           "front": "home",
-          "back": "家（へ）、うち（名詞／副詞）。メモ：the long way home は「遠回りして家へ」。。例：Guess I'll take the long way home today.（今日は少し、遠回りして、帰るか）",
+          "back": "家（へ）、うち（名詞／副詞）。メモ：the long way home は「遠回りして家へ」。例：Guess I'll take the long way home today.（今日は少し、遠回りして、帰るか）",
           "kaisetsu": "/english/nande-konna-toko-ni.html"
         },
         {
           "n": 23,
           "front": "hour",
-          "back": "時間（60分）（名詞）。メモ：One hour later は物語の「1時間後」。later とセットで覚える。。例：One hour later（1時間後）",
+          "back": "時間（60分）（名詞）。メモ：One hour later は物語の「1時間後」。later とセットで覚える。例：One hour later（1時間後）",
           "kaisetsu": "/english/furokyan.html"
         },
         {
           "n": 24,
           "front": "long",
-          "back": "長い（形容詞）。メモ：longer は long の比較級「より長い」。。例：Just wait a little longer, okay?（ちょっと待っててね）",
+          "back": "長い（形容詞）。メモ：longer は long の比較級「より長い」。例：Just wait a little longer, okay?（ちょっと待っててね）",
           "kaisetsu": "/english/gohan-mada.html"
         },
         {
           "n": 25,
           "front": "look",
-          "back": "見る、〜に見える（動詞）。メモ：look like 〜 は「〜みたい」、look good on 人 は「（人に）似合う」。。例：...It does look good on me, though.（…似合ってるし）",
+          "back": "見る、〜に見える（動詞）。メモ：look like 〜 は「〜みたい」、look good on 人 は「（人に）似合う」。例：...It does look good on me, though.（…似合ってるし）",
           "kaisetsu": "/english/muffler-makaretashi.html"
         },
         {
@@ -32447,31 +32447,31 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 28,
           "front": "see",
-          "back": "見る、分かる（動詞）。メモ：See? は「ほらね？」と相手に念を押す言い方。。例：...See? It went up.（…ほら、上がったし）",
+          "back": "見る、分かる（動詞）。メモ：See? は「ほらね？」と相手に念を押す言い方。例：...See? It went up.（…ほら、上がったし）",
           "kaisetsu": "/english/nisa-hajimeta.html"
         },
         {
           "n": 29,
           "front": "start",
-          "back": "始まる、始める（動詞）。メモ：The movie starts は「映画が始まる」。。例：The movie starts（本編開始）",
+          "back": "始まる、始める（動詞）。メモ：The movie starts は「映画が始まる」。例：The movie starts（本編開始）",
           "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
         },
         {
           "n": 30,
           "front": "tail",
-          "back": "しっぽ（名詞）。メモ：Blame my tail. は「しっぽのせいにして」という言い訳の表現。。例：...Blame my tail.（…しっぽのせいだし）",
+          "back": "しっぽ（名詞）。メモ：Blame my tail. は「しっぽのせいにして」という言い訳の表現。例：...Blame my tail.（…しっぽのせいだし）",
           "kaisetsu": "/english/shippo-seijitsu.html"
         },
         {
           "n": 31,
           "front": "thing",
-          "back": "こと、もの（名詞）。メモ：具体的な名前をぼかしたいときに使う便利な語。。例：...The popcorn's just a side thing, anyway.（…べつに、ついでだし）",
+          "back": "こと、もの（名詞）。メモ：具体的な名前をぼかしたいときに使う便利な語。例：...The popcorn's just a side thing, anyway.（…べつに、ついでだし）",
           "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
         },
         {
           "n": 32,
           "front": "think",
-          "back": "思う、考える（動詞）。メモ：I think 〜 は「〜だと思う」。I&#x27;m still thinking は「まだ考え続けている」。。例：...It's not like I'm still thinking about the movie.（…べつに、余韻とか、ないし）",
+          "back": "思う、考える（動詞）。メモ：I think 〜 は「〜だと思う」。I'm still thinking は「まだ考え続けている」。例：...It's not like I'm still thinking about the movie.（…べつに、余韻とか、ないし）",
           "kaisetsu": "/english/kaerimichi-mo-eiga.html"
         },
         {
@@ -32483,43 +32483,43 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 34,
           "front": "tomorrow",
-          "back": "明日（名詞／副詞）。メモ：Tomorrow&#x27;s vet day は「明日は病院の日」。。例：Tomorrow's vet day.（明日は病院の日だよ）",
+          "back": "明日（名詞／副詞）。メモ：Tomorrow's vet day は「明日は病院の日」。例：Tomorrow's vet day.（明日は病院の日だよ）",
           "kaisetsu": "/english/carry-case-no-kehai.html"
         },
         {
           "n": 35,
           "front": "walk",
-          "back": "散歩、歩く（名詞／動詞）。メモ：go for a walk / time for a walk で「散歩の時間」。。例：Paguo, time for a walk.（ぱぐお、おさんぽ行くよ）",
+          "back": "散歩、歩く（名詞／動詞）。メモ：go for a walk / time for a walk で「散歩の時間」。例：Paguo, time for a walk.（ぱぐお、おさんぽ行くよ）",
           "kaisetsu": "/english/osanpo-ikitakunaishi.html"
         },
         {
           "n": 36,
           "front": "way",
-          "back": "道、方法（名詞）。メモ：the long way は「遠回り」。近い way ではなく長い way。。例：Guess I'll take the long way home today.（今日は少し、遠回りして、帰るか）",
+          "back": "道、方法（名詞）。メモ：the long way は「遠回り」。近い way ではなく長い way。例：Guess I'll take the long way home today.（今日は少し、遠回りして、帰るか）",
           "kaisetsu": "/english/nande-konna-toko-ni.html"
         },
         {
           "n": 37,
           "front": "yet",
-          "back": "まだ（〜ない）（副詞）。メモ：not yet は「まだ〜ない」。Not yet? は「まだ？」の催促。。例：...Not yet?（…まだ？）",
+          "back": "まだ（〜ない）（副詞）。メモ：not yet は「まだ〜ない」。Not yet? は「まだ？」の催促。例：...Not yet?（…まだ？）",
           "kaisetsu": "/english/gohan-mada.html"
         },
         {
           "n": 38,
           "front": "art",
-          "back": "芸術（名詞）。メモ：It&#x27;s art. は「これは芸術だ」。窓の肉球スタンプも芸術、らしい。。例：...It's art.（…芸術だし）",
+          "back": "芸術（名詞）。メモ：It's art. は「これは芸術だ」。窓の肉球スタンプも芸術、らしい。例：...It's art.（…芸術だし）",
           "kaisetsu": "/english/mado-ni-nikukyu-stamp.html"
         },
         {
           "n": 39,
           "front": "bath",
-          "back": "おふろ、入浴（名詞）。メモ：bath time で「おふろの時間」。。例：Paguo, bath time.（ぱぐお、おふろ入るよ）",
+          "back": "おふろ、入浴（名詞）。メモ：bath time で「おふろの時間」。例：Paguo, bath time.（ぱぐお、おふろ入るよ）",
           "kaisetsu": "/english/furokyan.html"
         },
         {
           "n": 40,
           "front": "best",
-          "back": "一番よい、最高の（形容詞）。メモ：the best で「一番の」。good の最上級。。例：...This one's the best.（…これが、いいし）",
+          "back": "一番よい、最高の（形容詞）。メモ：the best で「一番の」。good の最上級。例：...This one's the best.（…これが、いいし）",
           "kaisetsu": "/english/atarashii-omocha.html"
         },
         {
@@ -32537,25 +32537,25 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 43,
           "front": "buy",
-          "back": "買う（動詞）。メモ：bought は buy の過去形。。例：I bought you a new toy.（新しいおもちゃ、買ってきたよ）",
+          "back": "買う（動詞）。メモ：bought は buy の過去形。例：I bought you a new toy.（新しいおもちゃ、買ってきたよ）",
           "kaisetsu": "/english/atarashii-omocha.html"
         },
         {
           "n": 44,
           "front": "clean",
-          "back": "きれいな、きれいにする（形容詞／動詞）。メモ：get all clean で「すっかりきれいになる」。。例：...It got all clean.（…きれいに、なったし）",
+          "back": "きれいな、きれいにする（形容詞／動詞）。メモ：get all clean で「すっかりきれいになる」。例：...It got all clean.（…きれいに、なったし）",
           "kaisetsu": "/english/osoji-kara-kakurerushi.html"
         },
         {
           "n": 45,
           "front": "come",
-          "back": "来る、出てくる（動詞）。メモ：come out は「出てくる」。。例：...No reason to come out, that's all.（…出る理由が、ないし）",
+          "back": "来る、出てくる（動詞）。メモ：come out は「出てくる」。例：...No reason to come out, that's all.（…出る理由が、ないし）",
           "kaisetsu": "/english/kotatsu-kara-derarenai.html"
         },
         {
           "n": 46,
           "front": "corner",
-          "back": "角、コーナー（名詞）。メモ：around the corner は「角のあたり」。。例：...In a movie, we'd meet right around this corner.（…映画なら、この角で、出会うし）",
+          "back": "角、コーナー（名詞）。メモ：around the corner は「角のあたり」。例：...In a movie, we'd meet right around this corner.（…映画なら、この角で、出会うし）",
           "kaisetsu": "/english/kaerimichi-mo-eiga.html"
         },
         {
@@ -32567,19 +32567,19 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 48,
           "front": "dinner",
-          "back": "夕ごはん（名詞）。メモ：dinner time は「ごはんの時間」。。例：Paguo, dinner time.（ぱぐお、ごはんだよ）",
+          "back": "夕ごはん（名詞）。メモ：dinner time は「ごはんの時間」。例：Paguo, dinner time.（ぱぐお、ごはんだよ）",
           "kaisetsu": "/english/kotatsu-kara-derarenai.html"
         },
         {
           "n": 49,
           "front": "end",
-          "back": "終わり、終わる（名詞／動詞）。メモ：End credits は映画の「エンドロール（終わりの字幕）」。。例：End credits（エンドロール）",
+          "back": "終わり、終わる（名詞／動詞）。メモ：End credits は映画の「エンドロール（終わりの字幕）」。例：End credits（エンドロール）",
           "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
         },
         {
           "n": 50,
           "front": "everyone",
-          "back": "みんな、全員（代名詞）。メモ：everyone&#x27;s into 〜 は「みんなが〜にハマっている」。。例：Should I start one of those NISA things everyone's into? Not that I care.（最近流行りのNISA始めるか、興味ないけど）",
+          "back": "みんな、全員（代名詞）。メモ：everyone's into 〜 は「みんなが〜にハマっている」。例：Should I start one of those NISA things everyone's into? Not that I care.（最近流行りのNISA始めるか、興味ないけど）",
           "kaisetsu": "/english/nisa-hajimeta.html"
         },
         {
@@ -32591,13 +32591,13 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 52,
           "front": "happy",
-          "back": "うれしい、幸せな（形容詞）。メモ：I&#x27;m not happy about it は「納得していない」。。例：...I'll go, but I'm not happy about it.（…行くけど、納得してないし）",
+          "back": "うれしい、幸せな（形容詞）。メモ：I'm not happy about it は「納得していない」。例：...I'll go, but I'm not happy about it.（…行くけど、納得してないし）",
           "kaisetsu": "/english/carry-case-no-kehai.html"
         },
         {
           "n": 53,
           "front": "hear",
-          "back": "聞こえる、聞く（動詞）。メモ：Didn&#x27;t hear that. は「聞こえなかったことにする」の言い方。。例：...Didn't hear that.（…きこえないし）",
+          "back": "聞こえる、聞く（動詞）。メモ：Didn't hear that. は「聞こえなかったことにする」の言い方。例：...Didn't hear that.（…きこえないし）",
           "kaisetsu": "/english/carry-case-no-kehai.html"
         },
         {
@@ -32609,31 +32609,31 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 55,
           "front": "house",
-          "back": "家（名詞）。メモ：take care of the house は「家のことをよろしく＝留守番してね」。。例：I'm heading out. Take care of the house, okay?（行ってくるね。お留守番、よろしく）",
+          "back": "家（名詞）。メモ：take care of the house は「家のことをよろしく＝留守番してね」。例：I'm heading out. Take care of the house, okay?（行ってくるね。お留守番、よろしく）",
           "kaisetsu": "/english/orusuban-no-pro.html"
         },
         {
           "n": 56,
           "front": "kid",
-          "back": "子ども（名詞）。メモ：I&#x27;m not a kid は「子どもじゃない」。少し意地っ張りな言い方。。例：...I'm not a kid, you know.（…子供じゃ、ないし）",
+          "back": "子ども（名詞）。メモ：I'm not a kid は「子どもじゃない」。少し意地っ張りな言い方。例：...I'm not a kid, you know.（…子供じゃ、ないし）",
           "kaisetsu": "/english/muffler-makaretashi.html"
         },
         {
           "n": 57,
           "front": "know",
-          "back": "知っている（動詞）。メモ：you know は「ほら、〜でしょ」と念を押す口癖。。例：...I'm not a kid, you know.（…子供じゃ、ないし）",
+          "back": "知っている（動詞）。メモ：you know は「ほら、〜でしょ」と念を押す口癖。例：...I'm not a kid, you know.（…子供じゃ、ないし）",
           "kaisetsu": "/english/muffler-makaretashi.html"
         },
         {
           "n": 58,
           "front": "late",
-          "back": "遅い（形容詞）。メモ：get late で「遅くなる」。。例：I'm getting way too late.（遅くなりすぎちゃったし）",
+          "back": "遅い（形容詞）。メモ：get late で「遅くなる」。例：I'm getting way too late.（遅くなりすぎちゃったし）",
           "kaisetsu": "/english/nande-konna-toko-ni.html"
         },
         {
           "n": 59,
           "front": "little",
-          "back": "少し、小さい（形容詞）。メモ：a little longer で「もう少し長く」。。例：Just wait a little longer, okay?（ちょっと待っててね）",
+          "back": "少し、小さい（形容詞）。メモ：a little longer で「もう少し長く」。例：Just wait a little longer, okay?（ちょっと待っててね）",
           "kaisetsu": "/english/gohan-mada.html"
         },
         {
@@ -32645,19 +32645,19 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 61,
           "front": "minute",
-          "back": "分（時間の単位）（名詞）。メモ：Five more minutes で「あと5分」。more は「あと〜」の感じ。。例：...Five more minutes, then I'll go.（…あと5ふんしたら、いくし）",
+          "back": "分（時間の単位）（名詞）。メモ：Five more minutes で「あと5分」。more は「あと〜」の感じ。例：...Five more minutes, then I'll go.（…あと5ふんしたら、いくし）",
           "kaisetsu": "/english/furokyan.html"
         },
         {
           "n": 62,
           "front": "move",
-          "back": "動く、移る（動詞）。メモ：It moved. は「（日なたが）動いた」。。例：...Huh. It moved.（…あれ、だし）",
+          "back": "動く、移る（動詞）。メモ：It moved. は「（日なたが）動いた」。例：...Huh. It moved.（…あれ、だし）",
           "kaisetsu": "/english/hinatabokko-no-tokuseki.html"
         },
         {
           "n": 63,
           "front": "need",
-          "back": "必要とする（動詞）。メモ：I don&#x27;t need one は「いらない」。。例：...I don't need one. Not that I care.（…べつに、いらないし）",
+          "back": "必要とする（動詞）。メモ：I don't need one は「いらない」。例：...I don't need one. Not that I care.（…べつに、いらないし）",
           "kaisetsu": "/english/shippo-seijitsu.html"
         },
         {
@@ -32669,19 +32669,19 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 65,
           "front": "open",
-          "back": "開いている、開ける（形容詞／動詞）。メモ：This spot was open は「この場所が空いていた」。。例：...This spot was open, that's all.（…ここ、空いてたし）",
+          "back": "開いている、開ける（形容詞／動詞）。メモ：This spot was open は「この場所が空いていた」。例：...This spot was open, that's all.（…ここ、空いてたし）",
           "kaisetsu": "/english/amaetai-kedo-ienai.html"
         },
         {
           "n": 66,
           "front": "orange",
-          "back": "みかん、オレンジ（名詞）。メモ：mikan oranges は「みかん」のこと。。例：The mikan oranges are here.（みかん、届いたよ）",
+          "back": "みかん、オレンジ（名詞）。メモ：mikan oranges は「みかん」のこと。例：The mikan oranges are here.（みかん、届いたよ）",
           "kaisetsu": "/english/mikan-no-hako-saiko.html"
         },
         {
           "n": 67,
           "front": "part",
-          "back": "部分、一部（名詞）。メモ：part of 〜 で「〜の一部」。。例：...Trailers are part of the movie, too.（…予告も、映画のうちだし）",
+          "back": "部分、一部（名詞）。メモ：part of 〜 で「〜の一部」。例：...Trailers are part of the movie, too.（…予告も、映画のうちだし）",
           "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
         },
         {
@@ -32693,19 +32693,19 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 69,
           "front": "rain",
-          "back": "雨、雨が降る（名詞／動詞）。メモ：It&#x27;s raining は「雨が降っている」。。例：It's raining, so no walk today, okay?（雨だから、今日のおさんぽはなしね）",
+          "back": "雨、雨が降る（名詞／動詞）。メモ：It's raining は「雨が降っている」。例：It's raining, so no walk today, okay?（雨だから、今日のおさんぽはなしね）",
           "kaisetsu": "/english/ame-no-hi-wa-denai.html"
         },
         {
           "n": 70,
           "front": "rainy",
-          "back": "雨の（形容詞）。メモ：rainy days は「雨の日々」。。例：...On rainy days, I don't go out.（…雨の日は、でない）",
+          "back": "雨の（形容詞）。メモ：rainy days は「雨の日々」。例：...On rainy days, I don't go out.（…雨の日は、でない）",
           "kaisetsu": "/english/ame-no-hi-wa-denai.html"
         },
         {
           "n": 71,
           "front": "reason",
-          "back": "理由（名詞）。メモ：No reason to 〜 は「〜する理由がない」。。例：...No reason to come out, that's all.（…出る理由が、ないし）",
+          "back": "理由（名詞）。メモ：No reason to 〜 は「〜する理由がない」。例：...No reason to come out, that's all.（…出る理由が、ないし）",
           "kaisetsu": "/english/kotatsu-kara-derarenai.html"
         },
         {
@@ -32717,43 +32717,43 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 73,
           "front": "second",
-          "back": "秒（名詞）。メモ：Three seconds later は「3秒後」。話のオチの合図。。例：Three seconds later（3秒後）",
+          "back": "秒（名詞）。メモ：Three seconds later は「3秒後」。話のオチの合図。例：Three seconds later（3秒後）",
           "kaisetsu": "/english/neochi-sanbyo-mae.html"
         },
         {
           "n": 74,
           "front": "side",
-          "back": "わき、横、ついでのもの（名詞）。メモ：a side thing は「ついでのもの」という意味で登場。。例：...The popcorn's just a side thing, anyway.（…べつに、ついでだし）",
+          "back": "わき、横、ついでのもの（名詞）。メモ：a side thing は「ついでのもの」という意味で登場。例：...The popcorn's just a side thing, anyway.（…べつに、ついでだし）",
           "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
         },
         {
           "n": 75,
           "front": "smell",
-          "back": "においがする（動詞）。メモ：smell different は「いつもと違うにおいがする」。。例：...He smells different now.（…におい、変わったし）",
+          "back": "においがする（動詞）。メモ：smell different は「いつもと違うにおいがする」。例：...He smells different now.（…におい、変わったし）",
           "kaisetsu": "/english/aitsu-sentaku-chu.html"
         },
         {
           "n": 76,
           "front": "snow",
-          "back": "雪、雪が降る（名詞／動詞）。メモ：It&#x27;s snowing は「雪が降っている」。。例：Paguo, it's snowing.（ぱぐお、雪だよ）",
+          "back": "雪、雪が降る（名詞／動詞）。メモ：It's snowing は「雪が降っている」。例：Paguo, it's snowing.（ぱぐお、雪だよ）",
           "kaisetsu": "/english/hatsuyuki-samuishi.html"
         },
         {
           "n": 77,
           "front": "some",
-          "back": "いくつかの（代名詞）。メモ：some popcorn は「ポップコーン（を少し）」。。例：Huh? I think I just stepped on some popcorn.（え、なんかポップコーン踏んじゃったんだけど）",
+          "back": "いくつかの（代名詞）。メモ：some popcorn は「ポップコーン（を少し）」。例：Huh? I think I just stepped on some popcorn.（え、なんかポップコーン踏んじゃったんだけど）",
           "kaisetsu": "/english/nande-konna-toko-ni.html"
         },
         {
           "n": 78,
           "front": "step",
-          "back": "踏む、一歩進む（動詞）。メモ：step on 〜 で「〜を踏む」。。例：Huh? I think I just stepped on some popcorn.（え、なんかポップコーン踏んじゃったんだけど）",
+          "back": "踏む、一歩進む（動詞）。メモ：step on 〜 で「〜を踏む」。例：Huh? I think I just stepped on some popcorn.（え、なんかポップコーン踏んじゃったんだけど）",
           "kaisetsu": "/english/nande-konna-toko-ni.html"
         },
         {
           "n": 79,
           "front": "those",
-          "back": "あれら、それら（代名詞）。メモ：one of those 〜 で「ああいう〜のひとつ」。。例：Should I start one of those NISA things everyone's into? Not that I care.（最近流行りのNISA始めるか、興味ないけど）",
+          "back": "あれら、それら（代名詞）。メモ：one of those 〜 で「ああいう〜のひとつ」。例：Should I start one of those NISA things everyone's into? Not that I care.（最近流行りのNISA始めるか、興味ないけど）",
           "kaisetsu": "/english/nisa-hajimeta.html"
         },
         {
@@ -32765,7 +32765,7 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 81,
           "front": "war",
-          "back": "戦争、戦い（名詞）。メモ：ブラッシングを戦いにたとえた大げさな表現。。例：...This is war.（…戦いだし）",
+          "back": "戦争、戦い（名詞）。メモ：ブラッシングを戦いにたとえた大げさな表現。例：...This is war.（…戦いだし）",
           "kaisetsu": "/english/kankoki-wa-tatakai.html"
         },
         {
@@ -32777,145 +32777,145 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 83,
           "front": "win",
-          "back": "勝つ（動詞）。メモ：I win. は「勝った」。。例：...I win.（…勝ったし）",
+          "back": "勝つ（動詞）。メモ：I win. は「勝った」。例：...I win.（…勝ったし）",
           "kaisetsu": "/english/kankoki-wa-tatakai.html"
         },
         {
           "n": 84,
           "front": "worried",
-          "back": "心配している（形容詞）。メモ：worried about 〜 で「〜が心配」。。例：...Not like I'm worried about him or anything.（…心配じゃ、ないし）",
+          "back": "心配している（形容詞）。メモ：worried about 〜 で「〜が心配」。例：...Not like I'm worried about him or anything.（…心配じゃ、ないし）",
           "kaisetsu": "/english/aitsu-sentaku-chu.html"
         },
         {
           "n": 85,
           "front": "guess",
-          "back": "推測する、〜だと思う（動詞）。メモ：I guess は「たぶん〜だと思う」。断言をやわらげる言い方。。例：...Once in a while isn't bad, I guess.（…たまには、いいし）",
+          "back": "推測する、〜だと思う（動詞）。メモ：I guess は「たぶん〜だと思う」。断言をやわらげる言い方。例：...Once in a while isn't bad, I guess.（…たまには、いいし）",
           "kaisetsu": "/english/osanpo-ikitakunaishi.html"
         },
         {
           "n": 86,
           "front": "still",
-          "back": "まだ、それでも（副詞）。メモ：still thinking は「まだ考え続けている」。。例：...It's not like I'm still thinking about the movie.（…べつに、余韻とか、ないし）",
+          "back": "まだ、それでも（副詞）。メモ：still thinking は「まだ考え続けている」。例：...It's not like I'm still thinking about the movie.（…べつに、余韻とか、ないし）",
           "kaisetsu": "/english/kaerimichi-mo-eiga.html"
         },
         {
           "n": 87,
           "front": "though",
-          "back": "だけれど、でも（接続詞／副詞）。メモ：文末の though は「でもね」と軽く付け足す口語表現。。例：...This is heaven, though.（…ごくらくだし）",
+          "back": "だけれど、でも（接続詞／副詞）。メモ：文末の though は「でもね」と軽く付け足す口語表現。例：...This is heaven, though.（…ごくらくだし）",
           "kaisetsu": "/english/furokyan.html"
         },
         {
           "n": 88,
           "front": "expect",
-          "back": "期待する、予期する（動詞）。メモ：expecting anything は「何か（いいこと）を期待する」。。例：...It's not like I was expecting anything.（…べつに、なにも求めてないし）",
+          "back": "期待する、予期する（動詞）。メモ：expecting anything は「何か（いいこと）を期待する」。例：...It's not like I was expecting anything.（…べつに、なにも求めてないし）",
           "kaisetsu": "/english/kaerimichi-mo-eiga.html"
         },
         {
           "n": 89,
           "front": "head",
-          "back": "向かう（動詞）。メモ：I&#x27;m heading out は「出かけるところ」。head out で「出発する」。。例：I'm heading out. Take care of the house, okay?（行ってくるね。お留守番、よろしく）",
+          "back": "向かう（動詞）。メモ：I'm heading out は「出かけるところ」。head out で「出発する」。例：I'm heading out. Take care of the house, okay?（行ってくるね。お留守番、よろしく）",
           "kaisetsu": "/english/orusuban-no-pro.html"
         },
         {
           "n": 90,
           "front": "sail",
-          "back": "航海する、出航（動詞／名詞）。メモ：Set sail!! は「出航！」の命令文。。例：Set sail!!（出航ーー！！）",
+          "back": "航海する、出航（動詞／名詞）。メモ：Set sail!! は「出航！」の命令文。例：Set sail!!（出航ーー！！）",
           "kaisetsu": "/english/happa-no-fune-shukkou.html"
         },
         {
           "n": 91,
           "front": "spot",
-          "back": "場所、地点（名詞）。メモ：This spot は「この場所」。お気に入りの場所を指すときに使う。。例：...This spot was open, that's all.（…ここ、空いてたし）",
+          "back": "場所、地点（名詞）。メモ：This spot は「この場所」。お気に入りの場所を指すときに使う。例：...This spot was open, that's all.（…ここ、空いてたし）",
           "kaisetsu": "/english/amaetai-kedo-ienai.html"
         },
         {
           "n": 92,
           "front": "take",
-          "back": "取る、（take care of で）世話をする（動詞）。メモ：take care of the house で「家のことを引き受ける＝留守番する」。。例：I'm heading out. Take care of the house, okay?（行ってくるね。お留守番、よろしく）",
+          "back": "取る、（take care of で）世話をする（動詞）。メモ：take care of the house で「家のことを引き受ける＝留守番する」。例：I'm heading out. Take care of the house, okay?（行ってくるね。お留守番、よろしく）",
           "kaisetsu": "/english/orusuban-no-pro.html"
         },
         {
           "n": 93,
           "front": "trailer",
-          "back": "予告編（名詞）。メモ：映画の trailer は「予告編」。複数形 Trailers で登場。。例：Trailers（予告編）",
+          "back": "予告編（名詞）。メモ：映画の trailer は「予告編」。複数形 Trailers で登場。例：Trailers（予告編）",
           "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
         },
         {
           "n": 94,
           "front": "anyway",
-          "back": "とにかく、どうせ（副詞）。メモ：話をまとめる・切り上げるときの「とにかく」。。例：...The popcorn's just a side thing, anyway.（…べつに、ついでだし）",
+          "back": "とにかく、どうせ（副詞）。メモ：話をまとめる・切り上げるときの「とにかく」。例：...The popcorn's just a side thing, anyway.（…べつに、ついでだし）",
           "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
         },
         {
           "n": 95,
           "front": "asleep",
-          "back": "眠って（形容詞）。メモ：not asleep yet は「まだ寝ていない」。。例：...I'm not asleep yet.（…まだ、ねてないし）",
+          "back": "眠って（形容詞）。メモ：not asleep yet は「まだ寝ていない」。例：...I'm not asleep yet.（…まだ、ねてないし）",
           "kaisetsu": "/english/neochi-sanbyo-mae.html"
         },
         {
           "n": 96,
           "front": "attention",
-          "back": "注意、注目（名詞）。メモ：want attention は「かまってほしい」。。例：...It's not like I want attention or anything...（…べつに、かまってほしいわけじゃ…）",
+          "back": "注意、注目（名詞）。メモ：want attention は「かまってほしい」。例：...It's not like I want attention or anything...（…べつに、かまってほしいわけじゃ…）",
           "kaisetsu": "/english/amaetai-kedo-ienai.html"
         },
         {
           "n": 97,
           "front": "blame",
-          "back": "せいにする（動詞）。メモ：Blame my tail. は「しっぽのせいにして」。命令文の形。。例：...Blame my tail.（…しっぽのせいだし）",
+          "back": "せいにする（動詞）。メモ：Blame my tail. は「しっぽのせいにして」。命令文の形。例：...Blame my tail.（…しっぽのせいだし）",
           "kaisetsu": "/english/shippo-seijitsu.html"
         },
         {
           "n": 98,
           "front": "brush",
-          "back": "ブラシをかける（動詞）。メモ：brushing day は「ブラッシングの日」。。例：Today's brushing day.（今日はブラッシングの日だよ）",
+          "back": "ブラシをかける（動詞）。メモ：brushing day は「ブラッシングの日」。例：Today's brushing day.（今日はブラッシングの日だよ）",
           "kaisetsu": "/english/kankoki-wa-tatakai.html"
         },
         {
           "n": 99,
           "front": "check",
-          "back": "確かめる、見る（動詞）。メモ：値動きを check する＝「確認する」。。例：...I'm not checking it. And I'm sleeping just fine.（…べつに、見てないし ぐっすり眠れてるし）",
+          "back": "確かめる、見る（動詞）。メモ：値動きを check する＝「確認する」。例：...I'm not checking it. And I'm sleeping just fine.（…べつに、見てないし ぐっすり眠れてるし）",
           "kaisetsu": "/english/nisa-hajimeta.html"
         },
         {
           "n": 100,
           "front": "even",
-          "back": "〜でさえ、〜でも（副詞）。メモ：even good は「（思ったより）よかった」。強調の副詞。。例：...It's not like the movie was even good.（…べつに、面白くなかったし）",
+          "back": "〜でさえ、〜でも（副詞）。メモ：even good は「（思ったより）よかった」。強調の副詞。例：...It's not like the movie was even good.（…べつに、面白くなかったし）",
           "kaisetsu": "/english/nande-konna-toko-ni.html"
         },
         {
           "n": 101,
           "front": "fan",
-          "back": "ファン、〜好き（名詞）。メモ：be a fan of 〜 は「〜が好き」、not a fan of 〜 は「〜は苦手」。。例：...Not a fan of the cold, that's all.（…さむいの、にがてだし）",
+          "back": "ファン、〜好き（名詞）。メモ：be a fan of 〜 は「〜が好き」、not a fan of 〜 は「〜は苦手」。例：...Not a fan of the cold, that's all.（…さむいの、にがてだし）",
           "kaisetsu": "/english/hatsuyuki-samuishi.html"
         },
         {
           "n": 102,
           "front": "heaven",
-          "back": "天国、極楽（名詞）。メモ：おふろの気持ちよさを heaven（極楽）と表現。。例：...This is heaven, though.（…ごくらくだし）",
+          "back": "天国、極楽（名詞）。メモ：おふろの気持ちよさを heaven（極楽）と表現。例：...This is heaven, though.（…ごくらくだし）",
           "kaisetsu": "/english/furokyan.html"
         },
         {
           "n": 103,
           "front": "once",
-          "back": "一度、かつて（副詞）。メモ：once in a while は熟語で「たまには」。。例：...Once in a while isn't bad, I guess.（…たまには、いいし）",
+          "back": "一度、かつて（副詞）。メモ：once in a while は熟語で「たまには」。例：...Once in a while isn't bad, I guess.（…たまには、いいし）",
           "kaisetsu": "/english/osanpo-ikitakunaishi.html"
         },
         {
           "n": 104,
           "front": "panic",
-          "back": "あわてる、パニックになる（動詞）。メモ：I&#x27;m not panicking は「焦ってない」。現在進行形で否定するのがポイント。。例：...I'm not panicking. Not at all.（…べつに、焦ってないし）",
+          "back": "あわてる、パニックになる（動詞）。メモ：I'm not panicking は「焦ってない」。現在進行形で否定するのがポイント。例：...I'm not panicking. Not at all.（…べつに、焦ってないし）",
           "kaisetsu": "/english/nisa-hajimeta.html"
         },
         {
           "n": 105,
           "front": "pro",
-          "back": "プロ、専門家（名詞）。メモ：a pro at 〜 で「〜のプロ」。。例：...I'm a pro at this.（…プロだし）",
+          "back": "プロ、専門家（名詞）。メモ：a pro at 〜 で「〜のプロ」。例：...I'm a pro at this.（…プロだし）",
           "kaisetsu": "/english/orusuban-no-pro.html"
         },
         {
           "n": 106,
           "front": "pure",
-          "back": "純粋な、まさに〜（形容詞）。メモ：pure bliss で「まさに至福」。。例：...Pure bliss, that's what this is.（…ごくらくだし）",
+          "back": "純粋な、まさに〜（形容詞）。メモ：pure bliss で「まさに至福」。例：...Pure bliss, that's what this is.（…ごくらくだし）",
           "kaisetsu": "/english/hinatabokko-no-tokuseki.html"
         },
         {
@@ -32927,103 +32927,103 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 108,
           "front": "sink",
-          "back": "沈む（動詞）。メモ：sank は sink の過去形。。例：...It sank.（…沈んだし）",
+          "back": "沈む（動詞）。メモ：sank は sink の過去形。例：...It sank.（…沈んだし）",
           "kaisetsu": "/english/happa-no-fune-shukkou.html"
         },
         {
           "n": 109,
           "front": "smooth",
-          "back": "順調な、なめらかな（形容詞）。メモ：smooth sailing は「順調な航海」から「物事が順調」の意味。。例：...Smooth sailing.（…いい航海だし）",
+          "back": "順調な、なめらかな（形容詞）。メモ：smooth sailing は「順調な航海」から「物事が順調」の意味。例：...Smooth sailing.（…いい航海だし）",
           "kaisetsu": "/english/happa-no-fune-shukkou.html"
         },
         {
           "n": 110,
           "front": "treat",
-          "back": "おやつ、ごほうび（名詞）。メモ：ペットへの treat は「おやつ」。人には「ごほうび」の意味でも使う。。例：Paguo, want a treat?（ぱぐお、おやつ食べる？）",
+          "back": "おやつ、ごほうび（名詞）。メモ：ペットへの treat は「おやつ」。人には「ごほうび」の意味でも使う。例：Paguo, want a treat?（ぱぐお、おやつ食べる？）",
           "kaisetsu": "/english/shippo-seijitsu.html"
         },
         {
           "n": 111,
           "front": "vet",
-          "back": "獣医、動物病院（名詞）。メモ：veterinarian（獣医）の短い言い方。。例：Tomorrow's vet day.（明日は病院の日だよ）",
+          "back": "獣医、動物病院（名詞）。メモ：veterinarian（獣医）の短い言い方。例：Tomorrow's vet day.（明日は病院の日だよ）",
           "kaisetsu": "/english/carry-case-no-kehai.html"
         },
         {
           "n": 112,
           "front": "wrap",
-          "back": "包む、巻く（動詞）。メモ：wrap a scarf は「マフラーを巻く」。。例：It's cold, so I'll wrap a scarf on you, okay?（寒いからマフラー巻くね）",
+          "back": "包む、巻く（動詞）。メモ：wrap a scarf は「マフラーを巻く」。例：It's cold, so I'll wrap a scarf on you, okay?（寒いからマフラー巻くね）",
           "kaisetsu": "/english/muffler-makaretashi.html"
         },
         {
           "n": 113,
           "front": "huh",
-          "back": "は？、へ？（感嘆詞）。メモ：驚いたり聞き返したりするときの声。…Huh. は「ふーん」の感じにも。。例：Huh? I think I just stepped on some popcorn.（え、なんかポップコーン踏んじゃったんだけど）",
+          "back": "は？、へ？（感嘆詞）。メモ：驚いたり聞き返したりするときの声。…Huh. は「ふーん」の感じにも。例：Huh? I think I just stepped on some popcorn.（え、なんかポップコーン踏んじゃったんだけど）",
           "kaisetsu": "/english/nande-konna-toko-ni.html"
         },
         {
           "n": 114,
           "front": "achoo",
-          "back": "ハクション（くしゃみの音）（感嘆詞）。メモ：英語のくしゃみは Achoo! と書く。。例：Achoo!（ハクション！）",
+          "back": "ハクション（くしゃみの音）（感嘆詞）。メモ：英語のくしゃみは Achoo! と書く。例：Achoo!（ハクション！）",
           "kaisetsu": "/english/nande-konna-toko-ni.html"
         },
         {
           "n": 115,
           "front": "bliss",
-          "back": "至福、この上ない幸せ（名詞）。メモ：pure bliss で「まさに至福」。日なたぼっこの気持ちよさ。。例：...Pure bliss, that's what this is.（…ごくらくだし）",
+          "back": "至福、この上ない幸せ（名詞）。メモ：pure bliss で「まさに至福」。日なたぼっこの気持ちよさ。例：...Pure bliss, that's what this is.（…ごくらくだし）",
           "kaisetsu": "/english/hinatabokko-no-tokuseki.html"
         },
         {
           "n": 116,
           "front": "cleanup",
-          "back": "大掃除、片づけ（名詞）。メモ：a big cleanup は「大掃除」。動詞 clean up からできた名詞。。例：We're doing a big cleanup today.（今日は大掃除するよ）",
+          "back": "大掃除、片づけ（名詞）。メモ：a big cleanup は「大掃除」。動詞 clean up からできた名詞。例：We're doing a big cleanup today.（今日は大掃除するよ）",
           "kaisetsu": "/english/osoji-kara-kakurerushi.html"
         },
         {
           "n": 117,
           "front": "comfy",
-          "back": "居心地のよい（形容詞）。メモ：comfortable のくだけた言い方。日常会話でよく使う。。例：...This spot is comfy.（…ここ、落ち着くし）",
+          "back": "居心地のよい（形容詞）。メモ：comfortable のくだけた言い方。日常会話でよく使う。例：...This spot is comfy.（…ここ、落ち着くし）",
           "kaisetsu": "/english/mikan-no-hako-saiko.html"
         },
         {
           "n": 118,
           "front": "credit",
-          "back": "クレジット（映画のスタッフ表示）（名詞）。メモ：End credits は「エンドロール」。映画の終わりのスタッフ字幕。。例：End credits（エンドロール）",
+          "back": "クレジット（映画のスタッフ表示）（名詞）。メモ：End credits は「エンドロール」。映画の終わりのスタッフ字幕。例：End credits（エンドロール）",
           "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
         },
         {
           "n": 119,
           "front": "flip",
-          "back": "ひっくり返る、裏返す（動詞）。メモ：葉っぱの船が Flip...（クルッ）と転覆する場面。。例：Flip...（クルッ）",
+          "back": "ひっくり返る、裏返す（動詞）。メモ：葉っぱの船が Flip...（クルッ）と転覆する場面。例：Flip...（クルッ）",
           "kaisetsu": "/english/happa-no-fune-shukkou.html"
         },
         {
           "n": 120,
           "front": "fog",
-          "back": "霧、くもり（名詞／動詞）。メモ：fogged up は「（窓が）くもった」。熟語 fog up。。例：...It's all fogged up.（…くもってるし）",
+          "back": "霧、くもり（名詞／動詞）。メモ：fogged up は「（窓が）くもった」。熟語 fog up。例：...It's all fogged up.（…くもってるし）",
           "kaisetsu": "/english/mado-ni-nikukyu-stamp.html"
         },
         {
           "n": 121,
           "front": "mikan",
-          "back": "みかん（名詞）。メモ：日本語のみかんがそのまま英語になった言葉。。例：The mikan oranges are here.（みかん、届いたよ）",
+          "back": "みかん（名詞）。メモ：日本語のみかんがそのまま英語になった言葉。例：The mikan oranges are here.（みかん、届いたよ）",
           "kaisetsu": "/english/mikan-no-hako-saiko.html"
         },
         {
           "n": 122,
           "front": "nisa",
-          "back": "NISA（少額投資非課税制度）（名詞）。メモ：日本の投資のしくみの名前。そのまま英語の文に出てくる。。例：Should I start one of those NISA things everyone's into? Not that I care.（最近流行りのNISA始めるか、興味ないけど）",
+          "back": "NISA（少額投資非課税制度）（名詞）。メモ：日本の投資のしくみの名前。そのまま英語の文に出てくる。例：Should I start one of those NISA things everyone's into? Not that I care.（最近流行りのNISA始めるか、興味ないけど）",
           "kaisetsu": "/english/nisa-hajimeta.html"
         },
         {
           "n": 123,
           "front": "prime",
-          "back": "最上の、第一の（形容詞）。メモ：the prime seat は「特等席」。prime は「最も重要な」の意味。。例：...This is the prime seat, right here.（…ここが、特等席だし）",
+          "back": "最上の、第一の（形容詞）。メモ：the prime seat は「特等席」。prime は「最も重要な」の意味。例：...This is the prime seat, right here.（…ここが、特等席だし）",
           "kaisetsu": "/english/hinatabokko-no-tokuseki.html"
         },
         {
           "n": 124,
           "front": "whatever",
-          "back": "どうでもいい、なんでも（代名詞／感嘆詞）。メモ：…Whatever. は「…どうでもいいし」とそっけなく返す口語表現。。例：...Huh. Whatever.（…ふーん、だし）",
+          "back": "どうでもいい、なんでも（代名詞／感嘆詞）。メモ：…Whatever. は「…どうでもいいし」とそっけなく返す口語表現。例：...Huh. Whatever.（…ふーん、だし）",
           "kaisetsu": "/english/atarashii-omocha.html"
         }
       ],
@@ -33042,19 +33042,19 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 2,
           "front": "go",
-          "back": "行く（動詞）。メモ：went は go の過去形、gone は過去分詞。go up で「上がる」。。例：...Five more minutes, then I'll go.（…あと5ふんしたら、いくし）",
+          "back": "行く（動詞）。メモ：went は go の過去形、gone は過去分詞。go up で「上がる」。例：...Five more minutes, then I'll go.（…あと5ふんしたら、いくし）",
           "kaisetsu": "/english/furokyan.html"
         },
         {
           "n": 3,
           "front": "okay",
-          "back": "よい、いいよ（形容詞／感嘆詞）。メモ：文末の okay? は「〜ね？」と確認する言い方。。例：...Fine. I'll get in, okay?（…しょうがない、入りますよ）",
+          "back": "よい、いいよ（形容詞／感嘆詞）。メモ：文末の okay? は「〜ね？」と確認する言い方。例：...Fine. I'll get in, okay?（…しょうがない、入りますよ）",
           "kaisetsu": "/english/furokyan.html"
         },
         {
           "n": 4,
           "front": "paguo",
-          "back": "ぱぐお（このサイトのマスコット犬の名前）（固有名詞）。メモ：白くて丸いパグのキャラクター。しっぽが正直なのが特徴。。例：Paguo, want a treat?（ぱぐお、おやつ食べる？）",
+          "back": "ぱぐお（このサイトのマスコット犬の名前）（固有名詞）。メモ：白くて丸いパグのキャラクター。しっぽが正直なのが特徴。例：Paguo, want a treat?（ぱぐお、おやつ食べる？）",
           "kaisetsu": "/english/shippo-seijitsu.html"
         },
         {
@@ -33066,91 +33066,91 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 6,
           "front": "anything",
-          "back": "何か、（否定で）何も（代名詞）。メモ：or anything は「とか、そういうの」とぼかす言い方。。例：...It's not like I was expecting anything.（…べつに、なにも求めてないし）",
+          "back": "何か、（否定で）何も（代名詞）。メモ：or anything は「とか、そういうの」とぼかす言い方。例：...It's not like I was expecting anything.（…べつに、なにも求めてないし）",
           "kaisetsu": "/english/kaerimichi-mo-eiga.html"
         },
         {
           "n": 7,
           "front": "bad",
-          "back": "悪い（形容詞）。メモ：isn&#x27;t bad で「悪くない」。否定と合わせると褒め言葉になる。。例：...Once in a while isn't bad, I guess.（…たまには、いいし）",
+          "back": "悪い（形容詞）。メモ：isn't bad で「悪くない」。否定と合わせると褒め言葉になる。例：...Once in a while isn't bad, I guess.（…たまには、いいし）",
           "kaisetsu": "/english/osanpo-ikitakunaishi.html"
         },
         {
           "n": 8,
           "front": "care",
-          "back": "気にする、世話（する）（動詞／名詞）。メモ：I don&#x27;t care は「気にしない」。take care of 〜 は「〜の世話をする」。。例：...I don't need one. Not that I care.（…べつに、いらないし）",
+          "back": "気にする、世話（する）（動詞／名詞）。メモ：I don't care は「気にしない」。take care of 〜 は「〜の世話をする」。例：...I don't need one. Not that I care.（…べつに、いらないし）",
           "kaisetsu": "/english/shippo-seijitsu.html"
         },
         {
           "n": 9,
           "front": "get",
-          "back": "〜になる、手に入れる（動詞）。メモ：get in は「（おふろに）入る」、get late は「遅くなる」。場面で意味が変わる万能動詞。。例：...Fine. I'll get in, okay?（…しょうがない、入りますよ）",
+          "back": "〜になる、手に入れる（動詞）。メモ：get in は「（おふろに）入る」、get late は「遅くなる」。場面で意味が変わる万能動詞。例：...Fine. I'll get in, okay?（…しょうがない、入りますよ）",
           "kaisetsu": "/english/furokyan.html"
         },
         {
           "n": 10,
           "front": "time",
-          "back": "時間、〜の時間（名詞）。メモ：dinner time（ごはんの時間）のように「○○の時間」と使われることが多い。。例：Paguo, bath time.（ぱぐお、おふろ入るよ）",
+          "back": "時間、〜の時間（名詞）。メモ：dinner time（ごはんの時間）のように「○○の時間」と使われることが多い。例：Paguo, bath time.（ぱぐお、おふろ入るよ）",
           "kaisetsu": "/english/furokyan.html"
         },
         {
           "n": 11,
           "front": "wait",
-          "back": "待つ（動詞）。メモ：Just wait は「ちょっと待って」。。例：Just wait a little longer, okay?（ちょっと待っててね）",
+          "back": "待つ（動詞）。メモ：Just wait は「ちょっと待って」。例：Just wait a little longer, okay?（ちょっと待っててね）",
           "kaisetsu": "/english/gohan-mada.html"
         },
         {
           "n": 12,
           "front": "cold",
-          "back": "寒い、寒さ（形容詞／名詞）。メモ：the cold と名詞になると「寒さ」。。例：...Not a fan of the cold, that's all.（…さむいの、にがてだし）",
+          "back": "寒い、寒さ（形容詞／名詞）。メモ：the cold と名詞になると「寒さ」。例：...Not a fan of the cold, that's all.（…さむいの、にがてだし）",
           "kaisetsu": "/english/hatsuyuki-samuishi.html"
         },
         {
           "n": 13,
           "front": "day",
-          "back": "日、一日（名詞）。メモ：Tomorrow&#x27;s vet day のように「○○の日」とも使う。。例：...On rainy days, I don't go out.（…雨の日は、でない）",
+          "back": "日、一日（名詞）。メモ：Tomorrow's vet day のように「○○の日」とも使う。例：...On rainy days, I don't go out.（…雨の日は、でない）",
           "kaisetsu": "/english/ame-no-hi-wa-denai.html"
         },
         {
           "n": 14,
           "front": "fine",
-          "back": "よい、申し分ない（形容詞）。メモ：文頭の Fine. は「しょうがない、いいよ」のニュアンス。。例：...Fine. I'll get in, okay?（…しょうがない、入りますよ）",
+          "back": "よい、申し分ない（形容詞）。メモ：文頭の Fine. は「しょうがない、いいよ」のニュアンス。例：...Fine. I'll get in, okay?（…しょうがない、入りますよ）",
           "kaisetsu": "/english/furokyan.html"
         },
         {
           "n": 15,
           "front": "later",
-          "back": "あとで、〜の後（副詞）。メモ：Three hours later（3時間後）のように時間を飛ばす合図。。例：One hour later（1時間後）",
+          "back": "あとで、〜の後（副詞）。メモ：Three hours later（3時間後）のように時間を飛ばす合図。例：One hour later（1時間後）",
           "kaisetsu": "/english/furokyan.html"
         },
         {
           "n": 16,
           "front": "sleep",
-          "back": "眠る（動詞）。メモ：sleeping は sleep の進行形。。例：...I'm not checking it. And I'm sleeping just fine.（…べつに、見てないし ぐっすり眠れてるし）",
+          "back": "眠る（動詞）。メモ：sleeping は sleep の進行形。例：...I'm not checking it. And I'm sleeping just fine.（…べつに、見てないし ぐっすり眠れてるし）",
           "kaisetsu": "/english/nisa-hajimeta.html"
         },
         {
           "n": 17,
           "front": "want",
-          "back": "ほしい、〜したい（動詞）。メモ：want a treat? は「おやつ食べる？」という誘いの形。。例：Paguo, want a treat?（ぱぐお、おやつ食べる？）",
+          "back": "ほしい、〜したい（動詞）。メモ：want a treat? は「おやつ食べる？」という誘いの形。例：Paguo, want a treat?（ぱぐお、おやつ食べる？）",
           "kaisetsu": "/english/shippo-seijitsu.html"
         },
         {
           "n": 18,
           "front": "already",
-          "back": "もう、すでに（副詞）。メモ：It&#x27;s already gone は「もう無くなった」。。例：...It's already gone.（…もう、ないし）",
+          "back": "もう、すでに（副詞）。メモ：It's already gone は「もう無くなった」。例：...It's already gone.（…もう、ないし）",
           "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
         },
         {
           "n": 19,
           "front": "big",
-          "back": "大きい（形容詞）。メモ：a big cleanup は「大掃除」。。例：We're doing a big cleanup today.（今日は大掃除するよ）",
+          "back": "大きい（形容詞）。メモ：a big cleanup は「大掃除」。例：We're doing a big cleanup today.（今日は大掃除するよ）",
           "kaisetsu": "/english/osoji-kara-kakurerushi.html"
         },
         {
           "n": 20,
           "front": "do",
-          "back": "する（動詞）。メモ：We&#x27;re doing 〜 は「〜をしているところ」。。例：...It does look good on me, though.（…似合ってるし）",
+          "back": "する（動詞）。メモ：We're doing 〜 は「〜をしているところ」。例：...It does look good on me, though.（…似合ってるし）",
           "kaisetsu": "/english/muffler-makaretashi.html"
         },
         {
@@ -33162,25 +33162,25 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 22,
           "front": "home",
-          "back": "家（へ）、うち（名詞／副詞）。メモ：the long way home は「遠回りして家へ」。。例：Guess I'll take the long way home today.（今日は少し、遠回りして、帰るか）",
+          "back": "家（へ）、うち（名詞／副詞）。メモ：the long way home は「遠回りして家へ」。例：Guess I'll take the long way home today.（今日は少し、遠回りして、帰るか）",
           "kaisetsu": "/english/nande-konna-toko-ni.html"
         },
         {
           "n": 23,
           "front": "hour",
-          "back": "時間（60分）（名詞）。メモ：One hour later は物語の「1時間後」。later とセットで覚える。。例：One hour later（1時間後）",
+          "back": "時間（60分）（名詞）。メモ：One hour later は物語の「1時間後」。later とセットで覚える。例：One hour later（1時間後）",
           "kaisetsu": "/english/furokyan.html"
         },
         {
           "n": 24,
           "front": "long",
-          "back": "長い（形容詞）。メモ：longer は long の比較級「より長い」。。例：Just wait a little longer, okay?（ちょっと待っててね）",
+          "back": "長い（形容詞）。メモ：longer は long の比較級「より長い」。例：Just wait a little longer, okay?（ちょっと待っててね）",
           "kaisetsu": "/english/gohan-mada.html"
         },
         {
           "n": 25,
           "front": "look",
-          "back": "見る、〜に見える（動詞）。メモ：look like 〜 は「〜みたい」、look good on 人 は「（人に）似合う」。。例：...It does look good on me, though.（…似合ってるし）",
+          "back": "見る、〜に見える（動詞）。メモ：look like 〜 は「〜みたい」、look good on 人 は「（人に）似合う」。例：...It does look good on me, though.（…似合ってるし）",
           "kaisetsu": "/english/muffler-makaretashi.html"
         },
         {
@@ -33198,31 +33198,31 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 28,
           "front": "see",
-          "back": "見る、分かる（動詞）。メモ：See? は「ほらね？」と相手に念を押す言い方。。例：...See? It went up.（…ほら、上がったし）",
+          "back": "見る、分かる（動詞）。メモ：See? は「ほらね？」と相手に念を押す言い方。例：...See? It went up.（…ほら、上がったし）",
           "kaisetsu": "/english/nisa-hajimeta.html"
         },
         {
           "n": 29,
           "front": "start",
-          "back": "始まる、始める（動詞）。メモ：The movie starts は「映画が始まる」。。例：The movie starts（本編開始）",
+          "back": "始まる、始める（動詞）。メモ：The movie starts は「映画が始まる」。例：The movie starts（本編開始）",
           "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
         },
         {
           "n": 30,
           "front": "tail",
-          "back": "しっぽ（名詞）。メモ：Blame my tail. は「しっぽのせいにして」という言い訳の表現。。例：...Blame my tail.（…しっぽのせいだし）",
+          "back": "しっぽ（名詞）。メモ：Blame my tail. は「しっぽのせいにして」という言い訳の表現。例：...Blame my tail.（…しっぽのせいだし）",
           "kaisetsu": "/english/shippo-seijitsu.html"
         },
         {
           "n": 31,
           "front": "thing",
-          "back": "こと、もの（名詞）。メモ：具体的な名前をぼかしたいときに使う便利な語。。例：...The popcorn's just a side thing, anyway.（…べつに、ついでだし）",
+          "back": "こと、もの（名詞）。メモ：具体的な名前をぼかしたいときに使う便利な語。例：...The popcorn's just a side thing, anyway.（…べつに、ついでだし）",
           "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
         },
         {
           "n": 32,
           "front": "think",
-          "back": "思う、考える（動詞）。メモ：I think 〜 は「〜だと思う」。I&#x27;m still thinking は「まだ考え続けている」。。例：...It's not like I'm still thinking about the movie.（…べつに、余韻とか、ないし）",
+          "back": "思う、考える（動詞）。メモ：I think 〜 は「〜だと思う」。I'm still thinking は「まだ考え続けている」。例：...It's not like I'm still thinking about the movie.（…べつに、余韻とか、ないし）",
           "kaisetsu": "/english/kaerimichi-mo-eiga.html"
         },
         {
@@ -33234,43 +33234,43 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 34,
           "front": "tomorrow",
-          "back": "明日（名詞／副詞）。メモ：Tomorrow&#x27;s vet day は「明日は病院の日」。。例：Tomorrow's vet day.（明日は病院の日だよ）",
+          "back": "明日（名詞／副詞）。メモ：Tomorrow's vet day は「明日は病院の日」。例：Tomorrow's vet day.（明日は病院の日だよ）",
           "kaisetsu": "/english/carry-case-no-kehai.html"
         },
         {
           "n": 35,
           "front": "walk",
-          "back": "散歩、歩く（名詞／動詞）。メモ：go for a walk / time for a walk で「散歩の時間」。。例：Paguo, time for a walk.（ぱぐお、おさんぽ行くよ）",
+          "back": "散歩、歩く（名詞／動詞）。メモ：go for a walk / time for a walk で「散歩の時間」。例：Paguo, time for a walk.（ぱぐお、おさんぽ行くよ）",
           "kaisetsu": "/english/osanpo-ikitakunaishi.html"
         },
         {
           "n": 36,
           "front": "way",
-          "back": "道、方法（名詞）。メモ：the long way は「遠回り」。近い way ではなく長い way。。例：Guess I'll take the long way home today.（今日は少し、遠回りして、帰るか）",
+          "back": "道、方法（名詞）。メモ：the long way は「遠回り」。近い way ではなく長い way。例：Guess I'll take the long way home today.（今日は少し、遠回りして、帰るか）",
           "kaisetsu": "/english/nande-konna-toko-ni.html"
         },
         {
           "n": 37,
           "front": "yet",
-          "back": "まだ（〜ない）（副詞）。メモ：not yet は「まだ〜ない」。Not yet? は「まだ？」の催促。。例：...Not yet?（…まだ？）",
+          "back": "まだ（〜ない）（副詞）。メモ：not yet は「まだ〜ない」。Not yet? は「まだ？」の催促。例：...Not yet?（…まだ？）",
           "kaisetsu": "/english/gohan-mada.html"
         },
         {
           "n": 38,
           "front": "art",
-          "back": "芸術（名詞）。メモ：It&#x27;s art. は「これは芸術だ」。窓の肉球スタンプも芸術、らしい。。例：...It's art.（…芸術だし）",
+          "back": "芸術（名詞）。メモ：It's art. は「これは芸術だ」。窓の肉球スタンプも芸術、らしい。例：...It's art.（…芸術だし）",
           "kaisetsu": "/english/mado-ni-nikukyu-stamp.html"
         },
         {
           "n": 39,
           "front": "bath",
-          "back": "おふろ、入浴（名詞）。メモ：bath time で「おふろの時間」。。例：Paguo, bath time.（ぱぐお、おふろ入るよ）",
+          "back": "おふろ、入浴（名詞）。メモ：bath time で「おふろの時間」。例：Paguo, bath time.（ぱぐお、おふろ入るよ）",
           "kaisetsu": "/english/furokyan.html"
         },
         {
           "n": 40,
           "front": "best",
-          "back": "一番よい、最高の（形容詞）。メモ：the best で「一番の」。good の最上級。。例：...This one's the best.（…これが、いいし）",
+          "back": "一番よい、最高の（形容詞）。メモ：the best で「一番の」。good の最上級。例：...This one's the best.（…これが、いいし）",
           "kaisetsu": "/english/atarashii-omocha.html"
         },
         {
@@ -33288,25 +33288,25 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 43,
           "front": "buy",
-          "back": "買う（動詞）。メモ：bought は buy の過去形。。例：I bought you a new toy.（新しいおもちゃ、買ってきたよ）",
+          "back": "買う（動詞）。メモ：bought は buy の過去形。例：I bought you a new toy.（新しいおもちゃ、買ってきたよ）",
           "kaisetsu": "/english/atarashii-omocha.html"
         },
         {
           "n": 44,
           "front": "clean",
-          "back": "きれいな、きれいにする（形容詞／動詞）。メモ：get all clean で「すっかりきれいになる」。。例：...It got all clean.（…きれいに、なったし）",
+          "back": "きれいな、きれいにする（形容詞／動詞）。メモ：get all clean で「すっかりきれいになる」。例：...It got all clean.（…きれいに、なったし）",
           "kaisetsu": "/english/osoji-kara-kakurerushi.html"
         },
         {
           "n": 45,
           "front": "come",
-          "back": "来る、出てくる（動詞）。メモ：come out は「出てくる」。。例：...No reason to come out, that's all.（…出る理由が、ないし）",
+          "back": "来る、出てくる（動詞）。メモ：come out は「出てくる」。例：...No reason to come out, that's all.（…出る理由が、ないし）",
           "kaisetsu": "/english/kotatsu-kara-derarenai.html"
         },
         {
           "n": 46,
           "front": "corner",
-          "back": "角、コーナー（名詞）。メモ：around the corner は「角のあたり」。。例：...In a movie, we'd meet right around this corner.（…映画なら、この角で、出会うし）",
+          "back": "角、コーナー（名詞）。メモ：around the corner は「角のあたり」。例：...In a movie, we'd meet right around this corner.（…映画なら、この角で、出会うし）",
           "kaisetsu": "/english/kaerimichi-mo-eiga.html"
         },
         {
@@ -33318,19 +33318,19 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 48,
           "front": "dinner",
-          "back": "夕ごはん（名詞）。メモ：dinner time は「ごはんの時間」。。例：Paguo, dinner time.（ぱぐお、ごはんだよ）",
+          "back": "夕ごはん（名詞）。メモ：dinner time は「ごはんの時間」。例：Paguo, dinner time.（ぱぐお、ごはんだよ）",
           "kaisetsu": "/english/kotatsu-kara-derarenai.html"
         },
         {
           "n": 49,
           "front": "end",
-          "back": "終わり、終わる（名詞／動詞）。メモ：End credits は映画の「エンドロール（終わりの字幕）」。。例：End credits（エンドロール）",
+          "back": "終わり、終わる（名詞／動詞）。メモ：End credits は映画の「エンドロール（終わりの字幕）」。例：End credits（エンドロール）",
           "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
         },
         {
           "n": 50,
           "front": "everyone",
-          "back": "みんな、全員（代名詞）。メモ：everyone&#x27;s into 〜 は「みんなが〜にハマっている」。。例：Should I start one of those NISA things everyone's into? Not that I care.（最近流行りのNISA始めるか、興味ないけど）",
+          "back": "みんな、全員（代名詞）。メモ：everyone's into 〜 は「みんなが〜にハマっている」。例：Should I start one of those NISA things everyone's into? Not that I care.（最近流行りのNISA始めるか、興味ないけど）",
           "kaisetsu": "/english/nisa-hajimeta.html"
         },
         {
@@ -33342,13 +33342,13 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 52,
           "front": "happy",
-          "back": "うれしい、幸せな（形容詞）。メモ：I&#x27;m not happy about it は「納得していない」。。例：...I'll go, but I'm not happy about it.（…行くけど、納得してないし）",
+          "back": "うれしい、幸せな（形容詞）。メモ：I'm not happy about it は「納得していない」。例：...I'll go, but I'm not happy about it.（…行くけど、納得してないし）",
           "kaisetsu": "/english/carry-case-no-kehai.html"
         },
         {
           "n": 53,
           "front": "hear",
-          "back": "聞こえる、聞く（動詞）。メモ：Didn&#x27;t hear that. は「聞こえなかったことにする」の言い方。。例：...Didn't hear that.（…きこえないし）",
+          "back": "聞こえる、聞く（動詞）。メモ：Didn't hear that. は「聞こえなかったことにする」の言い方。例：...Didn't hear that.（…きこえないし）",
           "kaisetsu": "/english/carry-case-no-kehai.html"
         },
         {
@@ -33360,31 +33360,31 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 55,
           "front": "house",
-          "back": "家（名詞）。メモ：take care of the house は「家のことをよろしく＝留守番してね」。。例：I'm heading out. Take care of the house, okay?（行ってくるね。お留守番、よろしく）",
+          "back": "家（名詞）。メモ：take care of the house は「家のことをよろしく＝留守番してね」。例：I'm heading out. Take care of the house, okay?（行ってくるね。お留守番、よろしく）",
           "kaisetsu": "/english/orusuban-no-pro.html"
         },
         {
           "n": 56,
           "front": "kid",
-          "back": "子ども（名詞）。メモ：I&#x27;m not a kid は「子どもじゃない」。少し意地っ張りな言い方。。例：...I'm not a kid, you know.（…子供じゃ、ないし）",
+          "back": "子ども（名詞）。メモ：I'm not a kid は「子どもじゃない」。少し意地っ張りな言い方。例：...I'm not a kid, you know.（…子供じゃ、ないし）",
           "kaisetsu": "/english/muffler-makaretashi.html"
         },
         {
           "n": 57,
           "front": "know",
-          "back": "知っている（動詞）。メモ：you know は「ほら、〜でしょ」と念を押す口癖。。例：...I'm not a kid, you know.（…子供じゃ、ないし）",
+          "back": "知っている（動詞）。メモ：you know は「ほら、〜でしょ」と念を押す口癖。例：...I'm not a kid, you know.（…子供じゃ、ないし）",
           "kaisetsu": "/english/muffler-makaretashi.html"
         },
         {
           "n": 58,
           "front": "late",
-          "back": "遅い（形容詞）。メモ：get late で「遅くなる」。。例：I'm getting way too late.（遅くなりすぎちゃったし）",
+          "back": "遅い（形容詞）。メモ：get late で「遅くなる」。例：I'm getting way too late.（遅くなりすぎちゃったし）",
           "kaisetsu": "/english/nande-konna-toko-ni.html"
         },
         {
           "n": 59,
           "front": "little",
-          "back": "少し、小さい（形容詞）。メモ：a little longer で「もう少し長く」。。例：Just wait a little longer, okay?（ちょっと待っててね）",
+          "back": "少し、小さい（形容詞）。メモ：a little longer で「もう少し長く」。例：Just wait a little longer, okay?（ちょっと待っててね）",
           "kaisetsu": "/english/gohan-mada.html"
         },
         {
@@ -33396,19 +33396,19 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 61,
           "front": "minute",
-          "back": "分（時間の単位）（名詞）。メモ：Five more minutes で「あと5分」。more は「あと〜」の感じ。。例：...Five more minutes, then I'll go.（…あと5ふんしたら、いくし）",
+          "back": "分（時間の単位）（名詞）。メモ：Five more minutes で「あと5分」。more は「あと〜」の感じ。例：...Five more minutes, then I'll go.（…あと5ふんしたら、いくし）",
           "kaisetsu": "/english/furokyan.html"
         },
         {
           "n": 62,
           "front": "move",
-          "back": "動く、移る（動詞）。メモ：It moved. は「（日なたが）動いた」。。例：...Huh. It moved.（…あれ、だし）",
+          "back": "動く、移る（動詞）。メモ：It moved. は「（日なたが）動いた」。例：...Huh. It moved.（…あれ、だし）",
           "kaisetsu": "/english/hinatabokko-no-tokuseki.html"
         },
         {
           "n": 63,
           "front": "need",
-          "back": "必要とする（動詞）。メモ：I don&#x27;t need one は「いらない」。。例：...I don't need one. Not that I care.（…べつに、いらないし）",
+          "back": "必要とする（動詞）。メモ：I don't need one は「いらない」。例：...I don't need one. Not that I care.（…べつに、いらないし）",
           "kaisetsu": "/english/shippo-seijitsu.html"
         },
         {
@@ -33420,19 +33420,19 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 65,
           "front": "open",
-          "back": "開いている、開ける（形容詞／動詞）。メモ：This spot was open は「この場所が空いていた」。。例：...This spot was open, that's all.（…ここ、空いてたし）",
+          "back": "開いている、開ける（形容詞／動詞）。メモ：This spot was open は「この場所が空いていた」。例：...This spot was open, that's all.（…ここ、空いてたし）",
           "kaisetsu": "/english/amaetai-kedo-ienai.html"
         },
         {
           "n": 66,
           "front": "orange",
-          "back": "みかん、オレンジ（名詞）。メモ：mikan oranges は「みかん」のこと。。例：The mikan oranges are here.（みかん、届いたよ）",
+          "back": "みかん、オレンジ（名詞）。メモ：mikan oranges は「みかん」のこと。例：The mikan oranges are here.（みかん、届いたよ）",
           "kaisetsu": "/english/mikan-no-hako-saiko.html"
         },
         {
           "n": 67,
           "front": "part",
-          "back": "部分、一部（名詞）。メモ：part of 〜 で「〜の一部」。。例：...Trailers are part of the movie, too.（…予告も、映画のうちだし）",
+          "back": "部分、一部（名詞）。メモ：part of 〜 で「〜の一部」。例：...Trailers are part of the movie, too.（…予告も、映画のうちだし）",
           "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
         },
         {
@@ -33444,19 +33444,19 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 69,
           "front": "rain",
-          "back": "雨、雨が降る（名詞／動詞）。メモ：It&#x27;s raining は「雨が降っている」。。例：It's raining, so no walk today, okay?（雨だから、今日のおさんぽはなしね）",
+          "back": "雨、雨が降る（名詞／動詞）。メモ：It's raining は「雨が降っている」。例：It's raining, so no walk today, okay?（雨だから、今日のおさんぽはなしね）",
           "kaisetsu": "/english/ame-no-hi-wa-denai.html"
         },
         {
           "n": 70,
           "front": "rainy",
-          "back": "雨の（形容詞）。メモ：rainy days は「雨の日々」。。例：...On rainy days, I don't go out.（…雨の日は、でない）",
+          "back": "雨の（形容詞）。メモ：rainy days は「雨の日々」。例：...On rainy days, I don't go out.（…雨の日は、でない）",
           "kaisetsu": "/english/ame-no-hi-wa-denai.html"
         },
         {
           "n": 71,
           "front": "reason",
-          "back": "理由（名詞）。メモ：No reason to 〜 は「〜する理由がない」。。例：...No reason to come out, that's all.（…出る理由が、ないし）",
+          "back": "理由（名詞）。メモ：No reason to 〜 は「〜する理由がない」。例：...No reason to come out, that's all.（…出る理由が、ないし）",
           "kaisetsu": "/english/kotatsu-kara-derarenai.html"
         },
         {
@@ -33468,43 +33468,43 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 73,
           "front": "second",
-          "back": "秒（名詞）。メモ：Three seconds later は「3秒後」。話のオチの合図。。例：Three seconds later（3秒後）",
+          "back": "秒（名詞）。メモ：Three seconds later は「3秒後」。話のオチの合図。例：Three seconds later（3秒後）",
           "kaisetsu": "/english/neochi-sanbyo-mae.html"
         },
         {
           "n": 74,
           "front": "side",
-          "back": "わき、横、ついでのもの（名詞）。メモ：a side thing は「ついでのもの」という意味で登場。。例：...The popcorn's just a side thing, anyway.（…べつに、ついでだし）",
+          "back": "わき、横、ついでのもの（名詞）。メモ：a side thing は「ついでのもの」という意味で登場。例：...The popcorn's just a side thing, anyway.（…べつに、ついでだし）",
           "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
         },
         {
           "n": 75,
           "front": "smell",
-          "back": "においがする（動詞）。メモ：smell different は「いつもと違うにおいがする」。。例：...He smells different now.（…におい、変わったし）",
+          "back": "においがする（動詞）。メモ：smell different は「いつもと違うにおいがする」。例：...He smells different now.（…におい、変わったし）",
           "kaisetsu": "/english/aitsu-sentaku-chu.html"
         },
         {
           "n": 76,
           "front": "snow",
-          "back": "雪、雪が降る（名詞／動詞）。メモ：It&#x27;s snowing は「雪が降っている」。。例：Paguo, it's snowing.（ぱぐお、雪だよ）",
+          "back": "雪、雪が降る（名詞／動詞）。メモ：It's snowing は「雪が降っている」。例：Paguo, it's snowing.（ぱぐお、雪だよ）",
           "kaisetsu": "/english/hatsuyuki-samuishi.html"
         },
         {
           "n": 77,
           "front": "some",
-          "back": "いくつかの（代名詞）。メモ：some popcorn は「ポップコーン（を少し）」。。例：Huh? I think I just stepped on some popcorn.（え、なんかポップコーン踏んじゃったんだけど）",
+          "back": "いくつかの（代名詞）。メモ：some popcorn は「ポップコーン（を少し）」。例：Huh? I think I just stepped on some popcorn.（え、なんかポップコーン踏んじゃったんだけど）",
           "kaisetsu": "/english/nande-konna-toko-ni.html"
         },
         {
           "n": 78,
           "front": "step",
-          "back": "踏む、一歩進む（動詞）。メモ：step on 〜 で「〜を踏む」。。例：Huh? I think I just stepped on some popcorn.（え、なんかポップコーン踏んじゃったんだけど）",
+          "back": "踏む、一歩進む（動詞）。メモ：step on 〜 で「〜を踏む」。例：Huh? I think I just stepped on some popcorn.（え、なんかポップコーン踏んじゃったんだけど）",
           "kaisetsu": "/english/nande-konna-toko-ni.html"
         },
         {
           "n": 79,
           "front": "those",
-          "back": "あれら、それら（代名詞）。メモ：one of those 〜 で「ああいう〜のひとつ」。。例：Should I start one of those NISA things everyone's into? Not that I care.（最近流行りのNISA始めるか、興味ないけど）",
+          "back": "あれら、それら（代名詞）。メモ：one of those 〜 で「ああいう〜のひとつ」。例：Should I start one of those NISA things everyone's into? Not that I care.（最近流行りのNISA始めるか、興味ないけど）",
           "kaisetsu": "/english/nisa-hajimeta.html"
         },
         {
@@ -33516,7 +33516,7 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 81,
           "front": "war",
-          "back": "戦争、戦い（名詞）。メモ：ブラッシングを戦いにたとえた大げさな表現。。例：...This is war.（…戦いだし）",
+          "back": "戦争、戦い（名詞）。メモ：ブラッシングを戦いにたとえた大げさな表現。例：...This is war.（…戦いだし）",
           "kaisetsu": "/english/kankoki-wa-tatakai.html"
         },
         {
@@ -33528,13 +33528,13 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 83,
           "front": "win",
-          "back": "勝つ（動詞）。メモ：I win. は「勝った」。。例：...I win.（…勝ったし）",
+          "back": "勝つ（動詞）。メモ：I win. は「勝った」。例：...I win.（…勝ったし）",
           "kaisetsu": "/english/kankoki-wa-tatakai.html"
         },
         {
           "n": 84,
           "front": "worried",
-          "back": "心配している（形容詞）。メモ：worried about 〜 で「〜が心配」。。例：...Not like I'm worried about him or anything.（…心配じゃ、ないし）",
+          "back": "心配している（形容詞）。メモ：worried about 〜 で「〜が心配」。例：...Not like I'm worried about him or anything.（…心配じゃ、ないし）",
           "kaisetsu": "/english/aitsu-sentaku-chu.html"
         }
       ],
@@ -33547,133 +33547,133 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 1,
           "front": "guess",
-          "back": "推測する、〜だと思う（動詞）。メモ：I guess は「たぶん〜だと思う」。断言をやわらげる言い方。。例：...Once in a while isn't bad, I guess.（…たまには、いいし）",
+          "back": "推測する、〜だと思う（動詞）。メモ：I guess は「たぶん〜だと思う」。断言をやわらげる言い方。例：...Once in a while isn't bad, I guess.（…たまには、いいし）",
           "kaisetsu": "/english/osanpo-ikitakunaishi.html"
         },
         {
           "n": 2,
           "front": "still",
-          "back": "まだ、それでも（副詞）。メモ：still thinking は「まだ考え続けている」。。例：...It's not like I'm still thinking about the movie.（…べつに、余韻とか、ないし）",
+          "back": "まだ、それでも（副詞）。メモ：still thinking は「まだ考え続けている」。例：...It's not like I'm still thinking about the movie.（…べつに、余韻とか、ないし）",
           "kaisetsu": "/english/kaerimichi-mo-eiga.html"
         },
         {
           "n": 3,
           "front": "though",
-          "back": "だけれど、でも（接続詞／副詞）。メモ：文末の though は「でもね」と軽く付け足す口語表現。。例：...This is heaven, though.（…ごくらくだし）",
+          "back": "だけれど、でも（接続詞／副詞）。メモ：文末の though は「でもね」と軽く付け足す口語表現。例：...This is heaven, though.（…ごくらくだし）",
           "kaisetsu": "/english/furokyan.html"
         },
         {
           "n": 4,
           "front": "expect",
-          "back": "期待する、予期する（動詞）。メモ：expecting anything は「何か（いいこと）を期待する」。。例：...It's not like I was expecting anything.（…べつに、なにも求めてないし）",
+          "back": "期待する、予期する（動詞）。メモ：expecting anything は「何か（いいこと）を期待する」。例：...It's not like I was expecting anything.（…べつに、なにも求めてないし）",
           "kaisetsu": "/english/kaerimichi-mo-eiga.html"
         },
         {
           "n": 5,
           "front": "head",
-          "back": "向かう（動詞）。メモ：I&#x27;m heading out は「出かけるところ」。head out で「出発する」。。例：I'm heading out. Take care of the house, okay?（行ってくるね。お留守番、よろしく）",
+          "back": "向かう（動詞）。メモ：I'm heading out は「出かけるところ」。head out で「出発する」。例：I'm heading out. Take care of the house, okay?（行ってくるね。お留守番、よろしく）",
           "kaisetsu": "/english/orusuban-no-pro.html"
         },
         {
           "n": 6,
           "front": "sail",
-          "back": "航海する、出航（動詞／名詞）。メモ：Set sail!! は「出航！」の命令文。。例：Set sail!!（出航ーー！！）",
+          "back": "航海する、出航（動詞／名詞）。メモ：Set sail!! は「出航！」の命令文。例：Set sail!!（出航ーー！！）",
           "kaisetsu": "/english/happa-no-fune-shukkou.html"
         },
         {
           "n": 7,
           "front": "spot",
-          "back": "場所、地点（名詞）。メモ：This spot は「この場所」。お気に入りの場所を指すときに使う。。例：...This spot was open, that's all.（…ここ、空いてたし）",
+          "back": "場所、地点（名詞）。メモ：This spot は「この場所」。お気に入りの場所を指すときに使う。例：...This spot was open, that's all.（…ここ、空いてたし）",
           "kaisetsu": "/english/amaetai-kedo-ienai.html"
         },
         {
           "n": 8,
           "front": "take",
-          "back": "取る、（take care of で）世話をする（動詞）。メモ：take care of the house で「家のことを引き受ける＝留守番する」。。例：I'm heading out. Take care of the house, okay?（行ってくるね。お留守番、よろしく）",
+          "back": "取る、（take care of で）世話をする（動詞）。メモ：take care of the house で「家のことを引き受ける＝留守番する」。例：I'm heading out. Take care of the house, okay?（行ってくるね。お留守番、よろしく）",
           "kaisetsu": "/english/orusuban-no-pro.html"
         },
         {
           "n": 9,
           "front": "trailer",
-          "back": "予告編（名詞）。メモ：映画の trailer は「予告編」。複数形 Trailers で登場。。例：Trailers（予告編）",
+          "back": "予告編（名詞）。メモ：映画の trailer は「予告編」。複数形 Trailers で登場。例：Trailers（予告編）",
           "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
         },
         {
           "n": 10,
           "front": "anyway",
-          "back": "とにかく、どうせ（副詞）。メモ：話をまとめる・切り上げるときの「とにかく」。。例：...The popcorn's just a side thing, anyway.（…べつに、ついでだし）",
+          "back": "とにかく、どうせ（副詞）。メモ：話をまとめる・切り上げるときの「とにかく」。例：...The popcorn's just a side thing, anyway.（…べつに、ついでだし）",
           "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
         },
         {
           "n": 11,
           "front": "asleep",
-          "back": "眠って（形容詞）。メモ：not asleep yet は「まだ寝ていない」。。例：...I'm not asleep yet.（…まだ、ねてないし）",
+          "back": "眠って（形容詞）。メモ：not asleep yet は「まだ寝ていない」。例：...I'm not asleep yet.（…まだ、ねてないし）",
           "kaisetsu": "/english/neochi-sanbyo-mae.html"
         },
         {
           "n": 12,
           "front": "attention",
-          "back": "注意、注目（名詞）。メモ：want attention は「かまってほしい」。。例：...It's not like I want attention or anything...（…べつに、かまってほしいわけじゃ…）",
+          "back": "注意、注目（名詞）。メモ：want attention は「かまってほしい」。例：...It's not like I want attention or anything...（…べつに、かまってほしいわけじゃ…）",
           "kaisetsu": "/english/amaetai-kedo-ienai.html"
         },
         {
           "n": 13,
           "front": "blame",
-          "back": "せいにする（動詞）。メモ：Blame my tail. は「しっぽのせいにして」。命令文の形。。例：...Blame my tail.（…しっぽのせいだし）",
+          "back": "せいにする（動詞）。メモ：Blame my tail. は「しっぽのせいにして」。命令文の形。例：...Blame my tail.（…しっぽのせいだし）",
           "kaisetsu": "/english/shippo-seijitsu.html"
         },
         {
           "n": 14,
           "front": "brush",
-          "back": "ブラシをかける（動詞）。メモ：brushing day は「ブラッシングの日」。。例：Today's brushing day.（今日はブラッシングの日だよ）",
+          "back": "ブラシをかける（動詞）。メモ：brushing day は「ブラッシングの日」。例：Today's brushing day.（今日はブラッシングの日だよ）",
           "kaisetsu": "/english/kankoki-wa-tatakai.html"
         },
         {
           "n": 15,
           "front": "check",
-          "back": "確かめる、見る（動詞）。メモ：値動きを check する＝「確認する」。。例：...I'm not checking it. And I'm sleeping just fine.（…べつに、見てないし ぐっすり眠れてるし）",
+          "back": "確かめる、見る（動詞）。メモ：値動きを check する＝「確認する」。例：...I'm not checking it. And I'm sleeping just fine.（…べつに、見てないし ぐっすり眠れてるし）",
           "kaisetsu": "/english/nisa-hajimeta.html"
         },
         {
           "n": 16,
           "front": "even",
-          "back": "〜でさえ、〜でも（副詞）。メモ：even good は「（思ったより）よかった」。強調の副詞。。例：...It's not like the movie was even good.（…べつに、面白くなかったし）",
+          "back": "〜でさえ、〜でも（副詞）。メモ：even good は「（思ったより）よかった」。強調の副詞。例：...It's not like the movie was even good.（…べつに、面白くなかったし）",
           "kaisetsu": "/english/nande-konna-toko-ni.html"
         },
         {
           "n": 17,
           "front": "fan",
-          "back": "ファン、〜好き（名詞）。メモ：be a fan of 〜 は「〜が好き」、not a fan of 〜 は「〜は苦手」。。例：...Not a fan of the cold, that's all.（…さむいの、にがてだし）",
+          "back": "ファン、〜好き（名詞）。メモ：be a fan of 〜 は「〜が好き」、not a fan of 〜 は「〜は苦手」。例：...Not a fan of the cold, that's all.（…さむいの、にがてだし）",
           "kaisetsu": "/english/hatsuyuki-samuishi.html"
         },
         {
           "n": 18,
           "front": "heaven",
-          "back": "天国、極楽（名詞）。メモ：おふろの気持ちよさを heaven（極楽）と表現。。例：...This is heaven, though.（…ごくらくだし）",
+          "back": "天国、極楽（名詞）。メモ：おふろの気持ちよさを heaven（極楽）と表現。例：...This is heaven, though.（…ごくらくだし）",
           "kaisetsu": "/english/furokyan.html"
         },
         {
           "n": 19,
           "front": "once",
-          "back": "一度、かつて（副詞）。メモ：once in a while は熟語で「たまには」。。例：...Once in a while isn't bad, I guess.（…たまには、いいし）",
+          "back": "一度、かつて（副詞）。メモ：once in a while は熟語で「たまには」。例：...Once in a while isn't bad, I guess.（…たまには、いいし）",
           "kaisetsu": "/english/osanpo-ikitakunaishi.html"
         },
         {
           "n": 20,
           "front": "panic",
-          "back": "あわてる、パニックになる（動詞）。メモ：I&#x27;m not panicking は「焦ってない」。現在進行形で否定するのがポイント。。例：...I'm not panicking. Not at all.（…べつに、焦ってないし）",
+          "back": "あわてる、パニックになる（動詞）。メモ：I'm not panicking は「焦ってない」。現在進行形で否定するのがポイント。例：...I'm not panicking. Not at all.（…べつに、焦ってないし）",
           "kaisetsu": "/english/nisa-hajimeta.html"
         },
         {
           "n": 21,
           "front": "pro",
-          "back": "プロ、専門家（名詞）。メモ：a pro at 〜 で「〜のプロ」。。例：...I'm a pro at this.（…プロだし）",
+          "back": "プロ、専門家（名詞）。メモ：a pro at 〜 で「〜のプロ」。例：...I'm a pro at this.（…プロだし）",
           "kaisetsu": "/english/orusuban-no-pro.html"
         },
         {
           "n": 22,
           "front": "pure",
-          "back": "純粋な、まさに〜（形容詞）。メモ：pure bliss で「まさに至福」。。例：...Pure bliss, that's what this is.（…ごくらくだし）",
+          "back": "純粋な、まさに〜（形容詞）。メモ：pure bliss で「まさに至福」。例：...Pure bliss, that's what this is.（…ごくらくだし）",
           "kaisetsu": "/english/hinatabokko-no-tokuseki.html"
         },
         {
@@ -33685,31 +33685,31 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 24,
           "front": "sink",
-          "back": "沈む（動詞）。メモ：sank は sink の過去形。。例：...It sank.（…沈んだし）",
+          "back": "沈む（動詞）。メモ：sank は sink の過去形。例：...It sank.（…沈んだし）",
           "kaisetsu": "/english/happa-no-fune-shukkou.html"
         },
         {
           "n": 25,
           "front": "smooth",
-          "back": "順調な、なめらかな（形容詞）。メモ：smooth sailing は「順調な航海」から「物事が順調」の意味。。例：...Smooth sailing.（…いい航海だし）",
+          "back": "順調な、なめらかな（形容詞）。メモ：smooth sailing は「順調な航海」から「物事が順調」の意味。例：...Smooth sailing.（…いい航海だし）",
           "kaisetsu": "/english/happa-no-fune-shukkou.html"
         },
         {
           "n": 26,
           "front": "treat",
-          "back": "おやつ、ごほうび（名詞）。メモ：ペットへの treat は「おやつ」。人には「ごほうび」の意味でも使う。。例：Paguo, want a treat?（ぱぐお、おやつ食べる？）",
+          "back": "おやつ、ごほうび（名詞）。メモ：ペットへの treat は「おやつ」。人には「ごほうび」の意味でも使う。例：Paguo, want a treat?（ぱぐお、おやつ食べる？）",
           "kaisetsu": "/english/shippo-seijitsu.html"
         },
         {
           "n": 27,
           "front": "vet",
-          "back": "獣医、動物病院（名詞）。メモ：veterinarian（獣医）の短い言い方。。例：Tomorrow's vet day.（明日は病院の日だよ）",
+          "back": "獣医、動物病院（名詞）。メモ：veterinarian（獣医）の短い言い方。例：Tomorrow's vet day.（明日は病院の日だよ）",
           "kaisetsu": "/english/carry-case-no-kehai.html"
         },
         {
           "n": 28,
           "front": "wrap",
-          "back": "包む、巻く（動詞）。メモ：wrap a scarf は「マフラーを巻く」。。例：It's cold, so I'll wrap a scarf on you, okay?（寒いからマフラー巻くね）",
+          "back": "包む、巻く（動詞）。メモ：wrap a scarf は「マフラーを巻く」。例：It's cold, so I'll wrap a scarf on you, okay?（寒いからマフラー巻くね）",
           "kaisetsu": "/english/muffler-makaretashi.html"
         }
       ],
@@ -33722,73 +33722,73 @@ window.JUKEN_WORDBOOK_DATA = {
         {
           "n": 1,
           "front": "huh",
-          "back": "は？、へ？（感嘆詞）。メモ：驚いたり聞き返したりするときの声。…Huh. は「ふーん」の感じにも。。例：Huh? I think I just stepped on some popcorn.（え、なんかポップコーン踏んじゃったんだけど）",
+          "back": "は？、へ？（感嘆詞）。メモ：驚いたり聞き返したりするときの声。…Huh. は「ふーん」の感じにも。例：Huh? I think I just stepped on some popcorn.（え、なんかポップコーン踏んじゃったんだけど）",
           "kaisetsu": "/english/nande-konna-toko-ni.html"
         },
         {
           "n": 2,
           "front": "achoo",
-          "back": "ハクション（くしゃみの音）（感嘆詞）。メモ：英語のくしゃみは Achoo! と書く。。例：Achoo!（ハクション！）",
+          "back": "ハクション（くしゃみの音）（感嘆詞）。メモ：英語のくしゃみは Achoo! と書く。例：Achoo!（ハクション！）",
           "kaisetsu": "/english/nande-konna-toko-ni.html"
         },
         {
           "n": 3,
           "front": "bliss",
-          "back": "至福、この上ない幸せ（名詞）。メモ：pure bliss で「まさに至福」。日なたぼっこの気持ちよさ。。例：...Pure bliss, that's what this is.（…ごくらくだし）",
+          "back": "至福、この上ない幸せ（名詞）。メモ：pure bliss で「まさに至福」。日なたぼっこの気持ちよさ。例：...Pure bliss, that's what this is.（…ごくらくだし）",
           "kaisetsu": "/english/hinatabokko-no-tokuseki.html"
         },
         {
           "n": 4,
           "front": "cleanup",
-          "back": "大掃除、片づけ（名詞）。メモ：a big cleanup は「大掃除」。動詞 clean up からできた名詞。。例：We're doing a big cleanup today.（今日は大掃除するよ）",
+          "back": "大掃除、片づけ（名詞）。メモ：a big cleanup は「大掃除」。動詞 clean up からできた名詞。例：We're doing a big cleanup today.（今日は大掃除するよ）",
           "kaisetsu": "/english/osoji-kara-kakurerushi.html"
         },
         {
           "n": 5,
           "front": "comfy",
-          "back": "居心地のよい（形容詞）。メモ：comfortable のくだけた言い方。日常会話でよく使う。。例：...This spot is comfy.（…ここ、落ち着くし）",
+          "back": "居心地のよい（形容詞）。メモ：comfortable のくだけた言い方。日常会話でよく使う。例：...This spot is comfy.（…ここ、落ち着くし）",
           "kaisetsu": "/english/mikan-no-hako-saiko.html"
         },
         {
           "n": 6,
           "front": "credit",
-          "back": "クレジット（映画のスタッフ表示）（名詞）。メモ：End credits は「エンドロール」。映画の終わりのスタッフ字幕。。例：End credits（エンドロール）",
+          "back": "クレジット（映画のスタッフ表示）（名詞）。メモ：End credits は「エンドロール」。映画の終わりのスタッフ字幕。例：End credits（エンドロール）",
           "kaisetsu": "/english/popcorn-ga-saki-ni-owatta.html"
         },
         {
           "n": 7,
           "front": "flip",
-          "back": "ひっくり返る、裏返す（動詞）。メモ：葉っぱの船が Flip...（クルッ）と転覆する場面。。例：Flip...（クルッ）",
+          "back": "ひっくり返る、裏返す（動詞）。メモ：葉っぱの船が Flip...（クルッ）と転覆する場面。例：Flip...（クルッ）",
           "kaisetsu": "/english/happa-no-fune-shukkou.html"
         },
         {
           "n": 8,
           "front": "fog",
-          "back": "霧、くもり（名詞／動詞）。メモ：fogged up は「（窓が）くもった」。熟語 fog up。。例：...It's all fogged up.（…くもってるし）",
+          "back": "霧、くもり（名詞／動詞）。メモ：fogged up は「（窓が）くもった」。熟語 fog up。例：...It's all fogged up.（…くもってるし）",
           "kaisetsu": "/english/mado-ni-nikukyu-stamp.html"
         },
         {
           "n": 9,
           "front": "mikan",
-          "back": "みかん（名詞）。メモ：日本語のみかんがそのまま英語になった言葉。。例：The mikan oranges are here.（みかん、届いたよ）",
+          "back": "みかん（名詞）。メモ：日本語のみかんがそのまま英語になった言葉。例：The mikan oranges are here.（みかん、届いたよ）",
           "kaisetsu": "/english/mikan-no-hako-saiko.html"
         },
         {
           "n": 10,
           "front": "nisa",
-          "back": "NISA（少額投資非課税制度）（名詞）。メモ：日本の投資のしくみの名前。そのまま英語の文に出てくる。。例：Should I start one of those NISA things everyone's into? Not that I care.（最近流行りのNISA始めるか、興味ないけど）",
+          "back": "NISA（少額投資非課税制度）（名詞）。メモ：日本の投資のしくみの名前。そのまま英語の文に出てくる。例：Should I start one of those NISA things everyone's into? Not that I care.（最近流行りのNISA始めるか、興味ないけど）",
           "kaisetsu": "/english/nisa-hajimeta.html"
         },
         {
           "n": 11,
           "front": "prime",
-          "back": "最上の、第一の（形容詞）。メモ：the prime seat は「特等席」。prime は「最も重要な」の意味。。例：...This is the prime seat, right here.（…ここが、特等席だし）",
+          "back": "最上の、第一の（形容詞）。メモ：the prime seat は「特等席」。prime は「最も重要な」の意味。例：...This is the prime seat, right here.（…ここが、特等席だし）",
           "kaisetsu": "/english/hinatabokko-no-tokuseki.html"
         },
         {
           "n": 12,
           "front": "whatever",
-          "back": "どうでもいい、なんでも（代名詞／感嘆詞）。メモ：…Whatever. は「…どうでもいいし」とそっけなく返す口語表現。。例：...Huh. Whatever.（…ふーん、だし）",
+          "back": "どうでもいい、なんでも（代名詞／感嘆詞）。メモ：…Whatever. は「…どうでもいいし」とそっけなく返す口語表現。例：...Huh. Whatever.（…ふーん、だし）",
           "kaisetsu": "/english/atarashii-omocha.html"
         }
       ],
