@@ -275,3 +275,12 @@ details.top-more[open]>summary::after{content:" ▴"}
   body.top-page .main-duo a small{font-size:.76rem}
   body.top-page .footer-inner{padding:16px 14px}
 }
+
+/* pillar equal height 20261211 (目玉1/2の高さ統一) */
+.pillar-main{align-items:stretch}
+.pillar-card{height:100%;box-sizing:border-box}
+.hero-lead{margin:0 0 14px}
+@media (max-width:759px){
+  .pillar-card{min-height:240px}
+  body.top-page .hero-lead{margin:0 0 12px}
+}
