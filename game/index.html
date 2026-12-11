@@ -362,15 +362,8 @@ function gaOnceSession(key){ try { if (sessionStorage.getItem(key)) return false
   sessionStorage.setItem(key, "1"); } catch(e) {} return true; }
 function gaSaveDoneAuto(){ if (gaOnceSession("jukenSaveDone")) ga("save_done", { method: "auto" }); }
 function gaFunnelInit(){
-  var meta = {};
-  try { meta = JSON.parse(localStorage.getItem("jukenSlotGameMetaV1") || "{}") || {}; } catch(e) { meta = {}; }
-  var d = new Date(), td = d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
-  if (meta.last && meta.last < td) {
-    var days = Math.round((Date.parse(td) - Date.parse(meta.last)) / 86400000);
-    if (days >= 1) ga("return_visit", { days_since: Math.min(days, 365) });
-  }
-  if (meta.last !== td) { meta.last = td;
-    try { localStorage.setItem("jukenSlotGameMetaV1", JSON.stringify(meta)); } catch(e) {} }
+  // return_visit は ../shared.js が一元発火する（2026-12-11、二重発火防止のため
+  // ここでは送らない。旧キー jukenSlotGameMetaV1 は shared 側が初回だけ引き継ぐ）
   if (gaOnceSession("jukenStart")) ga("game_start", { trigger: "session" });
   setTimeout(function(){ if (gaOnceSession("jukenPlay5")) ga("play_5min", {}); }, 5 * 60 * 1000);
 }
