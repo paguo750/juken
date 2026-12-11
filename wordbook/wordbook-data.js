@@ -220564,6 +220564,7 @@ window.JUKEN_WORDBOOK_DATA = {
     },
     {
       "id": "eigo-124",
+      "hidden": true,
       "title": "おまけ：4コマ英単語124語（半分遊び）",
       "cards": [
         {
@@ -221315,6 +221316,7 @@ window.JUKEN_WORDBOOK_DATA = {
     },
     {
       "id": "eigo-level1",
+      "hidden": true,
       "title": "英単語レベル1（中学生レベル・84語）",
       "cards": [
         {
@@ -221826,6 +221828,7 @@ window.JUKEN_WORDBOOK_DATA = {
     },
     {
       "id": "eigo-level2",
+      "hidden": true,
       "title": "英単語レベル2（高校生・大学受験レベル・28語）",
       "cards": [
         {
@@ -222001,6 +222004,7 @@ window.JUKEN_WORDBOOK_DATA = {
     },
     {
       "id": "eigo-level3",
+      "hidden": true,
       "title": "英単語レベル3（受験レベル以上・くだけた表現・12語）",
       "cards": [
         {
