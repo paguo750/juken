@@ -204,7 +204,7 @@ body.fs-lock{overflow:hidden;position:fixed;width:100%}
 <p class="breadcrumb"><a href="../">トップ</a> ＞ <a href="about/">⭐︎自作単語帳</a> ＞ 学習する</p>
 <h1>⭐︎自作単語帳</h1>
 <section class="wb-guide" aria-label="カードの集め方">
-<b>カードの集め方：</b>覚えたいカードの右上「<b>☆ 単語帳に入れる</b>」を押すだけ（★に変われば追加完了）。「<b>★ 自作単語帳</b>」で集めたカードだけ復習できます。まとめて入れるなら「＋ このセットを全部単語帳に追加」。
+<b>カードの集め方：</b>覚えたいカードの右上「<b>☆ 単語帳に入れる</b>」を押すだけ（★に変われば追加完了）。「<b>★ 自作単語帳</b>」で集めたカードだけ復習できます。まとめて入れるなら「＋ このセットを全部単語帳に追加」。科目を選んで精査・おすすめ・実力で集めるなら <a href="add/"><b>単語帳に追加する</b></a> へ。単語帳は何種類も作って名前を付けられます。
 </section>
 
 <!-- 基本の形：入ったら1番上に学習画面 -->
@@ -263,6 +263,8 @@ body.fs-lock{overflow:hidden;position:fixed;width:100%}
   <button class="btn sub" id="mode-review" aria-pressed="false">🔁 復習モード（0枚）</button>
   <select id="set-select" aria-label="セットを選ぶ"></select>
   <button class="btn sub" id="bulk-add">＋ このセットを全部単語帳に追加</button>
+  <select id="book-select" aria-label="使用中の単語帳を選ぶ"></select>
+  <a class="btn sub" href="add/" style="text-decoration:none;text-align:center">＋ カードを追加する（科目・おすすめ・実力）</a>
   <button class="btn sub" id="bulk-remove">このセットを全部単語帳から外す</button>
 </div>
 
@@ -372,6 +374,7 @@ body.fs-lock{overflow:hidden;position:fixed;width:100%}
 
 <script src="../shared.js"></script>
 <script src="wordbook-data.js?v=20261212b"></script>
+<script src="books.js?v=20261212a"></script>
 <script>
 "use strict";
 /* 自作単語帳（受験）: 確定UI「単語帳の基本の形」
@@ -387,7 +390,9 @@ try {
   var raw = localStorage.getItem(KEY);
   if (raw) WB = Object.assign(freshWB(), JSON.parse(raw));
 } catch(e) {}
-function saveWB(){ try { localStorage.setItem(KEY, JSON.stringify(WB)); } catch(e) {} SH.setMarks(WB.marks.length); }
+var BK = window.JukenBooks;
+BK.migrate(WB); /* 旧形式（marksのみ）は「メイン」単語帳へ移行。marksは使用中の単語帳の鏡 */
+function saveWB(){ BK.syncFromMarks(WB); try { localStorage.setItem(KEY, JSON.stringify(WB)); } catch(e) {} SH.setMarks(BK.totalUnique(WB)); }
 
 var setById = {};
 DATA.sets.forEach(function(s){ setById[s.id] = s; });
@@ -400,7 +405,7 @@ function resolve(ref){
   return null;
 }
 
-SH.setMarks(WB.marks.length);
+SH.setMarks(BK.totalUnique(WB));
 var mode = "all";            // all | book
 var currentSet = DATA.sets[0].id;
 try { var q = new URLSearchParams(location.search).get("set"); if (q && setById[q]) currentSet = q; } catch(e) {}
@@ -823,7 +828,8 @@ function render(){
   }
   var _cur = curRef();
   $("srs-info").textContent = _cur ? srsInfoText(_cur) : "";
-  $("mode-book").textContent = "★ 自作単語帳（" + WB.marks.length + "枚）";
+  $("mode-book").textContent = "★ 自作単語帳「" + BK.activeBook(WB).name + "」（" + WB.marks.length + "枚）";
+  renderBookSelect();
   var ref = curRef();
   var cardEl = $("flashcard");
   if (!ref) {
@@ -1000,6 +1006,24 @@ function judge(known){
   move(1);
 }
 
+/* 複数単語帳の切り替え（2026-12-12） */
+function renderBookSelect(){
+  var bs = $("book-select"); if (!bs) return;
+  var cur = WB.activeBookId;
+  bs.innerHTML = "";
+  WB.books.forEach(function(b){
+    var o = document.createElement("option");
+    o.value = b.id;
+    o.textContent = "単語帳：「" + b.name + "」（" + b.marks.length + "枚）";
+    bs.appendChild(o);
+  });
+  bs.value = cur;
+}
+$("book-select").addEventListener("change", function(){
+  BK.setActive(WB, this.value);
+  saveWB(); pos = 0; flipped = false; buildQueue(); render();
+  wbToast("単語帳「" + BK.activeBook(WB).name + "」に切り替えました（" + WB.marks.length + "枚）");
+});
 /* セット選択 */
 var sel = $("set-select");
 DATA.sets.forEach(function(s){
@@ -1175,6 +1199,7 @@ $("import-btn").addEventListener("click", function(){
     if (obj && obj.wb) { WB = Object.assign(freshWB(), obj.wb); if (obj.shared) SH.restore(obj.shared); }
     else if (obj && Array.isArray(obj.marks)) { WB = Object.assign(freshWB(), obj); }
     else { msg("読み込めませんでした"); return; }
+    BK.migrate(WB); /* 旧あいことば（単語帳1つ）も「メイン」として読める */
     saveWB(); pos = 0; flipped = false; buildQueue(); render();
     msg("読み込みました");
   } catch(e){ msg("読み込めませんでした"); }
