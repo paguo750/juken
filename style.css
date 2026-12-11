@@ -194,3 +194,39 @@ body.has-switchbar{padding-bottom:148px}
 .hb-nav a.nav-push,.hb-nav a.nav-main,.site-header .site-nav a.nav-push,.site-header .site-nav a.nav-main{background:var(--hb-accent);color:#fff}
 @media (min-width:728px){.hb-row1{height:56px}.hb-brand,.site-header .brand{min-height:56px}.hb-brand small,.site-header .brand small{display:inline}.hb-nav,.site-header .site-nav{mask-image:none;-webkit-mask-image:none}}
 @media (prefers-color-scheme:dark){.hb--juken,.site-header{--hb-bg:#1a242e;--hb-ink:#e8f1f7;--hb-ink-soft:#a7bccb;--hb-line:#1d7fb8;--hb-accent:#5fb3e0;--hb-pill-bg:#24384a;--hb-pill-ink:#e8f1f7;}}
+
+/* top 4pillars 20261211（目玉=単語カード・ゲーム最優先） */
+.hero-4p{padding:28px 0 4px}
+.hero-copy{font-size:2.15rem;line-height:1.3;font-weight:900;color:#123c57;margin:4px 0 10px;letter-spacing:.01em}
+.hero-lead{color:#33475a;margin:0 0 20px;max-width:640px}
+.pillar-main{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0 0 14px}
+.pillar-card{display:flex;flex-direction:column;gap:8px;text-decoration:none;border-radius:20px;padding:22px 20px;border:3px solid #155e86}
+.pillar-wb{background:linear-gradient(150deg,#1d7fb8,#155e86);color:#ffffff}
+.pillar-game{background:#fff7e0;color:#5c430a;border-color:#e3b341}
+.pillar-num{align-self:flex-start;font-size:.72rem;font-weight:900;letter-spacing:.14em;border-radius:999px;padding:2px 12px;background:#ffffff;color:#155e86}
+.pillar-game .pillar-num{background:#e3b341;color:#3d2c04}
+.pillar-title{font-size:1.55rem;font-weight:900;line-height:1.3}
+.pillar-desc{font-size:.95rem;line-height:1.7;flex:1}
+.pillar-cta{align-self:flex-start;font-weight:900;border-radius:999px;padding:10px 20px;background:#ffffff;color:#155e86}
+.pillar-game .pillar-cta{background:#155e86;color:#ffffff}
+.pillar-sub{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pillar-mini{display:block;text-decoration:none;background:#ffffff;color:#1c2b36;border:2px solid #cfdde8;border-radius:16px;padding:16px 18px}
+.pillar-mini-title{display:block;font-size:1.12rem;font-weight:900;color:#155e86;margin-bottom:4px}
+.pillar-mini-desc{display:block;font-size:.9rem;line-height:1.65;color:#5a6b78}
+@media (max-width:640px){
+  .hero-4p{padding-top:18px}
+  .hero-copy{font-size:1.85rem}
+  .pillar-main{grid-template-columns:1fr;gap:12px}
+  .pillar-card{padding:20px 18px}
+  .pillar-title{font-size:1.45rem}
+  .pillar-sub{grid-template-columns:1fr;gap:10px}
+}
+@media (prefers-color-scheme:dark){
+  .hero-copy{color:#e8f1f7}
+  .hero-lead{color:#c3d4e2}
+  .pillar-wb{background:linear-gradient(150deg,#155e86,#0f4666);color:#ffffff;border-color:#4db2e8}
+  .pillar-game{background:#2a2415;color:#f5d98a;border-color:#e3b341}
+  .pillar-mini{background:#1a242e;color:#e8f1f7;border-color:#33506a}
+  .pillar-mini-title{color:#8fd0f5}
+  .pillar-mini-desc{color:#a7bccb}
+}
