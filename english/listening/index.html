@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>英語リスニング練習｜聞いて4択で答える全24問｜ぱぐおと受験</title>
+<meta name="description" content="英文を聞いて内容・数字・人物の意図・会話の結論を4択で判断する、無料・登録不要の英語リスニング練習。全24問の自作問題で、解答後にスクリプト・和訳・解説を確認できます。単語カード30,000枚以上のぱぐおと受験。">
+<link rel="stylesheet" href="/style.css?v=20261211a">
+<meta name="theme-color" content="#155e86">
+<link rel="canonical" href="https://juken.pug-o.jp/english/listening/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ぱぐおと受験">
+<meta property="og:title" content="英語リスニング練習｜聞いて4択で答える全24問｜ぱぐおと受験">
+<meta property="og:description" content="英文を聞いて内容・数字・意図・結論を4択で判断する無料リスニング練習。解答後にスクリプトと解説を確認できます。">
+<meta property="og:url" content="https://juken.pug-o.jp/english/listening/">
+<meta property="og:image" content="https://juken.pug-o.jp/images/ogp.png?v=20261211d">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ぱぐおと受験">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://juken.pug-o.jp/images/ogp.png?v=20261211d">
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://juken.pug-o.jp/"},{"@type":"ListItem","position":2,"name":"単語カード","item":"https://juken.pug-o.jp/wordbook/"},{"@type":"ListItem","position":3,"name":"英語リスニング練習","item":"https://juken.pug-o.jp/english/listening/"}]}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-669BYPTSKL');
+</script>
+<style>
+.ls-score{position:sticky;top:8px;z-index:40;background:#155e86;color:#ffffff;border-radius:14px;padding:12px 16px;margin:14px 0;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;box-shadow:0 4px 16px rgba(21,94,134,.28)}
+.ls-score b{font-size:1.15rem}
+.ls-score .ls-sub{font-size:.82rem;color:#d6ecfa}
+.ls-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}
+.ls-controls label{font-size:.92rem}
+.ls-controls select{font-size:1rem;padding:8px;border-radius:10px;border:1px solid var(--border);background:var(--surface);color:var(--ink)}
+.ls-reset{margin-left:auto;padding:8px 16px;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--muted);cursor:pointer;font-size:.9rem}
+.ls-q{background:var(--surface);color:var(--ink);border:1px solid var(--border);border-radius:16px;padding:18px 16px;margin:16px 0}
+.ls-q h3{margin:0 0 4px;font-size:1.05rem}
+.ls-type{display:inline-block;background:#155e86;color:#ffffff;font-size:.72rem;font-weight:700;border-radius:999px;padding:2px 10px;vertical-align:middle;margin-left:6px}
+.ls-playrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}
+.ls-play{background:#1d7fb8;color:#ffffff;border:none;border-radius:999px;padding:12px 26px;font-size:1.05rem;font-weight:800;cursor:pointer}
+.ls-play:disabled{opacity:.55;cursor:default}
+.ls-stop{padding:10px 18px;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--ink);cursor:pointer}
+.ls-plays{font-size:.88rem;color:var(--muted)}
+.ls-plays.over{color:#b3541e;font-weight:700}
+.ls-ask{font-weight:700;margin:8px 0}
+.ls-choices{display:grid;gap:10px;margin:10px 0}
+.ls-choice{text-align:left;padding:13px 16px;border-radius:12px;border:2px solid var(--border);background:var(--surface);color:var(--ink);font-size:1rem;line-height:1.6;cursor:pointer;width:100%}
+.ls-choice .ls-mark{font-weight:800;margin-right:8px;color:var(--accent-deep)}
+.ls-choice.correct{border-color:#2e7d4f;background:#e6f4ec;color:#173d28}
+.ls-choice.correct .ls-mark{color:#2e7d4f}
+.ls-choice.wrong{border-color:#c0392b;background:#fdeeec;color:#5c1a12}
+.ls-choice.wrong .ls-mark{color:#c0392b}
+.ls-choice:disabled{cursor:default;opacity:.92}
+.ls-fb{font-weight:800;margin:10px 0 4px}
+.ls-fb.ok{color:#2e7d4f}.ls-fb.ng{color:#c0392b}
+.ls-reveal{border-top:1px dashed var(--border);margin-top:12px;padding-top:12px}
+.ls-script{background:#fdf6e3;color:#1c2b36;border-left:4px solid #d9a441;border-radius:6px;padding:12px 16px;margin:10px 0;line-height:1.9}
+.ls-script .ls-who{font-weight:800;color:#155e86}
+.ls-script .ls-ja{display:block;color:#5a6570;font-size:.92rem}
+.ls-exp{line-height:1.9}
+.ls-fallback{font-size:.9rem;color:var(--muted)}
+.ls-fallback button{padding:8px 16px;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--ink);cursor:pointer}
+@media (prefers-color-scheme:dark){
+  .ls-choice.correct{background:#17301f;color:#d8f0e2;border-color:#3f9e68}
+  .ls-choice.correct .ls-mark{color:#7fd6a4}
+  .ls-choice.wrong{background:#3a1d18;color:#f6d9d3;border-color:#d06a5a}
+  .ls-choice.wrong .ls-mark{color:#f0a294}
+  .ls-fb.ok{color:#7fd6a4}.ls-fb.ng{color:#f0a294}
+  .ls-script{background:#2c2a1c;color:#f2ead2}
+  .ls-script .ls-who{color:#8fd0f5}
+  .ls-script .ls-ja{color:#c9bfa4}
+  .ls-plays.over{color:#f0b27a}
+}
+</style>
+</head>
+<body>
+<header class="hb hb--juken">
+<div class="hb-row1"><a class="hb-brand" href="/">ぱぐおと受験<small>大学入学への総合教材</small></a><a class="hb-search" href="/university/" aria-label="探す">🔍</a></div>
+<nav class="hb-nav" aria-label="サイト内メニュー"><a class="nav-main" href="/wordbook/">📚 単語カード</a>
+      <a class="nav-main" href="/game/">🌱 相棒育成</a>
+      <a href="/guide/">大学入学手引き</a>
+      <a href="/university/daigaku/">大学紹介</a></nav>
+</header>
+<div class="wrap">
+  <p class="crumbs"><a href="/">トップ</a> ＞ <a href="/wordbook/">単語カード</a> ＞ 英語リスニング練習</p>
+  <section class="hub-head">
+    <p class="hub-eyebrow">英語｜リスニング</p>
+    <h1>英語リスニング練習（全24問）</h1>
+    <p class="lead">英文を聞いて、内容・数字・人物の意図・会話の結論を4択で判断する練習です。問題はすべて自作で、解答するとスクリプト（英文）・和訳・解説が開きます。無料・登録不要で、記録はこの端末のブラウザにだけ保存されます。</p>
+  </section>
+
+  <div class="note">
+    <p style="margin:0 0 6px"><strong>使い方</strong>：「▶ 音声を聞く」を押して英文を聞き、4択から1つ選んでください。本番を想定するなら再生は<strong>2回まで</strong>がおすすめです（練習用なので、このページでは回数を制限していません。3回目からは回数表示の色が変わります）。</p>
+    <p style="margin:0"><strong>音声が使えない環境の方へ</strong>：各問題の「音声が使えない場合はこちら」からスクリプトを開いて読んで解くこともできます。ただし先にスクリプトを読むとリスニングの練習にはならないので、音声が出る環境では、まず聞いてから答える形で使ってください。音声は端末の読み上げ機能（英語・米国）を使うため、声質や速さは端末によって異なります。</p>
+  </div>
+
+  <div class="ls-score" aria-live="polite">
+    <span>正答率 <b id="ls-rate">—</b></span>
+    <span id="ls-count">解答 0 / 24 問</span>
+    <span class="ls-sub" id="ls-breakdown"></span>
+  </div>
+  <div class="ls-controls">
+    <label>読み上げの速さ
+      <select id="ls-rate-sel">
+        <option value="0.85">ゆっくり（0.85倍）</option>
+        <option value="1" selected>標準（1.0倍）</option>
+        <option value="1.1">少し速め（1.1倍）</option>
+      </select>
+    </label>
+    <button type="button" class="ls-reset" id="ls-reset">記録をリセット</button>
+  </div>
+  <p class="ls-fallback" id="ls-noaudio" hidden>この端末では音声読み上げが使えないようです。各問題の「音声が使えない場合はこちら」からスクリプトを開いて練習してください（先読みになるため、聞き取りの練習効果は下がります）。</p>
+
+  <div id="ls-list"></div>
+
+  <h2>聞き取りのコツ（この教材の4つの型）</h2>
+  <ul class="set-list">
+    <li><strong>内容</strong>：色・場所・時刻などの具体情報を拾います。アナウンス問題では「何が・どこで・いつ」をメモするのが基本です。</li>
+    <li><strong>数字</strong>：数字が出たら「何の数字か」をセットでメモします。もとの予定と変更後、招待した人数と来る人数など、2つ以上の数字が出る問題が狙われます。</li>
+    <li><strong>意図</strong>：Why don't we 〜?（提案）、Could you 〜?（依頼）、give me a hand（手伝って）など、決まり文句の形で意図が決まることが多いです。</li>
+    <li><strong>結論</strong>：最初の案が却下されて別の案に決まる流れが定番です。却下の理由と、最後に合意した内容を聞き取ります。</li>
+  </ul>
+  <p>聞き取れなかった単語は、<a href="/wordbook/">⭐︎自作単語帳</a>の英単語カードで確認して、自分の単語帳に集めて繰り返すのがおすすめです。単語カードは全科目あわせて30,000枚以上を無料で公開しています。</p>
+
+  <h2>よくある質問</h2>
+  <dl class="faq-box">
+    <dt>音声は何回まで聞けますか？</dt>
+    <dd>練習用なので回数は制限していません。ただし本番を想定するなら2回までで答える練習がおすすめです。再生回数は問題ごとに表示され、3回目からは色が変わります。</dd>
+    <dt>問題は過去問ですか？</dt>
+    <dd>いいえ。すべてこのサイト用に作った自作の英文です。形式は、内容・数字・意図・結論を4択で判断する形にしています。</dd>
+    <dt>記録はどこに保存されますか？</dt>
+    <dd>お使いのブラウザの中だけに保存されます（サーバーには送られません）。「記録をリセット」でいつでも消せます。</dd>
+    <dt>音が出ません。</dt>
+    <dd>端末の音量と、ブラウザの音声読み上げ機能が有効かをご確認ください。使えない環境では、各問題の「音声が使えない場合はこちら」からスクリプトを開いて読んで解くこともできます。</dd>
+  </dl>
+
+  <h2>あわせて学ぶ</h2>
+  <ul class="set-list">
+    <li><a href="/wordbook/">⭐︎自作単語帳（単語カード30,000枚以上）</a></li>
+    <li><a href="/english/words/">英単語カード（レベル別）</a></li>
+    <li><a href="/">ぱぐおと受験トップ</a></li>
+  </ul>
+  <p class="sources">最終更新：2026年12月12日｜問題は自作です。学習効果を保証するものではありません。</p>
+</div>
+
+<div class="pug-ad-slot" style="margin:36px auto 8px;max-width:100%;text-align:center;clear:both">
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<ins class="adsbygoogle" style="display:block;min-height:90px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1102436788" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+
+<section class="main-duo" aria-label="メインの二つ">
+  <p class="duo-label">メインはこの二つ｜⭐︎自作単語帳＆共テ満点への道</p>
+  <div class="main-duo-grid">
+    <a class="duo-wb" href="/wordbook/">📚 ⭐︎自作単語帳<small>単語カードで勉強してコインを貯める</small></a>
+    <a class="duo-game" href="/game/">🌱 共テ満点への道<small>学生を育てて本番一発勝負に挑む</small></a>
+  </div>
+  <p class="duo-note">勉強してコインを貯め、相棒の学生を育てる。この二つを行き来するのがこのサイトの中心です。</p>
+</section>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p>ぱぐおと受験｜大学入学への総合教材</p>
+    <p>© 2026 ぱぐお（ぱぐのしっぽ）</p>
+  <nav class="footer-nav" aria-label="フッターメニュー"><a href="/about/">ぱぐおと受験について</a><a href="/privacy/">プライバシーポリシー</a><a href="/contact/">お問い合わせ</a></nav></div>
+</footer>
+<script>
+var LS_KEY = 'paguo-juken-listening-v1';
+var QUESTIONS = [{"type": "数字", "title": "電車の時刻変更", "lines": [["", "Attention, passengers. The train for Lake Town, originally scheduled to leave at nine fifteen, will now depart at nine forty because of strong winds.", "乗客の皆さまへお知らせします。9時15分発予定だったレイクタウン行きの列車は、強風のため9時40分発に変更されます。"], ["", "We are sorry for the delay. The next local train will still leave from platform three at nine twenty.", "遅延をお詫びします。次の各駅停車は予定どおり3番線から9時20分に発車します。"]], "q": "レイクタウン行きの列車は何時に出発しますか。", "choices": ["9時15分", "9時40分", "9時20分", "10時15分"], "answer": 1, "exp": "最初に出る nine fifteen は「もとの予定」、will now depart at nine forty が変更後の時刻です。9時20分は別の各駅停車の時刻なので、数字が出たら「何の数字か」をセットでメモするのがコツです。"}, {"type": "内容", "title": "図書館からのお知らせ", "lines": [["", "Good morning, students. The school library will close early this Friday for cleaning.", "おはようございます。学校図書館は清掃のため、今週金曜日は早く閉館します。"], ["", "It will be open until four o'clock instead of six. Please return any books you borrowed last week by Thursday.", "通常の6時ではなく4時まで開館します。先週借りた本は木曜日までに返却してください。"]], "q": "お知らせの内容として正しいものはどれですか。", "choices": ["金曜日は図書館が4時に閉まる", "金曜日は図書館が終日休館する", "本の返却期限は金曜日である", "図書館は金曜日だけ6時まで開く"], "answer": 0, "exp": "close early（早く閉まる）と until four o'clock instead of six（6時ではなく4時まで）が根拠です。返却は by Thursday（木曜日まで）で、金曜日ではありません。"}, {"type": "意図", "title": "シャツの交換", "lines": [["Man", "Excuse me. I bought this shirt yesterday, but it's a little too small for me.", "すみません。昨日このシャツを買ったのですが、私には少し小さいんです。"], ["Woman", "Do you have the receipt with you?", "レシートはお持ちですか。"], ["Man", "Yes, here it is. Could I exchange it for a medium size?", "はい、こちらです。Mサイズに交換できますか。"], ["Woman", "Of course. Let me check if we have one in stock.", "もちろんです。在庫があるか確認しますね。"]], "q": "男性が店員に頼んでいることは何ですか。", "choices": ["シャツを返品して返金してもらうこと", "別の色のシャツを取り寄せること", "シャツの値段を下げてもらうこと", "シャツを大きいサイズに交換すること"], "answer": 3, "exp": "exchange it for a medium size（Mサイズに交換する）が依頼の中心です。返金（refund）とは言っていません。too small という理由から結論を先に予想できると聞き取りやすくなります。"}, {"type": "結論", "title": "待ち合わせ場所", "lines": [["Woman", "Shall we meet at the station at ten tomorrow?", "明日10時に駅で待ち合わせしない？"], ["Man", "The station will be crowded because of the festival. How about the park near your house?", "お祭りで駅は混むよ。君の家の近くの公園はどう？"], ["Woman", "Good idea. Then we can walk to the festival together.", "いいね。じゃあ一緒に歩いてお祭りに行けるね。"], ["Man", "Great. See you at the park at ten.", "よし。10時に公園でね。"]], "q": "二人は最終的にどこで待ち合わせますか。", "choices": ["駅", "お祭りの会場", "女性の家の近くの公園", "女性の家"], "answer": 2, "exp": "最初の提案（駅）は混雑を理由に退けられ、How about the park...? が採用されました。会話問題は「最初の案」ではなく「最後に合意した案」を選ぶのが鉄則です。"}, {"type": "数字", "title": "セールの値段", "lines": [["Woman", "This jacket is nice. How much is it?", "このジャケットいいね。いくら？"], ["Man", "It was eighty dollars, but today everything is twenty-five percent off.", "80ドルだったけど、今日は全品25％引きだよ。"], ["Woman", "Then it's sixty dollars. That's within my budget.", "じゃあ60ドルね。予算内だわ。"]], "q": "ジャケットの今日の値段はいくらですか。", "choices": ["25ドル", "60ドル", "55ドル", "80ドル"], "answer": 1, "exp": "80ドルの25％引きは 80×0.75＝60ドル。女性も Then it's sixty dollars と確認しています。percent off は「〜％引き」で、残りが何％になるかを計算します。"}, {"type": "内容", "title": "天気予報", "lines": [["", "Here is the weather forecast for tomorrow. It will be sunny in the morning, but clouds will increase in the afternoon.", "明日の天気予報です。午前中は晴れますが、午後は雲が増えるでしょう。"], ["", "Rain is expected in the evening, so please take an umbrella if you go out after six.", "夕方には雨が予想されますので、6時以降外出する方は傘をお持ちください。"]], "q": "明日の天気として正しいものはどれですか。", "choices": ["夕方に雨が降る見込みである", "午前中から雨が降る", "一日中晴れる", "午後から晴れてくる"], "answer": 0, "exp": "時間の流れ（朝＝晴れ→午後＝雲→夕方＝雨）を追う問題です。Rain is expected in the evening が決め手で、expected は「予想される」という意味です。"}, {"type": "意図", "title": "予定の変更のお願い", "lines": [["Woman", "I'm really sorry, but something urgent has come up at work.", "本当にごめんなさい。仕事で急な用事が入ってしまって。"], ["Man", "Oh, so you can't come to dinner tonight?", "え、今夜の夕食に来られないの？"], ["Woman", "I'm afraid not. Could we move it to Saturday instead?", "残念ながら無理なの。代わりに土曜日に変更できないかな。"], ["Man", "Sure, Saturday works for me too.", "いいよ、土曜日でも大丈夫。"]], "q": "女性が男性に伝えたいことは何ですか。", "choices": ["土曜日は都合が悪い", "仕事を辞めることにした", "夕食の場所を変えたい", "今夜の夕食を土曜日に変更したい"], "answer": 3, "exp": "something urgent has come up（急用ができた）→ Could we move it to Saturday instead?（土曜日に移せないか）という流れです。move は「（予定を）移す」意味でも使われます。"}, {"type": "結論", "title": "誕生日プレゼント", "lines": [["Man", "What should we buy for Emma's birthday? A book or a scarf?", "エマの誕生日に何を買おうか。本かマフラーか。"], ["Woman", "She already has many books. But she said her scarf is getting old.", "彼女はもう本をたくさん持っているよ。でもマフラーが古くなってきたって言ってた。"], ["Man", "Then let's get her a new scarf. The blue one would suit her.", "じゃあ新しいマフラーを買おう。青いのが似合うと思う。"], ["Woman", "Agreed. Let's buy the blue scarf.", "賛成。青いマフラーを買おう。"]], "q": "二人は何を買うことにしましたか。", "choices": ["本", "古いマフラー", "青いマフラー", "何も買わない"], "answer": 2, "exp": "本は「すでにたくさん持っている」ため却下され、マフラーに決まりました。already has many books のような却下理由を聞き取ることが、選択肢を消す手がかりになります。"}, {"type": "数字", "title": "パーティーの人数", "lines": [["Woman", "How many people are coming to the party on Sunday?", "日曜日のパーティーには何人来るの？"], ["Man", "I invited twelve people, but three of them said they can't make it.", "12人招待したけど、3人が来られないって言ってた。"], ["Woman", "So nine guests, plus the two of us. We need chairs for eleven.", "じゃあお客さんが9人で、私たち2人を入れて11人分の椅子がいるね。"]], "q": "パーティーに必要な椅子は何脚ですか。", "choices": ["9脚", "11脚", "12脚", "15脚"], "answer": 1, "exp": "12−3＝9人の客＋自分たち2人＝11人です。can't make it は「都合がつかず参加できない」という決まり文句で、数字問題でよく使われます。"}, {"type": "内容", "title": "講演のテーマ", "lines": [["", "Welcome to today's lecture. Many people think deserts are empty places with almost no life.", "本日の講演へようこそ。多くの人は、砂漠はほとんど生命のない空っぽの場所だと思っています。"], ["", "In fact, however, a surprising number of plants and animals have adapted to the dry environment.", "しかし実際には、驚くほど多くの植物や動物が乾燥した環境に適応しています。"], ["", "Today we will look at how they survive with very little water.", "今日は、彼らがごくわずかな水でどう生き延びるかを見ていきます。"]], "q": "講演のテーマとして最も適切なものはどれですか。", "choices": ["砂漠の生き物が少ない水で生き延びる仕組み", "砂漠には生命が存在しないこと", "砂漠で農業を行う方法", "動物園で動物を育てる方法"], "answer": 0, "exp": "In fact, however（しかし実際には）で一般的なイメージを否定し、how they survive with very little water が本題です。講演・説明文では however の後ろに主張が来ることが多いです。"}, {"type": "意図", "title": "休憩の提案", "lines": [["Man", "We've been studying for three hours without a break.", "休憩なしで3時間勉強しているね。"], ["Woman", "My eyes are getting tired. Why don't we take a walk outside?", "目が疲れてきた。外を散歩しない？"], ["Man", "That sounds good. Fresh air will help us concentrate again.", "いいね。新鮮な空気でまた集中できそうだ。"]], "q": "女性の発言の意図として最も適切なものはどれですか。", "choices": ["勉強をやめて帰宅しようと提案している", "目医者に行こうと提案している", "外で勉強しようと提案している", "散歩して休憩しようと提案している"], "answer": 3, "exp": "Why don't we 〜? は「〜しませんか」という提案の形です。take a walk（散歩する）が提案内容で、勉強を終える話ではありません。"}, {"type": "結論", "title": "映画と夕食の順番", "lines": [["Woman", "The movie starts at seven, and it takes about two hours.", "映画は7時に始まって、約2時間かかるよ。"], ["Man", "If we eat dinner after the movie, it will be after nine. That's a bit late.", "映画の後に夕食だと9時過ぎになるね。少し遅いかな。"], ["Woman", "Then let's have an early dinner at five thirty, and go to the movie after that.", "じゃあ5時半に早めの夕食にして、その後映画に行こう。"], ["Man", "Perfect. I'll book a table for five thirty.", "完璧。5時半に席を予約するね。"]], "q": "二人の予定として正しいものはどれですか。", "choices": ["映画の後に夕食を食べる", "7時に夕食を食べる", "5時半に夕食を食べ、その後映画を見る", "夕食を食べずに映画を見る"], "answer": 2, "exp": "映画後だと遅い（a bit late）ため、early dinner at five thirty が結論です。時刻と順番を両方確認する問題では、メモに時系列を書くと迷いません。"}, {"type": "数字", "title": "会議の長さ", "lines": [["Man", "What time did the meeting start this morning?", "今朝の会議は何時に始まったの？"], ["Woman", "It started at ten thirty and finished at twelve fifteen.", "10時30分に始まって、12時15分に終わったよ。"], ["Man", "That was longer than I expected.", "思ったより長かったね。"]], "q": "会議はどれくらいの時間行われましたか。", "choices": ["1時間15分", "1時間45分", "1時間30分", "2時間15分"], "answer": 1, "exp": "10:30から12:15までは1時間45分です。時刻の差を聞く問題は、開始と終了の両方をメモしてから計算します。"}, {"type": "内容", "title": "落とし物のアナウンス", "lines": [["", "May I have your attention, please? A black umbrella was found in the cafeteria this afternoon.", "お知らせします。本日午後、食堂で黒い傘が見つかりました。"], ["", "It has a wooden handle and a small silver star on it.", "木製の持ち手で、小さな銀色の星が付いています。"], ["", "If it is yours, please come to the information desk on the first floor.", "お心当たりの方は、1階の案内デスクまでお越しください。"]], "q": "見つかった傘の特徴として正しいものはどれですか。", "choices": ["黒くて木製の持ち手である", "赤くて星が付いている", "食堂ではなく教室で見つかった", "案内デスクで売られている"], "answer": 0, "exp": "black umbrella／wooden handle／silver star の3点が特徴です。色・形・場所など、形容詞を拾うのが内容問題の基本です。"}, {"type": "意図", "title": "疲れを伝える言い方", "lines": [["Woman", "You look pale. Are you feeling all right?", "顔色が悪いよ。大丈夫？"], ["Man", "I didn't sleep well last night, and I have a slight headache.", "昨夜よく眠れなくて、少し頭が痛いんだ。"], ["Woman", "You should go home early and rest today.", "今日は早く帰って休んだほうがいいよ。"], ["Man", "Maybe you're right. I'll finish this report and leave.", "そうだね。この報告書を終えたら帰るよ。"]], "q": "男性の状態として最も適切なものはどれですか。", "choices": ["女性の体調を心配している", "報告書を書き終えて元気である", "早く帰りたくないと考えている", "眠れず、頭痛がして体調が悪い"], "answer": 3, "exp": "didn't sleep well と a slight headache が根拠です。slight は「わずかな、軽い」。体調表現（headache, fever, tired など）は頻出です。"}, {"type": "結論", "title": "部活の曜日の変更", "lines": [["Man", "Our soccer practice is on Wednesdays, right?", "サッカーの練習は水曜日だよね？"], ["Woman", "It was, but the gym is not available on Wednesdays this month.", "そうだったけど、今月は水曜日に体育館が使えないの。"], ["Man", "So when do we practice instead?", "じゃあ代わりにいつ練習するの？"], ["Woman", "The coach decided to move practice to Fridays, at the same time.", "コーチが、同じ時刻で金曜日に移すことに決めたよ。"]], "q": "今月のサッカーの練習はいつ行われますか。", "choices": ["水曜日の同じ時刻", "金曜日の別の時刻", "金曜日の同じ時刻", "今月は行われない"], "answer": 2, "exp": "It was（以前はそうだった）で過去の話だと分かり、move practice to Fridays が現在の決定です。時制の変化が結論問題の合図になります。"}, {"type": "数字", "title": "残りのクッキー", "lines": [["Woman", "I baked twenty-four cookies for the school festival.", "学園祭のためにクッキーを24枚焼いたよ。"], ["Man", "We sold fifteen in the morning, and six more in the afternoon.", "午前中に15枚、午後にさらに6枚売れたね。"], ["Woman", "Then we have only three left. Let's take them home.", "じゃあ残りは3枚だけ。家に持って帰ろう。"]], "q": "クッキーは何枚残っていますか。", "choices": ["6枚", "3枚", "9枚", "15枚"], "answer": 1, "exp": "24−15−6＝3枚です。sold（売れた）分を引いていく計算で、女性の only three left でも確認できます。"}, {"type": "内容", "title": "料理の手順", "lines": [["", "First, wash the vegetables and cut them into small pieces.", "まず野菜を洗って、小さく切ります。"], ["", "Next, heat some oil in a pan and cook the vegetables for five minutes.", "次にフライパンで油を熱し、野菜を5分炒めます。"], ["", "Finally, add the sauce and mix everything together before serving.", "最後にソースを加えて全体を混ぜてから盛り付けます。"]], "q": "手順の順番として正しいものはどれですか。", "choices": ["野菜を切る→炒める→ソースを加える", "ソースを加える→野菜を切る→炒める", "炒める→野菜を洗う→ソースを加える", "野菜を洗う→ソースを加える→切る"], "answer": 0, "exp": "First／Next／Finally が順番の標識です。手順・説明文ではこのような順序の言葉を聞き取るだけで大半が解けます。"}, {"type": "意図", "title": "手伝いのお願い", "lines": [["Woman", "These boxes are heavier than I thought.", "この箱、思ったより重いわ。"], ["Man", "Where do you need to take them?", "どこへ運ぶ必要があるの？"], ["Woman", "To the classroom on the third floor. I wonder if you could give me a hand.", "3階の教室へ。手伝ってもらえないかな。"], ["Man", "Of course. I'll carry the bigger one.", "もちろん。大きいほうを持つよ。"]], "q": "女性が男性に頼んでいることは何ですか。", "choices": ["箱を買ってくること", "箱の中身を確認すること", "教室の場所を教えること", "箱を3階の教室へ運ぶ手伝い"], "answer": 3, "exp": "give me a hand は「手伝って」という決まり文句です。I wonder if you could 〜 は丁寧な依頼の形で、意図問題でよく出ます。"}, {"type": "結論", "title": "旅行の交通手段", "lines": [["Man", "Shall we drive to the lake this weekend?", "今週末、車で湖に行かない？"], ["Woman", "The roads will be very crowded, and parking there is expensive.", "道路はとても混むし、向こうの駐車場は高いよ。"], ["Man", "You're right. The train is faster, and the station is close to the lake.", "確かに。電車のほうが速いし、駅は湖に近いね。"], ["Woman", "Let's take the nine o'clock train, then.", "じゃあ9時の電車にしよう。"]], "q": "二人は湖へどうやって行くことにしましたか。", "choices": ["車で9時に出発する", "歩いて行く", "9時の電車に乗る", "旅行を取りやめる"], "answer": 2, "exp": "車は混雑と駐車料金を理由に却下され、電車に決まりました。却下理由（crowded, expensive）を聞き取ると選択肢を消せます。"}, {"type": "数字", "title": "兄妹の年齢差", "lines": [["Woman", "How old is your brother now?", "お兄さんは今何歳？"], ["Man", "He turned twenty-five last month. He is six years older than me.", "先月25歳になったよ。僕より6歳年上なんだ。"], ["Woman", "So you are nineteen. I thought you were twenty.", "じゃあ19歳なのね。20歳だと思ってた。"]], "q": "男性は何歳ですか。", "choices": ["20歳", "19歳", "25歳", "31歳"], "answer": 1, "exp": "25−6＝19歳です。older than me（私より年上）の向きを取り違えないことがポイントです。"}, {"type": "内容", "title": "学校行事のお知らせ", "lines": [["", "The science fair will be held in the school gym next Saturday.", "科学展は来週土曜日に学校の体育館で開かれます。"], ["", "Students who want to join should submit their projects by Wednesday.", "参加したい生徒は、水曜日までに作品を提出してください。"], ["", "Parents are also welcome to come and see the projects on the day.", "当日は保護者の皆さまも作品をご覧いただけます。"]], "q": "お知らせの内容として正しいものはどれですか。", "choices": ["作品の提出期限は水曜日である", "科学展は水曜日に開かれる", "保護者は参加できない", "科学展は教室で開かれる"], "answer": 0, "exp": "開催日（next Saturday）と提出期限（by Wednesday）を区別する問題です。日付が2つ出たら、それぞれ何の日かをメモしましょう。"}, {"type": "意図", "title": "オンライン授業への意見", "lines": [["Man", "What do you think of online classes?", "オンライン授業についてどう思う？"], ["Woman", "They are convenient because I can study at home.", "家で勉強できるから便利だと思う。"], ["Woman", "But I sometimes find it hard to concentrate without my classmates around.", "でも、クラスメイトが周りにいないと集中しにくいこともあるの。"], ["Man", "I feel the same way. I prefer studying with others.", "同感だよ。僕はみんなと勉強するほうが好きだな。"]], "q": "女性の意見として最も適切なものはどれですか。", "choices": ["クラスメイトと勉強するのは嫌いである", "オンライン授業には良い点がまったくない", "家ではまったく勉強できない", "オンライン授業は便利だが、集中しにくいこともある"], "answer": 3, "exp": "convenient（便利）という肯定の後に But で弱点が述べられています。意見問題では But の前後両方を拾い、片方だけの選択肢を避けます。"}, {"type": "結論", "title": "引っ越しの決定", "lines": [["Woman", "I found two apartments. One is cheap but far from the station.", "アパートを2つ見つけたよ。1つは安いけど駅から遠いの。"], ["Man", "And the other one?", "もう1つは？"], ["Woman", "It costs a little more, but it's only five minutes from the station and has a sunny balcony.", "少し高いけど、駅から5分で、日当たりのよいバルコニーがあるの。"], ["Man", "For daily life, the second one sounds much better.", "毎日の生活には、2つ目のほうがずっと良さそうだね。"], ["Woman", "I agree. I'll call the agent about the second apartment tomorrow.", "賛成。明日、不動産屋に2つ目のアパートについて電話するね。"]], "q": "女性はどちらのアパートを選ぶことにしましたか。", "choices": ["安くて駅から遠いアパート", "駅の近くで一番安いアパート", "駅から5分でバルコニーのあるアパート", "どちらも選ばず探し続ける"], "answer": 2, "exp": "2つの候補を比較し、the second one（2つ目）が選ばれました。比較問題では one／the other／the second の指す対象を追うことが大切です。"}];
+var state = { answers: {} };
+try {
+  var saved = JSON.parse(localStorage.getItem(LS_KEY) || 'null');
+  if (saved && saved.answers) state = saved;
+} catch (e) {}
+function save() {
+  try { localStorage.setItem(LS_KEY, JSON.stringify(state)); } catch (e) {}
+}
+function esc(s) {
+  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+var hasAudio = ('speechSynthesis' in window) && ('SpeechSynthesisUtterance' in window);
+if (!hasAudio) document.getElementById('ls-noaudio').hidden = false;
+var enVoice = null;
+function pickVoice() {
+  if (!hasAudio) return;
+  var vs = window.speechSynthesis.getVoices() || [];
+  enVoice = null;
+  for (var i = 0; i < vs.length; i++) {
+    if (vs[i].lang && vs[i].lang.replace('_', '-').toLowerCase() === 'en-us') { enVoice = vs[i]; break; }
+  }
+  if (!enVoice) {
+    for (var j = 0; j < vs.length; j++) {
+      if (vs[j].lang && vs[j].lang.toLowerCase().indexOf('en') === 0) { enVoice = vs[j]; break; }
+    }
+  }
+}
+if (hasAudio) {
+  pickVoice();
+  if (window.speechSynthesis.onvoiceschanged !== undefined) {
+    window.speechSynthesis.onvoiceschanged = pickVoice;
+  }
+}
+var playingIdx = -1;
+function stopAudio() {
+  if (hasAudio) window.speechSynthesis.cancel();
+  playingIdx = -1;
+  document.querySelectorAll('.ls-play').forEach(function (b) { b.disabled = false; b.textContent = '▶ 音声を聞く'; });
+}
+function playQuestion(idx) {
+  if (!hasAudio) return;
+  stopAudio();
+  var q = QUESTIONS[idx];
+  var rate = parseFloat(document.getElementById('ls-rate-sel').value) || 1;
+  var rec = state.answers[idx] || {};
+  rec.plays = (rec.plays || 0) + 1;
+  state.answers[idx] = rec;
+  save();
+  renderPlays(idx);
+  playingIdx = idx;
+  var btn = document.querySelector('.ls-play[data-q="' + idx + '"]');
+  if (btn) { btn.disabled = true; btn.textContent = '再生中…'; }
+  var speakers = {};
+  var pitchBase = [1.0, 0.82, 1.12];
+  q.lines.forEach(function (line, li) {
+    var u = new SpeechSynthesisUtterance(line[1]);
+    u.lang = 'en-US';
+    if (enVoice) u.voice = enVoice;
+    u.rate = rate;
+    var who = line[0] || '';
+    if (!(who in speakers)) speakers[who] = Object.keys(speakers).length;
+    u.pitch = pitchBase[speakers[who] % pitchBase.length];
+    if (li === q.lines.length - 1) {
+      u.onend = function () { if (playingIdx === idx) stopAudio(); };
+      u.onerror = function () { if (playingIdx === idx) stopAudio(); };
+    }
+    window.speechSynthesis.speak(u);
+  });
+}
+function renderPlays(idx) {
+  var el = document.getElementById('ls-plays-' + idx);
+  if (!el) return;
+  var n = (state.answers[idx] && state.answers[idx].plays) || 0;
+  el.textContent = '再生 ' + n + ' 回' + (n >= 3 ? '（本番想定の2回を超えています）' : '（本番想定は2回まで）');
+  el.className = 'ls-plays' + (n >= 3 ? ' over' : '');
+}
+function renderScore() {
+  var answered = 0, correct = 0;
+  var byType = {};
+  QUESTIONS.forEach(function (q, idx) {
+    var rec = state.answers[idx];
+    if (!byType[q.type]) byType[q.type] = [0, 0];
+    if (rec && typeof rec.choice === 'number') {
+      answered++;
+      byType[q.type][1]++;
+      if (rec.choice === q.answer) { correct++; byType[q.type][0]++; }
+    }
+  });
+  document.getElementById('ls-rate').textContent =
+    answered ? Math.round(correct / answered * 100) + '%（' + correct + '/' + answered + '問）' : '—';
+  document.getElementById('ls-count').textContent = '解答 ' + answered + ' / ' + QUESTIONS.length + ' 問';
+  var parts = [];
+  Object.keys(byType).forEach(function (t) {
+    if (byType[t][1]) parts.push(t + ' ' + byType[t][0] + '/' + byType[t][1]);
+  });
+  document.getElementById('ls-breakdown').textContent = parts.join('｜');
+}
+function reveal(idx) {
+  var q = QUESTIONS[idx];
+  var rec = state.answers[idx] || {};
+  var box = document.getElementById('ls-reveal-' + idx);
+  var ok = rec.choice === q.answer;
+  var html = '<p class="ls-fb ' + (ok ? 'ok' : 'ng') + '">' + (ok ? '○ 正解です' : '× 不正解です（正解は ' + 'ABCD'[q.answer] + '）') + '</p>';
+  html += '<div class="ls-script">';
+  q.lines.forEach(function (line) {
+    html += '<p style="margin:0 0 8px">' +
+      (line[0] ? '<span class="ls-who">' + esc(line[0]) + ':</span> ' : '') +
+      esc(line[1]) + '<span class="ls-ja">' + esc(line[2]) + '</span></p>';
+  });
+  html += '</div><p class="ls-exp"><strong>解説：</strong>' + esc(q.exp) + '</p>';
+  box.innerHTML = html;
+  box.hidden = false;
+  document.querySelectorAll('.ls-choice[data-q="' + idx + '"]').forEach(function (b) {
+    var c = parseInt(b.getAttribute('data-c'), 10);
+    b.disabled = true;
+    if (c === q.answer) b.classList.add('correct');
+    else if (c === rec.choice) b.classList.add('wrong');
+  });
+  var fb = document.getElementById('ls-fallback-' + idx);
+  if (fb) fb.hidden = true;
+}
+function build() {
+  var list = document.getElementById('ls-list');
+  var html = '';
+  QUESTIONS.forEach(function (q, idx) {
+    html += '<section class="ls-q" id="ls-q-' + idx + '">';
+    html += '<h3>第' + (idx + 1) + '問 ' + esc(q.title) + '<span class="ls-type">' + esc(q.type) + '</span></h3>';
+    html += '<div class="ls-playrow"><button type="button" class="ls-play" data-q="' + idx + '">▶ 音声を聞く</button>' +
+            '<button type="button" class="ls-stop" data-q="' + idx + '">停止</button>' +
+            '<span class="ls-plays" id="ls-plays-' + idx + '"></span></div>';
+    html += '<p class="ls-ask">' + esc(q.q) + '</p><div class="ls-choices">';
+    q.choices.forEach(function (c, ci) {
+      html += '<button type="button" class="ls-choice" data-q="' + idx + '" data-c="' + ci + '">' +
+              '<span class="ls-mark">' + 'ABCD'[ci] + '</span>' + esc(c) + '</button>';
+    });
+    html += '</div>';
+    html += '<p class="ls-fallback" id="ls-fallback-' + idx + '">音声が使えない場合はこちら（スクリプトを先に読むと聞き取りの練習にはなりません）：' +
+            '<button type="button" class="ls-show-script" data-q="' + idx + '">スクリプトを開いて解く</button></p>';
+    html += '<div class="ls-reveal" id="ls-reveal-' + idx + '" hidden></div>';
+    html += '</section>';
+  });
+  list.innerHTML = html;
+  document.querySelectorAll('.ls-play').forEach(function (b) {
+    b.addEventListener('click', function () { playQuestion(parseInt(b.getAttribute('data-q'), 10)); });
+  });
+  document.querySelectorAll('.ls-stop').forEach(function (b) {
+    b.addEventListener('click', stopAudio);
+  });
+  document.querySelectorAll('.ls-choice').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var idx = parseInt(b.getAttribute('data-q'), 10);
+      var rec = state.answers[idx] || {};
+      if (typeof rec.choice === 'number') return;
+      rec.choice = parseInt(b.getAttribute('data-c'), 10);
+      state.answers[idx] = rec;
+      save();
+      stopAudio();
+      reveal(idx);
+      renderScore();
+    });
+  });
+  document.querySelectorAll('.ls-show-script').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var idx = parseInt(b.getAttribute('data-q'), 10);
+      var q = QUESTIONS[idx];
+      var box = document.getElementById('ls-reveal-' + idx);
+      var html = '<div class="ls-script">';
+      q.lines.forEach(function (line) {
+        html += '<p style="margin:0 0 8px">' +
+          (line[0] ? '<span class="ls-who">' + esc(line[0]) + ':</span> ' : '') +
+          esc(line[1]) + '</p>';
+      });
+      html += '</div><p class="ls-fallback">読んでから4択を選んでください。解答後に和訳と解説が開きます。</p>';
+      box.innerHTML = html;
+      box.hidden = false;
+      b.disabled = true;
+    });
+  });
+  QUESTIONS.forEach(function (q, idx) {
+    renderPlays(idx);
+    var rec = state.answers[idx];
+    if (rec && typeof rec.choice === 'number') reveal(idx);
+  });
+  renderScore();
+}
+var resetArmed = false;
+document.getElementById('ls-reset').addEventListener('click', function () {
+  if (!resetArmed) {
+    resetArmed = true;
+    this.textContent = '本当にリセットする（もう一度押す）';
+    var btn = this;
+    setTimeout(function () { resetArmed = false; btn.textContent = '記録をリセット'; }, 4000);
+    return;
+  }
+  resetArmed = false;
+  this.textContent = '記録をリセット';
+  state = { answers: {} };
+  save();
+  stopAudio();
+  build();
+});
+build();
+</script>
+</body>
+</html>
