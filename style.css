@@ -203,8 +203,6 @@ body.has-switchbar{padding-bottom:148px}
 .pillar-card{display:flex;flex-direction:column;gap:8px;text-decoration:none;border-radius:20px;padding:22px 20px;border:3px solid #155e86}
 .pillar-wb{background:linear-gradient(150deg,#1d7fb8,#155e86);color:#ffffff}
 .pillar-game{background:#fff7e0;color:#5c430a;border-color:#e3b341}
-.pillar-num{align-self:flex-start;font-size:.72rem;font-weight:900;letter-spacing:.14em;border-radius:999px;padding:2px 12px;background:#ffffff;color:#155e86}
-.pillar-game .pillar-num{background:#e3b341;color:#3d2c04}
 .pillar-title{font-size:1.55rem;font-weight:900;line-height:1.3}
 .pillar-desc{font-size:.95rem;line-height:1.7;flex:1}
 .pillar-cta{align-self:flex-start;font-weight:900;border-radius:999px;padding:10px 20px;background:#ffffff;color:#155e86}
@@ -281,6 +279,9 @@ details.top-more[open]>summary::after{content:" ▴"}
 .pillar-card{height:100%;box-sizing:border-box}
 .hero-lead{margin:0 0 14px}
 @media (max-width:759px){
-  .pillar-card{min-height:240px}
+  .pillar-card{min-height:214px}
   body.top-page .hero-lead{margin:0 0 12px}
 }
+
+/* juken brand size 20261211 (ヘッダー文字を少し大きく) */
+.hb--juken .hb-brand{font-size:1.28rem}
