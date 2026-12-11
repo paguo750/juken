@@ -16767,6 +16767,2166 @@ window.JUKEN_WORDBOOK_DATA = {
           "front": "私小説",
           "back": "作者自身の体験を素材にした小説。例：田山花袋『蒲団』に始まる流れ。",
           "kaisetsu": "kokugo-kaisetsu-08.html#kokugo0240"
+        },
+        {
+          "front": "蓋然性（がいぜんせい）",
+          "back": "あることが起こりそうな程度、確からしさ。例：この予測は蓋然性が高い。",
+          "n": 241,
+          "kaisetsu": "kokugo-kaisetsu-09.html#kokugo0241"
+        },
+        {
+          "front": "形而上学（けいじじょうがく）",
+          "back": "目に見えるものの背後にある、存在や世界の根本を考える学問。例：形而上学は「存在とは何か」を問う。",
+          "n": 242,
+          "kaisetsu": "kokugo-kaisetsu-09.html#kokugo0242"
+        },
+        {
+          "front": "弁証法（べんしょうほう）",
+          "back": "対立する考えがぶつかり合い、より高い段階の考えへ進むという思考法。例：弁証法では矛盾が発展の原動力になる。",
+          "n": 243,
+          "kaisetsu": "kokugo-kaisetsu-09.html#kokugo0243"
+        },
+        {
+          "front": "主体性（しゅたいせい）",
+          "back": "自分で考え、選び、行動する性質。例：主体性をもって進路を選ぶ。",
+          "n": 244,
+          "kaisetsu": "kokugo-kaisetsu-09.html#kokugo0244"
+        },
+        {
+          "front": "客体（きゃくたい）",
+          "back": "認識や行為の対象となるもの。例：観察する主体に対して、観察される客体がある。",
+          "n": 245,
+          "kaisetsu": "kokugo-kaisetsu-09.html#kokugo0245"
+        },
+        {
+          "front": "疎外（そがい）",
+          "back": "本来自分のものであるはずのものが、離れてよそよそしく感じられること。例：労働者が自分の作った製品から疎外される。",
+          "n": 246,
+          "kaisetsu": "kokugo-kaisetsu-09.html#kokugo0246"
+        },
+        {
+          "front": "形骸化（けいがいか）",
+          "back": "形だけが残り、中身や本来の意味が失われること。例：制度が形骸化して実質を伴わない。",
+          "n": 247,
+          "kaisetsu": "kokugo-kaisetsu-09.html#kokugo0247"
+        },
+        {
+          "front": "画一的（かくいつてき）",
+          "back": "すべてが同じ型にはまっていて、個性や多様さがないさま。例：画一的な教育が批判される。",
+          "n": 248,
+          "kaisetsu": "kokugo-kaisetsu-09.html#kokugo0248"
+        },
+        {
+          "front": "合理性（ごうりせい）",
+          "back": "筋道が通り、目的に対して無駄なく効率的である性質。例：合理性を追求して手順を簡略化した。",
+          "n": 249,
+          "kaisetsu": "kokugo-kaisetsu-09.html#kokugo0249"
+        },
+        {
+          "front": "非合理（ひごうり）",
+          "back": "理屈では割り切れない、感情や衝動などに左右される面。例：人間の行動には非合理な部分がある。",
+          "n": 250,
+          "kaisetsu": "kokugo-kaisetsu-09.html#kokugo0250"
+        },
+        {
+          "front": "理念（りねん）",
+          "back": "物事の根底にある、目指すべき理想的な考え。例：平和という理念を掲げる。",
+          "n": 251,
+          "kaisetsu": "kokugo-kaisetsu-09.html#kokugo0251"
+        },
+        {
+          "front": "権力（けんりょく）",
+          "back": "他者を自分の意志に従わせる力。例：権力を握る者が制度を決める。",
+          "n": 252,
+          "kaisetsu": "kokugo-kaisetsu-09.html#kokugo0252"
+        },
+        {
+          "front": "権威（けんい）",
+          "back": "人々が認めて従おうとする、威厳や信頼に基づく力。例：専門家の権威に頼って判断する。",
+          "n": 253,
+          "kaisetsu": "kokugo-kaisetsu-09.html#kokugo0253"
+        },
+        {
+          "front": "支配（しはい）",
+          "back": "ある者が他の者を思うままに動かし、統制すること。例：支配する側とされる側の関係。",
+          "n": 254,
+          "kaisetsu": "kokugo-kaisetsu-09.html#kokugo0254"
+        },
+        {
+          "front": "自律（じりつ）",
+          "back": "自分の決めた規範に従って行動すること。例：自律した学習態度。",
+          "n": 255,
+          "kaisetsu": "kokugo-kaisetsu-09.html#kokugo0255"
+        },
+        {
+          "front": "他律（たりつ）",
+          "back": "自分の行動の基準を外部の命令や評価に委ねること。例：他律的な生き方。",
+          "n": 256,
+          "kaisetsu": "kokugo-kaisetsu-09.html#kokugo0256"
+        },
+        {
+          "front": "自由意志（じゆういし）",
+          "back": "自分の意志で自由に選ぶことができるという考え。例：自由意志があるから責任を問える。",
+          "n": 257,
+          "kaisetsu": "kokugo-kaisetsu-09.html#kokugo0257"
+        },
+        {
+          "front": "決定論（けっていろん）",
+          "back": "すべての出来事は原因によってあらかじめ決まっているという考え。例：決定論では自由な選択は幻想になる。",
+          "n": 258,
+          "kaisetsu": "kokugo-kaisetsu-09.html#kokugo0258"
+        },
+        {
+          "front": "観念論（かんねんろん）",
+          "back": "世界や事物の根本は精神や観念にあるとする立場。例：観念論では認識が世界を形づくる。",
+          "n": 259,
+          "kaisetsu": "kokugo-kaisetsu-09.html#kokugo0259"
+        },
+        {
+          "front": "唯物論（ゆいぶつろん）",
+          "back": "世界や事物の根本は物質にあるとする立場。例：唯物論では意識も物質の働きとされる。",
+          "n": 260,
+          "kaisetsu": "kokugo-kaisetsu-09.html#kokugo0260"
+        },
+        {
+          "front": "実存（じつぞん）",
+          "back": "現実に存在していること、特に人間が自分らしく生きるあり方。例：実存の不安に直面する。",
+          "n": 261,
+          "kaisetsu": "kokugo-kaisetsu-09.html#kokugo0261"
+        },
+        {
+          "front": "本質（ほんしつ）",
+          "back": "物事をその物事たらしめている、根本的な性質。例：教育の本質を問う。",
+          "n": 262,
+          "kaisetsu": "kokugo-kaisetsu-09.html#kokugo0262"
+        },
+        {
+          "front": "現象（げんしょう）",
+          "back": "観察できる形で現れている物事の姿。例：社会現象を分析する。",
+          "n": 263,
+          "kaisetsu": "kokugo-kaisetsu-09.html#kokugo0263"
+        },
+        {
+          "front": "実在（じつざい）",
+          "back": "実際に存在していること。例：実在する人物をモデルにした小説。",
+          "n": 264,
+          "kaisetsu": "kokugo-kaisetsu-09.html#kokugo0264"
+        },
+        {
+          "front": "認識（にんしき）",
+          "back": "物事を捉え、理解すること。例：現状を正しく認識する。",
+          "n": 265,
+          "kaisetsu": "kokugo-kaisetsu-09.html#kokugo0265"
+        },
+        {
+          "front": "理性（りせい）",
+          "back": "筋道を立てて考え、判断する心の働き。例：理性を働かせて結論を出す。",
+          "n": 266,
+          "kaisetsu": "kokugo-kaisetsu-09.html#kokugo0266"
+        },
+        {
+          "front": "感性（かんせい）",
+          "back": "物事を感じ取る心の働き。例：豊かな感性で風景を捉える。",
+          "n": 267,
+          "kaisetsu": "kokugo-kaisetsu-09.html#kokugo0267"
+        },
+        {
+          "front": "悟性（ごせい）",
+          "back": "概念を用いて物事を理解し、判断する心の働き。例：悟性によって経験を整理する。",
+          "n": 268,
+          "kaisetsu": "kokugo-kaisetsu-09.html#kokugo0268"
+        },
+        {
+          "front": "直観（ちょっかん）",
+          "back": "理由をたどらず、直接に物事の本質を捉えること。例：直観で危険を察知した。",
+          "n": 269,
+          "kaisetsu": "kokugo-kaisetsu-09.html#kokugo0269"
+        },
+        {
+          "front": "経験主義（けいけんしゅぎ）",
+          "back": "知識は経験から生まれるとする立場。例：経験主義では観察が重視される。",
+          "n": 270,
+          "kaisetsu": "kokugo-kaisetsu-09.html#kokugo0270"
+        },
+        {
+          "front": "合理主義（ごうりしゅぎ）",
+          "back": "知識は理性による思考から得られるとする立場。例：合理主義は数学的な確かさを理想とした。",
+          "n": 271,
+          "kaisetsu": "kokugo-kaisetsu-10.html#kokugo0271"
+        },
+        {
+          "front": "功利主義（こうりしゅぎ）",
+          "back": "行為の善し悪しを、幸福や利益の量で判断する考え。例：功利主義では最大多数の最大幸福が基準になる。",
+          "n": 272,
+          "kaisetsu": "kokugo-kaisetsu-10.html#kokugo0272"
+        },
+        {
+          "front": "個人主義（こじんしゅぎ）",
+          "back": "個人の自由や権利を重んじ、社会より個人を優先する考え。例：個人主義が進み地域の結びつきが弱まった。",
+          "n": 273,
+          "kaisetsu": "kokugo-kaisetsu-10.html#kokugo0273"
+        },
+        {
+          "front": "全体主義（ぜんたいしゅぎ）",
+          "back": "国家や集団の全体を個人より優先し、統制する体制や考え。例：全体主義のもとで自由な発言が抑えられた。",
+          "n": 274,
+          "kaisetsu": "kokugo-kaisetsu-10.html#kokugo0274"
+        },
+        {
+          "front": "資本主義（しほんしゅぎ）",
+          "back": "資本を持つ者が生産手段を所有し、利益を追求する経済の仕組み。例：資本主義のもとで競争が激しくなった。",
+          "n": 275,
+          "kaisetsu": "kokugo-kaisetsu-10.html#kokugo0275"
+        },
+        {
+          "front": "消費社会（しょうひしゃかい）",
+          "back": "物やサービスを買って使うことが生活の中心になった社会。例：消費社会では広告が欲望を作り出す。",
+          "n": 276,
+          "kaisetsu": "kokugo-kaisetsu-10.html#kokugo0276"
+        },
+        {
+          "front": "大衆社会（たいしゅうしゃかい）",
+          "back": "多くの人々が同じ情報や流行に動かされる社会。例：大衆社会では世論が一方向に流れやすい。",
+          "n": 277,
+          "kaisetsu": "kokugo-kaisetsu-10.html#kokugo0277"
+        },
+        {
+          "front": "情報社会（じょうほうしゃかい）",
+          "back": "情報の生産や流通が経済や生活の中心になった社会。例：情報社会では情報の選別が重要になる。",
+          "n": 278,
+          "kaisetsu": "kokugo-kaisetsu-10.html#kokugo0278"
+        },
+        {
+          "front": "グローバル化（ぐろーばるか）",
+          "back": "国境を越えて人・物・情報・資本が行き来し、世界が結びつくこと。例：グローバル化で文化の交流が進んだ。",
+          "n": 279,
+          "kaisetsu": "kokugo-kaisetsu-10.html#kokugo0279"
+        },
+        {
+          "front": "多様性（たようせい）",
+          "back": "さまざまな違いが共に存在していること。例：多様性を尊重する社会。",
+          "n": 280,
+          "kaisetsu": "kokugo-kaisetsu-10.html#kokugo0280"
+        },
+        {
+          "front": "同質化（どうしつか）",
+          "back": "互いに似た性質になり、違いが失われていくこと。例：都市の風景が同質化している。",
+          "n": 281,
+          "kaisetsu": "kokugo-kaisetsu-10.html#kokugo0281"
+        },
+        {
+          "front": "差異（さい）",
+          "back": "物事と物事のあいだにある違い。例：差異を認め合うことが大切だ。",
+          "n": 282,
+          "kaisetsu": "kokugo-kaisetsu-10.html#kokugo0282"
+        },
+        {
+          "front": "境界（きょうかい）",
+          "back": "物事と物事を分ける境目。例：自己と他者の境界があいまいになる。",
+          "n": 283,
+          "kaisetsu": "kokugo-kaisetsu-10.html#kokugo0283"
+        },
+        {
+          "front": "排除（はいじょ）",
+          "back": "あるものを外へ押し出し、仲間や場から締め出すこと。例：異質な者を排除する動き。",
+          "n": 284,
+          "kaisetsu": "kokugo-kaisetsu-10.html#kokugo0284"
+        },
+        {
+          "front": "包摂（ほうせつ）",
+          "back": "異なる者を内に取り込み、共に在ることを認めること。例：多様な人々を包摂する社会。",
+          "n": 285,
+          "kaisetsu": "kokugo-kaisetsu-10.html#kokugo0285"
+        },
+        {
+          "front": "マイノリティ（まいのりてぃ）",
+          "back": "社会の中で少数派であり、力の弱い立場に置かれやすい人々。例：マイノリティの声が届きにくい。",
+          "n": 286,
+          "kaisetsu": "kokugo-kaisetsu-10.html#kokugo0286"
+        },
+        {
+          "front": "マジョリティ（まじょりてぃ）",
+          "back": "社会の中で多数派であり、基準とされやすい人々。例：マジョリティの常識が社会の常識になる。",
+          "n": 287,
+          "kaisetsu": "kokugo-kaisetsu-10.html#kokugo0287"
+        },
+        {
+          "front": "ジェンダー（じぇんだー）",
+          "back": "社会的・文化的に作られた性別のあり方や役割。例：ジェンダーの視点から制度を見直す。",
+          "n": 288,
+          "kaisetsu": "kokugo-kaisetsu-10.html#kokugo0288"
+        },
+        {
+          "front": "固定観念（こていかんねん）",
+          "back": "固まってしまって変わりにくい思い込み。例：固定観念にとらわれて判断を誤る。",
+          "n": 289,
+          "kaisetsu": "kokugo-kaisetsu-10.html#kokugo0289"
+        },
+        {
+          "front": "先入観（せんにゅうかん）",
+          "back": "物事を見る前にあらかじめ持っている考えやイメージ。例：先入観を捨てて作品を読む。",
+          "n": 290,
+          "kaisetsu": "kokugo-kaisetsu-10.html#kokugo0290"
+        },
+        {
+          "front": "偏見（へんけん）",
+          "back": "根拠なく偏った見方や判断。例：偏見によって人を評価してはならない。",
+          "n": 291,
+          "kaisetsu": "kokugo-kaisetsu-10.html#kokugo0291"
+        },
+        {
+          "front": "ステレオタイプ（すてれおたいぷ）",
+          "back": "集団に対する型にはまった固定的なイメージ。例：ステレオタイプな描かれ方に抗議が起きた。",
+          "n": 292,
+          "kaisetsu": "kokugo-kaisetsu-10.html#kokugo0292"
+        },
+        {
+          "front": "無意識（むいしき）",
+          "back": "自分では気づいていない心の働きや領域。例：無意識のうちに相手を避けていた。",
+          "n": 293,
+          "kaisetsu": "kokugo-kaisetsu-10.html#kokugo0293"
+        },
+        {
+          "front": "欲望（よくぼう）",
+          "back": "何かを手に入れたい、成し遂げたいと強く望む心。例：欲望が消費を駆り立てる。",
+          "n": 294,
+          "kaisetsu": "kokugo-kaisetsu-10.html#kokugo0294"
+        },
+        {
+          "front": "葛藤（かっとう）",
+          "back": "相反する気持ちや考えが心の中でぶつかり合うこと。例：進路をめぐって葛藤する。",
+          "n": 295,
+          "kaisetsu": "kokugo-kaisetsu-10.html#kokugo0295"
+        },
+        {
+          "front": "矛盾（むじゅん）",
+          "back": "二つの事柄が互いに食い違い、両立しないこと。例：言っていることと行動が矛盾する。",
+          "n": 296,
+          "kaisetsu": "kokugo-kaisetsu-10.html#kokugo0296"
+        },
+        {
+          "front": "共生（きょうせい）",
+          "back": "異なる者同士が共に生き、支え合うこと。例：自然と共生する暮らし。",
+          "n": 297,
+          "kaisetsu": "kokugo-kaisetsu-10.html#kokugo0297"
+        },
+        {
+          "front": "持続可能性（じぞくかのうせい）",
+          "back": "将来にわたって続けていくことができる性質。例：持続可能性を考えて資源を使う。",
+          "n": 298,
+          "kaisetsu": "kokugo-kaisetsu-10.html#kokugo0298"
+        },
+        {
+          "front": "倫理（りんり）",
+          "back": "人として守るべき善悪や行動の基準。例：医療倫理が問われる場面。",
+          "n": 299,
+          "kaisetsu": "kokugo-kaisetsu-10.html#kokugo0299"
+        },
+        {
+          "front": "道徳（どうとく）",
+          "back": "社会の中でよいとされる行いの基準や心がけ。例：道徳に反する行為。",
+          "n": 300,
+          "kaisetsu": "kokugo-kaisetsu-10.html#kokugo0300"
+        },
+        {
+          "front": "正義（せいぎ）",
+          "back": "正しいこと、公正であることの原理。例：正義のために声を上げる。",
+          "n": 301,
+          "kaisetsu": "kokugo-kaisetsu-11.html#kokugo0301"
+        },
+        {
+          "front": "公平（こうへい）",
+          "back": "偏りなく、誰に対しても同じように扱うこと。例：公平な評価を行う。",
+          "n": 302,
+          "kaisetsu": "kokugo-kaisetsu-11.html#kokugo0302"
+        },
+        {
+          "front": "平等（びょうどう）",
+          "back": "差がなく、同じように扱われること。例：法の下の平等。",
+          "n": 303,
+          "kaisetsu": "kokugo-kaisetsu-11.html#kokugo0303"
+        },
+        {
+          "front": "責任（せきにん）",
+          "back": "自分の行為の結果を引き受ける義務や立場。例：責任を持って仕事を終える。",
+          "n": 304,
+          "kaisetsu": "kokugo-kaisetsu-11.html#kokugo0304"
+        },
+        {
+          "front": "義務（ぎむ）",
+          "back": "果たさなければならない務め。例：納税の義務。",
+          "n": 305,
+          "kaisetsu": "kokugo-kaisetsu-11.html#kokugo0305"
+        },
+        {
+          "front": "権利（けんり）",
+          "back": "あることを主張し、行うことが認められた資格。例：表現の自由は権利である。",
+          "n": 306,
+          "kaisetsu": "kokugo-kaisetsu-11.html#kokugo0306"
+        },
+        {
+          "front": "尊厳（そんげん）",
+          "back": "人や物事が持つ、犯してはならない重みや価値。例：人間の尊厳を守る。",
+          "n": 307,
+          "kaisetsu": "kokugo-kaisetsu-11.html#kokugo0307"
+        },
+        {
+          "front": "同調圧力（どうちょうあつりょく）",
+          "back": "周囲に合わせるよう、目に見えない形でかかる圧力。例：同調圧力で反対意見が言えない。",
+          "n": 308,
+          "kaisetsu": "kokugo-kaisetsu-11.html#kokugo0308"
+        },
+        {
+          "front": "承認欲求（しょうにんよっきゅう）",
+          "back": "他者から認められたい、評価されたいという欲求。例：承認欲求がSNSの投稿を駆り立てる。",
+          "n": 309,
+          "kaisetsu": "kokugo-kaisetsu-11.html#kokugo0309"
+        },
+        {
+          "front": "公共性（こうきょうせい）",
+          "back": "広く社会全体に関わり、みんなのものである性質。例：公共性の高い事業。",
+          "n": 310,
+          "kaisetsu": "kokugo-kaisetsu-11.html#kokugo0310"
+        },
+        {
+          "front": "言説（げんせつ）",
+          "back": "ある時代や社会で通用している、物事の語り方や考え方の枠組み。例：健康をめぐる言説が人々を縛る。",
+          "n": 311,
+          "kaisetsu": "kokugo-kaisetsu-11.html#kokugo0311"
+        },
+        {
+          "front": "脱構築（だつこうちく）",
+          "back": "既成の対立や枠組みを解きほぐし、その成り立ちを問い直す読み方。例：脱構築によって二項対立が揺らぐ。",
+          "n": 312,
+          "kaisetsu": "kokugo-kaisetsu-11.html#kokugo0312"
+        },
+        {
+          "front": "構造主義（こうぞうしゅぎ）",
+          "back": "物事を、要素同士の関係の仕組みから捉える考え方。例：構造主義では言語の仕組みが分析される。",
+          "n": 313,
+          "kaisetsu": "kokugo-kaisetsu-11.html#kokugo0313"
+        },
+        {
+          "front": "ポストモダン（ぽすともだん）",
+          "back": "近代の価値観や大きな物語への信頼が揺らいだ時代の傾向。例：ポストモダンの作品は断片的な語りを用いる。",
+          "n": 314,
+          "kaisetsu": "kokugo-kaisetsu-11.html#kokugo0314"
+        },
+        {
+          "front": "文化（ぶんか）",
+          "back": "人々が共有する生活の仕方、価値観、表現の総体。例：地域の文化を守る。",
+          "n": 315,
+          "kaisetsu": "kokugo-kaisetsu-11.html#kokugo0315"
+        },
+        {
+          "front": "文明（ぶんめい）",
+          "back": "技術や制度が発達した社会の進んだ状態。例：文明の利器に囲まれて暮らす。",
+          "n": 316,
+          "kaisetsu": "kokugo-kaisetsu-11.html#kokugo0316"
+        },
+        {
+          "front": "身体（しんたい）",
+          "back": "人間の肉体。例：身体を通して世界を感じる。",
+          "n": 317,
+          "kaisetsu": "kokugo-kaisetsu-11.html#kokugo0317"
+        },
+        {
+          "front": "言語（げんご）",
+          "back": "言葉の体系。例：言語によって思考が形づくられる。",
+          "n": 318,
+          "kaisetsu": "kokugo-kaisetsu-11.html#kokugo0318"
+        },
+        {
+          "front": "記憶（きおく）",
+          "back": "過去の出来事や知識を心に留め、思い出す働き。例：記憶があいまいになる。",
+          "n": 319,
+          "kaisetsu": "kokugo-kaisetsu-11.html#kokugo0319"
+        },
+        {
+          "front": "労働（ろうどう）",
+          "back": "生活や生産のために体や頭を使って働くこと。例：労働の対価として賃金を得る。",
+          "n": 320,
+          "kaisetsu": "kokugo-kaisetsu-11.html#kokugo0320"
+        },
+        {
+          "front": "心情描写（しんじょうびょうしゃ）",
+          "back": "登場人物の気持ちの動きを描く表現。例：心情描写によって主人公の迷いが伝わる。",
+          "n": 321,
+          "kaisetsu": "kokugo-kaisetsu-11.html#kokugo0321"
+        },
+        {
+          "front": "伏線（ふくせん）",
+          "back": "後の展開につながるよう、前にさりげなく置かれた手がかり。例：冒頭の小道具が伏線になっていた。",
+          "n": 322,
+          "kaisetsu": "kokugo-kaisetsu-11.html#kokugo0322"
+        },
+        {
+          "front": "回想（かいそう）",
+          "back": "過去の出来事を思い出して語ること。例：回想の場面で幼い日の出来事が描かれる。",
+          "n": 323,
+          "kaisetsu": "kokugo-kaisetsu-11.html#kokugo0323"
+        },
+        {
+          "front": "場面転換（ばめんてんかん）",
+          "back": "物語の場所や時間が切り替わること。例：場面転換によって数年後へ跳ぶ。",
+          "n": 324,
+          "kaisetsu": "kokugo-kaisetsu-11.html#kokugo0324"
+        },
+        {
+          "front": "独白（どくはく）",
+          "back": "登場人物が一人で心の中の思いを語る表現。例：独白によって本音が明かされる。",
+          "n": 325,
+          "kaisetsu": "kokugo-kaisetsu-11.html#kokugo0325"
+        },
+        {
+          "front": "地の文（じのぶん）",
+          "back": "会話文以外の、語り手が叙述する文章。例：地の文で風景が描かれる。",
+          "n": 326,
+          "kaisetsu": "kokugo-kaisetsu-11.html#kokugo0326"
+        },
+        {
+          "front": "会話文（かいわぶん）",
+          "back": "登場人物の話す言葉を「」などで示した文。例：会話文から二人の関係が分かる。",
+          "n": 327,
+          "kaisetsu": "kokugo-kaisetsu-11.html#kokugo0327"
+        },
+        {
+          "front": "叙述（じょじゅつ）",
+          "back": "出来事や様子を文章で述べること。例：叙述の順序が工夫されている。",
+          "n": 328,
+          "kaisetsu": "kokugo-kaisetsu-11.html#kokugo0328"
+        },
+        {
+          "front": "結末（けつまつ）",
+          "back": "物語の終わりの部分、最後の結び。例：結末で伏線が回収される。",
+          "n": 329,
+          "kaisetsu": "kokugo-kaisetsu-11.html#kokugo0329"
+        },
+        {
+          "front": "余韻（よいん）",
+          "back": "終わった後にも心に残る、しみじみした感じ。例：静かな余韻を残す結末。",
+          "n": 330,
+          "kaisetsu": "kokugo-kaisetsu-11.html#kokugo0330"
+        },
+        {
+          "front": "暗示（あんじ）",
+          "back": "直接言わずに、それとなく示すこと。例：色の描写が死を暗示している。",
+          "n": 331,
+          "kaisetsu": "kokugo-kaisetsu-12.html#kokugo0331"
+        },
+        {
+          "front": "反復（はんぷく）",
+          "back": "同じ言葉や表現、出来事が繰り返されること。例：反復によって主題が強調される。",
+          "n": 332,
+          "kaisetsu": "kokugo-kaisetsu-12.html#kokugo0332"
+        },
+        {
+          "front": "主人公の成長（しゅじんこうのせいちょう）",
+          "back": "物語を通して主人公の考えや生き方が変化し、成熟すること。例：主人公の成長が物語の軸になる。",
+          "n": 333,
+          "kaisetsu": "kokugo-kaisetsu-12.html#kokugo0333"
+        },
+        {
+          "front": "動機（どうき）",
+          "back": "行動を起こすきっかけや理由。例：犯行の動機が明かされる。",
+          "n": 334,
+          "kaisetsu": "kokugo-kaisetsu-12.html#kokugo0334"
+        },
+        {
+          "front": "舞台設定（ぶたいせってい）",
+          "back": "物語の場所や時代など、出来事が起こる土台の設定。例：舞台設定が人物の生き方を制約する。",
+          "n": 335,
+          "kaisetsu": "kokugo-kaisetsu-12.html#kokugo0335"
+        },
+        {
+          "front": "雰囲気（ふんいき）",
+          "back": "場や作品全体から感じられる空気感。例：重苦しい雰囲気が漂う場面。",
+          "n": 336,
+          "kaisetsu": "kokugo-kaisetsu-12.html#kokugo0336"
+        },
+        {
+          "front": "対話（たいわ）",
+          "back": "互いに言葉を交わし合うこと。例：対話を通して誤解が解ける。",
+          "n": 337,
+          "kaisetsu": "kokugo-kaisetsu-12.html#kokugo0337"
+        },
+        {
+          "front": "内面（ないめん）",
+          "back": "人の心の中の思いや感情。例：内面の変化が描かれる。",
+          "n": 338,
+          "kaisetsu": "kokugo-kaisetsu-12.html#kokugo0338"
+        },
+        {
+          "front": "関係性の変化（かんけいせいのへんか）",
+          "back": "登場人物同士の結びつきや距離が変わっていくこと。例：関係性の変化が結末を導く。",
+          "n": 339,
+          "kaisetsu": "kokugo-kaisetsu-12.html#kokugo0339"
+        },
+        {
+          "front": "作品世界（さくひんせかい）",
+          "back": "作品の中に作られた、人物や出来事が存在する世界。例：作品世界のルールを理解して読む。",
+          "n": 340,
+          "kaisetsu": "kokugo-kaisetsu-12.html#kokugo0340"
+        },
+        {
+          "front": "論点（ろんてん）",
+          "back": "議論で中心となる問題点。例：論点を絞って話し合う。",
+          "n": 341,
+          "kaisetsu": "kokugo-kaisetsu-12.html#kokugo0341"
+        },
+        {
+          "front": "論拠（ろんきょ）",
+          "back": "主張を支える根拠や理由。例：論拠を示して反論する。",
+          "n": 342,
+          "kaisetsu": "kokugo-kaisetsu-12.html#kokugo0342"
+        },
+        {
+          "front": "主張（しゅちょう）",
+          "back": "筆者が読み手に伝えたい中心の考え。例：筆者の主張を一文でまとめる。",
+          "n": 343,
+          "kaisetsu": "kokugo-kaisetsu-12.html#kokugo0343"
+        },
+        {
+          "front": "結論（けつろん）",
+          "back": "議論や考察の最後に導かれる答え。例：結論として制度の見直しを求める。",
+          "n": 344,
+          "kaisetsu": "kokugo-kaisetsu-12.html#kokugo0344"
+        },
+        {
+          "front": "要旨（ようし）",
+          "back": "文章の中心となる内容を短くまとめたもの。例：要旨を百字で述べる。",
+          "n": 345,
+          "kaisetsu": "kokugo-kaisetsu-12.html#kokugo0345"
+        },
+        {
+          "front": "要約（ようやく）",
+          "back": "文章の要点を短くまとめること。例：段落ごとに要約して全体を掴む。",
+          "n": 346,
+          "kaisetsu": "kokugo-kaisetsu-12.html#kokugo0346"
+        },
+        {
+          "front": "序論・本論・結論（じょろん・ほんろん・けつろん）",
+          "back": "文章の基本構成で、問題提示、展開、まとめの三部。例：序論・本論・結論の形で書く。",
+          "n": 347,
+          "kaisetsu": "kokugo-kaisetsu-12.html#kokugo0347"
+        },
+        {
+          "front": "問題提起（もんだいていき）",
+          "back": "文章の冒頭などで、考えるべき問題を示すこと。例：問題提起を受けて考察が始まる。",
+          "n": 348,
+          "kaisetsu": "kokugo-kaisetsu-12.html#kokugo0348"
+        },
+        {
+          "front": "引用（いんよう）",
+          "back": "他人の言葉や文章を自分の文章に取り入れること。例：専門家の言葉を引用して主張を支える。",
+          "n": 349,
+          "kaisetsu": "kokugo-kaisetsu-12.html#kokugo0349"
+        },
+        {
+          "front": "出典（しゅってん）",
+          "back": "引用した言葉やデータの出どころ。例：出典を明記する。",
+          "n": 350,
+          "kaisetsu": "kokugo-kaisetsu-12.html#kokugo0350"
+        },
+        {
+          "front": "データの読み取り（でーたのよみとり）",
+          "back": "表やグラフの数値から傾向や意味を捉えること。例：データの読み取りでは単位に注意する。",
+          "n": 351,
+          "kaisetsu": "kokugo-kaisetsu-12.html#kokugo0351"
+        },
+        {
+          "front": "グラフの傾向（ぐらふのけいこう）",
+          "back": "グラフ全体が示す増減や変化の方向。例：グラフの傾向として右肩上がりが見られる。",
+          "n": 352,
+          "kaisetsu": "kokugo-kaisetsu-12.html#kokugo0352"
+        },
+        {
+          "front": "割合と実数（わりあいとじっすう）",
+          "back": "全体に対する比率と、実際の数量。例：割合は増えたが実数は減っている。",
+          "n": 353,
+          "kaisetsu": "kokugo-kaisetsu-12.html#kokugo0353"
+        },
+        {
+          "front": "並列・添加の接続語（へいれつ・てんかのせつぞくご）",
+          "back": "前の内容に同方向の内容を並べたり加えたりする接続語。例：「また」「さらに」が並列・添加の接続語である。",
+          "n": 354,
+          "kaisetsu": "kokugo-kaisetsu-12.html#kokugo0354"
+        },
+        {
+          "front": "例示の接続語（れいじのせつぞくご）",
+          "back": "具体例を示すことを知らせる接続語。例：「たとえば」が例示の接続語である。",
+          "n": 355,
+          "kaisetsu": "kokugo-kaisetsu-12.html#kokugo0355"
+        },
+        {
+          "front": "転換の接続語（てんかんのせつぞくご）",
+          "back": "話題や視点を切り替えることを知らせる接続語。例：「ところで」「さて」が転換の接続語である。",
+          "n": 356,
+          "kaisetsu": "kokugo-kaisetsu-12.html#kokugo0356"
+        },
+        {
+          "front": "まとめの接続語（まとめのせつぞくご）",
+          "back": "前の内容を受けて結論や要約を示す接続語。例：「つまり」「したがって」がまとめの接続語である。",
+          "n": 357,
+          "kaisetsu": "kokugo-kaisetsu-12.html#kokugo0357"
+        },
+        {
+          "front": "省略された主語（しょうりゃくされたしゅご）",
+          "back": "文に書かれていないが、文脈から補える主語。例：省略された主語を補って読む。",
+          "n": 358,
+          "kaisetsu": "kokugo-kaisetsu-12.html#kokugo0358"
+        },
+        {
+          "front": "修飾関係（しゅうしょくかんけい）",
+          "back": "言葉が別の言葉を詳しく説明する関係。例：修飾関係をたどると文の意味が明確になる。",
+          "n": 359,
+          "kaisetsu": "kokugo-kaisetsu-12.html#kokugo0359"
+        },
+        {
+          "front": "情報源の信頼性（じょうほうげんのしんらいせい）",
+          "back": "情報の出どころがどれだけ信用できるか。例：情報源の信頼性を確かめてから引用する。",
+          "n": 360,
+          "kaisetsu": "kokugo-kaisetsu-12.html#kokugo0360"
+        },
+        {
+          "front": "おもしろし",
+          "back": "趣がある・美しい・楽しい。例：景色おもしろし＝景色に趣がある",
+          "n": 361,
+          "kaisetsu": "kokugo-kaisetsu-13.html#kokugo0361"
+        },
+        {
+          "front": "うるはし",
+          "back": "美しい・立派だ・きちんと整っている。例：姿うるはし＝姿が整って美しい",
+          "n": 362,
+          "kaisetsu": "kokugo-kaisetsu-13.html#kokugo0362"
+        },
+        {
+          "front": "やさし",
+          "back": "恥ずかしい・優美だ・つらい。例：人前に出るもやさし＝人前に出るのも恥ずかしい",
+          "n": 363,
+          "kaisetsu": "kokugo-kaisetsu-13.html#kokugo0363"
+        },
+        {
+          "front": "ゆゆし",
+          "back": "忌まわしい・不吉だ／立派だ・甚だしい。例：ゆゆしき夢＝不吉な夢",
+          "n": 364,
+          "kaisetsu": "kokugo-kaisetsu-13.html#kokugo0364"
+        },
+        {
+          "front": "ありがたし",
+          "back": "めったにない・珍しい・ありがたい。例：ありがたき人＝めったにいない立派な人",
+          "n": 365,
+          "kaisetsu": "kokugo-kaisetsu-13.html#kokugo0365"
+        },
+        {
+          "front": "めづらし",
+          "back": "珍しい・素晴らしい・愛らしい。例：めづらしき花＝珍しく素晴らしい花",
+          "n": 366,
+          "kaisetsu": "kokugo-kaisetsu-13.html#kokugo0366"
+        },
+        {
+          "front": "くちをし",
+          "back": "残念だ・悔しい・物足りない。例：逢はざることくちをし＝会えないことが残念だ",
+          "n": 367,
+          "kaisetsu": "kokugo-kaisetsu-13.html#kokugo0367"
+        },
+        {
+          "front": "いちじるし",
+          "back": "はっきりしている・目立つ・著しい。例：いちじるきしるし＝はっきりした兆し",
+          "n": 368,
+          "kaisetsu": "kokugo-kaisetsu-13.html#kokugo0368"
+        },
+        {
+          "front": "さかし",
+          "back": "賢い・しっかりしている・器用だ。例：さかしき女＝賢くしっかりした女",
+          "n": 369,
+          "kaisetsu": "kokugo-kaisetsu-13.html#kokugo0369"
+        },
+        {
+          "front": "たふとし",
+          "back": "尊い・貴重だ・立派だ。例：たふとき人＝尊く立派な人",
+          "n": 370,
+          "kaisetsu": "kokugo-kaisetsu-13.html#kokugo0370"
+        },
+        {
+          "front": "なまめかし",
+          "back": "若々しく美しい・優美だ・色っぽい。例：なまめかしき姿＝若々しく優美な姿",
+          "n": 371,
+          "kaisetsu": "kokugo-kaisetsu-13.html#kokugo0371"
+        },
+        {
+          "front": "にくし",
+          "back": "憎い・好ましくない・見苦しい。例：にくき振る舞ひ＝好ましくない振る舞い",
+          "n": 372,
+          "kaisetsu": "kokugo-kaisetsu-13.html#kokugo0372"
+        },
+        {
+          "front": "ねたし",
+          "back": "妬ましい・憎らしい・悔しい。例：ねたきほど美し＝憎らしいほど美しい",
+          "n": 373,
+          "kaisetsu": "kokugo-kaisetsu-13.html#kokugo0373"
+        },
+        {
+          "front": "はしたなし",
+          "back": "中途半端だ・きまり悪い・激しい。例：はしたなき心地＝きまり悪い気持ち",
+          "n": 374,
+          "kaisetsu": "kokugo-kaisetsu-13.html#kokugo0374"
+        },
+        {
+          "front": "つれなし",
+          "back": "平然としている・冷淡だ。例：つれなき顔＝平然とした顔",
+          "n": 375,
+          "kaisetsu": "kokugo-kaisetsu-13.html#kokugo0375"
+        },
+        {
+          "front": "つつまし",
+          "back": "遠慮がちだ・慎ましい・恥ずかしい。例：つつましき振る舞ひ＝慎ましい振る舞い",
+          "n": 376,
+          "kaisetsu": "kokugo-kaisetsu-13.html#kokugo0376"
+        },
+        {
+          "front": "こころにくし",
+          "back": "奥ゆかしい・心引かれる・憎らしいほど素晴らしい。例：こころにくき人＝奥ゆかしく心引かれる人",
+          "n": 377,
+          "kaisetsu": "kokugo-kaisetsu-13.html#kokugo0377"
+        },
+        {
+          "front": "いぶせし",
+          "back": "気がかりだ・鬱陶しい・はっきりしない。例：いぶせき心地＝気がかりで鬱陶しい気持ち",
+          "n": 378,
+          "kaisetsu": "kokugo-kaisetsu-13.html#kokugo0378"
+        },
+        {
+          "front": "あたらし",
+          "back": "惜しい・もったいない。例：あたらしき命＝惜しい命",
+          "n": 379,
+          "kaisetsu": "kokugo-kaisetsu-13.html#kokugo0379"
+        },
+        {
+          "front": "うまし",
+          "back": "おいしい・立派だ・美しい。例：うまき酒＝おいしい酒",
+          "n": 380,
+          "kaisetsu": "kokugo-kaisetsu-13.html#kokugo0380"
+        },
+        {
+          "front": "おもはゆし",
+          "back": "恥ずかしい・きまり悪い。例：おもはゆき心地＝きまり悪い気持ち",
+          "n": 381,
+          "kaisetsu": "kokugo-kaisetsu-13.html#kokugo0381"
+        },
+        {
+          "front": "かたし",
+          "back": "難しい・〜しにくい・固い。例：逢ふことかたし＝会うことが難しい",
+          "n": 382,
+          "kaisetsu": "kokugo-kaisetsu-13.html#kokugo0382"
+        },
+        {
+          "front": "けぢかし",
+          "back": "近い・親しい・身近だ。例：けぢかき人＝親しい人",
+          "n": 383,
+          "kaisetsu": "kokugo-kaisetsu-13.html#kokugo0383"
+        },
+        {
+          "front": "さうざうし",
+          "back": "物足りない・寂しい・心細い。例：さうざうしき夜＝物足りなく寂しい夜",
+          "n": 384,
+          "kaisetsu": "kokugo-kaisetsu-13.html#kokugo0384"
+        },
+        {
+          "front": "しげし",
+          "back": "多い・頻繁だ・茂っている。例：しげき通ひ＝頻繁な通い",
+          "n": 385,
+          "kaisetsu": "kokugo-kaisetsu-13.html#kokugo0385"
+        },
+        {
+          "front": "つたなし",
+          "back": "拙い・下手だ・つまらない。例：つたなき歌＝拙い歌",
+          "n": 386,
+          "kaisetsu": "kokugo-kaisetsu-13.html#kokugo0386"
+        },
+        {
+          "front": "むつかし",
+          "back": "煩わしい・気味悪い・面倒だ。例：むつかしき病＝煩わしい病気",
+          "n": 387,
+          "kaisetsu": "kokugo-kaisetsu-13.html#kokugo0387"
+        },
+        {
+          "front": "ものうし",
+          "back": "面倒だ・憂鬱だ・だるい。例：ものうき朝＝憂鬱でだるい朝",
+          "n": 388,
+          "kaisetsu": "kokugo-kaisetsu-13.html#kokugo0388"
+        },
+        {
+          "front": "よろし",
+          "back": "悪くない・まあよい・適当だ。例：よろしき人＝まあよい人",
+          "n": 389,
+          "kaisetsu": "kokugo-kaisetsu-13.html#kokugo0389"
+        },
+        {
+          "front": "をし",
+          "back": "惜しい・愛しい・大切だ。例：をしき人＝愛しく大切な人",
+          "n": 390,
+          "kaisetsu": "kokugo-kaisetsu-13.html#kokugo0390"
+        },
+        {
+          "front": "いとけなし",
+          "back": "幼い・あどけない・小さい。例：いとけなき子＝幼い子",
+          "n": 391,
+          "kaisetsu": "kokugo-kaisetsu-14.html#kokugo0391"
+        },
+        {
+          "front": "いかめし",
+          "back": "厳めしい・立派だ・重々しい。例：いかめしき姿＝重々しく立派な姿",
+          "n": 392,
+          "kaisetsu": "kokugo-kaisetsu-14.html#kokugo0392"
+        },
+        {
+          "front": "おとなし",
+          "back": "大人びている・分別がある・穏やかだ。例：おとなしき振る舞ひ＝大人びた振る舞い",
+          "n": 393,
+          "kaisetsu": "kokugo-kaisetsu-14.html#kokugo0393"
+        },
+        {
+          "front": "こちたし",
+          "back": "多い・うるさい・煩わしい。例：こちたき言葉＝多い言葉",
+          "n": 394,
+          "kaisetsu": "kokugo-kaisetsu-14.html#kokugo0394"
+        },
+        {
+          "front": "たのもし",
+          "back": "頼もしい・安心だ・期待できる。例：たのもしかりける人＝頼もしい人",
+          "n": 395,
+          "kaisetsu": "kokugo-kaisetsu-14.html#kokugo0395"
+        },
+        {
+          "front": "なげかはし",
+          "back": "嘆かわしい・悲しい・残念だ。例：なげかはしき世＝嘆かわしい世の中",
+          "n": 396,
+          "kaisetsu": "kokugo-kaisetsu-14.html#kokugo0396"
+        },
+        {
+          "front": "はかばかし",
+          "back": "しっかりしている・はかどる・頼もしい。例：はかばかしき人＝しっかりした人",
+          "n": 397,
+          "kaisetsu": "kokugo-kaisetsu-14.html#kokugo0397"
+        },
+        {
+          "front": "むなし",
+          "back": "空しい・甲斐がない・空っぽだ。例：むなしき心＝空しい心",
+          "n": 398,
+          "kaisetsu": "kokugo-kaisetsu-14.html#kokugo0398"
+        },
+        {
+          "front": "わろし",
+          "back": "悪い・劣っている・よくない。例：わろき歌＝よくない歌",
+          "n": 399,
+          "kaisetsu": "kokugo-kaisetsu-14.html#kokugo0399"
+        },
+        {
+          "front": "をさなし",
+          "back": "幼い・未熟だ・小さい。例：をさなき心＝幼く未熟な心",
+          "n": 400,
+          "kaisetsu": "kokugo-kaisetsu-14.html#kokugo0400"
+        },
+        {
+          "front": "あてなり",
+          "back": "上品だ・高貴だ・優雅だ。例：あてなる人＝上品で高貴な人",
+          "n": 401,
+          "kaisetsu": "kokugo-kaisetsu-14.html#kokugo0401"
+        },
+        {
+          "front": "さらなり",
+          "back": "言うまでもない・もちろん。例：さらなり、美し＝言うまでもなく美しい",
+          "n": 402,
+          "kaisetsu": "kokugo-kaisetsu-14.html#kokugo0402"
+        },
+        {
+          "front": "せちなり",
+          "back": "切実だ・熱心だ・ぜひ〜したい。例：せちなる願い＝切実な願い",
+          "n": 403,
+          "kaisetsu": "kokugo-kaisetsu-14.html#kokugo0403"
+        },
+        {
+          "front": "さすがなり",
+          "back": "さすがだ・やはり・そうはいっても。例：さすがなる人＝さすがな人",
+          "n": 404,
+          "kaisetsu": "kokugo-kaisetsu-14.html#kokugo0404"
+        },
+        {
+          "front": "たへなり",
+          "back": "絶妙だ・堪えられないほど素晴らしい。例：たへなる調べ＝絶妙な調べ",
+          "n": 405,
+          "kaisetsu": "kokugo-kaisetsu-14.html#kokugo0405"
+        },
+        {
+          "front": "あからさまなり",
+          "back": "はっきりしている・露骨だ。例：あからさまなる態度＝露骨な態度",
+          "n": 406,
+          "kaisetsu": "kokugo-kaisetsu-14.html#kokugo0406"
+        },
+        {
+          "front": "おぼろなり",
+          "back": "ぼんやりしている・かすんでいる。例：おぼろなる月＝かすんだ月",
+          "n": 407,
+          "kaisetsu": "kokugo-kaisetsu-14.html#kokugo0407"
+        },
+        {
+          "front": "かすかなり",
+          "back": "かすかだ・わずかだ・ほのかだ。例：かすかなる声＝かすかな声",
+          "n": 408,
+          "kaisetsu": "kokugo-kaisetsu-14.html#kokugo0408"
+        },
+        {
+          "front": "きよげなり",
+          "back": "清らかで美しい・さっぱりしている。例：きよげなる姿＝清らかで美しい姿",
+          "n": 409,
+          "kaisetsu": "kokugo-kaisetsu-14.html#kokugo0409"
+        },
+        {
+          "front": "けざやかなり",
+          "back": "はっきりしている・際立っている。例：けざやかなる色＝際立った色",
+          "n": 410,
+          "kaisetsu": "kokugo-kaisetsu-14.html#kokugo0410"
+        },
+        {
+          "front": "しとやかなり",
+          "back": "しとやかだ・上品で穏やかだ。例：しとやかなる振る舞ひ＝しとやかな振る舞い",
+          "n": 411,
+          "kaisetsu": "kokugo-kaisetsu-14.html#kokugo0411"
+        },
+        {
+          "front": "たをやかなり",
+          "back": "しなやかで優美だ・柔らかだ。例：たをやかなる姿＝しなやかで優美な姿",
+          "n": 412,
+          "kaisetsu": "kokugo-kaisetsu-14.html#kokugo0412"
+        },
+        {
+          "front": "のどかなり",
+          "back": "のどかだ・穏やかだ・ゆったりしている。例：のどかなる春＝のどかな春",
+          "n": 413,
+          "kaisetsu": "kokugo-kaisetsu-14.html#kokugo0413"
+        },
+        {
+          "front": "はなやかなり",
+          "back": "華やかだ・目立つ・盛んだ。例：はなやかなる宴＝華やかな宴",
+          "n": 414,
+          "kaisetsu": "kokugo-kaisetsu-14.html#kokugo0414"
+        },
+        {
+          "front": "ひたぶるなり",
+          "back": "ひたすらだ・一途だ・むやみに。例：ひたぶるなる心＝一途な心",
+          "n": 415,
+          "kaisetsu": "kokugo-kaisetsu-14.html#kokugo0415"
+        },
+        {
+          "front": "ふびんなり",
+          "back": "気の毒だ・不憫だ・かわいそうだ。例：ふびんなる子＝気の毒な子",
+          "n": 416,
+          "kaisetsu": "kokugo-kaisetsu-14.html#kokugo0416"
+        },
+        {
+          "front": "ほのかなり",
+          "back": "ほのかだ・わずかだ・ぼんやりしている。例：ほのかなる香り＝ほのかな香り",
+          "n": 417,
+          "kaisetsu": "kokugo-kaisetsu-14.html#kokugo0417"
+        },
+        {
+          "front": "まめなり",
+          "back": "真面目だ・実用的だ・誠実だ。例：まめなる人＝真面目で誠実な人",
+          "n": 418,
+          "kaisetsu": "kokugo-kaisetsu-14.html#kokugo0418"
+        },
+        {
+          "front": "みやびかなり",
+          "back": "雅やかだ・上品だ・風流だ。例：みやびかなる歌＝雅やかな歌",
+          "n": 419,
+          "kaisetsu": "kokugo-kaisetsu-14.html#kokugo0419"
+        },
+        {
+          "front": "よそなり",
+          "back": "よそよそしい・関係がない。例：よそなる態度＝よそよそしい態度",
+          "n": 420,
+          "kaisetsu": "kokugo-kaisetsu-14.html#kokugo0420"
+        },
+        {
+          "front": "をこなり",
+          "back": "愚かだ・馬鹿げている。例：をこなる振る舞ひ＝愚かな振る舞い",
+          "n": 421,
+          "kaisetsu": "kokugo-kaisetsu-15.html#kokugo0421"
+        },
+        {
+          "front": "えんなり",
+          "back": "優美だ・色っぽい・艶がある。例：えんなる姿＝優美で色っぽい姿",
+          "n": 422,
+          "kaisetsu": "kokugo-kaisetsu-15.html#kokugo0422"
+        },
+        {
+          "front": "かたくななり",
+          "back": "頑固だ・無骨だ・融通が利かない。例：かたくななる人＝頑固で無骨な人",
+          "n": 423,
+          "kaisetsu": "kokugo-kaisetsu-15.html#kokugo0423"
+        },
+        {
+          "front": "こまかなり",
+          "back": "細やかだ・詳しい・丁寧だ。例：こまかなる心遣ひ＝細やかな心遣い",
+          "n": 424,
+          "kaisetsu": "kokugo-kaisetsu-15.html#kokugo0424"
+        },
+        {
+          "front": "すなほなり",
+          "back": "素直だ・まっすぐだ・従順だ。例：すなほなる心＝素直な心",
+          "n": 425,
+          "kaisetsu": "kokugo-kaisetsu-15.html#kokugo0425"
+        },
+        {
+          "front": "しのぶ",
+          "back": "耐える・思い出す・隠れる。例：涙をしのぶ＝涙をこらえる",
+          "n": 426,
+          "kaisetsu": "kokugo-kaisetsu-15.html#kokugo0426"
+        },
+        {
+          "front": "あそぶ",
+          "back": "遊ぶ・音楽を演奏する。例：琴をあそぶ＝琴を演奏する",
+          "n": 427,
+          "kaisetsu": "kokugo-kaisetsu-15.html#kokugo0427"
+        },
+        {
+          "front": "いとふ",
+          "back": "嫌がる・避ける・出家する。例：世をいとふ＝世を避けて出家する",
+          "n": 428,
+          "kaisetsu": "kokugo-kaisetsu-15.html#kokugo0428"
+        },
+        {
+          "front": "いとなむ",
+          "back": "行う・準備する・営む。例：宴をいとなむ＝宴を準備して行う",
+          "n": 429,
+          "kaisetsu": "kokugo-kaisetsu-15.html#kokugo0429"
+        },
+        {
+          "front": "うかがふ",
+          "back": "覗く・伺う・機会を狙う。例：様子をうかがふ＝様子を覗う",
+          "n": 430,
+          "kaisetsu": "kokugo-kaisetsu-15.html#kokugo0430"
+        },
+        {
+          "front": "うけたまはる",
+          "back": "承る・聞く・受ける。例：仰せをうけたまはる＝お言葉を承る",
+          "n": 431,
+          "kaisetsu": "kokugo-kaisetsu-15.html#kokugo0431"
+        },
+        {
+          "front": "うつろふ",
+          "back": "移り変わる・色あせる・衰える。例：花うつろふ＝花が色あせる",
+          "n": 432,
+          "kaisetsu": "kokugo-kaisetsu-15.html#kokugo0432"
+        },
+        {
+          "front": "うらむ",
+          "back": "恨む・残念に思う・嘆く。例：逢はぬをうらむ＝会えないのを残念に思う",
+          "n": 433,
+          "kaisetsu": "kokugo-kaisetsu-15.html#kokugo0433"
+        },
+        {
+          "front": "おこなふ",
+          "back": "行う・修行する・仏事を行う。例：行ひをおこなふ＝修行する",
+          "n": 434,
+          "kaisetsu": "kokugo-kaisetsu-15.html#kokugo0434"
+        },
+        {
+          "front": "おぼす",
+          "back": "お思いになる・思う。例：おぼしめす＝お思いになる",
+          "n": 435,
+          "kaisetsu": "kokugo-kaisetsu-15.html#kokugo0435"
+        },
+        {
+          "front": "かしづく",
+          "back": "大切に育てる・世話する。例：姫君をかしづく＝姫君を大切に育てる",
+          "n": 436,
+          "kaisetsu": "kokugo-kaisetsu-15.html#kokugo0436"
+        },
+        {
+          "front": "かこつ",
+          "back": "嘆く・愚痴を言う・託つ。例：身をかこつ＝身の不運を嘆く",
+          "n": 437,
+          "kaisetsu": "kokugo-kaisetsu-15.html#kokugo0437"
+        },
+        {
+          "front": "さぶらふ",
+          "back": "お仕えする・控える・いる。例：宮にさぶらふ＝宮にお仕えする",
+          "n": 438,
+          "kaisetsu": "kokugo-kaisetsu-15.html#kokugo0438"
+        },
+        {
+          "front": "たずぬ",
+          "back": "尋ねる・訪ねる・調べる。例：道をたずぬ＝道を尋ねる",
+          "n": 439,
+          "kaisetsu": "kokugo-kaisetsu-15.html#kokugo0439"
+        },
+        {
+          "front": "つかうまつる",
+          "back": "仕える・差し上げる・〜申し上げる。例：御前にてつかうまつる＝御前でお仕えする",
+          "n": 440,
+          "kaisetsu": "kokugo-kaisetsu-15.html#kokugo0440"
+        },
+        {
+          "front": "つつむ",
+          "back": "包む・遠慮する・隠す・慎む。例：心をつつむ＝心を隠して慎む",
+          "n": 441,
+          "kaisetsu": "kokugo-kaisetsu-15.html#kokugo0441"
+        },
+        {
+          "front": "とぶらふ",
+          "back": "訪ねる・見舞う・弔う。例：病者をとぶらふ＝病人を見舞う",
+          "n": 442,
+          "kaisetsu": "kokugo-kaisetsu-15.html#kokugo0442"
+        },
+        {
+          "front": "ながむ",
+          "back": "眺める・物思いにふける・詠む。例：月をながむ＝月を眺めて物思いにふける",
+          "n": 443,
+          "kaisetsu": "kokugo-kaisetsu-15.html#kokugo0443"
+        },
+        {
+          "front": "のたまふ",
+          "back": "おっしゃる。例：帝のたまふ＝帝がおっしゃる",
+          "n": 444,
+          "kaisetsu": "kokugo-kaisetsu-15.html#kokugo0444"
+        },
+        {
+          "front": "ののしる",
+          "back": "大声で騒ぐ・評判になる・盛大である。例：世にののしる＝世間で評判になる",
+          "n": 445,
+          "kaisetsu": "kokugo-kaisetsu-15.html#kokugo0445"
+        },
+        {
+          "front": "はべる",
+          "back": "いる・お仕えする・〜です。例：御前にてはべる＝御前に控えている",
+          "n": 446,
+          "kaisetsu": "kokugo-kaisetsu-15.html#kokugo0446"
+        },
+        {
+          "front": "まうす",
+          "back": "申す・申し上げる・〜申し上げる。例：帝にまうす＝帝に申し上げる",
+          "n": 447,
+          "kaisetsu": "kokugo-kaisetsu-15.html#kokugo0447"
+        },
+        {
+          "front": "まかる",
+          "back": "退出する・去る・死ぬ。例：宮をまかる＝宮を退出する",
+          "n": 448,
+          "kaisetsu": "kokugo-kaisetsu-15.html#kokugo0448"
+        },
+        {
+          "front": "まぎる",
+          "back": "紛れる・見分けがつかない・混じる。例：人目にまぎる＝人目に紛れる",
+          "n": 449,
+          "kaisetsu": "kokugo-kaisetsu-15.html#kokugo0449"
+        },
+        {
+          "front": "まみゆ",
+          "back": "見える・参上する・お目にかかる。例：帝にまみゆ＝帝にお目にかかる",
+          "n": 450,
+          "kaisetsu": "kokugo-kaisetsu-15.html#kokugo0450"
+        },
+        {
+          "front": "まゐる",
+          "back": "参る・参上する・差し上げる・召し上がる。例：宮にまゐる＝宮に参上する",
+          "n": 451,
+          "kaisetsu": "kokugo-kaisetsu-16.html#kokugo0451"
+        },
+        {
+          "front": "みゆ",
+          "back": "見える・現れる・思われる・結婚する。例：月みゆ＝月が見える",
+          "n": 452,
+          "kaisetsu": "kokugo-kaisetsu-16.html#kokugo0452"
+        },
+        {
+          "front": "めづ",
+          "back": "愛でる・感嘆する・ほめる。例：花をめづ＝花を愛でて感嘆する",
+          "n": 453,
+          "kaisetsu": "kokugo-kaisetsu-16.html#kokugo0453"
+        },
+        {
+          "front": "もてなす",
+          "back": "もてなす・扱う・振る舞う・取り計らう。例：客をもてなす＝客をもてなす",
+          "n": 454,
+          "kaisetsu": "kokugo-kaisetsu-16.html#kokugo0454"
+        },
+        {
+          "front": "ものす",
+          "back": "する・いる・行く・来る。例：ものし給ふ＝いらっしゃる",
+          "n": 455,
+          "kaisetsu": "kokugo-kaisetsu-16.html#kokugo0455"
+        },
+        {
+          "front": "やつす",
+          "back": "身をやつす・粗末な姿にする・痩せる。例：姿をやつす＝粗末な姿に変える",
+          "n": 456,
+          "kaisetsu": "kokugo-kaisetsu-16.html#kokugo0456"
+        },
+        {
+          "front": "わづらふ",
+          "back": "病気になる・苦しむ・面倒に思う。例：病にわづらふ＝病気に苦しむ",
+          "n": 457,
+          "kaisetsu": "kokugo-kaisetsu-16.html#kokugo0457"
+        },
+        {
+          "front": "あきらむ",
+          "back": "明らかにする・晴らす。例：心をあきらむ＝心を晴らす",
+          "n": 458,
+          "kaisetsu": "kokugo-kaisetsu-16.html#kokugo0458"
+        },
+        {
+          "front": "あやまる",
+          "back": "間違う・誤る。例：道をあやまる＝道を間違う",
+          "n": 459,
+          "kaisetsu": "kokugo-kaisetsu-16.html#kokugo0459"
+        },
+        {
+          "front": "ありく",
+          "back": "歩き回る・〜して回る。例：山をありく＝山を歩き回る",
+          "n": 460,
+          "kaisetsu": "kokugo-kaisetsu-16.html#kokugo0460"
+        },
+        {
+          "front": "いたる",
+          "back": "至る・来る・病気になる。例：病にいたる＝病気になる",
+          "n": 461,
+          "kaisetsu": "kokugo-kaisetsu-16.html#kokugo0461"
+        },
+        {
+          "front": "いづ",
+          "back": "出る・出かける・現れる。例：門をいづ＝門を出る",
+          "n": 462,
+          "kaisetsu": "kokugo-kaisetsu-16.html#kokugo0462"
+        },
+        {
+          "front": "いらふ",
+          "back": "答える・返事する。例：文にいらふ＝手紙に返事する",
+          "n": 463,
+          "kaisetsu": "kokugo-kaisetsu-16.html#kokugo0463"
+        },
+        {
+          "front": "うしなふ",
+          "back": "失う・亡くす。例：親をうしなふ＝親を亡くす",
+          "n": 464,
+          "kaisetsu": "kokugo-kaisetsu-16.html#kokugo0464"
+        },
+        {
+          "front": "うれふ",
+          "back": "嘆く・悲しむ・訴える。例：身をうれふ＝身の不運を嘆く",
+          "n": 465,
+          "kaisetsu": "kokugo-kaisetsu-16.html#kokugo0465"
+        },
+        {
+          "front": "かくる",
+          "back": "隠れる・亡くなる。例：月かくる＝月が隠れる",
+          "n": 466,
+          "kaisetsu": "kokugo-kaisetsu-16.html#kokugo0466"
+        },
+        {
+          "front": "かよふ",
+          "back": "通う・似ている・通じる。例：心かよふ＝心が通じ合う",
+          "n": 467,
+          "kaisetsu": "kokugo-kaisetsu-16.html#kokugo0467"
+        },
+        {
+          "front": "きはむ",
+          "back": "極める・徹底する・究める。例：道をきはむ＝道を極める",
+          "n": 468,
+          "kaisetsu": "kokugo-kaisetsu-16.html#kokugo0468"
+        },
+        {
+          "front": "くだる",
+          "back": "下る・都から地方へ行く。例：東国にくだる＝東国へ下る",
+          "n": 469,
+          "kaisetsu": "kokugo-kaisetsu-16.html#kokugo0469"
+        },
+        {
+          "front": "こころう",
+          "back": "心得る・理解する。例：事情をこころう＝事情を理解する",
+          "n": 470,
+          "kaisetsu": "kokugo-kaisetsu-16.html#kokugo0470"
+        },
+        {
+          "front": "こふ",
+          "back": "恋う・慕う・乞う。例：人をこふ＝人を慕う",
+          "n": 471,
+          "kaisetsu": "kokugo-kaisetsu-16.html#kokugo0471"
+        },
+        {
+          "front": "さはる",
+          "back": "触る・差し支える・妨げる。例：事にさはる＝事に差し支える",
+          "n": 472,
+          "kaisetsu": "kokugo-kaisetsu-16.html#kokugo0472"
+        },
+        {
+          "front": "しる",
+          "back": "知る・治める・領有する。例：国をしる＝国を治める",
+          "n": 473,
+          "kaisetsu": "kokugo-kaisetsu-16.html#kokugo0473"
+        },
+        {
+          "front": "すつ",
+          "back": "捨てる・出家する・放置する。例：世をすつ＝世を捨てて出家する",
+          "n": 474,
+          "kaisetsu": "kokugo-kaisetsu-16.html#kokugo0474"
+        },
+        {
+          "front": "たはぶる",
+          "back": "戯れる・ふざける・もてあそぶ。例：子とたはぶる＝子と戯れる",
+          "n": 475,
+          "kaisetsu": "kokugo-kaisetsu-16.html#kokugo0475"
+        },
+        {
+          "front": "いかで",
+          "back": "どうして・どのように・なんとかして。例：いかで逢はむ＝なんとかして会いたい",
+          "n": 476,
+          "kaisetsu": "kokugo-kaisetsu-16.html#kokugo0476"
+        },
+        {
+          "front": "いとど",
+          "back": "いっそう・ますます。例：いとど悲し＝いっそう悲しい",
+          "n": 477,
+          "kaisetsu": "kokugo-kaisetsu-16.html#kokugo0477"
+        },
+        {
+          "front": "おのづから",
+          "back": "自然に・ひとりでに・たまたま。例：おのづから知る＝自然に知る",
+          "n": 478,
+          "kaisetsu": "kokugo-kaisetsu-16.html#kokugo0478"
+        },
+        {
+          "front": "おほかた",
+          "back": "大体・およそ・一般に。例：おほかたの人＝一般の人",
+          "n": 479,
+          "kaisetsu": "kokugo-kaisetsu-16.html#kokugo0479"
+        },
+        {
+          "front": "かねて",
+          "back": "前もって・以前から。例：かねて知る＝前もって知る",
+          "n": 480,
+          "kaisetsu": "kokugo-kaisetsu-16.html#kokugo0480"
+        },
+        {
+          "front": "すなはち",
+          "back": "すぐに・つまり・そのまま。例：すなはち帰る＝すぐに帰る",
+          "n": 481,
+          "kaisetsu": "kokugo-kaisetsu-17.html#kokugo0481"
+        },
+        {
+          "front": "すべからく",
+          "back": "当然〜すべきだ・ぜひ。例：すべからく学ぶべし＝当然学ぶべきだ",
+          "n": 482,
+          "kaisetsu": "kokugo-kaisetsu-17.html#kokugo0482"
+        },
+        {
+          "front": "すべて",
+          "back": "すべて・全く・一般に。例：すべて知らず＝全く知らない",
+          "n": 483,
+          "kaisetsu": "kokugo-kaisetsu-17.html#kokugo0483"
+        },
+        {
+          "front": "つひに",
+          "back": "ついに・結局／決して〜ない。例：つひに逢はず＝決して会わない",
+          "n": 484,
+          "kaisetsu": "kokugo-kaisetsu-17.html#kokugo0484"
+        },
+        {
+          "front": "なかなか",
+          "back": "かえって・むしろ・中途半端に。例：なかなか悲し＝かえって悲しい",
+          "n": 485,
+          "kaisetsu": "kokugo-kaisetsu-17.html#kokugo0485"
+        },
+        {
+          "front": "なほ",
+          "back": "なお・やはり・さらに・それでも。例：なほ悲し＝やはり悲しい",
+          "n": 486,
+          "kaisetsu": "kokugo-kaisetsu-17.html#kokugo0486"
+        },
+        {
+          "front": "はた",
+          "back": "また・あるいは・やはり・果たして。例：はた来るや＝果たして来るか",
+          "n": 487,
+          "kaisetsu": "kokugo-kaisetsu-17.html#kokugo0487"
+        },
+        {
+          "front": "ひとへに",
+          "back": "ひたすら・一途に・もっぱら。例：ひとへに思ふ＝ひたすら思う",
+          "n": 488,
+          "kaisetsu": "kokugo-kaisetsu-17.html#kokugo0488"
+        },
+        {
+          "front": "まことに",
+          "back": "本当に・まことに。例：まことに美し＝本当に美しい",
+          "n": 489,
+          "kaisetsu": "kokugo-kaisetsu-17.html#kokugo0489"
+        },
+        {
+          "front": "まして",
+          "back": "まして・なおさら。例：まして悲し＝なおさら悲しい",
+          "n": 490,
+          "kaisetsu": "kokugo-kaisetsu-17.html#kokugo0490"
+        },
+        {
+          "front": "まづ",
+          "back": "まず・とりあえず・大体。例：まづ帰る＝とりあえず帰る",
+          "n": 491,
+          "kaisetsu": "kokugo-kaisetsu-17.html#kokugo0491"
+        },
+        {
+          "front": "もとより",
+          "back": "もちろん・以前から・もともと。例：もとより知る＝以前から知る",
+          "n": 492,
+          "kaisetsu": "kokugo-kaisetsu-17.html#kokugo0492"
+        },
+        {
+          "front": "やうやう",
+          "back": "だんだん・次第に・やっと。例：やうやう明く＝だんだん明ける",
+          "n": 493,
+          "kaisetsu": "kokugo-kaisetsu-17.html#kokugo0493"
+        },
+        {
+          "front": "よも",
+          "back": "まさか・よもや・決して〜ない。例：よも知らじ＝まさか知るまい",
+          "n": 494,
+          "kaisetsu": "kokugo-kaisetsu-17.html#kokugo0494"
+        },
+        {
+          "front": "をさをさ",
+          "back": "ほとんど〜ない・めったに〜ない。例：をさをさ逢はず＝ほとんど会わない",
+          "n": 495,
+          "kaisetsu": "kokugo-kaisetsu-17.html#kokugo0495"
+        },
+        {
+          "front": "いろ",
+          "back": "色・美しさ・恋・情趣。例：いろを好む＝恋を好む",
+          "n": 496,
+          "kaisetsu": "kokugo-kaisetsu-17.html#kokugo0496"
+        },
+        {
+          "front": "うち",
+          "back": "内・家・宮中・間。例：宮のうち＝宮中",
+          "n": 497,
+          "kaisetsu": "kokugo-kaisetsu-17.html#kokugo0497"
+        },
+        {
+          "front": "うつつ",
+          "back": "現実・正気。例：うつつとも思はず＝現実とも思わない",
+          "n": 498,
+          "kaisetsu": "kokugo-kaisetsu-17.html#kokugo0498"
+        },
+        {
+          "front": "けしき",
+          "back": "様子・機嫌・景色・気配。例：人のけしき＝人の様子・機嫌",
+          "n": 499,
+          "kaisetsu": "kokugo-kaisetsu-17.html#kokugo0499"
+        },
+        {
+          "front": "こころざし",
+          "back": "志・意向・愛情・贈り物。例：こころざし深し＝愛情が深い",
+          "n": 500,
+          "kaisetsu": "kokugo-kaisetsu-17.html#kokugo0500"
+        },
+        {
+          "front": "ことわり",
+          "back": "理由・道理・当然・断り。例：ことわりなり＝道理である・当然だ",
+          "n": 501,
+          "kaisetsu": "kokugo-kaisetsu-17.html#kokugo0501"
+        },
+        {
+          "front": "さと",
+          "back": "里・故郷・実家・村。例：さとに帰る＝実家に帰る",
+          "n": 502,
+          "kaisetsu": "kokugo-kaisetsu-17.html#kokugo0502"
+        },
+        {
+          "front": "すき",
+          "back": "風流を好むこと・好色・数寄。例：すき心＝風流・恋を好む心",
+          "n": 503,
+          "kaisetsu": "kokugo-kaisetsu-17.html#kokugo0503"
+        },
+        {
+          "front": "ちぎり",
+          "back": "約束・因縁・前世からの約束。例：ちぎり深し＝因縁が深い",
+          "n": 504,
+          "kaisetsu": "kokugo-kaisetsu-17.html#kokugo0504"
+        },
+        {
+          "front": "つと",
+          "back": "贈り物・土産。例：つとを贈る＝贈り物を贈る",
+          "n": 505,
+          "kaisetsu": "kokugo-kaisetsu-17.html#kokugo0505"
+        },
+        {
+          "front": "とが",
+          "back": "過失・罪・欠点。例：とがなし＝過失がない",
+          "n": 506,
+          "kaisetsu": "kokugo-kaisetsu-17.html#kokugo0506"
+        },
+        {
+          "front": "なごり",
+          "back": "名残・余韻・別れの惜しさ。例：なごり惜し＝別れが惜しい",
+          "n": 507,
+          "kaisetsu": "kokugo-kaisetsu-17.html#kokugo0507"
+        },
+        {
+          "front": "はか",
+          "back": "量・程度・はかどり・計らい。例：はか行く＝はかどる",
+          "n": 508,
+          "kaisetsu": "kokugo-kaisetsu-17.html#kokugo0508"
+        },
+        {
+          "front": "はれ",
+          "back": "晴れ・公式の場・晴れやかな場。例：はれの装ひ＝公式の場の装い",
+          "n": 509,
+          "kaisetsu": "kokugo-kaisetsu-17.html#kokugo0509"
+        },
+        {
+          "front": "ひな",
+          "back": "田舎・辺鄙な所。例：ひなに住む＝田舎に住む",
+          "n": 510,
+          "kaisetsu": "kokugo-kaisetsu-17.html#kokugo0510"
+        },
+        {
+          "front": "蓋（けだし）",
+          "back": "けだし。おそらく・思うに。文頭で推量や一般論を述べる。例：蓋聞く。",
+          "n": 511,
+          "kaisetsu": "kokugo-kaisetsu-18.html#kokugo0511"
+        },
+        {
+          "front": "独（ひとり）",
+          "back": "ひとり。ただ一人で・自分だけ。例：独り行く。",
+          "n": 512,
+          "kaisetsu": "kokugo-kaisetsu-18.html#kokugo0512"
+        },
+        {
+          "front": "嘗（かつて）",
+          "back": "かつて。以前に〜したことがある。例：嘗て聞く。",
+          "n": 513,
+          "kaisetsu": "kokugo-kaisetsu-18.html#kokugo0513"
+        },
+        {
+          "front": "曾（かつて）",
+          "back": "かつて。以前に。例：曾て遊ぶ。",
+          "n": 514,
+          "kaisetsu": "kokugo-kaisetsu-18.html#kokugo0514"
+        },
+        {
+          "front": "既（すでに）",
+          "back": "すでに。もう〜してしまった。例：既に至る。",
+          "n": 515,
+          "kaisetsu": "kokugo-kaisetsu-18.html#kokugo0515"
+        },
+        {
+          "front": "已（すでに）",
+          "back": "すでに。もう。やむ・終わる意味もある。例：已に至る。",
+          "n": 516,
+          "kaisetsu": "kokugo-kaisetsu-18.html#kokugo0516"
+        },
+        {
+          "front": "遂（ついに）",
+          "back": "ついに。とうとう・その結果。例：遂に去る。",
+          "n": 517,
+          "kaisetsu": "kokugo-kaisetsu-18.html#kokugo0517"
+        },
+        {
+          "front": "終（ついに）",
+          "back": "ついに。とうとう・最後まで。例：終に返らず。",
+          "n": 518,
+          "kaisetsu": "kokugo-kaisetsu-18.html#kokugo0518"
+        },
+        {
+          "front": "卒（ついに）",
+          "back": "ついに。とうとう・急に。例：卒に死す。",
+          "n": 519,
+          "kaisetsu": "kokugo-kaisetsu-18.html#kokugo0519"
+        },
+        {
+          "front": "安（いづくに）",
+          "back": "いづくに。どこに・どこへ。場所を問う疑問詞。例：安くに在りや。",
+          "n": 520,
+          "kaisetsu": "kokugo-kaisetsu-18.html#kokugo0520"
+        },
+        {
+          "front": "焉（いづくんぞ）",
+          "back": "いづくんぞ。どうして〜か。反語・疑問の疑問詞。例：焉くんぞ知らん。",
+          "n": 521,
+          "kaisetsu": "kokugo-kaisetsu-18.html#kokugo0521"
+        },
+        {
+          "front": "胡（なんぞ）",
+          "back": "なんぞ。どうして・なぜ。例：胡ぞ帰らざる。",
+          "n": 522,
+          "kaisetsu": "kokugo-kaisetsu-18.html#kokugo0522"
+        },
+        {
+          "front": "奚（なんぞ）",
+          "back": "なんぞ。どうして・何を。例：奚ぞ以て知る。",
+          "n": 523,
+          "kaisetsu": "kokugo-kaisetsu-18.html#kokugo0523"
+        },
+        {
+          "front": "悪（いづくんぞ）",
+          "back": "いづくんぞ。どうして〜か。悪乎は「いづくにか」。例：悪くんぞ知らん。",
+          "n": 524,
+          "kaisetsu": "kokugo-kaisetsu-18.html#kokugo0524"
+        },
+        {
+          "front": "自（みづから）",
+          "back": "みづから。自分で・自ら。例：自ら知る。",
+          "n": 525,
+          "kaisetsu": "kokugo-kaisetsu-18.html#kokugo0525"
+        },
+        {
+          "front": "曷（なんぞ）",
+          "back": "なんぞ。どうして・なぜ。例：曷ぞ来たる。",
+          "n": 526,
+          "kaisetsu": "kokugo-kaisetsu-18.html#kokugo0526"
+        },
+        {
+          "front": "盍（なんぞ〜ざる）",
+          "back": "なんぞ〜ざる。どうして〜しないのか。勧誘・反語。例：盍ぞ帰らざるや。",
+          "n": 527,
+          "kaisetsu": "kokugo-kaisetsu-18.html#kokugo0527"
+        },
+        {
+          "front": "之（これ）",
+          "back": "これ。代名詞で、前の人・物を指す。例：之を見る。",
+          "n": 528,
+          "kaisetsu": "kokugo-kaisetsu-18.html#kokugo0528"
+        },
+        {
+          "front": "之（〜の）",
+          "back": "〜の。連体助字。例：天の道。",
+          "n": 529,
+          "kaisetsu": "kokugo-kaisetsu-18.html#kokugo0529"
+        },
+        {
+          "front": "之（ゆく）",
+          "back": "ゆく。行く・赴く動詞。例：楚に之く。",
+          "n": 530,
+          "kaisetsu": "kokugo-kaisetsu-18.html#kokugo0530"
+        },
+        {
+          "front": "其（その・それ）",
+          "back": "その・それ。指示詞。例：其の子。",
+          "n": 531,
+          "kaisetsu": "kokugo-kaisetsu-18.html#kokugo0531"
+        },
+        {
+          "front": "其（それとも・〜か）",
+          "back": "それとも・〜だろうか。選択・推量・疑問を示す。例：其れ真か。",
+          "n": 532,
+          "kaisetsu": "kokugo-kaisetsu-18.html#kokugo0532"
+        },
+        {
+          "front": "所（〜するところのもの）",
+          "back": "〜するところのもの・こと。動詞を名詞化する。例：見るところのもの。",
+          "n": 533,
+          "kaisetsu": "kokugo-kaisetsu-18.html#kokugo0533"
+        },
+        {
+          "front": "所以（ゆえん）",
+          "back": "ゆえん。〜する理由・手段。例：然る所以。",
+          "n": 534,
+          "kaisetsu": "kokugo-kaisetsu-18.html#kokugo0534"
+        },
+        {
+          "front": "以（もって）",
+          "back": "もって。〜によって・〜を用いて。例：剣を以て撃つ。",
+          "n": 535,
+          "kaisetsu": "kokugo-kaisetsu-18.html#kokugo0535"
+        },
+        {
+          "front": "以為（おもへらく）",
+          "back": "おもへらく。〜と思う・考える。例：不可なりと以為へらく。",
+          "n": 536,
+          "kaisetsu": "kokugo-kaisetsu-18.html#kokugo0536"
+        },
+        {
+          "front": "為（ため）",
+          "back": "ため。〜のために。例：君の為に死す。",
+          "n": 537,
+          "kaisetsu": "kokugo-kaisetsu-18.html#kokugo0537"
+        },
+        {
+          "front": "為（なす・なる）",
+          "back": "なす・なる。する・〜になる。例：王と為る、善を為す。",
+          "n": 538,
+          "kaisetsu": "kokugo-kaisetsu-18.html#kokugo0538"
+        },
+        {
+          "front": "与（と・ともに）",
+          "back": "と・ともに。〜と一緒に。例：君と行く。",
+          "n": 539,
+          "kaisetsu": "kokugo-kaisetsu-18.html#kokugo0539"
+        },
+        {
+          "front": "与（あたふ）",
+          "back": "あたふ。与える。例：之に書を与ふ。",
+          "n": 540,
+          "kaisetsu": "kokugo-kaisetsu-18.html#kokugo0540"
+        },
+        {
+          "front": "於（〜に・〜において）",
+          "back": "〜に・〜において。場所・対象・時点を示す。例：山に於いて。",
+          "n": 541,
+          "kaisetsu": "kokugo-kaisetsu-19.html#kokugo0541"
+        },
+        {
+          "front": "而（しかして）",
+          "back": "しかして。そして・しかも・〜て。例：而して後行く。",
+          "n": 542,
+          "kaisetsu": "kokugo-kaisetsu-19.html#kokugo0542"
+        },
+        {
+          "front": "者（〜もの・〜は）",
+          "back": "〜もの・〜は。名詞化や主題を示す。例：知る者は。",
+          "n": 543,
+          "kaisetsu": "kokugo-kaisetsu-19.html#kokugo0543"
+        },
+        {
+          "front": "也（なり・や）",
+          "back": "なり・や。断定・説明・疑問の文末助字。例：仁なり、何ぞや。",
+          "n": 544,
+          "kaisetsu": "kokugo-kaisetsu-19.html#kokugo0544"
+        },
+        {
+          "front": "乎（や・か）",
+          "back": "や・か。疑問・反語の文末助字。例：可なるか。",
+          "n": 545,
+          "kaisetsu": "kokugo-kaisetsu-19.html#kokugo0545"
+        },
+        {
+          "front": "哉（かな）",
+          "back": "かな。感嘆・反語の文末助字。例：美なるかな。",
+          "n": 546,
+          "kaisetsu": "kokugo-kaisetsu-19.html#kokugo0546"
+        },
+        {
+          "front": "矣（〜たり・〜ぬ）",
+          "back": "〜たり・〜ぬ。完了・断定の文末助字。例：至れり。",
+          "n": 547,
+          "kaisetsu": "kokugo-kaisetsu-19.html#kokugo0547"
+        },
+        {
+          "front": "無（なし）",
+          "back": "なし。無い・〜がない。例：人無し。",
+          "n": 548,
+          "kaisetsu": "kokugo-kaisetsu-19.html#kokugo0548"
+        },
+        {
+          "front": "於是（ここにおいて）",
+          "back": "ここにおいて。そこで・このとき。例：是に於いて去る。",
+          "n": 549,
+          "kaisetsu": "kokugo-kaisetsu-19.html#kokugo0549"
+        },
+        {
+          "front": "毋（なかれ）",
+          "back": "なかれ。〜してはならない。禁止。例：忘るる毋かれ。",
+          "n": 550,
+          "kaisetsu": "kokugo-kaisetsu-19.html#kokugo0550"
+        },
+        {
+          "front": "未嘗（いまだかつて〜ず）",
+          "back": "いまだかつて〜ず。一度も〜したことがない。例：未だ嘗て見ず。",
+          "n": 551,
+          "kaisetsu": "kokugo-kaisetsu-19.html#kokugo0551"
+        },
+        {
+          "front": "不復（ふたたび〜ず）",
+          "back": "ふたたび〜ず。二度と〜しない。例：復た来たらず。",
+          "n": 552,
+          "kaisetsu": "kokugo-kaisetsu-19.html#kokugo0552"
+        },
+        {
+          "front": "無乃（〜なからんや）",
+          "back": "〜なからんや。〜ではないだろうか。推量。例：簡ならんや。",
+          "n": 553,
+          "kaisetsu": "kokugo-kaisetsu-19.html#kokugo0553"
+        },
+        {
+          "front": "得無（〜なきか）",
+          "back": "〜なきか。もしかして〜ではないか。推量。例：疾有ること無きか。",
+          "n": 554,
+          "kaisetsu": "kokugo-kaisetsu-19.html#kokugo0554"
+        },
+        {
+          "front": "奈何（いかんせん）",
+          "back": "いかんせん。どうしようか・どうすればよいか。例：奈何せん。",
+          "n": 555,
+          "kaisetsu": "kokugo-kaisetsu-19.html#kokugo0555"
+        },
+        {
+          "front": "何為（なんすれぞ）",
+          "back": "なんすれぞ。どうして・何のために。例：何為ぞ泣く。",
+          "n": 556,
+          "kaisetsu": "kokugo-kaisetsu-19.html#kokugo0556"
+        },
+        {
+          "front": "何以（なにをもって）",
+          "back": "なにをもって。何によって・どうして。例：何を以て知る。",
+          "n": 557,
+          "kaisetsu": "kokugo-kaisetsu-19.html#kokugo0557"
+        },
+        {
+          "front": "幾何（いくばく）",
+          "back": "いくばく。どれほど・いくつ。数量を問う。例：年幾何ぞ。",
+          "n": 558,
+          "kaisetsu": "kokugo-kaisetsu-19.html#kokugo0558"
+        },
+        {
+          "front": "甚（はなはだ）",
+          "back": "はなはだ。非常に・ひどく。例：甚だ美なり。",
+          "n": 559,
+          "kaisetsu": "kokugo-kaisetsu-19.html#kokugo0559"
+        },
+        {
+          "front": "頗（すこぶる）",
+          "back": "すこぶる。かなり・なかなか。例：頗る知る。",
+          "n": 560,
+          "kaisetsu": "kokugo-kaisetsu-19.html#kokugo0560"
+        },
+        {
+          "front": "稍（やや）",
+          "back": "やや。少しずつ・次第に。例：稍や長ず。",
+          "n": 561,
+          "kaisetsu": "kokugo-kaisetsu-19.html#kokugo0561"
+        },
+        {
+          "front": "漸（やうやく）",
+          "back": "やうやく。次第に・だんだん。例：漸く至る。",
+          "n": 562,
+          "kaisetsu": "kokugo-kaisetsu-19.html#kokugo0562"
+        },
+        {
+          "front": "益（ますます）",
+          "back": "ますます。いっそう。例：益ます強し。",
+          "n": 563,
+          "kaisetsu": "kokugo-kaisetsu-19.html#kokugo0563"
+        },
+        {
+          "front": "愈〜愈（いよいよ〜いよいよ）",
+          "back": "いよいよ〜いよいよ。〜すればするほど〜。例：愈読めば愈明らか。",
+          "n": 564,
+          "kaisetsu": "kokugo-kaisetsu-19.html#kokugo0564"
+        },
+        {
+          "front": "更（さらに）",
+          "back": "さらに。そのうえ・あらためて。例：更に問ふ。",
+          "n": 565,
+          "kaisetsu": "kokugo-kaisetsu-19.html#kokugo0565"
+        },
+        {
+          "front": "復（また）",
+          "back": "また。再び・もう一度。例：復た来たる。",
+          "n": 566,
+          "kaisetsu": "kokugo-kaisetsu-19.html#kokugo0566"
+        },
+        {
+          "front": "亦（また）",
+          "back": "また。同様に・やはり。例：亦然り。",
+          "n": 567,
+          "kaisetsu": "kokugo-kaisetsu-19.html#kokugo0567"
+        },
+        {
+          "front": "輒（すなはち）",
+          "back": "すなはち。そのたびに・すぐに。例：輒ち笑ふ。",
+          "n": 568,
+          "kaisetsu": "kokugo-kaisetsu-19.html#kokugo0568"
+        },
+        {
+          "front": "即（すなはち）",
+          "back": "すなはち。すぐに・そのまま。例：即ち去る。",
+          "n": 569,
+          "kaisetsu": "kokugo-kaisetsu-19.html#kokugo0569"
+        },
+        {
+          "front": "因（よりて）",
+          "back": "よりて。そこで・〜によって。例：因りて笑ふ。",
+          "n": 570,
+          "kaisetsu": "kokugo-kaisetsu-19.html#kokugo0570"
+        },
+        {
+          "front": "是以（ここをもって）",
+          "back": "ここをもって。だから・この理由で。例：是を以て知る。",
+          "n": 571,
+          "kaisetsu": "kokugo-kaisetsu-20.html#kokugo0571"
+        },
+        {
+          "front": "然則（しからばすなはち）",
+          "back": "しからばすなはち。それならば。例：然らば則ち去らん。",
+          "n": 572,
+          "kaisetsu": "kokugo-kaisetsu-20.html#kokugo0572"
+        },
+        {
+          "front": "雖然（しかりといへども）",
+          "back": "しかりといへども。そうではあるが。例：然りと雖も不可なり。",
+          "n": 573,
+          "kaisetsu": "kokugo-kaisetsu-20.html#kokugo0573"
+        },
+        {
+          "front": "雖（いへども）",
+          "back": "いへども。〜ではあるが・たとえ〜でも。例：貧なりと雖も盗まず。",
+          "n": 574,
+          "kaisetsu": "kokugo-kaisetsu-20.html#kokugo0574"
+        },
+        {
+          "front": "縦（たとひ）",
+          "back": "たとひ。たとえ〜でも。仮定の譲歩。例：縦ひ死すとも悔いず。",
+          "n": 575,
+          "kaisetsu": "kokugo-kaisetsu-20.html#kokugo0575"
+        },
+        {
+          "front": "設（もし）",
+          "back": "もし。仮に〜ならば。例：設し敵有らば。",
+          "n": 576,
+          "kaisetsu": "kokugo-kaisetsu-20.html#kokugo0576"
+        },
+        {
+          "front": "使（もし）",
+          "back": "もし。仮に〜ならば。例：使し君来たらば。",
+          "n": 577,
+          "kaisetsu": "kokugo-kaisetsu-20.html#kokugo0577"
+        },
+        {
+          "front": "誠（まことに・もし）",
+          "back": "まことに。本当に。もし〜ならばの仮定にもなる。例：誠に知る。",
+          "n": 578,
+          "kaisetsu": "kokugo-kaisetsu-20.html#kokugo0578"
+        },
+        {
+          "front": "方（まさに〜せんとす）",
+          "back": "まさに〜せんとす。ちょうど〜しようとしている。例：方に去らんと欲す。",
+          "n": 579,
+          "kaisetsu": "kokugo-kaisetsu-20.html#kokugo0579"
+        },
+        {
+          "front": "尋（ついで・まもなく）",
+          "back": "ついで・まもなく。しばらくして・すぐに。例：尋いで至る。",
+          "n": 580,
+          "kaisetsu": "kokugo-kaisetsu-20.html#kokugo0580"
+        },
+        {
+          "front": "俄（にわかに）",
+          "back": "にわかに。急に・突然。例：俄かにして雨ふる。",
+          "n": 581,
+          "kaisetsu": "kokugo-kaisetsu-20.html#kokugo0581"
+        },
+        {
+          "front": "忽（たちまち）",
+          "back": "たちまち。突然・急に。例：忽ち見えず。",
+          "n": 582,
+          "kaisetsu": "kokugo-kaisetsu-20.html#kokugo0582"
+        },
+        {
+          "front": "相（あひ）",
+          "back": "あひ。互いに・相手に。例：相見る。",
+          "n": 583,
+          "kaisetsu": "kokugo-kaisetsu-20.html#kokugo0583"
+        },
+        {
+          "front": "向（さきに）",
+          "back": "さきに。以前に・先ほど。例：向に之を見る。",
+          "n": 584,
+          "kaisetsu": "kokugo-kaisetsu-20.html#kokugo0584"
+        },
+        {
+          "front": "曰（いはく）",
+          "back": "いはく。言うには・〜が言う。例：孔子曰く。",
+          "n": 585,
+          "kaisetsu": "kokugo-kaisetsu-20.html#kokugo0585"
+        },
+        {
+          "front": "謂（いふ・おもふ）",
+          "back": "いふ・おもふ。〜と言う・〜と考える・〜を指す。例：之を仁と謂ふ。",
+          "n": 586,
+          "kaisetsu": "kokugo-kaisetsu-20.html#kokugo0586"
+        },
+        {
+          "front": "見（まみゆ）",
+          "back": "まみゆ。目上の人に会う・謁見する。例：君に見る。",
+          "n": 587,
+          "kaisetsu": "kokugo-kaisetsu-20.html#kokugo0587"
+        },
+        {
+          "front": "適（ゆく・たまたま）",
+          "back": "ゆく。行く・赴く。たまたまの副詞用法もある。例：楚に適く。",
+          "n": 588,
+          "kaisetsu": "kokugo-kaisetsu-20.html#kokugo0588"
+        },
+        {
+          "front": "及（およぶ・いたる）",
+          "back": "およぶ・いたる。〜に及ぶ・〜に至る。例：秋に及ぶ。",
+          "n": 589,
+          "kaisetsu": "kokugo-kaisetsu-20.html#kokugo0589"
+        },
+        {
+          "front": "可（〜べし）",
+          "back": "〜べし。〜できる・〜してよい・〜すべきだ。例：知るべし。",
+          "n": 590,
+          "kaisetsu": "kokugo-kaisetsu-20.html#kokugo0590"
+        },
+        {
+          "front": "足以（〜するにたる）",
+          "back": "〜するにたる。〜するのに十分だ。例：知るに足る。",
+          "n": 591,
+          "kaisetsu": "kokugo-kaisetsu-20.html#kokugo0591"
+        },
+        {
+          "front": "可以（もって〜すべし）",
+          "back": "もって〜すべし。〜することができる。例：以て行くべし。",
+          "n": 592,
+          "kaisetsu": "kokugo-kaisetsu-20.html#kokugo0592"
+        },
+        {
+          "front": "無以（〜するすべなし）",
+          "back": "〜するすべなし。〜する方法がない。例：知る無し。",
+          "n": 593,
+          "kaisetsu": "kokugo-kaisetsu-20.html#kokugo0593"
+        },
+        {
+          "front": "不可不（〜ざるべからず）",
+          "back": "〜ざるべからず。〜しなければならない。例：学ばざるべからず。",
+          "n": 594,
+          "kaisetsu": "kokugo-kaisetsu-20.html#kokugo0594"
+        },
+        {
+          "front": "不得不（〜ざるをえず）",
+          "back": "〜ざるをえず。〜しないわけにはいかない。例：去らざるを得ず。",
+          "n": 595,
+          "kaisetsu": "kokugo-kaisetsu-20.html#kokugo0595"
+        },
+        {
+          "front": "不亦〜乎（また〜ならずや）",
+          "back": "また〜ならずや。〜ではないか。感嘆・反語。例：亦楽しからずや。",
+          "n": 596,
+          "kaisetsu": "kokugo-kaisetsu-20.html#kokugo0596"
+        },
+        {
+          "front": "孰与（いづれぞ〜と）",
+          "back": "いづれぞ〜と。どちらが〜か。比較の疑問。例：孰れか君と美なる。",
+          "n": 597,
+          "kaisetsu": "kokugo-kaisetsu-20.html#kokugo0597"
+        },
+        {
+          "front": "不如（〜にしかず）",
+          "back": "〜にしかず。〜に及ばない・〜した方がよい。例：帰るに如かず。",
+          "n": 598,
+          "kaisetsu": "kokugo-kaisetsu-20.html#kokugo0598"
+        },
+        {
+          "front": "夫（それ）",
+          "back": "それ。そもそも・いったい。文頭の発語。例：夫れ仁は。",
+          "n": 599,
+          "kaisetsu": "kokugo-kaisetsu-20.html#kokugo0599"
+        },
+        {
+          "front": "安能（いづくんぞよく〜せん）",
+          "back": "いづくんぞよく〜せん。どうしてよく〜できようか。反語。例：安くんぞ能く知らん。",
+          "n": 600,
+          "kaisetsu": "kokugo-kaisetsu-20.html#kokugo0600"
         }
       ]
     },
@@ -18214,6 +20374,1446 @@ window.JUKEN_WORDBOOK_DATA = {
           "front": "二項係数と二項定理",
           "back": "(a+b)ⁿ=Σ nCk aⁿ⁻ᵏbᵏ。例：(a+b)³=a³+3a²b+3ab²+b³。",
           "kaisetsu": "sugaku-kaisetsu-08.html#sugaku0240"
+        },
+        {
+          "front": "たすき掛けによる因数分解",
+          "back": "ax²+bx+cを(px+q)(rx+s)と置き、pr=a、qs=c、ps+qr=bを満たす組を探す。例：2x²+5x+3=(2x+3)(x+1)（2・1+3・1=5）。",
+          "n": 241,
+          "kaisetsu": "sugaku-kaisetsu-09.html#sugaku0241"
+        },
+        {
+          "front": "置換による因数分解",
+          "back": "同じ塊をtと置いて次数を下げ、因数分解後に戻す。例：x⁴-5x²+4はt=x²として(t-1)(t-4)=(x-1)(x+1)(x-2)(x+2)。",
+          "n": 242,
+          "kaisetsu": "sugaku-kaisetsu-09.html#sugaku0242"
+        },
+        {
+          "front": "二重根号の外し方",
+          "back": "√(a+2√b)=√m+√n（m+n=a、mn=b）を探す。例：√(5+2√6)=√3+√2。両辺を2乗すると5+2√6に戻る。",
+          "n": 243,
+          "kaisetsu": "sugaku-kaisetsu-09.html#sugaku0243"
+        },
+        {
+          "front": "共役を利用した分母の有理化",
+          "back": "1/(√a-√b)は分母・分子に√a+√bを掛け、分母をa-bにする。例：1/(√3-1)=(√3+1)/(3-1)=(√3+1)/2。",
+          "n": 244,
+          "kaisetsu": "sugaku-kaisetsu-09.html#sugaku0244"
+        },
+        {
+          "front": "対称式を基本対称式で表す",
+          "back": "x²+y²=(x+y)²-2xy、x³+y³=(x+y)³-3xy(x+y)。例：x+y=3、xy=2ならx²+y²=9-4=5。",
+          "n": 245,
+          "kaisetsu": "sugaku-kaisetsu-09.html#sugaku0245"
+        },
+        {
+          "front": "(x-y)²と解の差",
+          "back": "(x-y)²=(x+y)²-4xy。例：x+y=5、xy=6なら(x-y)²=25-24=1なので|x-y|=1（実際2と3）。",
+          "n": 246,
+          "kaisetsu": "sugaku-kaisetsu-09.html#sugaku0246"
+        },
+        {
+          "front": "絶対値の中身の符号による場合分け",
+          "back": "|x-a|はx≧aでx-a、x<aで-(x-a)。境界x=aで数直線を分けて表を作る。例：|x-2|=3はx-2=±3よりx=5,-1。",
+          "n": 247,
+          "kaisetsu": "sugaku-kaisetsu-09.html#sugaku0247"
+        },
+        {
+          "front": "連立不等式の共通範囲",
+          "back": "各不等式の解を数直線に描き、重なる部分を取る。例：x>1かつx≤4なら1<x≤4。重なりがなければ解なし。",
+          "n": 248,
+          "kaisetsu": "sugaku-kaisetsu-09.html#sugaku0248"
+        },
+        {
+          "front": "ド・モルガンの法則",
+          "back": "全体集合Uで、補集合について(A∩B)ᶜ=Aᶜ∪Bᶜ、(A∪B)ᶜ=Aᶜ∩Bᶜ。例：A=数学が好き、B=英語が好きとすると、『少なくとも一方が好き』の否定は『数学も英語も好きでない』（Aᶜ∩Bᶜ）である。",
+          "n": 249,
+          "kaisetsu": "sugaku-kaisetsu-09.html#sugaku0249"
+        },
+        {
+          "front": "部分集合の個数",
+          "back": "要素n個の集合の部分集合は2ⁿ個（各要素について入れる・入れないの2通り）。例：{1,2,3}の部分集合は2³=8個、空集合と全体を含む。",
+          "n": 250,
+          "kaisetsu": "sugaku-kaisetsu-09.html#sugaku0250"
+        },
+        {
+          "front": "二次関数の対称性から軸を求める",
+          "back": "二次関数でf(p)=f(q)（p≠q）なら、軸はx=(p+q)/2。例：f(1)=f(5)なら軸はx=3。",
+          "n": 251,
+          "kaisetsu": "sugaku-kaisetsu-09.html#sugaku0251"
+        },
+        {
+          "front": "グラフから二次関数の係数の符号を読む",
+          "back": "y=ax²+bx+cで、aは開く向き、cはy切片、軸x=-b/(2a)の位置からbの符号を決める。例：y=2x²-4x+1は上に開き、切片1、軸x=1。",
+          "n": 252,
+          "kaisetsu": "sugaku-kaisetsu-09.html#sugaku0252"
+        },
+        {
+          "front": "定義域が動く二次関数の最小値",
+          "back": "y=(x-1)²をt≤x≤t+1で考えると、区間が1の左なら右端、1を含むなら0、1の右なら左端で最小。例：t=2なら区間[2,3]で最小値はx=2のとき1。",
+          "n": 253,
+          "kaisetsu": "sugaku-kaisetsu-09.html#sugaku0253"
+        },
+        {
+          "front": "二次方程式の解の符号条件",
+          "back": "ax²+bx+c=0（a>0）が正の解を2つ持つ条件は、判別式D≧0、解の和-b/a>0、解の積c/a>0。例：x²-5x+6=0は和5・積6で解2,3。",
+          "n": 254,
+          "kaisetsu": "sugaku-kaisetsu-09.html#sugaku0254"
+        },
+        {
+          "front": "判別式が負の二次不等式",
+          "back": "a>0でD<0ならax²+bx+c>0はすべての実数xで成立し、<0は解なし。例：x²-2x+2=(x-1)²+1>0が常に成り立つ。",
+          "n": 255,
+          "kaisetsu": "sugaku-kaisetsu-09.html#sugaku0255"
+        },
+        {
+          "front": "特別角の三角比",
+          "back": "30°: sin=1/2, cos=√3/2, tan=1/√3。45°: sin=cos=1/√2, tan=1。60°: sin=√3/2, cos=1/2, tan=√3。例：斜辺2・角30°の対辺は2×1/2=1。",
+          "n": 256,
+          "kaisetsu": "sugaku-kaisetsu-09.html#sugaku0256"
+        },
+        {
+          "front": "余角・補角の三角比の変換",
+          "back": "sin(90°-θ)=cosθ、cos(90°-θ)=sinθ。sin(180°-θ)=sinθ、cos(180°-θ)=-cosθ、tan(180°-θ)=-tanθ。例：cos120°=-cos60°=-1/2。",
+          "n": 257,
+          "kaisetsu": "sugaku-kaisetsu-09.html#sugaku0257"
+        },
+        {
+          "front": "tanの値からsin・cosを復元する",
+          "back": "tanθ=sinθ/cosθとsin²θ+cos²θ=1を連立する。例：鋭角θでtanθ=3/4ならsinθ=3/5、cosθ=4/5。",
+          "n": 258,
+          "kaisetsu": "sugaku-kaisetsu-09.html#sugaku0258"
+        },
+        {
+          "front": "三角形の成立条件",
+          "back": "3辺a,b,cが三角形を作る条件は、最大辺が他の2辺の和より小さいこと。例：2,3,6は2+3<6なので三角形にならない。2,3,4は作れる。",
+          "n": 259,
+          "kaisetsu": "sugaku-kaisetsu-09.html#sugaku0259"
+        },
+        {
+          "front": "最大辺による角の判定",
+          "back": "最大辺aについて、a²<b²+c²なら鋭角三角形、=なら直角、>なら鈍角。例：辺2,3,4は16>4+9=13なので、辺4の対角が鈍角。",
+          "n": 260,
+          "kaisetsu": "sugaku-kaisetsu-09.html#sugaku0260"
+        },
+        {
+          "front": "正弦定理で解が2つある場合",
+          "back": "辺とその対角でない角が与えられたとき、sinの値から角が2通りあり得る。例：A=30°、b=10、a=6ではsinB=10・sin30°/6=5/6で、Bは鋭角・鈍角の2通りが可能。",
+          "n": 261,
+          "kaisetsu": "sugaku-kaisetsu-09.html#sugaku0261"
+        },
+        {
+          "front": "面積と外接円の半径の関係",
+          "back": "三角形の面積S=abc/(4R)（Rは外接円の半径）。例：辺3,4,5の三角形はS=6、R=5/2で、abc/(4R)=60/10=6と一致。",
+          "n": 262,
+          "kaisetsu": "sugaku-kaisetsu-09.html#sugaku0262"
+        },
+        {
+          "front": "内接円の接線の長さ",
+          "back": "内接円と各辺の接点で、頂点から接点までの長さはs-a、s-b、s-c（s=(a+b+c)/2）。例：辺3,4,5ではs=6、接線長は3,2,1。",
+          "n": 263,
+          "kaisetsu": "sugaku-kaisetsu-09.html#sugaku0263"
+        },
+        {
+          "front": "底辺の比と面積比",
+          "back": "高さが共通な2つの三角形の面積比は底辺の比に等しい。例：同じ高さで底辺が2と3なら面積比は2:3。点が辺を2:3に分けると、両側の三角形の面積比も2:3。",
+          "n": 264,
+          "kaisetsu": "sugaku-kaisetsu-09.html#sugaku0264"
+        },
+        {
+          "front": "相似比と面積比・体積比",
+          "back": "相似比がk倍なら面積はk²倍、体積はk³倍。例：相似比2:3なら面積比4:9、体積比8:27。",
+          "n": 265,
+          "kaisetsu": "sugaku-kaisetsu-09.html#sugaku0265"
+        },
+        {
+          "front": "三平方の定理の逆",
+          "back": "a²+b²=c²が成り立てば、辺cの対角は直角。例：5²+12²=25+144=169=13²なので、辺5,12,13の三角形は直角三角形。",
+          "n": 266,
+          "kaisetsu": "sugaku-kaisetsu-09.html#sugaku0266"
+        },
+        {
+          "front": "平行四辺形の対角線の長さの関係",
+          "back": "平行四辺形の2辺a,bと対角線d₁,d₂についてd₁²+d₂²=2(a²+b²)。例：a=3,b=4ならd₁²+d₂²=2(9+16)=50。",
+          "n": 267,
+          "kaisetsu": "sugaku-kaisetsu-09.html#sugaku0267"
+        },
+        {
+          "front": "展開図による空間図形の最短距離",
+          "back": "直方体の表面上の最短経路は、展開図で2点を直線で結ぶ。例：2×3×4の直方体の対向する頂点間は、展開の仕方で√41、√45、√53の候補があり、最短は√41。",
+          "n": 268,
+          "kaisetsu": "sugaku-kaisetsu-09.html#sugaku0268"
+        },
+        {
+          "front": "正四面体の高さと体積",
+          "back": "1辺aの正四面体の高さh=√(2/3)a、体積V=√2a³/12。例：a=√6ならh=2、V=√3。",
+          "n": 269,
+          "kaisetsu": "sugaku-kaisetsu-09.html#sugaku0269"
+        },
+        {
+          "front": "円錐の側面の展開",
+          "back": "母線l、底面の半径rの円錐の側面積はπrl。展開した扇形の中心角は360°×r/l。例：r=3、l=5なら側面積15π、中心角216°。",
+          "n": 270,
+          "kaisetsu": "sugaku-kaisetsu-09.html#sugaku0270"
+        },
+        {
+          "front": "度数分布表から平均を求める",
+          "back": "各階級の階級値×度数の合計を、度数の合計で割る。例：階級値10が2人、20が3人なら平均は(20+60)/5=16。",
+          "n": 271,
+          "kaisetsu": "sugaku-kaisetsu-10.html#sugaku0271"
+        },
+        {
+          "front": "相対度数と累積相対度数",
+          "back": "相対度数=その階級の度数÷総度数。累積相対度数は下の階級から順に足した割合。例：総度数50で度数10の階級の相対度数は0.2。",
+          "n": 272,
+          "kaisetsu": "sugaku-kaisetsu-10.html#sugaku0272"
+        },
+        {
+          "front": "最頻値と最頻階級",
+          "back": "最頻値は最も多く現れる値。度数分布表では度数が最大の階級（最頻階級）の階級値を用いることが多い。例：度数が2,5,3の階級では、真ん中の階級が最頻階級。",
+          "n": 273,
+          "kaisetsu": "sugaku-kaisetsu-10.html#sugaku0273"
+        },
+        {
+          "front": "四分位範囲と四分位偏差",
+          "back": "四分位範囲=Q3-Q1、四分位偏差=(Q3-Q1)/2。例：Q1=40、Q3=70なら四分位範囲30、四分位偏差15。",
+          "n": 274,
+          "kaisetsu": "sugaku-kaisetsu-10.html#sugaku0274"
+        },
+        {
+          "front": "偏差の和は0",
+          "back": "偏差xᵢ-x̄の合計は必ず0。例：データ2,4,9の平均は5、偏差は-3,-1,4で和は0。",
+          "n": 275,
+          "kaisetsu": "sugaku-kaisetsu-10.html#sugaku0275"
+        },
+        {
+          "front": "分散の別公式",
+          "back": "分散=(xᵢ²の平均)-(平均)²。例：1,2,3では2乗の平均14/3、平均の2乗4なので分散=14/3-4=2/3。",
+          "n": 276,
+          "kaisetsu": "sugaku-kaisetsu-10.html#sugaku0276"
+        },
+        {
+          "front": "データの標準化",
+          "back": "z=(x-平均)/標準偏差。標準化したデータは平均0、標準偏差1になる。例：平均50、標準偏差10でx=70ならz=2。",
+          "n": 277,
+          "kaisetsu": "sugaku-kaisetsu-10.html#sugaku0277"
+        },
+        {
+          "front": "偏差値の求め方",
+          "back": "偏差値=50+10×(x-平均)/標準偏差。例：平均50、標準偏差10でx=65なら偏差値=50+10×1.5=65。",
+          "n": 278,
+          "kaisetsu": "sugaku-kaisetsu-10.html#sugaku0278"
+        },
+        {
+          "front": "相関係数の解釈",
+          "back": "相関係数rは-1≦r≦1。|r|が1に近いほど直線的な関係が強く、符号は増減の向き。例：r=0.9は強い正の相関、r=-0.9は強い負の相関。",
+          "n": 279,
+          "kaisetsu": "sugaku-kaisetsu-10.html#sugaku0279"
+        },
+        {
+          "front": "箱ひげ図から読み取れないもの",
+          "back": "箱ひげ図から最小値・Q1・中央値・Q3・最大値は読めるが、平均値とデータの個数は一般に読み取れない。例：箱が左右対称でも平均が中央値と一致するとは限らない。",
+          "n": 280,
+          "kaisetsu": "sugaku-kaisetsu-10.html#sugaku0280"
+        },
+        {
+          "front": "辞書式の順序で何番目か",
+          "back": "先頭の文字ごとに場合分けして数える。例：1,2,3,4の順列で2314は、1で始まる6通り、21で始まる2通りの次なので9番目。",
+          "n": 281,
+          "kaisetsu": "sugaku-kaisetsu-10.html#sugaku0281"
+        },
+        {
+          "front": "隣り合う順列（ひとまとめ）",
+          "back": "隣り合う2人を1つの塊として並べ、塊内部の順序を掛ける。例：5人でAとBが隣り合う並びは4!×2!=48通り。",
+          "n": 282,
+          "kaisetsu": "sugaku-kaisetsu-10.html#sugaku0282"
+        },
+        {
+          "front": "隣り合わない順列（隙間に入れる）",
+          "back": "先に制限のない側を並べ、その隙間に制限のある側を入れる。例：男子3人・女子2人で女子同士が隣り合わない並びは3!×P(4,2)=6×12=72通り。",
+          "n": 283,
+          "kaisetsu": "sugaku-kaisetsu-10.html#sugaku0283"
+        },
+        {
+          "front": "円順列で向かい合う条件",
+          "back": "特定の1人を固定し、向かいの席に相手を置いて残りを並べる。例：6人の円卓でAとBが向かい合う並びは、Aを固定してBの席が決まり、残り4!=24通り。",
+          "n": 284,
+          "kaisetsu": "sugaku-kaisetsu-10.html#sugaku0284"
+        },
+        {
+          "front": "数珠順列（裏返しも同じ）",
+          "back": "n個の異なる珠の数珠順列は(n-1)!/2通り。例：5個なら4!/2=12通り。",
+          "n": 285,
+          "kaisetsu": "sugaku-kaisetsu-10.html#sugaku0285"
+        },
+        {
+          "front": "0を含む数字の個数",
+          "back": "0を先頭に置けないことに注意して数える。例：0,1,2,3から異なる3個で作る3桁の数は、百の位3通り、十の位3通り、一の位2通りで18個。",
+          "n": 286,
+          "kaisetsu": "sugaku-kaisetsu-10.html#sugaku0286"
+        },
+        {
+          "front": "倍数・偶数の条件で数字を作る",
+          "back": "条件のある位から先に決める。例：1〜5の異なる3個で作る3桁の偶数は、一の位2通り（2,4）、十の位4通り、百の位3通りで24個。",
+          "n": 287,
+          "kaisetsu": "sugaku-kaisetsu-10.html#sugaku0287"
+        },
+        {
+          "front": "格子状の道の最短経路",
+          "back": "右にa回、上にb回進む最短経路はC(a+b,a)通り。例：右4回・上3回ならC(7,3)=35通り。",
+          "n": 288,
+          "kaisetsu": "sugaku-kaisetsu-10.html#sugaku0288"
+        },
+        {
+          "front": "特定の点を通る最短経路",
+          "back": "その点までの経路数と、そこから目的地までの経路数を掛ける。例：右4・上3の道で、右2・上1の点を通る経路はC(3,2)×C(4,2)=3×6=18通り。",
+          "n": 289,
+          "kaisetsu": "sugaku-kaisetsu-10.html#sugaku0289"
+        },
+        {
+          "front": "仕切り法による整数解の個数",
+          "back": "x+y+z=10（x,y,zは正の整数）の解は、9か所の隙間から仕切り2本を選ぶC(9,2)=36通り。",
+          "n": 290,
+          "kaisetsu": "sugaku-kaisetsu-10.html#sugaku0290"
+        },
+        {
+          "front": "不等式の整数解と余分な変数",
+          "back": "x+y+z≤10（x,y,z≧0）は、余りを表すwを加えてx+y+z+w=10とし、C(13,3)=286通り。",
+          "n": 291,
+          "kaisetsu": "sugaku-kaisetsu-10.html#sugaku0291"
+        },
+        {
+          "front": "じゃんけんの確率",
+          "back": "3人のじゃんけんであいこになるのは、全員同じ手3通りと全員違う手6通り。確率は9/27=1/3。",
+          "n": 292,
+          "kaisetsu": "sugaku-kaisetsu-10.html#sugaku0292"
+        },
+        {
+          "front": "サイコロの和の確率",
+          "back": "2個のサイコロの目の和は表で数える。和が7になるのは(1,6)から(6,1)の6通りで、確率は6/36=1/6。",
+          "n": 293,
+          "kaisetsu": "sugaku-kaisetsu-10.html#sugaku0293"
+        },
+        {
+          "front": "くじ引きの順番と確率",
+          "back": "当たり3本・はずれ7本のくじで、2番目に引く人が当たる確率は3/10×2/9+7/10×3/9=3/10で、1番目と同じ。",
+          "n": 294,
+          "kaisetsu": "sugaku-kaisetsu-10.html#sugaku0294"
+        },
+        {
+          "front": "同時に取り出す確率と順番に取り出す確率",
+          "back": "赤3個・白2個から2個とも赤の確率は、C(3,2)/C(5,2)=3/10。順番に引いても3/5×2/4=3/10で一致する。",
+          "n": 295,
+          "kaisetsu": "sugaku-kaisetsu-10.html#sugaku0295"
+        },
+        {
+          "front": "少なくとも1回の確率",
+          "back": "『少なくとも1回』は余事象『1回も起きない』を引く。例：サイコロを3回振って少なくとも1回6が出る確率は1-(5/6)³=91/216。",
+          "n": 296,
+          "kaisetsu": "sugaku-kaisetsu-10.html#sugaku0296"
+        },
+        {
+          "front": "ちょうどk回とk回以上の確率",
+          "back": "コインを5回投げて表がちょうど3回の確率はC(5,3)/2⁵=10/32=5/16。3回以上なら3回・4回・5回分を足す。",
+          "n": 297,
+          "kaisetsu": "sugaku-kaisetsu-10.html#sugaku0297"
+        },
+        {
+          "front": "全確率の法則（場合分けして足す）",
+          "back": "原因で場合分けし、各場合の確率×その下での確率を足す。例：等確率で選ぶ2つの袋の赤玉率が3/5と1/5なら、赤玉を引く確率は(1/2)(3/5)+(1/2)(1/5)=2/5。",
+          "n": 298,
+          "kaisetsu": "sugaku-kaisetsu-10.html#sugaku0298"
+        },
+        {
+          "front": "独立の判定",
+          "back": "事象A,Bが独立である条件はP(A∩B)=P(A)P(B)。例：サイコロで『偶数』と『3の倍数』は、P(A∩B)=1/6、P(A)P(B)=(1/2)(1/3)=1/6で独立。",
+          "n": 299,
+          "kaisetsu": "sugaku-kaisetsu-10.html#sugaku0299"
+        },
+        {
+          "front": "公平なゲームと参加料",
+          "back": "期待値が参加料と等しいとき公平。例：表で300円・裏で0円のコインゲームの期待値は150円なので、参加料150円が公平。",
+          "n": 300,
+          "kaisetsu": "sugaku-kaisetsu-10.html#sugaku0300"
+        },
+        {
+          "front": "互いに素の判定と使い方",
+          "back": "2整数の最大公約数が1のとき互いに素という。例：14と25は共通の素因数がないので互いに素。分数を約分し切った分子・分母は互いに素になる。",
+          "n": 301,
+          "kaisetsu": "sugaku-kaisetsu-11.html#sugaku0301"
+        },
+        {
+          "front": "約数の和の公式",
+          "back": "n=p^a q^b…（p,qは素数）のとき、約数の和=(1+p+…+p^a)(1+q+…+q^b)…。例：12=2²×3の約数の和=(1+2+4)(1+3)=28。",
+          "n": 302,
+          "kaisetsu": "sugaku-kaisetsu-11.html#sugaku0302"
+        },
+        {
+          "front": "素数判定は√n以下まで",
+          "back": "nが合成数なら√n以下の素因数をもつので、√n以下の素数で割り切れるか調べればよい。例：91は√91<10で、7で割り切れる（91=7×13）ので素数でない。97は2,3,5,7で割り切れないので素数。",
+          "n": 303,
+          "kaisetsu": "sugaku-kaisetsu-11.html#sugaku0303"
+        },
+        {
+          "front": "3・9・11の倍数判定法",
+          "back": "3の倍数：各位の和が3の倍数。9の倍数：各位の和が9の倍数。11の倍数：一の位から交互に＋−した和が11の倍数。例：2728は8−2+7−2=11なので11の倍数（2728=11×248）。",
+          "n": 304,
+          "kaisetsu": "sugaku-kaisetsu-11.html#sugaku0304"
+        },
+        {
+          "front": "累乗の余りと周期",
+          "back": "a^nをmで割った余りは周期的に繰り返すので、数個計算して周期を見つける。例：3^nの一の位は3,9,7,1の周期4。2026÷4の余りは2なので3^2026の一の位は9。",
+          "n": 305,
+          "kaisetsu": "sugaku-kaisetsu-11.html#sugaku0305"
+        },
+        {
+          "front": "連続するk個の整数の積",
+          "back": "連続するk個の整数の積はk!（kの階乗）で割り切れる。例：連続する3整数の積は6の倍数で、4×5×6=120=6×20。n(n+1)(n+2)が6の倍数である証明に使う。",
+          "n": 306,
+          "kaisetsu": "sugaku-kaisetsu-11.html#sugaku0306"
+        },
+        {
+          "front": "偶奇・余りで場合分けする証明",
+          "back": "整数は偶数2k・奇数2k+1、または3で割った余りなどで分類して全場合を示す。例：n²+n=n(n+1)は連続2整数の積なので偶数。nが偶数でも奇数でもnとn+1の一方が偶数になる。",
+          "n": 307,
+          "kaisetsu": "sugaku-kaisetsu-11.html#sugaku0307"
+        },
+        {
+          "front": "ax+by=cに整数解がある条件",
+          "back": "ax+by=c（a,b,cは整数）が整数解をもつのは、cがaとbの最大公約数の倍数のとき、そのときに限る。例：6x+10y=7は左辺が偶数なので解なし。6x+10y=8はx=3,y=−1が解。",
+          "n": 308,
+          "kaisetsu": "sugaku-kaisetsu-11.html#sugaku0308"
+        },
+        {
+          "front": "不定方程式の特殊解（互除法の逆算）",
+          "back": "互除法の計算を逆にたどるとax+by=最大公約数の解（特殊解）が得られる。例：3x+5y=1はx=2,y=−1が特殊解で、一般解はx=2+5t,y=−1−3t（tは整数）。",
+          "n": 309,
+          "kaisetsu": "sugaku-kaisetsu-11.html#sugaku0309"
+        },
+        {
+          "front": "合同式で割り切れることを示す",
+          "back": "a≡b (mod m)ならa^n≡b^n。例：5≡1 (mod 4)なので5^n−1≡1^n−1=0、つまり5^n−1は4で割り切れる。大きな累乗の割り切れる証明の定番。",
+          "n": 310,
+          "kaisetsu": "sugaku-kaisetsu-11.html#sugaku0310"
+        },
+        {
+          "front": "平方数・立方数になる素因数の指数",
+          "back": "平方数は素因数分解の指数がすべて偶数、立方数はすべて3の倍数。例：72=2³×3²は2の指数が奇数なので平方数でない。2をかけると144=12²になる。",
+          "n": 311,
+          "kaisetsu": "sugaku-kaisetsu-11.html#sugaku0311"
+        },
+        {
+          "front": "ab＝(最大公約数)×(最小公倍数)",
+          "back": "正の整数a,bについてa×b=(最大公約数)×(最小公倍数)。例：12と18は最大公約数6、最小公倍数36で、12×18=216=6×36。一方を求めれば他方が出る。",
+          "n": 312,
+          "kaisetsu": "sugaku-kaisetsu-11.html#sugaku0312"
+        },
+        {
+          "front": "既約分数と約分",
+          "back": "分子と分母が互いに素な分数を既約分数という。約分は最大公約数で割る。例：84/126は最大公約数42で割って2/3。整数問題では分数を既約形に置いて互いに素を使う。",
+          "n": 313,
+          "kaisetsu": "sugaku-kaisetsu-11.html#sugaku0313"
+        },
+        {
+          "front": "(x−a)(y−b)=k型の整数解",
+          "back": "xyの項がある不定方程式は因数分解して「積=k」の形にし、kの約数の組を全て調べる。例：(x−1)(y−2)=6ならx−1は6の約数±1,±2,±3,±6の8通りで、負の組も忘れず数える。",
+          "n": 314,
+          "kaisetsu": "sugaku-kaisetsu-11.html#sugaku0314"
+        },
+        {
+          "front": "ガウス記号[x]の性質",
+          "back": "[x]はx以下の最大の整数で、x−1<[x]≦xを満たす。例：[3.7]=3、[−1.2]=−2。整数部分を取り出す問題や、[x]=n⇔n≦x<n+1（nは整数）の言い換えに使う。",
+          "n": 315,
+          "kaisetsu": "sugaku-kaisetsu-11.html#sugaku0315"
+        },
+        {
+          "front": "内心と∠BIC＝90°＋A/2",
+          "back": "内心Iは3つの内角の二等分線の交点で、内接円の中心。∠BIC=90°+∠A/2。例：∠A=60°なら∠BIC=120°。内心から各辺までの距離は内接円の半径で等しい。",
+          "n": 316,
+          "kaisetsu": "sugaku-kaisetsu-11.html#sugaku0316"
+        },
+        {
+          "front": "外心の位置と三角形の形",
+          "back": "外心は3辺の垂直二等分線の交点で、外接円の中心。鋭角三角形では内部、直角三角形では斜辺の中点、鈍角三角形では外部にある。例：直角三角形で斜辺が外接円の直径になるのはこのため。",
+          "n": 317,
+          "kaisetsu": "sugaku-kaisetsu-11.html#sugaku0317"
+        },
+        {
+          "front": "垂心の性質",
+          "back": "垂心Hは3つの頂点から対辺へ引いた垂線の交点。鋭角三角形では内部、直角三角形では直角の頂点、鈍角三角形では外部。Hを辺に関して対称移動した点は外接円上にある。",
+          "n": 318,
+          "kaisetsu": "sugaku-kaisetsu-11.html#sugaku0318"
+        },
+        {
+          "front": "傍心と傍接円",
+          "back": "傍心は1つの内角と他の2つの外角の二等分線の交点で、傍接円の中心。∠BIC（IはAに対する傍心）=90°−∠A/2。例：∠A=60°なら60°。傍心は三角形の外部に3つある。",
+          "n": 319,
+          "kaisetsu": "sugaku-kaisetsu-11.html#sugaku0319"
+        },
+        {
+          "front": "中点連結定理",
+          "back": "三角形の2辺の中点を結ぶ線分は、残りの辺に平行で長さはその半分。例：AB,ACの中点をM,NとするとMN∥BC、MN=BC/2。四角形の対角線と組み合わせる問題で多用する。",
+          "n": 320,
+          "kaisetsu": "sugaku-kaisetsu-11.html#sugaku0320"
+        },
+        {
+          "front": "平行線と線分の比",
+          "back": "三角形ABCで辺AB,AC上の点D,Eについて、DE∥BC⇔AD:DB=AE:EC⇔AD:AB=AE:AC。例：AD:DB=2:3ならAE:EC=2:3で、DE:BC=2:5。",
+          "n": 321,
+          "kaisetsu": "sugaku-kaisetsu-11.html#sugaku0321"
+        },
+        {
+          "front": "相似と面積比・体積比",
+          "back": "相似比がk倍なら面積比はk²倍、体積比はk³倍。例：相似比2:1の立体では表面積比4:1、体積比8:1。三角形では底辺比が同じ高さなら面積比=底辺比も使う。",
+          "n": 322,
+          "kaisetsu": "sugaku-kaisetsu-11.html#sugaku0322"
+        },
+        {
+          "front": "円外の点から引いた2接線",
+          "back": "円外の点Pから引いた2本の接線の長さは等しく、中心OとPを結ぶ直線は2接点を結ぶ弦を垂直に二等分する。例：接点をA,BとするとPA=PB、∠APO=∠BPO。",
+          "n": 323,
+          "kaisetsu": "sugaku-kaisetsu-11.html#sugaku0323"
+        },
+        {
+          "front": "弦の長さと中心からの距離",
+          "back": "半径rの円で、中心から距離dの弦の長さは2√(r²−d²)。例：r=5,d=3なら弦の長さは2√(25−9)=8。中心から弦へ垂線を下ろすと弦は二等分される。",
+          "n": 324,
+          "kaisetsu": "sugaku-kaisetsu-11.html#sugaku0324"
+        },
+        {
+          "front": "平行な2弦と弧",
+          "back": "円の平行な2本の弦の間にはさまれた弧の長さは等しい。また、等しい弧に対する円周角は等しい。例：弦AB∥CDなら弧AC=弧BD（はさまれた弧同士）。台形が円に内接すると等脚台形になる根拠。",
+          "n": 325,
+          "kaisetsu": "sugaku-kaisetsu-11.html#sugaku0325"
+        },
+        {
+          "front": "トレミーの定理",
+          "back": "円に内接する四角形ABCDではAC×BD=AB×CD+BC×DA（対角線の積=向かい合う辺の積の和）。例：一辺1の正方形では対角線√2同士の積2=1×1+1×1。",
+          "n": 326,
+          "kaisetsu": "sugaku-kaisetsu-11.html#sugaku0326"
+        },
+        {
+          "front": "外角の二等分線定理",
+          "back": "頂点Aの外角の二等分線が直線BCと交わる点をPとすると、PB:PC=AB:AC（外分）。例：AB=6,AC=4ならPB:PC=3:2で、PはB,Cの外側（C寄り）にある。",
+          "n": 327,
+          "kaisetsu": "sugaku-kaisetsu-11.html#sugaku0327"
+        },
+        {
+          "front": "四角形が円に内接する条件（逆）",
+          "back": "四角形が円に内接するのは、対角の和が180°のとき、または外角がその内対角に等しいとき。例：∠A+∠C=180°が示せれば4頂点は同一円周上にあると結論できる。",
+          "n": 328,
+          "kaisetsu": "sugaku-kaisetsu-11.html#sugaku0328"
+        },
+        {
+          "front": "空間で直線と平面が垂直になる条件",
+          "back": "直線が平面内の交わる2直線の両方に垂直なら、その直線は平面に垂直で、平面内のすべての直線に垂直になる。例：立方体の縦の辺は底面の2方向の辺に垂直なので底面に垂直。",
+          "n": 329,
+          "kaisetsu": "sugaku-kaisetsu-11.html#sugaku0329"
+        },
+        {
+          "front": "正多面体とオイラーの公式",
+          "back": "凸多面体では頂点V−辺E+面F=2。例：立方体はV=8,E=12,F=6で8−12+6=2。正多面体は正四面体・立方体・正八面体・正十二面体・正二十面体の5種類だけ。",
+          "n": 330,
+          "kaisetsu": "sugaku-kaisetsu-11.html#sugaku0330"
+        },
+        {
+          "front": "2点を通る直線の方程式",
+          "back": "2点(x₁,y₁),(x₂,y₂)を通る直線は傾きm=(y₂−y₁)/(x₂−x₁)としてy−y₁=m(x−x₁)。例：(1,2),(3,6)は傾き2でy=2x。x₁=x₂のときは縦の直線x=x₁。",
+          "n": 331,
+          "kaisetsu": "sugaku-kaisetsu-12.html#sugaku0331"
+        },
+        {
+          "front": "傾きと1点から直線を決める",
+          "back": "傾きmで点(x₁,y₁)を通る直線はy−y₁=m(x−x₁)。例：傾き−1/2で(2,3)を通る直線はy−3=−(1/2)(x−2)、つまりy=−x/2+4。",
+          "n": 332,
+          "kaisetsu": "sugaku-kaisetsu-12.html#sugaku0332"
+        },
+        {
+          "front": "直線の一般形ax+by+c=0の読み方",
+          "back": "ax+by+c=0の傾きは−a/b（b≠0）、法線ベクトルは(a,b)。例：3x+4y−12=0は傾き−3/4、x切片4、y切片3。点と直線の距離公式はこの形で使う。",
+          "n": 333,
+          "kaisetsu": "sugaku-kaisetsu-12.html#sugaku0333"
+        },
+        {
+          "front": "2直線のなす角とtan",
+          "back": "傾きm₁,m₂の2直線のなす角θについてtanθ=|(m₁−m₂)/(1+m₁m₂)|。例：m₁=1,m₂=−1/3ならtanθ=|(4/3)/(2/3)|=2。分母が0なら2直線は垂直。",
+          "n": 334,
+          "kaisetsu": "sugaku-kaisetsu-12.html#sugaku0334"
+        },
+        {
+          "front": "点から直線へ下ろした垂線の足",
+          "back": "垂線の足Hは「Hが直線上にある」「PHが直線に垂直」の2条件で求める。例：原点から直線x+y−2=0への垂線の足は(1,1)。法線方向に進む形で置くと速い。",
+          "n": 335,
+          "kaisetsu": "sugaku-kaisetsu-12.html#sugaku0335"
+        },
+        {
+          "front": "直線に関する対称点",
+          "back": "点Pの直線lに関する対称点P′は、PP′の中点がl上にありPP′⊥l。例：原点の直線x+y−2=0に関する対称点は、垂線の足(1,1)を中点として(2,2)。",
+          "n": 336,
+          "kaisetsu": "sugaku-kaisetsu-12.html#sugaku0336"
+        },
+        {
+          "front": "2直線の交点を通る直線束",
+          "back": "2直線l₁=0,l₂=0の交点を通る直線はl₁+kl₂=0（kは実数）と表せる（l₂自身を除く）。例：x+y−1=0とx−y−1=0の交点を通り原点を通る直線は、k=−1でy=0。",
+          "n": 337,
+          "kaisetsu": "sugaku-kaisetsu-12.html#sugaku0337"
+        },
+        {
+          "front": "平行な2直線間の距離",
+          "back": "ax+by+c₁=0とax+by+c₂=0の距離は|c₁−c₂|/√(a²+b²)。例：2x−y+1=0と2x−y+6=0の距離は5/√5=√5。片方の直線上の点から他方への距離でもよい。",
+          "n": 338,
+          "kaisetsu": "sugaku-kaisetsu-12.html#sugaku0338"
+        },
+        {
+          "front": "三角形の面積を二等分する直線",
+          "back": "頂点を通って面積を二等分する直線は、対辺の中点を通る（中線）。例：三角形(0,0),(4,0),(0,4)で原点から対辺の中点(2,2)へ引く直線y=xが面積8を4と4に分ける。",
+          "n": 339,
+          "kaisetsu": "sugaku-kaisetsu-12.html#sugaku0339"
+        },
+        {
+          "front": "座標での三角形の面積（たすき掛け）",
+          "back": "3点(x₁,y₁),(x₂,y₂),(x₃,y₃)の面積は(1/2)|x₁(y₂−y₃)+x₂(y₃−y₁)+x₃(y₁−y₂)|。例：(0,0),(4,0),(1,3)の面積は(1/2)|4×3|=6。",
+          "n": 340,
+          "kaisetsu": "sugaku-kaisetsu-12.html#sugaku0340"
+        },
+        {
+          "front": "円の一般形から中心と半径",
+          "back": "x²+y²+lx+my+n=0は平方完成して(x+l/2)²+(y+m/2)²=(l²+m²)/4−n。例：x²+y²−4x+6y−3=0は(x−2)²+(y+3)²=16で中心(2,−3)、半径4。右辺が正のとき円になる。",
+          "n": 341,
+          "kaisetsu": "sugaku-kaisetsu-12.html#sugaku0341"
+        },
+        {
+          "front": "円と直線の共有点の判定（2通り）",
+          "back": "中心と直線の距離dと半径rを比べるか、代入した2次方程式の判別式で判定する。例：円x²+y²=25と直線y=3はd=3<5で2点(±4,3)で交わる。d=rで接し、d>rで交わらない。",
+          "n": 342,
+          "kaisetsu": "sugaku-kaisetsu-12.html#sugaku0342"
+        },
+        {
+          "front": "円の弦の長さ（座標）",
+          "back": "弦の長さは2√(r²−d²)（dは中心と直線の距離）。例：円x²+y²=25を直線y=3で切る弦は、2√(25−9)=8で、交点(−4,3),(4,3)の距離とも一致する。",
+          "n": 343,
+          "kaisetsu": "sugaku-kaisetsu-12.html#sugaku0343"
+        },
+        {
+          "front": "円外の点からの接線の長さと方程式",
+          "back": "接線の長さは√(OP²−r²)（Oは中心）。例：円x²+y²=9と点P(5,0)では接線の長さ√(25−9)=4、接線は3x+4y−15=0と3x−4y−15=0。傾きを文字で置き距離=rで解く。",
+          "n": 344,
+          "kaisetsu": "sugaku-kaisetsu-12.html#sugaku0344"
+        },
+        {
+          "front": "2円の共通接線",
+          "back": "共通接線は、中心からの距離がそれぞれの半径に等しい直線として求める。例：円x²+y²=1と(x−4)²+y²=1の共通外接線はy=1とy=−1。2円の位置関係で本数が0〜4本に変わる。",
+          "n": 345,
+          "kaisetsu": "sugaku-kaisetsu-12.html#sugaku0345"
+        },
+        {
+          "front": "2円の交点を通る円・直線",
+          "back": "2円の式C₁=0,C₂=0の交点を通る図形はC₁+kC₂=0と表せる。k=−1でx²,y²が消えて共通弦の直線になる。例：x²+y²−4=0とx²+y²−4x=0の差から共通弦x=1、交点は(1,±√3)。",
+          "n": 346,
+          "kaisetsu": "sugaku-kaisetsu-12.html#sugaku0346"
+        },
+        {
+          "front": "直径の両端から円の方程式",
+          "back": "点A(a₁,a₂),B(b₁,b₂)を直径の両端とする円は(x−a₁)(x−b₁)+(y−a₂)(y−b₂)=0。例：A(1,2),B(−3,4)では中心(−1,3)、半径√5の円になる。直径に対する円周角が直角であることの式表示。",
+          "n": 347,
+          "kaisetsu": "sugaku-kaisetsu-12.html#sugaku0347"
+        },
+        {
+          "front": "円上の点と定点の距離の最大・最小",
+          "back": "円上の点Pと定点Aの距離は、中心Oを通る直線上で最大・最小になる。最大=OA+r、最小=|OA−r|。例：中心(1,0)、半径2の円上の点と原点の距離は最大3、最小1。",
+          "n": 348,
+          "kaisetsu": "sugaku-kaisetsu-12.html#sugaku0348"
+        },
+        {
+          "front": "2円が接する条件",
+          "back": "中心間距離dについて、外接はd=r₁+r₂、内接はd=|r₁−r₂|。例：半径2と3の円は中心間距離5で外接し、1で内接する。接点は2中心を結ぶ直線上にある。",
+          "n": 349,
+          "kaisetsu": "sugaku-kaisetsu-12.html#sugaku0349"
+        },
+        {
+          "front": "アポロニウスの円（距離の比）",
+          "back": "2定点A,Bから距離の比が一定（1でない）点の軌跡は円になる。例：A(0,0),B(3,0)でPA:PB=2:1の点Pは、両辺を2乗して整理すると(x−4)²+y²=4。比が1:1のときは垂直二等分線。",
+          "n": 350,
+          "kaisetsu": "sugaku-kaisetsu-12.html#sugaku0350"
+        },
+        {
+          "front": "中点・分点の軌跡（置き換え）",
+          "back": "動点P(x,y)の条件に、中点M(X,Y)の関係x=2X−aなどを代入してX,Yの式にする。例：Pが円x²+y²=4上を動き、MがPとA(2,0)の中点なら、Mの軌跡は(X−1)²+Y²=1。",
+          "n": 351,
+          "kaisetsu": "sugaku-kaisetsu-12.html#sugaku0351"
+        },
+        {
+          "front": "2定点から等距離にある点の軌跡",
+          "back": "PA=PBの軌跡は線分ABの垂直二等分線。例：A(0,0),B(4,0)から等距離の点は、x²+y²=(x−4)²+y²を整理してx=2。2乗の項が消えて直線になる。",
+          "n": 352,
+          "kaisetsu": "sugaku-kaisetsu-12.html#sugaku0352"
+        },
+        {
+          "front": "連動する点の軌跡（パラメータ消去）",
+          "back": "動点Pをパラメータtで表し、求める点Qの座標からtを消去する。例：P(t,t²)が放物線上を動きQがOPの中点ならQ(t/2,t²/2)で、X=t/2,Y=t²/2からY=2X²。",
+          "n": 353,
+          "kaisetsu": "sugaku-kaisetsu-12.html#sugaku0353"
+        },
+        {
+          "front": "軌跡の範囲の絞り込み（逆像法）",
+          "back": "軌跡の式を求めた後、元の点が存在する条件から範囲を付ける。例：Pが線分上だけを動くとき、その中点の軌跡は直線全体ではなく線分になる。式だけでなく「ただし〜」までが答え。",
+          "n": 354,
+          "kaisetsu": "sugaku-kaisetsu-12.html#sugaku0354"
+        },
+        {
+          "front": "不等式の表す領域（円）",
+          "back": "(x−a)²+(y−b)²<r²は円の内部、>r²は外部。境界を含むかどうかは≦か<かで決まる。例：x²+y²≦9は原点中心・半径3の円の内部（境界含む）で、点(1,1)は1+1=2≦9より領域内。",
+          "n": 355,
+          "kaisetsu": "sugaku-kaisetsu-12.html#sugaku0355"
+        },
+        {
+          "front": "領域における線形関数の最大・最小",
+          "back": "ax+byの最大・最小は、領域（多角形）の頂点のどれかで起こる。例：x≧0,y≧0,x+y≦4で2x+3yの最大は頂点(0,4)で12、最小は原点で0。直線ax+by=kを平行移動して考える。",
+          "n": 356,
+          "kaisetsu": "sugaku-kaisetsu-12.html#sugaku0356"
+        },
+        {
+          "front": "領域におけるx²+y²の最大・最小",
+          "back": "x²+y²は原点からの距離の2乗。最小は原点に最も近い点、最大は最も遠い頂点で起こる（多角形領域）。例：x≧0,y≧0,x+y≦4では最大16（点(4,0),(0,4)）、最小0（原点）。",
+          "n": 357,
+          "kaisetsu": "sugaku-kaisetsu-12.html#sugaku0357"
+        },
+        {
+          "front": "領域における分数式と傾き",
+          "back": "(y−b)/(x−a)は点(a,b)と領域内の点を結ぶ直線の傾き。例：領域内の点Pについてy/xの範囲は、原点から領域へ引いた直線の傾きの範囲として読む。分母が0になる点は除く。",
+          "n": 358,
+          "kaisetsu": "sugaku-kaisetsu-12.html#sugaku0358"
+        },
+        {
+          "front": "絶対値を含む不等式の領域",
+          "back": "|x|+|y|≦2の領域は、4頂点(±2,0),(0,±2)を結ぶ正方形（ひし形）の内部。象限ごとに絶対値を外して直線で描く。例：第1象限ではx+y≦2。",
+          "n": 359,
+          "kaisetsu": "sugaku-kaisetsu-12.html#sugaku0359"
+        },
+        {
+          "front": "パラメータ直線が通る定点",
+          "back": "パラメータmを含む直線の式をmについて整理し、mの係数=0と定数部分=0を連立すると定点が求まる。例：(m−1)x+(m+1)y−2m=0はm(x+y−2)+(−x+y)=0と整理でき、定点は(1,1)。",
+          "n": 360,
+          "kaisetsu": "sugaku-kaisetsu-12.html#sugaku0360"
+        },
+        {
+          "front": "和積の公式（sinの和・差）",
+          "back": "sinA+sinB=2sin((A+B)/2)cos((A-B)/2)、sinA−sinB=2cos((A+B)/2)sin((A-B)/2)。和を積に直して方程式を解くときに使う。例：sin3θ+sinθ=2sin2θcosθ。",
+          "n": 361,
+          "kaisetsu": "sugaku-kaisetsu-13.html#sugaku0361"
+        },
+        {
+          "front": "和積の公式（cosの和・差）",
+          "back": "cosA+cosB=2cos((A+B)/2)cos((A-B)/2)、cosA−cosB=−2sin((A+B)/2)sin((A-B)/2)。例：cos3θ−cosθ=−2sin2θsinθ。",
+          "n": 362,
+          "kaisetsu": "sugaku-kaisetsu-13.html#sugaku0362"
+        },
+        {
+          "front": "積和の公式",
+          "back": "sinAcosB=(1/2){sin(A+B)+sin(A−B)}、cosAsinB=(1/2){sin(A+B)−sin(A−B)}、cosAcosB=(1/2){cos(A+B)+cos(A−B)}、sinAsinB=(1/2){cos(A−B)−cos(A+B)}。例：sin2θcosθ=(1/2)(sin3θ+sinθ)。",
+          "n": 363,
+          "kaisetsu": "sugaku-kaisetsu-13.html#sugaku0363"
+        },
+        {
+          "front": "3倍角の公式（sin3θ）",
+          "back": "sin3θ=3sinθ−4sin³θ。sinだけの式に直したいときに使う。例：sinθ=1/2のときsin3θ=3/2−4×1/8=1（θ=π/6なら3θ=π/2でsin=1と一致）。",
+          "n": 364,
+          "kaisetsu": "sugaku-kaisetsu-13.html#sugaku0364"
+        },
+        {
+          "front": "3倍角の公式（cos3θ）",
+          "back": "cos3θ=4cos³θ−3cosθ。cosだけの3次式になるので、cosθを未知数とする方程式に使える。例：cosθ=1/2のときcos3θ=4×1/8−3/2=−1（θ=π/3なら3θ=πでcos=−1と一致）。",
+          "n": 365,
+          "kaisetsu": "sugaku-kaisetsu-13.html#sugaku0365"
+        },
+        {
+          "front": "tanの2倍角・3倍角の公式",
+          "back": "t=tanθとするとtan2θ=2t/(1−t²)、tan3θ=(3t−t³)/(1−3t²)。例：tanθ=1/2ならtan2θ=1/(1−1/4)=4/3。",
+          "n": 366,
+          "kaisetsu": "sugaku-kaisetsu-13.html#sugaku0366"
+        },
+        {
+          "front": "三角関数の次数下げ（半角の逆利用）",
+          "back": "sin²θ=(1−cos2θ)/2、cos²θ=(1+cos2θ)/2、sinθcosθ=(sin2θ)/2。2次式を1次の三角関数に直して合成や積分に持ち込む。例：sin²θ+cos²θ=(1−cos2θ)/2+(1+cos2θ)/2=1。",
+          "n": 367,
+          "kaisetsu": "sugaku-kaisetsu-13.html#sugaku0367"
+        },
+        {
+          "front": "sinθ+cosθとsinθcosθの関係（t置換）",
+          "back": "t=sinθ+cosθと置くと、t²=1+2sinθcosθよりsinθcosθ=(t²−1)/2。またt=√2sin(θ+π/4)なので−√2≦t≦√2。例：sinθ+cosθ=1ならsinθcosθ=(1−1)/2=0。",
+          "n": 368,
+          "kaisetsu": "sugaku-kaisetsu-13.html#sugaku0368"
+        },
+        {
+          "front": "合成した三角関数の最大・最小（範囲制限あり）",
+          "back": "sinx+cosx=√2sin(x+π/4)。0≦x≦πではπ/4≦x+π/4≦5π/4なので、最大値はx=π/4で√2、最小値はx=πで−1。合成後は角の範囲をずらしてからsinの値域を読む。",
+          "n": 369,
+          "kaisetsu": "sugaku-kaisetsu-13.html#sugaku0369"
+        },
+        {
+          "front": "sin・cosの2次式の最大・最小（置換）",
+          "back": "y=sin²x−2cosxはsin²x=1−cos²xより、t=cosxと置くとy=−t²−2t+1=−(t+1)²+2（−1≦t≦1）。最大値はt=−1で2、最小値はt=1で−2。",
+          "n": 370,
+          "kaisetsu": "sugaku-kaisetsu-13.html#sugaku0370"
+        },
+        {
+          "front": "単位円で読む三角不等式",
+          "back": "0≦θ<2πでsinθ>1/2の解はπ/6<θ<5π/6。等号の境目の角を単位円上に取り、sinがその値より大きい弧の部分を読む。cosの不等式はx座標、tanの不等式は傾きで読む。",
+          "n": 371,
+          "kaisetsu": "sugaku-kaisetsu-13.html#sugaku0371"
+        },
+        {
+          "front": "θの範囲が2周以上ある三角方程式",
+          "back": "0≦θ<4πでsinθ=1/2の解はθ=π/6、5π/6、13π/6、17π/6の4個。まず1周分の解を求め、周期2πを足して範囲内のものをすべて拾う。",
+          "n": 372,
+          "kaisetsu": "sugaku-kaisetsu-13.html#sugaku0372"
+        },
+        {
+          "front": "tanθの方程式と周期π",
+          "back": "tanθの周期はπ。0≦θ<2πでtanθ=1の解はθ=π/4、5π/4。tanθが定義されないのはθ=π/2、3π/2（cosθ=0のとき）。",
+          "n": 373,
+          "kaisetsu": "sugaku-kaisetsu-13.html#sugaku0373"
+        },
+        {
+          "front": "y=asin(bx+c)の振幅・周期・位相",
+          "back": "y=3sin(2x−π/3)は振幅3、周期2π/2=π、y=3sin2(x−π/6)と書けるのでグラフはy=3sin2xをx方向にπ/6だけ平行移動したもの。",
+          "n": 374,
+          "kaisetsu": "sugaku-kaisetsu-13.html#sugaku0374"
+        },
+        {
+          "front": "sin(θ+π/2)などの変換公式",
+          "back": "sin(θ+π/2)=cosθ、cos(θ+π/2)=−sinθ、sin(π/2−θ)=cosθ、cos(π/2−θ)=sinθ。例：sin75°=sin(90°−15°)=cos15°。",
+          "n": 375,
+          "kaisetsu": "sugaku-kaisetsu-13.html#sugaku0375"
+        },
+        {
+          "front": "sin(−θ)・cos(π−θ)などの対称性公式",
+          "back": "sin(−θ)=−sinθ、cos(−θ)=cosθ、tan(−θ)=−tanθ、sin(π−θ)=sinθ、cos(π−θ)=−cosθ、sin(π+θ)=−sinθ、cos(π+θ)=−cosθ。例：cos(2π/3)=−cos(π/3)=−1/2。",
+          "n": 376,
+          "kaisetsu": "sugaku-kaisetsu-13.html#sugaku0376"
+        },
+        {
+          "front": "加法定理の逆利用（sin75°の値）",
+          "back": "sin75°=sin(45°+30°)=sin45°cos30°+cos45°sin30°=(√2/2)(√3/2)+(√2/2)(1/2)=(√6+√2)/4。cos15°も同じ値。",
+          "n": 377,
+          "kaisetsu": "sugaku-kaisetsu-13.html#sugaku0377"
+        },
+        {
+          "front": "2直線のなす角とtanの加法定理",
+          "back": "傾きm1、m2の2直線のなす鋭角φについて、tanφ=|(m2−m1)/(1+m1m2)|（1+m1m2≠0）。例：傾き1と2の直線ではtanφ=|1/3|=1/3。1+m1m2=0なら2直線は垂直。",
+          "n": 378,
+          "kaisetsu": "sugaku-kaisetsu-13.html#sugaku0378"
+        },
+        {
+          "front": "三角関数と2次方程式の置換（t=sinθ）",
+          "back": "0≦θ<2πで2sin²θ−sinθ−1=0は、t=sinθと置くと2t²−t−1=(2t+1)(t−1)=0よりt=1、−1/2。よってθ=π/2、7π/6、11π/6の3個。",
+          "n": 379,
+          "kaisetsu": "sugaku-kaisetsu-13.html#sugaku0379"
+        },
+        {
+          "front": "sin・cosの単調区間と大小比較",
+          "back": "sinθは−π/2+2kπ≦θ≦π/2+2kπで単調増加、cosθは0≦θ≦πで単調減少（kは整数）。例：0<θ1<θ2<πならcosθ1>cosθ2。単調区間内では角の大小と値の大小がそのまま対応する。",
+          "n": 380,
+          "kaisetsu": "sugaku-kaisetsu-13.html#sugaku0380"
+        },
+        {
+          "front": "累乗根の計算と指数表示",
+          "back": "a>0、nを正の整数として、n乗根はa^(1/n)と書ける。例：16^(3/4)=(16^(1/4))³=2³=8、27^(−2/3)=1/(27^(2/3))=1/9。",
+          "n": 381,
+          "kaisetsu": "sugaku-kaisetsu-13.html#sugaku0381"
+        },
+        {
+          "front": "分数指数の指数法則の応用",
+          "back": "a>0のときa^r×a^s=a^(r+s)、(a^r)^s=a^(rs)、(ab)^r=a^r b^r。例：2^(1/2)×2^(1/3)=2^(5/6)、(3^(2/3))³=3²=9。",
+          "n": 382,
+          "kaisetsu": "sugaku-kaisetsu-13.html#sugaku0382"
+        },
+        {
+          "front": "指数方程式の置換（t=a^x）",
+          "back": "4^x−3・2^x+2=0はt=2^x（t>0）と置くとt²−3t+2=(t−1)(t−2)=0よりt=1、2、すなわちx=0、1。4^x=(2^x)²と見るのが鍵。",
+          "n": 383,
+          "kaisetsu": "sugaku-kaisetsu-13.html#sugaku0383"
+        },
+        {
+          "front": "指数関数の最大・最小（tの範囲）",
+          "back": "y=4^x−2^(x+1)+3（0≦x≦2）はt=2^x（1≦t≦4）と置くとy=t²−2t+3=(t−1)²+2。最小値はt=1（x=0）で2、最大値はt=4（x=2）で11。",
+          "n": 384,
+          "kaisetsu": "sugaku-kaisetsu-13.html#sugaku0384"
+        },
+        {
+          "front": "対数の定義の逆算",
+          "back": "log_a b=c ⇔ a^c=b（a>0、a≠1、b>0）。例：log_2 32=5（2^5=32）、log_3(1/9)=−2（3^(−2)=1/9）、log_5 1=0。",
+          "n": 385,
+          "kaisetsu": "sugaku-kaisetsu-13.html#sugaku0385"
+        },
+        {
+          "front": "対数の和・差を1つにまとめる計算",
+          "back": "log_a M+log_a N=log_a(MN)、log_a M−log_a N=log_a(M/N)、r log_a M=log_a(M^r)。例：log_2 6+log_2 4−log_2 3=log_2(6×4/3)=log_2 8=3。",
+          "n": 386,
+          "kaisetsu": "sugaku-kaisetsu-13.html#sugaku0386"
+        },
+        {
+          "front": "log_a bとlog_b aの関係",
+          "back": "log_a b×log_b a=1、すなわちlog_a b=1/log_b a（a,b>0、a,b≠1）。例：log_2 3×log_3 2=1。底と真数を入れ替えると逆数になる。",
+          "n": 387,
+          "kaisetsu": "sugaku-kaisetsu-13.html#sugaku0387"
+        },
+        {
+          "front": "底の変換公式の応用（底をそろえる）",
+          "back": "log_a b=(log_c b)/(log_c a)。例：log_4 8=(log_2 8)/(log_2 4)=3/2、log_9 27=(log_3 27)/(log_3 9)=3/2。底と真数が同じ数の累乗のとき有効。",
+          "n": 388,
+          "kaisetsu": "sugaku-kaisetsu-13.html#sugaku0388"
+        },
+        {
+          "front": "対数不等式と底の大小",
+          "back": "底a>1ならlog_a xの大小はxの大小と一致し、0<a<1なら逆転する。例：log_(1/2) x>−1（x>0）は、底が1より小さいのでx<(1/2)^(−1)=2、よって0<x<2。",
+          "n": 389,
+          "kaisetsu": "sugaku-kaisetsu-13.html#sugaku0389"
+        },
+        {
+          "front": "真数条件と対数方程式の解の吟味",
+          "back": "log_2(x−1)+log_2(x+1)=3は、真数条件x>1のもとでlog_2(x²−1)=3、x²−1=8よりx=±3。x>1を満たすのはx=3のみ。",
+          "n": 390,
+          "kaisetsu": "sugaku-kaisetsu-13.html#sugaku0390"
+        },
+        {
+          "front": "常用対数と最高位の数",
+          "back": "log_10 2=0.3010とするとlog_10 2^20=20×0.3010=6.020。整数部分6より2^20は7桁、小数部分0.020より2^20=10^0.020×10^6≒1.05×10^6で最高位の数は1（実際2^20=1048576）。",
+          "n": 391,
+          "kaisetsu": "sugaku-kaisetsu-14.html#sugaku0391"
+        },
+        {
+          "front": "小数第何位に初めて0でない数が現れるか",
+          "back": "log_10 2=0.3010とするとlog_10(1/2)^10=−3.010。−3.010=−4+0.990と書けるので(1/2)^10=10^0.990×10^(−4)≒9.8×10^(−4)、つまり小数第4位に初めて0でない数が現れる（実際1/1024=0.000976…）。",
+          "n": 392,
+          "kaisetsu": "sugaku-kaisetsu-14.html#sugaku0392"
+        },
+        {
+          "front": "指数関数と対数関数の逆関数関係",
+          "back": "y=2^xの逆関数はy=log_2 x。グラフは直線y=xに関して対称で、点(0,1)と(1,0)、点(1,2)と(2,1)が対応する。定義域と値域も入れ替わる。",
+          "n": 393,
+          "kaisetsu": "sugaku-kaisetsu-14.html#sugaku0393"
+        },
+        {
+          "front": "対数関数のグラフの漸近線と平行移動",
+          "back": "y=log_2(x−1)+3は定義域x>1、漸近線x=1で、y=log_2 xをx方向に1、y方向に3だけ平行移動したグラフ。点(2,3)、(3,4)を通る。",
+          "n": 394,
+          "kaisetsu": "sugaku-kaisetsu-14.html#sugaku0394"
+        },
+        {
+          "front": "常用対数の近似値の活用",
+          "back": "log_10 2=0.3010、log_10 3=0.4771が与えられたら、log_10 6=0.3010+0.4771=0.7781、log_10 5=log_10(10/2)=1−0.3010=0.6990、log_10 12=log_10 3+2log_10 2=0.4771+0.6020=1.0791。",
+          "n": 395,
+          "kaisetsu": "sugaku-kaisetsu-14.html#sugaku0395"
+        },
+        {
+          "front": "接点をtと置く接線の求め方",
+          "back": "接点が分からないときは接点を(t,f(t))と置き、接線y=f'(t)(x−t)+f(t)が通る点の座標を代入してtを求める。例：y=x²で点(0,−1)を通る接線はy=2tx−t²より−1=−t²、t=±1でy=2x−1とy=−2x−1。",
+          "n": 396,
+          "kaisetsu": "sugaku-kaisetsu-14.html#sugaku0396"
+        },
+        {
+          "front": "点から曲線へ引ける接線の本数",
+          "back": "接点を(t,f(t))と置いて得られるtの方程式の実数解の個数が接線の本数になる。例：y=x³で点(1,0)を通る接線は、0=3t²(1−t)+t³=t²(3−2t)よりt=0、3/2の2本（y=0とy=(27/4)(x−1)）。",
+          "n": 397,
+          "kaisetsu": "sugaku-kaisetsu-14.html#sugaku0397"
+        },
+        {
+          "front": "共通接線の求め方（2曲線）",
+          "back": "接線をy=mx+bと置き、両方の曲線と接する条件（代入した2次方程式の判別式=0）を連立させる。例：y=x²とy=(x−2)²の共通接線はy=0で、接点は(0,0)と(2,0)。",
+          "n": 398,
+          "kaisetsu": "sugaku-kaisetsu-14.html#sugaku0398"
+        },
+        {
+          "front": "3次関数が極値をもつ条件",
+          "back": "3次関数が極値をもつのは、導関数f'(x)=0が異なる2つの実数解をもつとき。例：y=x³+axはf'(x)=3x²+aより、a<0のとき極値をもつ（a=−3ならf'(x)=3(x−1)(x+1)）。",
+          "n": 399,
+          "kaisetsu": "sugaku-kaisetsu-14.html#sugaku0399"
+        },
+        {
+          "front": "3次関数が極値をもたない条件",
+          "back": "f'(x)=0が重解または実数解なしのとき極値はもたない。例：y=x³+ax（a≧0）は単調増加で極値なし。a=0のy=x³はx=0でf'(0)=0だが符号が変わらず極値ではない。",
+          "n": 400,
+          "kaisetsu": "sugaku-kaisetsu-14.html#sugaku0400"
+        },
+        {
+          "front": "4次関数の増減表と極値",
+          "back": "y=x⁴−2x²はy'=4x³−4x=4x(x−1)(x+1)。x=−1で極小値−1、x=0で極大値0、x=1で極小値−1。W字型のグラフになる。",
+          "n": 401,
+          "kaisetsu": "sugaku-kaisetsu-14.html#sugaku0401"
+        },
+        {
+          "front": "導関数の符号と単調増加・単調減少",
+          "back": "区間でf'(x)>0ならfは単調増加、f'(x)<0なら単調減少。例：y=x³−3xはy'=3(x−1)(x+1)より、x<−1とx>1で増加、−1<x<1で減少。",
+          "n": 402,
+          "kaisetsu": "sugaku-kaisetsu-14.html#sugaku0402"
+        },
+        {
+          "front": "定数分離による実数解の個数判定",
+          "back": "x³−3x=kの実数解の個数は、y=x³−3x（極大値2、極小値−2）と直線y=kの共有点の個数で読む。−2<k<2で3個、k=±2で2個、|k|>2で1個。",
+          "n": 403,
+          "kaisetsu": "sugaku-kaisetsu-14.html#sugaku0403"
+        },
+        {
+          "front": "微分を用いた不等式の証明",
+          "back": "x≧1でx³≧3x−2を示すには、f(x)=x³−3x+2と置く。f(1)=0、f'(x)=3x²−3=3(x−1)(x+1)≧0（x≧1）よりfは増加し、f(x)≧0。差を関数とみて増減を調べるのが型。",
+          "n": 404,
+          "kaisetsu": "sugaku-kaisetsu-14.html#sugaku0404"
+        },
+        {
+          "front": "閉区間での最大・最小と端点の確認",
+          "back": "閉区間では極値と両端の値をすべて比べて最大・最小を決める。例：y=x³−3x（−2≦x≦2）はf(−2)=−2、f(−1)=2、f(1)=−2、f(2)=2より最大値2、最小値−2。",
+          "n": 405,
+          "kaisetsu": "sugaku-kaisetsu-14.html#sugaku0405"
+        },
+        {
+          "front": "最大・最小の応用問題（立式の型）",
+          "back": "周の長さ20の長方形は、縦をxとすると横は10−x、面積S=x(10−x)=−x²+10x（0<x<10）。S'=−2x+10=0よりx=5で最大値25（正方形）。変数を1つに絞り、範囲を付けて微分するのが型。",
+          "n": 406,
+          "kaisetsu": "sugaku-kaisetsu-14.html#sugaku0406"
+        },
+        {
+          "front": "定積分で表された関数の微分",
+          "back": "F(x)=∫_1^x (t²−2t)dtならF'(x)=x²−2xで、F(1)=0。積分の上端がxのとき、微分すると被積分関数のtをxに置き換えたものになる。",
+          "n": 407,
+          "kaisetsu": "sugaku-kaisetsu-14.html#sugaku0407"
+        },
+        {
+          "front": "定積分の値を定数と置く方程式",
+          "back": "f(x)=x²+2∫_0^1 f(t)dtは、c=∫_0^1 f(t)dtと置くとf(x)=x²+2c、c=∫_0^1(t²+2c)dt=1/3+2cよりc=−1/3。よってf(x)=x²−2/3。",
+          "n": 408,
+          "kaisetsu": "sugaku-kaisetsu-14.html#sugaku0408"
+        },
+        {
+          "front": "偶関数・奇関数の定積分",
+          "back": "偶関数（f(−x)=f(x)）では∫_(−a)^a f(x)dx=2∫_0^a f(x)dx、奇関数（f(−x)=−f(x)）では∫_(−a)^a f(x)dx=0。例：∫_(−1)^1 x³dx=0、∫_(−1)^1 x²dx=2×(1/3)=2/3。",
+          "n": 409,
+          "kaisetsu": "sugaku-kaisetsu-14.html#sugaku0409"
+        },
+        {
+          "front": "定積分の区間分割と上下の入れ替え",
+          "back": "∫_a^b f(x)dx=∫_a^c f(x)dx+∫_c^b f(x)dx、∫_b^a f(x)dx=−∫_a^b f(x)dx。例：∫_1^0 xdx=−∫_0^1 xdx=−1/2。",
+          "n": 410,
+          "kaisetsu": "sugaku-kaisetsu-14.html#sugaku0410"
+        },
+        {
+          "front": "1/6公式（放物線と直線の面積）",
+          "back": "放物線y=ax²+bx+cと直線の交点のx座標がα、β（α<β）のとき、囲まれた面積は|a|(β−α)³/6。例：y=x²とy=x+2は交点x=−1、2で、面積=(1/6)×3³=9/2。",
+          "n": 411,
+          "kaisetsu": "sugaku-kaisetsu-14.html#sugaku0411"
+        },
+        {
+          "front": "1/12公式（放物線と2接線の面積）",
+          "back": "放物線y=ax²+bx+cのx=α、x=βにおける2本の接線と放物線で囲まれた面積は|a|(β−α)³/12。例：y=x²のx=−1、1での接線y=−2x−1、y=2x−1と放物線で囲まれた面積は(1/12)×2³=2/3。",
+          "n": 412,
+          "kaisetsu": "sugaku-kaisetsu-14.html#sugaku0412"
+        },
+        {
+          "front": "2つの放物線に挟まれた面積の型",
+          "back": "2放物線の差も2次式になるので1/6公式が使える。例：y=x²とy=−x²+2xは交点x=0、1、差は−2x²+2xで2次の係数の絶対値は2、面積=(2/6)×1³=1/3。",
+          "n": 413,
+          "kaisetsu": "sugaku-kaisetsu-14.html#sugaku0413"
+        },
+        {
+          "front": "x軸より下の面積と定積分の符号",
+          "back": "∫_(−1)^1 (x²−1)dx=−4/3と負になるが、x軸と曲線y=x²−1で囲まれた面積は4/3。面積は∫|f(x)|dx、または符号が変わる点で区間を分けて絶対値を取る。",
+          "n": 414,
+          "kaisetsu": "sugaku-kaisetsu-14.html#sugaku0414"
+        },
+        {
+          "front": "yについて積分する面積",
+          "back": "xをyの関数で表した方が簡単な図形は、y方向に積分する。例：x=y²とx=yで囲まれた部分は交点y=0、1で、面積=∫_0^1 (y−y²)dy=1/2−1/3=1/6。",
+          "n": 415,
+          "kaisetsu": "sugaku-kaisetsu-14.html#sugaku0415"
+        },
+        {
+          "front": "変位と移動距離の違い（速度の積分）",
+          "back": "速度v(t)の積分∫v(t)dtは変位（位置の変化）、∫|v(t)|dtは移動距離。例：v(t)=t−1（0≦t≦2）は変位0だが、移動距離は1/2+1/2=1。",
+          "n": 416,
+          "kaisetsu": "sugaku-kaisetsu-14.html#sugaku0416"
+        },
+        {
+          "front": "原始関数の決定（初期条件つき）",
+          "back": "F'(x)=2x+1、F(0)=3を満たすFは、F(x)=x²+x+Cと置いてF(0)=C=3よりF(x)=x²+x+3。積分定数は条件から決める。",
+          "n": 417,
+          "kaisetsu": "sugaku-kaisetsu-14.html#sugaku0417"
+        },
+        {
+          "front": "3次関数のグラフの対称中心",
+          "back": "3次関数y=ax³+bx²+cx+dのグラフは点(−b/(3a), f(−b/(3a)))に関して点対称。例：y=x³−3x²はx=1でf(1)=−2、対称中心は(1,−2)。極大・極小の点はこの中心に関して対称な位置にある。",
+          "n": 418,
+          "kaisetsu": "sugaku-kaisetsu-14.html#sugaku0418"
+        },
+        {
+          "front": "極大・極小を与えるxの和と積",
+          "back": "f'(x)=0の2解α、βは解と係数の関係で和と積が分かる。例：y=x³−3xはf'(x)=3x²−3よりα+β=0、αβ=−1（実際α=−1、β=1）。極値の和も対称中心のy座標の2倍になる。",
+          "n": 419,
+          "kaisetsu": "sugaku-kaisetsu-14.html#sugaku0419"
+        },
+        {
+          "front": "接線の傾きが最大・最小になる点",
+          "back": "接線の傾きはf'(x)そのものなので、f'(x)を2次関数として最大・最小を調べる。例：y=−x³+3x²はy'=−3x²+6x=−3(x−1)²+3より、x=1で接線の傾きが最大値3になる。",
+          "n": 420,
+          "kaisetsu": "sugaku-kaisetsu-14.html#sugaku0420"
+        },
+        {
+          "front": "等差中項（3項の関係）",
+          "back": "a,b,c がこの順に等差数列 ⇔ 2b=a+c（b は a と c の平均）。例：3,b,11 が等差なら b=(3+11)/2=7。3項だけ与えられたら公差を求める前にこの式が速い。",
+          "n": 421,
+          "kaisetsu": "sugaku-kaisetsu-15.html#sugaku0421"
+        },
+        {
+          "front": "等比中項（3項の関係と符号）",
+          "back": "a,b,c がこの順に等比数列（a≠0）⇔ b²=ac。例：2,b,8 なら b²=16 より b=±4。全項が正と分かれば b=4 のみ。",
+          "n": 422,
+          "kaisetsu": "sugaku-kaisetsu-15.html#sugaku0422"
+        },
+        {
+          "front": "等差数列の和が最大・最小になる n",
+          "back": "公差が負の等差数列では、項が正の間は和が増え、項が負になると和が減る。a_n≧0 となる最後の n で和は最大。例：初項20・公差-3 では a_7=2、a_8=-1 なので S_7=7×(20+2)/2=77 が最大。",
+          "n": 423,
+          "kaisetsu": "sugaku-kaisetsu-15.html#sugaku0423"
+        },
+        {
+          "front": "等比数列の和と r=1 の場合分け",
+          "back": "初項 a・公比 r・n 項の和は、r≠1 なら S_n=a(r^n-1)/(r-1)、r=1 なら S_n=na。例：初項5・公比1・6項の和は 5×6=30。公比が文字のときは必ず場合分けする。",
+          "n": 424,
+          "kaisetsu": "sugaku-kaisetsu-15.html#sugaku0424"
+        },
+        {
+          "front": "(等差)×(等比) の和：S-rS 法",
+          "back": "S=Σ(等差)×(等比) は、両辺に公比 r を掛けてずらして引く。例：S_n=Σ_{k=1}^n k·2^{k-1} は S_n-2S_n を整理して S_n=(n-1)2^n+1（n=3 で 1+4+12=17、式も17）。",
+          "n": 425,
+          "kaisetsu": "sugaku-kaisetsu-15.html#sugaku0425"
+        },
+        {
+          "front": "部分分数分解：1/(k(k+2)) 型の和",
+          "back": "1/(k(k+2))=(1/2){1/k-1/(k+2)} と分けると、2つ飛ばしで打ち消し合う。Σ_{k=1}^n 1/(k(k+2))=(1/2){1+1/2-1/(n+1)-1/(n+2)}。例：n=1 では (1/2)(3/2-1/2-1/3)=1/3 で左辺と一致。",
+          "n": 426,
+          "kaisetsu": "sugaku-kaisetsu-15.html#sugaku0426"
+        },
+        {
+          "front": "階差数列から一般項（Σの上限は n-1）",
+          "back": "階差 b_k=a_{k+1}-a_k に対し、n≧2 で a_n=a_1+Σ_{k=1}^{n-1} b_k。例：a_1=2、b_k=2k-1 なら a_n=2+(n-1)²（a_2=3、a_3=6 で階差1,3と一致）。",
+          "n": 427,
+          "kaisetsu": "sugaku-kaisetsu-15.html#sugaku0427"
+        },
+        {
+          "front": "漸化式 a_{n+1}=a_n+f(n) 型（階差型）",
+          "back": "a_{n+1}-a_n=f(n) と見て階差数列として解く：a_n=a_1+Σ_{k=1}^{n-1} f(k)。例：a_1=1、a_{n+1}=a_n+2n なら a_n=1+n(n-1)=n²-n+1（a_2=3、a_3=7）。",
+          "n": 428,
+          "kaisetsu": "sugaku-kaisetsu-15.html#sugaku0428"
+        },
+        {
+          "front": "漸化式 a_{n+1}=p·a_n+f(n) 型（指数で割る）",
+          "back": "両辺を p^{n+1} で割り、b_n=a_n/p^n と置くと階差型になる。例：a_1=1、a_{n+1}=2a_n+2^n は b_{n+1}=b_n+1/2、b_1=1/2 より b_n=n/2、a_n=n·2^{n-1}（a_2=4、a_3=12）。",
+          "n": 429,
+          "kaisetsu": "sugaku-kaisetsu-15.html#sugaku0429"
+        },
+        {
+          "front": "漸化式 a_{n+1}=p·a_n+q^n 型（特殊解を引く）",
+          "back": "a_n=A·q^n の形の特殊解を探し、差を取ると等比型になる。例：a_1=1、a_{n+1}=3a_n+2^n では A=-1 が特殊解で、a_n+2^n=3^n、よって a_n=3^n-2^n（a_2=5）。",
+          "n": 430,
+          "kaisetsu": "sugaku-kaisetsu-15.html#sugaku0430"
+        },
+        {
+          "front": "分数型漸化式と逆数置換",
+          "back": "a_{n+1}=a_n/(c·a_n+d) 型は両辺の逆数を取ると一次の漸化式になる。例：a_1=1、a_{n+1}=a_n/(1+a_n) は 1/a_{n+1}=1/a_n+1 より 1/a_n=n、a_n=1/n。",
+          "n": 431,
+          "kaisetsu": "sugaku-kaisetsu-15.html#sugaku0431"
+        },
+        {
+          "front": "累乗型漸化式 a_{n+1}=a_n² と指数の累乗",
+          "back": "a_{n+1}=a_n² を繰り返すと指数が2倍ずつ増える。例：a_1=2 なら a_2=4、a_3=16、一般に a_n=2^{2^{n-1}}。a_n>0 なら対数を取って b_n=log a_n と置くと b_{n+1}=2b_n の等比型になる。",
+          "n": 432,
+          "kaisetsu": "sugaku-kaisetsu-15.html#sugaku0432"
+        },
+        {
+          "front": "連立漸化式（和と差に分ける）",
+          "back": "2つの数列が絡むときは和 s_n=a_n+b_n と差 d_n=a_n-b_n の漸化式を作ると分離できることが多い。例：a_{n+1}=2a_n+b_n、b_{n+1}=a_n+2b_n、a_1=1、b_1=0 では s_{n+1}=3s_n、d_{n+1}=d_n より a_n=(3^{n-1}+1)/2、b_n=(3^{n-1}-1)/2（n=2 で a_2=2、b_2=1）。",
+          "n": 433,
+          "kaisetsu": "sugaku-kaisetsu-15.html#sugaku0433"
+        },
+        {
+          "front": "3項間漸化式と特性方程式",
+          "back": "a_{n+2}=p·a_{n+1}+q·a_n は特性方程式 t²=pt+q の解 α,β を使い、a_{n+2}-α·a_{n+1}=β(a_{n+1}-α·a_n) と変形する。例：a_1=1、a_2=5、a_{n+2}=5a_{n+1}-6a_n（解は2と3）では a_n=3^n-2^n（a_3=19）。",
+          "n": 434,
+          "kaisetsu": "sugaku-kaisetsu-15.html#sugaku0434"
+        },
+        {
+          "front": "確率漸化式の立式（状態遷移）",
+          "back": "「n回後に状態Aにいる確率 p_n」と置き、直前の状態で場合分けして p_{n+1} を p_n で表す。例：Aからは確率1/3でAへ、Bからは確率1/2でAへ移るなら p_{n+1}=(1/3)p_n+(1/2)(1-p_n)=-(1/6)p_n+1/2。",
+          "n": 435,
+          "kaisetsu": "sugaku-kaisetsu-15.html#sugaku0435"
+        },
+        {
+          "front": "確率漸化式 p_{n+1}=a·p_n+b の解法",
+          "back": "特性方程式 α=aα+b の解 α を引くと等比型：p_n-α=a^{n-1}(p_1-α)。例：p_{n+1}=-(1/6)p_n+1/2、p_1=1 では α=3/7、p_n=3/7+(4/7)(-1/6)^{n-1}（p_2=1/3）。n が大きいと p_n は α=3/7 に近づく。",
+          "n": 436,
+          "kaisetsu": "sugaku-kaisetsu-15.html#sugaku0436"
+        },
+        {
+          "front": "群数列：第何群の何番目か",
+          "back": "第n群に n 個入る群数列では、第n群の終わりまでに n(n+1)/2 個ある。例：1|3,5|7,9,11|…（奇数を群分け）の20番目は、5群までで15個、6群までで21個なので第6群の5番目、値は39。",
+          "n": 437,
+          "kaisetsu": "sugaku-kaisetsu-15.html#sugaku0437"
+        },
+        {
+          "front": "群数列：群の和と累計の和",
+          "back": "上の奇数の群数列では第n群の和は n³（第2群 3+5=8、第3群 7+9+11=27）。第n群までの総和は {n(n+1)/2}²（n=2 で1+8=9）。群の初項・末項を n で表して等差数列の和の公式を使うのが一般の手順。",
+          "n": 438,
+          "kaisetsu": "sugaku-kaisetsu-15.html#sugaku0438"
+        },
+        {
+          "front": "和 S_n から一般項（初項のずれ）",
+          "back": "n≧2 では a_n=S_n-S_{n-1}、ただし a_1=S_1 は別に求める。例：S_n=n²+1 なら n≧2 で a_n=2n-1 だが a_1=2 で、式に n=1 を入れると1になり一致しない。",
+          "n": 439,
+          "kaisetsu": "sugaku-kaisetsu-15.html#sugaku0439"
+        },
+        {
+          "front": "数学的帰納法：不等式の証明",
+          "back": "n=k で成り立つと仮定し、n=k+1 の左辺を仮定で置き換えて右辺以上であることを示す。例：n≧5 で 2^n>n² は、n=5 で32>25、帰納段階では 2^{k+1}>2k² で、2k²-(k+1)²=k²-2k-1>0（k≧5）より 2k²>(k+1)²。",
+          "n": 440,
+          "kaisetsu": "sugaku-kaisetsu-15.html#sugaku0440"
+        },
+        {
+          "front": "数学的帰納法：倍数・割り切れることの証明",
+          "back": "n=k+1 の式を「n=k の式の倍数＋定数」に変形する。例：4^n-1 が3の倍数であることは、4^{k+1}-1=4(4^k-1)+3 と書けば、仮定より第1項も第2項も3の倍数。",
+          "n": 441,
+          "kaisetsu": "sugaku-kaisetsu-15.html#sugaku0441"
+        },
+        {
+          "front": "二項定理の一般項と係数の求め方",
+          "back": "(a+b)^n の展開で a^{n-r}b^r の係数は C(n,r)。例：(x+2)^6 の x⁴ の係数は C(6,2)×2²=15×4=60。特定の項だけ欲しいときは全展開せず一般項で r を決める。",
+          "n": 442,
+          "kaisetsu": "sugaku-kaisetsu-15.html#sugaku0442"
+        },
+        {
+          "front": "二項係数の和（代入による求め方）",
+          "back": "(1+x)^n=Σ C(n,k)x^k に x=1 を入れると Σ C(n,k)=2^n、x=-1 を入れると交代和は0。例：n=5 では係数の和は32、偶数番目と奇数番目の和は等しく各16。",
+          "n": 443,
+          "kaisetsu": "sugaku-kaisetsu-15.html#sugaku0443"
+        },
+        {
+          "front": "階差が等比数列になる漸化式",
+          "back": "a_{n+1}-a_n が等比数列なら、階差の和の公式で a_n を求める。例：a_1=1、a_{n+1}-a_n=3^{n-1} なら a_n=1+(3^{n-1}-1)/2=(3^{n-1}+1)/2（a_2=2、a_3=5）。",
+          "n": 444,
+          "kaisetsu": "sugaku-kaisetsu-15.html#sugaku0444"
+        },
+        {
+          "front": "数列の周期性（大きな n の項）",
+          "back": "漸化式から数列が周期を持つと分かったら、n を周期で割った余りで項を決める。例：a_1=1、a_2=2、a_{n+2}=a_{n+1}-a_n では 1,2,1,-1,-2,-1 の6周期。a_100 は 100÷6 の余り4より a_4=-1。",
+          "n": 445,
+          "kaisetsu": "sugaku-kaisetsu-15.html#sugaku0445"
+        },
+        {
+          "front": "正射影ベクトル（射影）",
+          "back": "ベクトル a の b 方向への正射影は {(a·b)/|b|²}·b。例：a=(2,3)、b=(1,0) の射影は (2,0)。垂線の足や、点と直線の距離を求めるときに使う。",
+          "n": 446,
+          "kaisetsu": "sugaku-kaisetsu-15.html#sugaku0446"
+        },
+        {
+          "front": "ベクトルの分解と1次独立",
+          "back": "平行でない2つのベクトル u,v（1次独立）を使えば、平面の任意のベクトルは s·u+t·v と一通りに表せる。例：u=(1,1)、v=(1,-1) で (3,1)=2u+v。係数が一意だから、等式の両辺で係数比較ができる。",
+          "n": 447,
+          "kaisetsu": "sugaku-kaisetsu-15.html#sugaku0447"
+        },
+        {
+          "front": "共線条件・共面条件（係数の和=1）",
+          "back": "点Pが直線AB上にある ⇔ OP=s·OA+t·OB かつ s+t=1（Oは任意の原点）。空間で点Pが平面ABC上にある ⇔ OP=s·OA+t·OB+u·OC かつ s+t+u=1。例：s=1/3、t=2/3 は直線AB上の内分点。",
+          "n": 448,
+          "kaisetsu": "sugaku-kaisetsu-15.html#sugaku0448"
+        },
+        {
+          "front": "ベクトルによる三角形の面積",
+          "back": "2辺のベクトル a,b が作る三角形の面積は (1/2)√(|a|²|b|²-(a·b)²)。例：a=(3,0)、b=(1,2) では (1/2)√(9×5-9)=(1/2)×6=3。成分が分かれば (1/2)|a₁b₂-a₂b₁| でも同じ。",
+          "n": 449,
+          "kaisetsu": "sugaku-kaisetsu-15.html#sugaku0449"
+        },
+        {
+          "front": "点と平面の距離（空間）",
+          "back": "平面 ax+by+cz+d=0 と点(x₀,y₀,z₀)の距離は |ax₀+by₀+cz₀+d|/√(a²+b²+c²)。例：平面 x+2y+2z=9 と原点の距離は |-9|/√9=3。点と直線の距離の公式の空間版。",
+          "n": 450,
+          "kaisetsu": "sugaku-kaisetsu-15.html#sugaku0450"
+        },
+        {
+          "front": "空間の平面の方程式（法線ベクトル）",
+          "back": "点(x₀,y₀,z₀)を通り法線ベクトル (a,b,c) を持つ平面は a(x-x₀)+b(y-y₀)+c(z-z₀)=0。例：点(1,0,0)を通り法線(2,-1,3)の平面は 2(x-1)-y+3z=0。",
+          "n": 451,
+          "kaisetsu": "sugaku-kaisetsu-16.html#sugaku0451"
+        },
+        {
+          "front": "空間の直線と平面の交点",
+          "back": "直線を媒介変数 t で表し、平面の方程式に代入して t を解く。例：直線 (x,y,z)=(t,2t,3t) と平面 x+y+z=6 の交点は 6t=6 より t=1、点(1,2,3)。解がなければ平行、恒等式になれば直線が平面内にある。",
+          "n": 452,
+          "kaisetsu": "sugaku-kaisetsu-16.html#sugaku0452"
+        },
+        {
+          "front": "球面と平面の位置関係",
+          "back": "球の中心から平面までの距離 d と半径 r を比べる。d<r なら交わりは円（半径 √(r²-d²)）、d=r なら接する、d>r なら交わらない。例：中心が原点・半径5の球と平面 z=3 の交わりは半径 √(25-9)=4 の円。",
+          "n": 453,
+          "kaisetsu": "sugaku-kaisetsu-16.html#sugaku0453"
+        },
+        {
+          "front": "ベクトルの終点の存在範囲（不等式条件）",
+          "back": "OP=s·a+t·b のとき、s≧0、t≧0、s+t≦1 なら点Pは三角形OABの内部と周上（a=OA、b=OB）。s+t=1 だけなら直線AB上、0≦s≦1、0≦t≦1 なら平行四辺形の内部と周上。",
+          "n": 454,
+          "kaisetsu": "sugaku-kaisetsu-16.html#sugaku0454"
+        },
+        {
+          "front": "角の二等分線方向のベクトル",
+          "back": "2つの単位ベクトルの和は、その2方向のなす角の二等分線方向を向く。例：u=(1,0)、v=(0,1) の和 (1,1) は45°方向。辺のベクトルを使うときは先に単位ベクトル化する：a/|a|+b/|b|。",
+          "n": 455,
+          "kaisetsu": "sugaku-kaisetsu-16.html#sugaku0455"
+        },
+        {
+          "front": "三角形の内心の位置ベクトル",
+          "back": "内心 I は、辺の長さ a=BC、b=CA、c=AB を使って OI=(a·OA+b·OB+c·OC)/(a+b+c)。例：A(0,0)、B(4,0)、C(0,3) では a=5、b=3、c=4 より I=((3×4)/12,(4×3)/12)=(1,1)。",
+          "n": 456,
+          "kaisetsu": "sugaku-kaisetsu-16.html#sugaku0456"
+        },
+        {
+          "front": "三角形の外心・垂心の位置ベクトル",
+          "back": "外心Oを原点とすると、垂心Hは OH=OA+OB+OC と表せる。例：A(0,0)、B(4,0)、C(0,3) の外心は斜辺の中点(2,3/2)で、OA+OB+OC=(-2,-3/2) より H=(0,0)（直角の頂点と一致）。外心自体は |OA|=|OB|=|OC| から求める。",
+          "n": 457,
+          "kaisetsu": "sugaku-kaisetsu-16.html#sugaku0457"
+        },
+        {
+          "front": "平行四辺形になる条件（ベクトル）",
+          "back": "四角形ABCD（この順）が平行四辺形 ⇔ AB=DC（ベクトルとして等しい）⇔ 対角線の中点が一致。例：A(0,0)、B(3,1)、D(1,2) なら C=B+D-A=(4,3)。",
+          "n": 458,
+          "kaisetsu": "sugaku-kaisetsu-16.html#sugaku0458"
+        },
+        {
+          "front": "|a+t·b| の最小値（垂線の足）",
+          "back": "|a+t·b| が最小になるのは (a+t·b)⊥b のとき、すなわち (a+t·b)·b=0 を解いた t。例：a=(2,3)、b=(1,0) では t=-2 で最小値3。2次関数の平方完成でも解ける。",
+          "n": 459,
+          "kaisetsu": "sugaku-kaisetsu-16.html#sugaku0459"
+        },
+        {
+          "front": "法線ベクトルの求め方（2方向に垂直）",
+          "back": "平面に平行な2ベクトル u,v の両方と内積0になるベクトルが法線ベクトル。例：u=(1,1,0)、v=(0,1,1) に対し n=(1,-1,1) は n·u=0、n·v=0 を満たす。未知数3つ・式2つなので、1成分を適当に決めて解く。",
+          "n": 460,
+          "kaisetsu": "sugaku-kaisetsu-16.html#sugaku0460"
+        },
+        {
+          "front": "複素数の商と回転・拡大",
+          "back": "z/w は、絶対値が |z|/|w|、偏角が arg z - arg w の複素数。例：z=2(cos60°+i sin60°)、w=cos30°+i sin30° なら z/w=2(cos30°+i sin30°)=√3+i。積は偏角の和、商は偏角の差。",
+          "n": 461,
+          "kaisetsu": "sugaku-kaisetsu-16.html#sugaku0461"
+        },
+        {
+          "front": "|z-a|=|z-b| の表す図形",
+          "back": "2点 a,b から等距離にある点 z の集合は、線分abの垂直二等分線。例：|z-1|=|z+1| は実部が0、すなわち虚軸。|z-a|<|z-b| なら a に近い側の半平面。",
+          "n": 462,
+          "kaisetsu": "sugaku-kaisetsu-16.html#sugaku0462"
+        },
+        {
+          "front": "円の方程式（複素数平面）",
+          "back": "|z-α|=r は、中心 α・半径 r の円。例：|z-(1+2i)|=3 は中心(1,2)、半径3の円。|z-α|≦r なら円の内部と周上。",
+          "n": 463,
+          "kaisetsu": "sugaku-kaisetsu-16.html#sugaku0463"
+        },
+        {
+          "front": "共役複素数と実数・純虚数の条件",
+          "back": "z が実数 ⇔ z=共役(z)。z が純虚数（z≠0）⇔ z=-共役(z)。例：z=3i の共役は -3i で z=-共役(z) を満たす。z+共役(z)=2Re(z)、z-共役(z)=2i·Im(z) もよく使う。",
+          "n": 464,
+          "kaisetsu": "sugaku-kaisetsu-16.html#sugaku0464"
+        },
+        {
+          "front": "ド・モアブルによる3倍角の公式",
+          "back": "(cosθ+i sinθ)³=cos3θ+i sin3θ の左辺を展開して実部・虚部を比べると cos3θ=4cos³θ-3cosθ、sin3θ=3sinθ-4sin³θ。例：θ=30° では cos90°=4(√3/2)³-3(√3/2)=0 で一致。",
+          "n": 465,
+          "kaisetsu": "sugaku-kaisetsu-16.html#sugaku0465"
+        },
+        {
+          "front": "方程式 z^n=a の解の配置",
+          "back": "z^n=a（a≠0）の解は n 個あり、複素数平面上で正n角形の頂点に並ぶ。例：z⁴=1 の解は 1,i,-1,-i で単位円上の4点。解の絶対値は |a| の n 乗根、偏角は arg a を n 等分したものに 360°/n ずつ加えたもの。",
+          "n": 466,
+          "kaisetsu": "sugaku-kaisetsu-16.html#sugaku0466"
+        },
+        {
+          "front": "楕円の定義と焦点（距離の和）",
+          "back": "楕円 x²/a²+y²/b²=1（a>b>0）の焦点は (±c,0)、c=√(a²-b²) で、楕円上の点Pについて PF+PF'=2a。例：x²/25+y²/9=1 では a=5、c=4、焦点(±4,0)、距離の和は10（点(5,0)では1+9=10）。",
+          "n": 467,
+          "kaisetsu": "sugaku-kaisetsu-16.html#sugaku0467"
+        },
+        {
+          "front": "双曲線の定義と焦点（距離の差）",
+          "back": "双曲線 x²/a²-y²/b²=1 の焦点は (±c,0)、c=√(a²+b²)、漸近線は y=±(b/a)x で、点Pについて |PF-PF'|=2a。例：x²/9-y²/16=1 では a=3、b=4、c=5、漸近線 y=±(4/3)x（点(3,0)では距離の差 |2-8|=6=2a）。",
+          "n": 468,
+          "kaisetsu": "sugaku-kaisetsu-16.html#sugaku0468"
+        },
+        {
+          "front": "放物線の定義（焦点と準線）",
+          "back": "放物線 y²=4px の焦点は (p,0)、準線は x=-p で、放物線上の点は焦点と準線から等距離。例：y²=8x では p=2、焦点(2,0)、準線 x=-2。点(2,4) は焦点までの距離4、準線までの距離4で等しい。",
+          "n": 469,
+          "kaisetsu": "sugaku-kaisetsu-16.html#sugaku0469"
+        },
+        {
+          "front": "2次曲線の接線の方程式（置き換え）",
+          "back": "楕円 x²/a²+y²/b²=1 上の点(x₀,y₀)での接線は x₀x/a²+y₀y/b²=1。双曲線では x₀x/a²-y₀y/b²=1、放物線 y²=4px では y₀y=2p(x+x₀)。例：楕円 x²/25+y²/9=1 上の点(3,12/5)での接線は 3x/25+4y/15=1。",
+          "n": 470,
+          "kaisetsu": "sugaku-kaisetsu-16.html#sugaku0470"
+        },
+        {
+          "front": "分散の公式 V(X)=E(X²)-{E(X)}²",
+          "back": "分散は「2乗の平均」から「平均の2乗」を引いても求まる。例：X が確率1/2ずつで0と2を取ると E(X)=1、E(X²)=2 より V(X)=2-1=1。分布表から計算するときの近道。",
+          "n": 471,
+          "kaisetsu": "sugaku-kaisetsu-16.html#sugaku0471"
+        },
+        {
+          "front": "確率変数の変換 Y=aX+b の期待値・分散",
+          "back": "E(Y)=a·E(X)+b、V(Y)=a²·V(X)、標準偏差は |a| 倍。例：E(X)=10、V(X)=4 のとき Y=2X+3 では E(Y)=23、V(Y)=16、標準偏差は2から4へ。定数 b を足しても分散は変わらない。",
+          "n": 472,
+          "kaisetsu": "sugaku-kaisetsu-16.html#sugaku0472"
+        },
+        {
+          "front": "独立な確率変数の積の期待値",
+          "back": "X,Y が独立なら E(XY)=E(X)·E(Y)。例：独立な2つのコインで表を1とすると、各期待値は1/2、積 XY の期待値は両方表の確率1/4に一致する。和については独立でなくても E(X+Y)=E(X)+E(Y)。",
+          "n": 473,
+          "kaisetsu": "sugaku-kaisetsu-16.html#sugaku0473"
+        },
+        {
+          "front": "二項分布 B(n,p) の確率計算",
+          "back": "成功確率 p の試行を n 回行い成功回数 X が従う分布が二項分布で、P(X=k)=C(n,k)p^k(1-p)^{n-k}。例：n=10、p=1/2 で P(X=5)=C(10,5)/2¹⁰=252/1024≈0.246。",
+          "n": 474,
+          "kaisetsu": "sugaku-kaisetsu-16.html#sugaku0474"
+        },
+        {
+          "front": "二項分布の正規近似",
+          "back": "n が大きいとき B(n,p) は平均 np、分散 np(1-p) の正規分布で近似できる。例：B(100,1/2) は平均50、標準偏差5の正規分布で近似でき、P(45≦X≦55)≈P(-1≦Z≦1)≈0.683。",
+          "n": 475,
+          "kaisetsu": "sugaku-kaisetsu-16.html#sugaku0475"
+        },
+        {
+          "front": "正規分布の確率計算（標準化と表）",
+          "back": "X が平均 μ、標準偏差 σ の正規分布に従うとき Z=(X-μ)/σ は標準正規分布に従う。例：平均50、標準偏差10で P(X≦70)=P(Z≦2)≈0.977。表は P(0≦Z≦z) の形が多いので、対称性で変換して読む。",
+          "n": 476,
+          "kaisetsu": "sugaku-kaisetsu-16.html#sugaku0476"
+        },
+        {
+          "front": "信頼区間の幅と標本の大きさ",
+          "back": "母平均の95%信頼区間の半分の幅は 1.96σ/√n で、n を4倍にすると幅は半分になる。例：σ=10、n=100 では半幅1.96、n=400 では0.98。精度を2倍にするには標本を4倍集める必要がある。",
+          "n": 477,
+          "kaisetsu": "sugaku-kaisetsu-16.html#sugaku0477"
+        },
+        {
+          "front": "母比率の推定（信頼区間）",
+          "back": "標本比率 p̂、標本の大きさ n のとき、母比率の95%信頼区間はおよそ p̂±1.96√{p̂(1-p̂)/n}。例：p̂=0.4、n=400 では √{0.4×0.6/400}≈0.0245、区間は 0.4±0.048、すなわち約[0.352,0.448]。",
+          "n": 478,
+          "kaisetsu": "sugaku-kaisetsu-16.html#sugaku0478"
+        },
+        {
+          "front": "母平均の仮説検定（両側検定）",
+          "back": "帰無仮説 H₀: μ=μ₀ のもとで z=(x̄-μ₀)/(σ/√n) を計算し、|z|>1.96 なら有意水準5%の両側検定で H₀ を棄却する。例：μ₀=50、σ=10、n=100、標本平均53 では z=3>1.96 なので棄却。「偶然では説明しにくい差」と判断する。",
+          "n": 479,
+          "kaisetsu": "sugaku-kaisetsu-16.html#sugaku0479"
+        },
+        {
+          "front": "第1種の誤りと第2種の誤り",
+          "back": "第1種の誤りは「本当は正しい帰無仮説を棄却してしまう」誤りで、その確率は有意水準 α に抑える。第2種の誤りは「本当は誤りの帰無仮説を棄却できない」誤り。例：有意水準5%の検定では、帰無仮説が正しいのに棄却する確率が5%。",
+          "n": 480,
+          "kaisetsu": "sugaku-kaisetsu-16.html#sugaku0480"
         }
       ]
     },
