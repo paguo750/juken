@@ -116,6 +116,69 @@
     return paid;
   }
 
+
+  /* ---- GA4 計測（2026-12-11）----
+     return_visit はここで一元発火する（単語帳・相棒育成・ドリルのどこから
+     来ても1日1回だけ）。旧: 相棒育成ページ内だけで発火していたため、
+     単語帳だけ使う人の再訪が測れなかった。計測用メタは新規キー
+     paguo-juken-analytics-v1 のみで、既存セーブキーには触れない。
+     旧キー jukenSlotGameMetaV1.last があれば初回だけ引き継いで差分を測る。 */
+  var ANALYTICS_KEY = "paguo-juken-analytics-v1";
+  function track(name, params) {
+    try {
+      if (typeof window.gtag !== "function") return;
+      var o = {};
+      if (params) for (var k in params) o[k] = params[k];
+      window.gtag("event", name, o);
+    } catch (e) { /* ignore */ }
+  }
+  function trackOnceSession(name, params, sessionKey) {
+    try {
+      if (sessionStorage.getItem(sessionKey)) return false;
+      sessionStorage.setItem(sessionKey, "1");
+    } catch (e) { /* sessionStorage 不可でも1回は送る */ }
+    track(name, params);
+    return true;
+  }
+  function isoDay(d) {
+    return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
+  }
+  function pageArea() {
+    try {
+      var p = location.pathname;
+      if (p.indexOf("/wordbook/") >= 0) return "wordbook";
+      if (p.indexOf("/game/") >= 0) return "partner";
+      if (p.indexOf("/drill/") >= 0) return "drill";
+      return "other";
+    } catch (e) { return "other"; }
+  }
+  function analyticsInit() {
+    var meta = {};
+    try { meta = JSON.parse(localStorage.getItem(ANALYTICS_KEY) || "{}") || {}; } catch (e) { meta = {}; }
+    var last = meta.lastVisit || "";
+    if (!last) {
+      try {
+        var legacy = JSON.parse(localStorage.getItem("jukenSlotGameMetaV1") || "{}") || {};
+        if (legacy.last) last = legacy.last;
+      } catch (e) { /* ignore */ }
+    }
+    var td = isoDay(new Date());
+    if (last && last < td) {
+      var days = Math.round((Date.parse(td) - Date.parse(last)) / 86400000);
+      if (days >= 1) {
+        track("return_visit", {
+          days_since: Math.min(days, 365),
+          return_bucket: days === 1 ? "next_day" : days <= 6 ? "2_6_days" : days === 7 ? "7_days" : days <= 29 ? "8_29_days" : "30_plus_days",
+          page_area: pageArea()
+        });
+      }
+    }
+    if (meta.lastVisit !== td) {
+      meta.lastVisit = td;
+      try { localStorage.setItem(ANALYTICS_KEY, JSON.stringify(meta)); } catch (e) { /* ignore */ }
+    }
+  }
+
   window.JukenShared = {
     existed: existed,
     EARN: EARN, CAP: CAP,
@@ -123,9 +186,12 @@
     get stats() { rollDay(); return S.stats; },
     today: function () {
       rollDay();
-      return { earnStudy: S.earnStudy, earnKaisetsu: S.earnKaisetsu, capStudy: CAP.study, capKaisetsu: CAP.kaisetsu };
+      return { earnStudy: S.earnStudy, earnKaisetsu: S.earnKaisetsu, capStudy: CAP.study, capKaisetsu: CAP.kaisetsu,
+               flipsToday: S.flipKeys.length }; // 今日めくった枚数（カード単位で当日1回だけ数える）
     },
     earn: earn,
+    track: track,
+    trackOnceSession: trackOnceSession,
     /* 自作単語帳の★追加数を同期する。外しても到達記録 marksMax は減らない
        （追加→削除→再追加の繰り返しで水増しできない形） */
     setMarks: function (n) {
@@ -158,4 +224,5 @@
     save: save
   };
   rollDay(); save();
+  analyticsInit();
 })();
