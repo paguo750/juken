@@ -137,6 +137,7 @@ select{font-size:1rem;padding:8px;border-radius:10px;border:1px solid #cfdde8;ba
 <div id="method-manual">
   <p class="small">教科・科目・単元ごとに分かれています。必要な単元やカードにチェックして、下のボタンでまとめて追加してください。単元は解説ページのまとまりです。</p>
   <label class="checkline"><input type="checkbox" id="hide-inbook"> すでに単語帳に入っているカードを隠す</label>
+  <label class="checkline"><input type="checkbox" id="include-hatten"> 理科基礎の発展カードも表示する（既定では非表示。必要な人だけチェックして追加できます）</label>
   <div id="manual-tree"></div>
 </div>
 
@@ -176,8 +177,8 @@ select{font-size:1rem;padding:8px;border-radius:10px;border:1px solid #cfdde8;ba
   <nav class="footer-nav" aria-label="フッターメニュー"><a href="/about/">ぱぐおと受験について</a><a href="/privacy/">プライバシーポリシー</a><a href="/contact/">お問い合わせ</a></nav></div>
 </footer>
 <script src="../../shared.js"></script>
-<script src="../wordbook-data.js?v=20261212c"></script>
-<script src="../books.js?v=20261212b"></script>
+<script src="../wordbook-data.js?v=20261212b"></script>
+<script src="../books.js?v=20261212a"></script>
 <script>
 "use strict";
 /* 単語帳に追加するハブ（2026-12-12）
@@ -227,11 +228,12 @@ function inTarget(ref){ var b = targetBook(); return !!b && b.marks.indexOf(ref)
 function selectedSubjects(){
   return BK.SUBJECTS.filter(function(s){ return WB.examSubjects.indexOf(s.id) >= 0; });
 }
-function subjectRefs(subj){
+function includeHatten(){ var el = $("include-hatten"); return !!(el && el.checked); }
+function subjectRefs(subj, manual){
   var refs = [];
   subj.sets.forEach(function(setId){
     var set = setById[setId]; if (!set || set.hidden) return;
-    set.cards.forEach(function(c){ if (c.scope === "hatten" || c.scope2027 === "out") return; refs.push(setId + ":" + c.n); });
+    set.cards.forEach(function(c){ if ((c.scope === "hatten" && !(manual && includeHatten())) || c.scope2027 === "out") return; refs.push(setId + ":" + c.n); });
   });
   return refs;
 }
@@ -378,7 +380,7 @@ var checkedRefs = {};
 var unitRefs = {}, setRefsMap = {};
 function unitsOf(set){
   var units = [], byKey = {};
-  set.cards.forEach(function(c, idx){ if (c.scope === "hatten" || c.scope2027 === "out") return;
+  set.cards.forEach(function(c, idx){ if ((c.scope === "hatten" && !includeHatten()) || c.scope2027 === "out") return;
     var page = (c.kaisetsu || "").split("#")[0];
     var key = page || ("chunk-" + Math.floor(idx / 30));
     if (!byKey[key]) { byKey[key] = { key: key, cards: [] }; units.push(byKey[key]); }
@@ -404,12 +406,12 @@ function renderManual(){
   var hideIn = $("hide-inbook").checked;
   sel.forEach(function(subj){
     var sBox = document.createElement("details"); sBox.className = "subjbox";
-    var sRefs = subjectRefs(subj);
+    var sRefs = subjectRefs(subj, true);
     sBox.innerHTML = "<summary>" + esc(subj.name) + ' <span class="cnt">' + sRefs.length.toLocaleString() + "枚</span></summary>";
     var sBody = document.createElement("div"); sBody.className = "box-body";
     subj.sets.forEach(function(setId){
       var set = setById[setId]; if (!set || set.hidden) return;
-      var refs = set.cards.filter(function(c){ return c.scope !== "hatten" && c.scope2027 !== "out"; }).map(function(c){ return setId + ":" + c.n; });
+      var refs = set.cards.filter(function(c){ return (c.scope !== "hatten" || includeHatten()) && c.scope2027 !== "out"; }).map(function(c){ return setId + ":" + c.n; });
       setRefsMap[setId] = refs;
       var setBox = document.createElement("details"); setBox.className = "setbox";
       setBox.innerHTML = "<summary>" + esc(set.title) + ' <span class="cnt">' + refs.length.toLocaleString() + "枚</span></summary>";
@@ -485,6 +487,7 @@ function syncCardCheckboxes(){
   });
 }
 $("hide-inbook").addEventListener("change", renderManual);
+$("include-hatten").addEventListener("change", renderManual);
 $("add-selected").addEventListener("click", function(){
   var refs = Object.keys(checkedRefs).filter(function(r){ return checkedRefs[r]; });
   if (!refs.length) return;
