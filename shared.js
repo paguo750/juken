@@ -288,6 +288,15 @@
       window.gtag("event", name, o);
     } catch (e) { /* ignore */ }
   }
+  /* 回答イベント（2026-12-11 第4段階）: 単語帳の判定とドリルの○×で共用。
+     answer_submit と answer_correct / answer_incorrect を対で送る。
+     パラメータは科目・セットID等の集計用のみ（個人情報なし）。 */
+  function trackAnswer(source, correct, params) {
+    var o = { source: source, result: correct ? "correct" : "incorrect" };
+    if (params) for (var k in params) o[k] = params[k];
+    track("answer_submit", o);
+    track(correct ? "answer_correct" : "answer_incorrect", o);
+  }
   function trackOnceSession(name, params, sessionKey) {
     try {
       if (sessionStorage.getItem(sessionKey)) return false;
@@ -389,6 +398,7 @@
                week: weekInfo(), exp: expInfo(), badges: badges() };
     },
     track: track,
+    trackAnswer: trackAnswer,
     trackOnceSession: trackOnceSession,
     /* 自作単語帳の★追加数を同期する。外しても到達記録 marksMax は減らない
        （追加→削除→再追加の繰り返しで水増しできない形） */

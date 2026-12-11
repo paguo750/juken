@@ -400,6 +400,9 @@ function ga(name, params){ try { if (typeof window.gtag === "function") {
 function gaOnceSession(key){ try { if (sessionStorage.getItem(key)) return false;
   sessionStorage.setItem(key, "1"); } catch(e) {} return true; }
 function gaSaveDoneAuto(){ if (gaOnceSession("jukenSaveDone")) ga("save_done", { method: "auto" }); }
+/* 相棒育成の開始・完了（2026-12-11 第4段階）: game_start（ページ表示）とは別に、
+   セッション内最初の実操作を partner_start、本番完了を partner_complete とする。 */
+function gaPartnerStart(trigger){ if (gaOnceSession("jukenPartnerStart")) ga("partner_start", { trigger: trigger }); }
 function gaFunnelInit(){
   // return_visit は ../shared.js が一元発火する（2026-12-11、二重発火防止のため
   // ここでは送らない。旧キー jukenSlotGameMetaV1 は shared 側が初回だけ引き継ぐ）
@@ -492,7 +495,7 @@ function drawGacha(rare){
     msg = "レア度" + def.rarity + "「" + def.name + "」が仲間になりました！";
   }
   document.getElementById("gacha-result").innerHTML = window.JukenStudents.svg(def,120) + (rare ? "🌟レアガチャ：" : "") + msg;
-  ga("juken_gacha_" + (rare ? "rare" : "normal"), {}); gaSaveDoneAuto();
+  ga("juken_gacha_" + (rare ? "rare" : "normal"), {}); gaPartnerStart("gacha"); gaSaveDoneAuto();
   save(); render();
 }
 
@@ -537,6 +540,7 @@ function doFinal(){
   const st = cur(); if (!st || SH.coins < FINAL_COST || spinning || st.finals >= 1) return; // 本番は学生1人につき1回だけ
   SH.spend(FINAL_COST);
   spinning = true;
+  gaPartnerStart("final");
   const subjects = SUBJECTS[S.course];
   const def = curDef();
   const scores = subjects.map(([name,max],i)=>subjectScore(st.mu, max, def.fav===-1 || def.fav===i, st.mocks));
@@ -564,7 +568,9 @@ function doFinal(){
         document.getElementById("band").textContent = bandOf(total) + "／" + def.name + "は本番記録図鑑に収められました。画像カードを保存・シェアできます。次は別の学生を育てて挑みましょう。";
         checkMissions();
         spinning = false;
-        ga("juken_final", {}); gaSaveDoneAuto();
+        ga("juken_final", {});
+        ga("partner_complete", { course: S.course, score_band: bandOf(total), mocks: st.mocks });
+        gaSaveDoneAuto();
         save(); render();
       }
     }, 700 + i*450);
@@ -938,7 +944,7 @@ function importCode(){
 // ===== イベント =====
 document.getElementById("gacha-btn").addEventListener("click", ()=>drawGacha(false));
 document.getElementById("rare-gacha-btn").addEventListener("click", ()=>drawGacha(true));
-document.getElementById("mock-btn").addEventListener("click", ()=>{ if (doMock()){ ga("juken_mock", { auto: 0 }); gaSaveDoneAuto(); save(); render(); } });
+document.getElementById("mock-btn").addEventListener("click", ()=>{ if (doMock()){ ga("juken_mock", { auto: 0 }); gaPartnerStart("mock"); gaSaveDoneAuto(); save(); render(); } });
 document.getElementById("final-btn").addEventListener("click", doFinal);
 document.getElementById("course-bun").addEventListener("click", ()=>{ S.course="bun"; save(); render(); });
 document.getElementById("course-ri").addEventListener("click", ()=>{ S.course="ri"; save(); render(); });
