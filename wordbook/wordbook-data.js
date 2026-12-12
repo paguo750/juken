@@ -34738,7 +34738,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 1440,
           "front": "特（ただ）",
-          "back": "ただ、特に、ひとり。",
+          "back": "ただ、特に。",
           "kaisetsu": "kokugoy-kaisetsu-08.html#kokugoy0220"
         },
         {
@@ -38705,7 +38705,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 43,
           "front": "冷帯気候とツンドラ気候",
-          "back": "【地理】冷帯は冬が厳しく針葉樹林が広がり、ツンドラは最暖月でも10℃未満で樹木が育たない。例：シベリアと北極海沿岸。",
+          "back": "【地理】冷帯は冬が厳しく針葉樹林が広がり、ツンドラは最暖月平均気温が0℃以上10℃未満で樹木が育たない。例：シベリアと北極海沿岸。",
           "kaisetsu": "shakai-kaisetsu-05.html#shakai0133"
         },
         {
@@ -41765,7 +41765,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 553,
           "front": "FTAとEPAの違い",
-          "back": "【地理】FTAは関税撤廃など貿易自由化の協定、EPAは投資や人の移動まで含む包括的な協定である。例：日EU・EPA、RCEP。",
+          "back": "【地理】FTAは関税撤廃など貿易自由化の協定、EPAは投資や人の移動まで含む包括的な協定である。例：日EU・EPA。RCEPは関税撤廃を中心とするEPA型の協定。",
           "kaisetsu": "chirix-kaisetsu-09.html#chirix0254"
         },
         {
@@ -49716,7 +49716,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 329,
           "front": "蘇我馬子",
-          "back": "飛鳥時代の有力豪族・蘇我氏の首長。仏教受容を推進し、587年に物部守屋を滅ぼした。娘の堅塩媛・小姉君を欽明天皇の妃とし、皇室と姻戚関係を結んだ。崇峻天皇の暗殺にも関与したとされる。",
+          "back": "飛鳥時代の有力豪族・蘇我氏の首長。仏教受容を推進し、587年に物部守屋を滅ぼした。父・蘇我稲目が娘の堅塩媛・小姉君を欽明天皇の妃とし、皇室と姻戚関係を結んだ。崇峻天皇の暗殺にも関与したとされる。",
           "kaisetsu": "nihonshix-kaisetsu-01.html#nihonshix0029"
         },
         {
@@ -57504,7 +57504,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 1627,
           "front": "鎌倉幕府の守護・地頭の設置",
-          "back": "【日本史】源頼朝は全国に守護、国ごとに地頭を置き、軍事・警察や荘園管理を通じて支配を広げた。",
+          "back": "【日本史】源頼朝は国ごとに守護、荘園・公領ごとに地頭を置き、軍事・警察や荘園管理を通じて支配を広げた。",
           "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0015"
         },
         {
@@ -58686,7 +58686,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 1824,
           "front": "史料判別：「条約改正」の経過",
-          "back": "岩倉使節団の失敗後、井上馨・大隈重信・陸奥宗光らの交渉で、1894年に領事裁判権が撤廃された。",
+          "back": "岩倉使節団の失敗後、井上馨・大隈重信・陸奥宗光らの交渉で、1894年に領事裁判権の撤廃が決まり、1899年に実施された。",
           "kaisetsu": "nihonshia-kaisetsu-05.html#nihonshia1824"
         },
         {
@@ -60409,7 +60409,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 219,
           "front": "インド大反乱とイギリス直接統治",
-          "back": "【世界史】1857年にインドで大反乱が起こり、イギリスは東インド会社を廃して直接統治へ移行した。例：インド帝国が成立した。",
+          "back": "【世界史】1857年にインドで大反乱が起こり、イギリスは東インド会社を廃して直接統治へ移行した。インド帝国は1877年に成立した。",
           "kaisetsu": "sekaishi-kaisetsu-02.html#sekaishi0054"
         },
         {
@@ -79113,7 +79113,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 110,
           "front": "直接請求権の種類と必要署名数",
-          "back": "【公民】条例の制定・改廃請求や監査請求は有権者の50分の1以上、議会解散や首長解職の請求は3分の1以上の署名が必要。例：リコールは解職請求のこと。",
+          "back": "【公民】条例の制定・改廃請求や監査請求は有権者の50分の1以上、議会解散や首長解職の請求は原則3分の1以上（大規模自治体では逓減特例あり）の署名が必要。例：リコールは解職請求のこと。",
           "kaisetsu": "shakai-kaisetsu-21.html#shakai0625"
         },
         {
@@ -83697,7 +83697,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 874,
           "front": "イールドカーブ・コントロール",
-          "back": "【公共・政治経済】短期金利と長期金利の目標を定め、国債買入れで金利を操作する政策。例：10年物国債金利の目標。",
+          "back": "【公共・政治経済】短期金利と長期金利の目標を定め、国債買入れで金利を操作した政策。日本銀行は2016年に導入し、2024年3月に撤廃した。例：10年物国債金利の目標。",
           "kaisetsu": "seikeix-kaisetsu-18.html#seikeix0525"
         },
         {
@@ -85269,7 +85269,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 1136,
           "front": "介護保険制度と地域包括ケア",
-          "back": "【公共・政治経済】40歳以上が保険料を負担し、要介護認定を受けた人が介護サービスを利用できる制度である。",
+          "back": "【公共・政治経済】40歳以上が保険料を負担し、65歳以上（40〜64歳は特定疾病等の場合）が要介護認定を受けて介護サービスを利用できる制度である。",
           "kaisetsu": "seikeiy-kaisetsu-03.html#seikeiy0083"
         },
         {
@@ -87555,7 +87555,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 1517,
           "front": "地方自治・直接請求の署名要件",
-          "back": "条例制定・改廃は有権者の50分の1以上、議会解散・首長解職は3分の1以上の署名が必要。",
+          "back": "条例制定・改廃は有権者の50分の1以上、議会解散・首長解職は原則3分の1以上（大規模自治体では逓減特例あり）の署名が必要。",
           "kaisetsu": "seikei-kaisetsu-add20261212-01.html#seikeiadd0016"
         },
         {
@@ -109330,7 +109330,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 5,
           "front": "指数法則",
-          "back": "aᵐaⁿ=aᵐ⁺ⁿ、(aᵐ)ⁿ=aᵐⁿ、a⁰=1（a≠0）、a⁻ⁿ=1/aⁿ。例：2³×2²=2⁵=32、2⁻²=1/4。",
+          "back": "aᵐaⁿ=aᵐ⁺ⁿ、(aᵐ)ⁿ=aᵐⁿ、a⁰=1（a≠0）（a≠0）、a⁻ⁿ=1/aⁿ。例：2³×2²=2⁵=32、2⁻²=1/4。",
           "kaisetsu": "sugaku-kaisetsu-02.html#sugaku0036",
           "field": "数学Ⅱ（必答）",
           "scope2027": "in"
@@ -110152,7 +110152,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 106,
           "front": "分数指数の指数法則の応用",
-          "back": "a>0のときa^r×a^s=a^(r+s)、(a^r)^s=a^(rs)、(ab)^r=a^r b^r。例：2^(1/2)×2^(1/3)=2^(5/6)、(3^(2/3))³=3²=9。",
+          "back": "a>0、b>0のときa^r×a^s=a^(r+s)、(a^r)^s=a^(rs)、(ab)^r=a^r b^r。例：2^(1/2)×2^(1/3)=2^(5/6)、(3^(2/3))³=3²=9。",
           "kaisetsu": "sugaku-kaisetsu-13.html#sugaku0382",
           "field": "数学Ⅱ（必答）",
           "scope2027": "in"
@@ -113800,7 +113800,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 554,
           "front": "指数法則の公式と使いどころ",
-          "back": "【数学Ⅱ・B・C】指数・対数関数。a^m a^n=a^(m+n)、(a^m)^n=a^(mn)、a⁰=1、a^(-n)=1/a^n。例：2³×2²=2⁵=32、2^(-2)=1/4。",
+          "back": "【数学Ⅱ・B・C】指数・対数関数。a^m a^n=a^(m+n)、(a^m)^n=a^(mn)、a⁰=1（a≠0）、a^(-n)=1/a^n（a≠0）。例：2³×2²=2⁵=32、2^(-2)=1/4。",
           "kaisetsu": "sugaku2bcx-kaisetsu-06.html#sugaku2bcx0153",
           "field": "数学Ⅱ（必答）",
           "scope2027": "in"
@@ -113808,7 +113808,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 555,
           "front": "指数法則を使う場面の見分け方",
-          "back": "【数学Ⅱ・B・C】指数・対数関数の着眼点：a^m a^n=a^(m+n)、(a^m)^n=a^(mn)、a⁰=1、a^(-n)=1/a^nの形が見えたら使う。例：2³×2²=2⁵=32、2^(-2)=1/4。",
+          "back": "【数学Ⅱ・B・C】指数・対数関数の着眼点：a^m a^n=a^(m+n)、(a^m)^n=a^(mn)、a⁰=1（a≠0）、a^(-n)=1/a^n（a≠0）の形が見えたら使う。例：2³×2²=2⁵=32、2^(-2)=1/4。",
           "kaisetsu": "sugaku2bcx-kaisetsu-06.html#sugaku2bcx0154",
           "field": "数学Ⅱ（必答）",
           "scope2027": "in",
@@ -113817,7 +113817,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 556,
           "front": "指数法則の計算例と検算",
-          "back": "【数学Ⅱ・B・C】指数・対数関数。計算例：2³×2²=2⁵=32、2^(-2)=1/4。根拠はa^m a^n=a^(m+n)、(a^m)^n=a^(mn)、a⁰=1、a^(-n)=1/a^n。",
+          "back": "【数学Ⅱ・B・C】指数・対数関数。計算例：2³×2²=2⁵=32、2^(-2)=1/4。根拠はa^m a^n=a^(m+n)、(a^m)^n=a^(mn)、a⁰=1（a≠0）、a^(-n)=1/a^n（a≠0）。",
           "kaisetsu": "sugaku2bcx-kaisetsu-06.html#sugaku2bcx0155",
           "field": "数学Ⅱ（必答）",
           "scope2027": "in"
@@ -113825,7 +113825,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 557,
           "front": "指数法則で間違えやすい条件",
-          "back": "【数学Ⅱ・B・C】指数・対数関数。注意：底が負の分数指数は実数で扱わない。公式はa^m a^n=a^(m+n)、(a^m)^n=a^(mn)、a⁰=1、a^(-n)=1/a^n。例：2³×2²=2⁵=32、2^(-2)=1/4。",
+          "back": "【数学Ⅱ・B・C】指数・対数関数。注意：底が負の分数指数は実数で扱わない。公式はa^m a^n=a^(m+n)、(a^m)^n=a^(mn)、a⁰=1（a≠0）、a^(-n)=1/a^n（a≠0）。例：2³×2²=2⁵=32、2^(-2)=1/4。",
           "kaisetsu": "sugaku2bcx-kaisetsu-06.html#sugaku2bcx0156",
           "field": "数学Ⅱ（必答）",
           "scope2027": "in",
@@ -117619,8 +117619,8 @@ window.JUKEN_WORDBOOK_DATA ={
         },
         {
           "n": 1030,
-          "front": "ベクトルa=(2, 2)の、単位ベクトル(1, 1)方向への正射影の長さ（符号つき）を求めよ",
-          "back": "4",
+          "front": "ベクトルa=(2, 2)の、ベクトル(1, 1)方向への正射影の長さ（符号つき）を求めよ",
+          "back": "2√2",
           "kaisetsu": "sugaku2bcy-kaisetsu-07.html#sugaku2bcy0189",
           "field": "ベクトル",
           "scope2027": "in"
@@ -121151,7 +121151,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 1395,
           "front": "指数法則を使う場面の見分け方｜a⁰",
-          "back": "a⁰=1。この形が見えたら使う。",
+          "back": "a⁰=1（a≠0）。この形が見えたら使う。",
           "kaisetsu": "sugaku2bcx-kaisetsu-06.html#sugaku2bcx0154",
           "field": "数学Ⅱ（必答）",
           "scope2027": "in",
@@ -121162,7 +121162,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 1396,
           "front": "指数法則を使う場面の見分け方｜a^(-n)",
-          "back": "a^(-n)=1/a^n。この形が見えたら使う。",
+          "back": "a^(-n)=1/a^n（a≠0）。この形が見えたら使う。",
           "kaisetsu": "sugaku2bcx-kaisetsu-06.html#sugaku2bcx0154",
           "field": "数学Ⅱ（必答）",
           "scope2027": "in",
@@ -121217,7 +121217,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 1401,
           "front": "指数法則で間違えやすい条件｜a⁰",
-          "back": "a⁰=1。",
+          "back": "a⁰=1（a≠0）。",
           "kaisetsu": "sugaku2bcx-kaisetsu-06.html#sugaku2bcx0156",
           "field": "数学Ⅱ（必答）",
           "scope2027": "in",
@@ -121228,7 +121228,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 1402,
           "front": "指数法則で間違えやすい条件｜a^(-n)",
-          "back": "a^(-n)=1/a^n。",
+          "back": "a^(-n)=1/a^n（a≠0）。",
           "kaisetsu": "sugaku2bcx-kaisetsu-06.html#sugaku2bcx0156",
           "field": "数学Ⅱ（必答）",
           "scope2027": "in",
@@ -132215,7 +132215,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 1015,
           "front": "熱機関の熱効率の計算：高温熱源から1000J受け取り低温熱源へ600J捨てるとき",
-          "back": "【物理】仕事は400J、熱効率＝400/1000＝40%。",
+          "back": "【物理】仕事は400J、熱効率＝400/1000×100＝40%。",
           "kaisetsu": "butsuriy-kaisetsu-07.html#butsuriy0194",
           "field": "物理",
           "scope": "normal",
@@ -132224,7 +132224,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 1016,
           "front": "熱機関の熱効率の計算：高温熱源から500J受け取り低温熱源へ300J捨てるとき",
-          "back": "【物理】仕事は200J、熱効率＝200/500＝40%。",
+          "back": "【物理】仕事は200J、熱効率＝200/500×100＝40%。",
           "kaisetsu": "butsuriy-kaisetsu-07.html#butsuriy0195",
           "field": "物理",
           "scope": "normal",
@@ -132233,7 +132233,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 1017,
           "front": "熱機関の熱効率の計算：高温熱源から2000J受け取り低温熱源へ1500J捨てるとき",
-          "back": "【物理】仕事は500J、熱効率＝500/2000＝25%。",
+          "back": "【物理】仕事は500J、熱効率＝500/2000×100＝25%。",
           "kaisetsu": "butsuriy-kaisetsu-07.html#butsuriy0196",
           "field": "物理",
           "scope": "normal",
@@ -132242,7 +132242,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 1018,
           "front": "熱機関の熱効率の計算：高温熱源から800J受け取り低温熱源へ400J捨てるとき",
-          "back": "【物理】仕事は400J、熱効率＝400/800＝50%。",
+          "back": "【物理】仕事は400J、熱効率＝400/800×100＝50%。",
           "kaisetsu": "butsuriy-kaisetsu-07.html#butsuriy0197",
           "field": "物理",
           "scope": "normal",
@@ -132251,7 +132251,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 1019,
           "front": "熱機関の熱効率の計算：高温熱源から1200J受け取り低温熱源へ900J捨てるとき",
-          "back": "【物理】仕事は300J、熱効率＝300/1200＝25%。",
+          "back": "【物理】仕事は300J、熱効率＝300/1200×100＝25%。",
           "kaisetsu": "butsuriy-kaisetsu-07.html#butsuriy0198",
           "field": "物理",
           "scope": "normal",
@@ -137388,7 +137388,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 378,
           "front": "反応熱の符号の約束",
-          "back": "【化学】発熱反応では反応熱を正として表すことが多い（熱化学方程式）。例：CH₄+2O₂=CO₂+2H₂O+891kJ。",
+          "back": "【化学】現行の表記では、発熱反応はエンタルピー変化ΔHが負になる。例：CH₄+2O₂→CO₂+2H₂O、ΔH=-891kJ/mol。旧来の熱化学方程式では右辺に+891kJと書く表記もあった。",
           "kaisetsu": "kagakux-kaisetsu-03.html#kagakux0078",
           "field": "化学",
           "scope": "normal",
@@ -144879,7 +144879,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 1243,
           "front": "熱化学方程式の符号の確認",
-          "back": "発熱反応は生成物のエネルギーが低く、反応熱は正の値で書く慣習を確認する。",
+          "back": "発熱反応は生成物のエネルギーが低く、ΔHは負の値で書く。旧来の熱化学方程式の右辺に正の熱量を書く表記と混同しない。",
           "kaisetsu": "kagaku-kaisetsu-add20261212-01.html#kagakuadd0011"
         },
         {
@@ -153394,7 +153394,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 937,
           "front": "同化効率と生産効率の計算：摂食量1000・同化量500・生産量100のとき",
-          "back": "【生物】同化効率＝500/1000＝50%、生産効率（同化量あたり）＝100/500＝20%。",
+          "back": "【生物】同化効率＝500/1000×100＝50%、生産効率（同化量あたり）＝100/500×100＝20%。",
           "kaisetsu": "seibutsuy-kaisetsu-04.html#seibutsuy0116",
           "field": "生物",
           "scope": "normal",
@@ -153403,7 +153403,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 938,
           "front": "同化効率と生産効率の計算：摂食量800・同化量400・生産量80のとき",
-          "back": "【生物】同化効率＝400/800＝50%、生産効率（同化量あたり）＝80/400＝20%。",
+          "back": "【生物】同化効率＝400/800×100＝50%、生産効率（同化量あたり）＝80/400×100＝20%。",
           "kaisetsu": "seibutsuy-kaisetsu-04.html#seibutsuy0117",
           "field": "生物",
           "scope": "normal",
@@ -153412,7 +153412,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 939,
           "front": "同化効率と生産効率の計算：摂食量2000・同化量1000・生産量150のとき",
-          "back": "【生物】同化効率＝1000/2000＝50%、生産効率（同化量あたり）＝150/1000＝15%。",
+          "back": "【生物】同化効率＝1000/2000×100＝50%、生産効率（同化量あたり）＝150/1000×100＝15%。",
           "kaisetsu": "seibutsuy-kaisetsu-04.html#seibutsuy0118",
           "field": "生物",
           "scope": "normal",
@@ -153421,7 +153421,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 940,
           "front": "同化効率と生産効率の計算：摂食量500・同化量300・生産量60のとき",
-          "back": "【生物】同化効率＝300/500＝60%、生産効率（同化量あたり）＝60/300＝20%。",
+          "back": "【生物】同化効率＝300/500×100＝60%、生産効率（同化量あたり）＝60/300×100＝20%。",
           "kaisetsu": "seibutsuy-kaisetsu-04.html#seibutsuy0119",
           "field": "生物",
           "scope": "normal",
@@ -153430,7 +153430,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 941,
           "front": "同化効率と生産効率の計算：摂食量1200・同化量600・生産量90のとき",
-          "back": "【生物】同化効率＝600/1200＝50%、生産効率（同化量あたり）＝90/600＝15%。",
+          "back": "【生物】同化効率＝600/1200×100＝50%、生産効率（同化量あたり）＝90/600×100＝15%。",
           "kaisetsu": "seibutsuy-kaisetsu-04.html#seibutsuy0120",
           "field": "生物",
           "scope": "normal",
@@ -165293,7 +165293,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 1029,
           "front": "海流による移動距離の計算：流速2m/sの海流に24時間流されたとき",
-          "back": "【地学】距離＝2×24×3600＝173km。",
+          "back": "【地学】距離＝2×24×3600÷1000＝172.8km≒173km。",
           "kaisetsu": "chigakuy-kaisetsu-07.html#chigakuy0207",
           "field": "地学",
           "scope": "normal",
@@ -165302,7 +165302,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 1030,
           "front": "海流による移動距離の計算：流速1m/sの海流に48時間流されたとき",
-          "back": "【地学】距離＝1×48×3600＝173km。",
+          "back": "【地学】距離＝1×48×3600÷1000＝172.8km≒173km。",
           "kaisetsu": "chigakuy-kaisetsu-07.html#chigakuy0208",
           "field": "地学",
           "scope": "normal",
@@ -165311,7 +165311,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 1031,
           "front": "海流による移動距離の計算：流速3m/sの海流に12時間流されたとき",
-          "back": "【地学】距離＝3×12×3600＝130km。",
+          "back": "【地学】距離＝3×12×3600÷1000＝129.6km≒130km。",
           "kaisetsu": "chigakuy-kaisetsu-07.html#chigakuy0209",
           "field": "地学",
           "scope": "normal",
@@ -165320,7 +165320,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 1032,
           "front": "海流による移動距離の計算：流速0.5m/sの海流に72時間流されたとき",
-          "back": "【地学】距離＝0.5×72×3600＝130km。",
+          "back": "【地学】距離＝0.5×72×3600÷1000＝129.6km≒130km。",
           "kaisetsu": "chigakuy-kaisetsu-07.html#chigakuy0210",
           "field": "地学",
           "scope": "normal",
@@ -165329,7 +165329,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 1033,
           "front": "海流による移動距離の計算：流速4m/sの海流に6時間流されたとき",
-          "back": "【地学】距離＝4×6×3600＝86.4km。",
+          "back": "【地学】距離＝4×6×3600÷1000＝86.4km。",
           "kaisetsu": "chigakuy-kaisetsu-08.html#chigakuy0211",
           "field": "地学",
           "scope": "normal",
@@ -189328,7 +189328,7 @@ window.JUKEN_WORDBOOK_DATA ={
           "n": 1245,
           "front": "unter anderem",
           "ipa": "ˈʊntɐ ˈandəʁəm",
-          "back": "【ドイツ語】とりわけ。例：Unter anderem Deutsch.（とりわけドイツ語。）",
+          "back": "【ドイツ語】〜など、その他にも。例：Er spricht unter anderem Deutsch.（彼はドイツ語などを話します。）",
           "kaisetsu": "doitsugox-kaisetsu-31.html#doitsugox0925"
         },
         {
@@ -201921,7 +201921,7 @@ window.JUKEN_WORDBOOK_DATA ={
           "n": 3044,
           "front": "aufwecken",
           "ipa": "aʊfvekən",
-          "back": "起こす。例：Ich möchte aufwecken.（私は起こしたいです。）",
+          "back": "起こす。例：Ich möchte ihn aufwecken.（私は彼を起こしたいです。）",
           "kaisetsu": "doitsugoa-kaisetsu-09.html#doitsugoa3044"
         },
         {
@@ -202047,7 +202047,7 @@ window.JUKEN_WORDBOOK_DATA ={
           "n": 3062,
           "front": "aufhängen",
           "ipa": "aʊfhɛŋən",
-          "back": "干す・掛ける。例：Ich möchte aufhängen.（私は干したいです。）",
+          "back": "干す・掛ける。例：Ich möchte die Wäsche aufhängen.（私は洗濯物を干したいです。）",
           "kaisetsu": "doitsugoa-kaisetsu-10.html#doitsugoa3062"
         },
         {
@@ -202061,7 +202061,7 @@ window.JUKEN_WORDBOOK_DATA ={
           "n": 3064,
           "front": "umtauschen",
           "ipa": "umtaʊʃən",
-          "back": "交換する。例：Ich möchte umtauschen.（私は交換したいです。）",
+          "back": "交換する。例：Ich möchte das Hemd umtauschen.（私はそのシャツを交換したいです。）",
           "kaisetsu": "doitsugoa-kaisetsu-10.html#doitsugoa3064"
         },
         {
@@ -202096,7 +202096,7 @@ window.JUKEN_WORDBOOK_DATA ={
           "n": 3069,
           "front": "bestehen",
           "ipa": "besteən",
-          "back": "合格する・存在する。例：Heute möchte ich bestehen.（今日、私は合格したいです。）",
+          "back": "合格する・存在する。例：Heute möchte ich die Prüfung bestehen.（今日、私は試験に合格したいです。）",
           "kaisetsu": "doitsugoa-kaisetsu-10.html#doitsugoa3069"
         },
         {
@@ -202124,7 +202124,7 @@ window.JUKEN_WORDBOOK_DATA ={
           "n": 3073,
           "front": "sich erinnern",
           "ipa": "siç erinnern",
-          "back": "思い出す。例：Ich möchte mich erinnern.（私は思い出したいです。）",
+          "back": "思い出す。例：Ich möchte mich an den Tag erinnern.（私はその日を思い出したいです。）",
           "kaisetsu": "doitsugoa-kaisetsu-10.html#doitsugoa3073"
         },
         {
@@ -202138,7 +202138,7 @@ window.JUKEN_WORDBOOK_DATA ={
           "n": 3075,
           "front": "sich kümmern",
           "ipa": "siç kymmern",
-          "back": "世話をする。例：Ich möchte mich kümmern.（私は世話をしたいです。）",
+          "back": "世話をする。例：Ich möchte mich um das Kind kümmern.（私はその子の世話をしたいです。）",
           "kaisetsu": "doitsugoa-kaisetsu-10.html#doitsugoa3075"
         },
         {
@@ -205288,7 +205288,7 @@ window.JUKEN_WORDBOOK_DATA ={
           "n": 3525,
           "front": "sich Sorgen machen",
           "ipa": "siç sorkən maxən",
-          "back": "心配する。例：Ich möchte mich Sorgen machen.（私は心配したいです。）",
+          "back": "心配する。例：Ich möchte mir Sorgen machen.（私は心配したいです。）",
           "kaisetsu": "doitsugoa-kaisetsu-25.html#doitsugoa3525"
         },
         {
@@ -205386,7 +205386,7 @@ window.JUKEN_WORDBOOK_DATA ={
           "n": 3539,
           "front": "in Frage stellen",
           "ipa": "in frakə ʃtellən",
-          "back": "疑問視する。例：Heute möchte ich in Frage stellen.（今日、私は疑問視したいです。）",
+          "back": "疑問視する。例：Heute möchte ich diese Aussage in Frage stellen.（今日、私はこの主張を疑問視したいです。）",
           "kaisetsu": "doitsugoa-kaisetsu-26.html#doitsugoa3539"
         },
         {
@@ -205400,14 +205400,14 @@ window.JUKEN_WORDBOOK_DATA ={
           "n": 3541,
           "front": "zur Verfügung stellen",
           "ipa": "tsur ferfyguŋ ʃtellən",
-          "back": "提供する。例：Ich möchte zur Verfügung stellen.（私は提供したいです。）",
+          "back": "提供する。例：Ich möchte Ihnen die Unterlagen zur Verfügung stellen.（私はあなたに資料を提供したいです。）",
           "kaisetsu": "doitsugoa-kaisetsu-26.html#doitsugoa3541"
         },
         {
           "n": 3542,
           "front": "in Anspruch nehmen",
           "ipa": "in ansprux nemən",
-          "back": "利用する・要求する。例：Heute möchte ich in Anspruch nehmen.（今日、私は利用したいです。）",
+          "back": "利用する・要求する。例：Heute möchte ich diese Hilfe in Anspruch nehmen.（今日、私はこの援助を利用したいです。）",
           "kaisetsu": "doitsugoa-kaisetsu-26.html#doitsugoa3542"
         },
         {
@@ -205442,7 +205442,7 @@ window.JUKEN_WORDBOOK_DATA ={
           "n": 3547,
           "front": "sich Mühe geben",
           "ipa": "siç myə gepən",
-          "back": "努力する。例：Ich möchte mich Mühe geben.（私は努力したいです。）",
+          "back": "努力する。例：Ich möchte mir Mühe geben.（私は努力したいです。）",
           "kaisetsu": "doitsugoa-kaisetsu-26.html#doitsugoa3547"
         },
         {
@@ -205477,21 +205477,21 @@ window.JUKEN_WORDBOOK_DATA ={
           "n": 3552,
           "front": "sich Mühe machen",
           "ipa": "siç myə maxən",
-          "back": "苦労する。例：Heute möchte ich mich Mühe machen.（今日、私は苦労したいです。）",
+          "back": "苦労する。例：Heute möchte ich mir Mühe machen.（今日、私は苦労したいです。）",
           "kaisetsu": "doitsugoa-kaisetsu-26.html#doitsugoa3552"
         },
         {
           "n": 3553,
           "front": "sich Hoffnungen machen",
           "ipa": "siç hoffnuŋən maxən",
-          "back": "期待する。例：Ich möchte mich Hoffnungen machen.（私は期待したいです。）",
+          "back": "期待する。例：Ich möchte mir Hoffnungen machen.（私は期待したいです。）",
           "kaisetsu": "doitsugoa-kaisetsu-26.html#doitsugoa3553"
         },
         {
           "n": 3554,
           "front": "sich ein Bild machen",
           "ipa": "siç aɪn bilt maxən",
-          "back": "イメージする。例：Heute möchte ich mich ein Bild machen.（今日、私はイメージしたいです。）",
+          "back": "イメージする。例：Heute möchte ich mir ein Bild machen.（今日、私はイメージしたいです。）",
           "kaisetsu": "doitsugoa-kaisetsu-26.html#doitsugoa3554"
         },
         {
@@ -205568,7 +205568,7 @@ window.JUKEN_WORDBOOK_DATA ={
           "n": 3565,
           "front": "sich aus dem Staub machen",
           "ipa": "siç aʊs dem ʃtaʊp maxən",
-          "back": "逃げ出す。例：Er möchte mich aus dem Staub machen.（彼は逃げ出したいです。）",
+          "back": "逃げ出す。例：Er möchte sich aus dem Staub machen.（彼は逃げ出したいです。）",
           "kaisetsu": "doitsugoa-kaisetsu-27.html#doitsugoa3565"
         },
         {
@@ -205582,7 +205582,7 @@ window.JUKEN_WORDBOOK_DATA ={
           "n": 3567,
           "front": "sich dünnmachen",
           "ipa": "siç dynnmaxən",
-          "back": "逃げ出す。例：Er möchte mich dünnmachen.（彼は逃げ出したいです。）",
+          "back": "逃げ出す。例：Er möchte sich dünnmachen.（彼は逃げ出したいです。）",
           "kaisetsu": "doitsugoa-kaisetsu-27.html#doitsugoa3567"
         },
         {
@@ -205617,7 +205617,7 @@ window.JUKEN_WORDBOOK_DATA ={
           "n": 3572,
           "front": "sich Sorgen machen um",
           "ipa": "siç sorkən maxən um",
-          "back": "心配する。例：Ich möchte mich darum Sorgen machen.（私は心配したいです。）",
+          "back": "心配する。例：Ich möchte mir darum Sorgen machen.（私は心配したいです。）",
           "kaisetsu": "doitsugoa-kaisetsu-27.html#doitsugoa3572"
         },
         {
@@ -205631,7 +205631,7 @@ window.JUKEN_WORDBOOK_DATA ={
           "n": 3574,
           "front": "sich ein Bild machen von",
           "ipa": "siç aɪn bilt maxən fon",
-          "back": "イメージする。例：Ich möchte mich davon ein Bild machen.（私はイメージしたいです。）",
+          "back": "イメージする。例：Ich möchte mir davon ein Bild machen.（私はイメージしたいです。）",
           "kaisetsu": "doitsugoa-kaisetsu-27.html#doitsugoa3574"
         },
         {
@@ -209102,7 +209102,7 @@ window.JUKEN_WORDBOOK_DATA ={
           "n": 341,
           "front": "l'artiste",
           "ipa": "aʁ.tist",
-          "back": "【フランス語】男性名詞・芸術家。例：On parle de l'artiste。（芸術家について話しています。）",
+          "back": "【フランス語】男女同形名詞・芸術家。例：On parle de l'artiste。（芸術家について話しています。）",
           "kaisetsu": "furansugox-kaisetsu-01.html#furansugox0021"
         },
         {
@@ -235363,7 +235363,7 @@ window.JUKEN_WORDBOOK_DATA ={
           "n": 695,
           "front": "支持",
           "ipa": "zhīchí",
-          "back": "【中国語】支援。",
+          "back": "【中国語】支持する、支援する。",
           "kaisetsu": "chugokugox-kaisetsu-13.html#chugokugox0375"
         },
         {
@@ -235594,7 +235594,7 @@ window.JUKEN_WORDBOOK_DATA ={
           "n": 728,
           "front": "主张",
           "ipa": "zhǔzhāng",
-          "back": "【中国語】主張する。",
+          "back": "【中国語】堅持する、粘り強く続ける。",
           "kaisetsu": "chugokugox-kaisetsu-14.html#chugokugox0408"
         },
         {
@@ -236056,7 +236056,7 @@ window.JUKEN_WORDBOOK_DATA ={
           "n": 794,
           "front": "争论",
           "ipa": "zhēnglùn",
-          "back": "【中国語】争う。",
+          "back": "【中国語】論争する、争う。",
           "kaisetsu": "chugokugox-kaisetsu-16.html#chugokugox0474"
         },
         {
@@ -236749,7 +236749,7 @@ window.JUKEN_WORDBOOK_DATA ={
           "n": 893,
           "front": "坚持",
           "ipa": "jiānchí",
-          "back": "【中国語】主張する。",
+          "back": "【中国語】堅持する、粘り強く続ける。",
           "kaisetsu": "chugokugox-kaisetsu-20.html#chugokugox0573"
         },
         {
@@ -236917,7 +236917,7 @@ window.JUKEN_WORDBOOK_DATA ={
           "n": 917,
           "front": "空",
           "ipa": "kōng",
-          "back": "【中国語】空の。が欠落）。例：这是空的。（これは空です。）",
+          "back": "【中国語】空の。例：这是空的。（これは空です。）",
           "kaisetsu": "chugokugox-kaisetsu-20.html#chugokugox0597"
         },
         {
@@ -236987,7 +236987,7 @@ window.JUKEN_WORDBOOK_DATA ={
           "n": 927,
           "front": "干",
           "ipa": "gān",
-          "back": "【中国語】乾いた。が欠落）。例：衣服干了。（服は乾いています。）",
+          "back": "【中国語】乾いた。例：衣服干了。（服は乾いています。）",
           "kaisetsu": "chugokugox-kaisetsu-21.html#chugokugox0607"
         },
         {
@@ -237442,7 +237442,7 @@ window.JUKEN_WORDBOOK_DATA ={
           "n": 992,
           "front": "出席",
           "ipa": "chūxí",
-          "back": "【中国語】出席した。",
+          "back": "【中国語】出席する。",
           "kaisetsu": "chugokugox-kaisetsu-23.html#chugokugox0672"
         },
         {
@@ -261519,7 +261519,7 @@ window.JUKEN_WORDBOOK_DATA ={
           "n": 1465,
           "front": "체증",
           "ipa": "chejeung",
-          "back": "車が詰まること。例：도로 체증이 심하다.（道路渋滞がひどい）",
+          "back": "消化不良。渋滞の意では교통체증。例：교통체증이 심하다.（交通渋滞がひどい）",
           "kaisetsu": "kankokugoy-kaisetsu-05.html#kankokugoy0134"
         },
         {
@@ -265250,7 +265250,7 @@ window.JUKEN_WORDBOOK_DATA ={
           "n": 1998,
           "front": "외재",
           "ipa": "oejae",
-          "back": "外部に現れること。例：외재 조건을 본다.（外在的条件を見る）",
+          "back": "外部に現れること。例：현상의 외재를 논한다.（現象の外在を論じる）",
           "kaisetsu": "kankokugoy-kaisetsu-23.html#kankokugoy0667"
         },
         {
@@ -285561,7 +285561,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 994,
           "front": "鎌倉幕府の守護・地頭の設置",
-          "back": "【日本史】源頼朝は全国に守護、国ごとに地頭を置き、軍事・警察や荘園管理を通じて支配を広げた。",
+          "back": "【日本史】源頼朝は国ごとに守護、荘園・公領ごとに地頭を置き、軍事・警察や荘園管理を通じて支配を広げた。",
           "kaisetsu": "nihonshiz-kaisetsu-01.html#nihonshiz0015",
           "scope2027": "out"
         },
@@ -286469,7 +286469,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 1135,
           "front": "歴史総合：独立回復と日米関係",
-          "back": "1951年のサンフランシスコ平和条約で独立を回復し、日米安全保障条約が結ばれた。",
+          "back": "1951年に調印されたサンフランシスコ平和条約が1952年に発効して独立を回復し、日米安全保障条約が結ばれた。",
           "kaisetsu": "chirekia-kaisetsu-02.html#chirekia1135"
         },
         {
@@ -304067,7 +304067,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 1276,
           "front": "【トレース】次のDNCLプログラムを実行したとき、表示される値を求めよ（配列の添字は0から始まる）。\n```\nData = [3, 9, 6, 12]\ni を 0 から 2 まで 1 ずつ増やしながら繰り返す:\n  Heikin = (Data[i] + Data[i+1]) / 2\n  Heikin を表示する\n```",
-          "back": "6、7、9の順に表示される（隣り合う2要素の平均）",
+          "back": "6、7.5、9の順に表示される（隣り合う2要素の平均）",
           "kaisetsu": "johoa-kaisetsu-06.html#johoa1276"
         },
         {
@@ -304806,7 +304806,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 36,
           "front": "指数法則",
-          "back": "aᵐaⁿ=aᵐ⁺ⁿ、(aᵐ)ⁿ=aᵐⁿ、a⁰=1（a≠0）、a⁻ⁿ=1/aⁿ。例：2³×2²=2⁵=32、2⁻²=1/4。",
+          "back": "aᵐaⁿ=aᵐ⁺ⁿ、(aᵐ)ⁿ=aᵐⁿ、a⁰=1（a≠0）（a≠0）、a⁻ⁿ=1/aⁿ。例：2³×2²=2⁵=32、2⁻²=1/4。",
           "kaisetsu": "sugaku-kaisetsu-02.html#sugaku0036"
         },
         {
@@ -306881,7 +306881,7 @@ window.JUKEN_WORDBOOK_DATA ={
         },
         {
           "front": "分数指数の指数法則の応用",
-          "back": "a>0のときa^r×a^s=a^(r+s)、(a^r)^s=a^(rs)、(ab)^r=a^r b^r。例：2^(1/2)×2^(1/3)=2^(5/6)、(3^(2/3))³=3²=9。",
+          "back": "a>0、b>0のときa^r×a^s=a^(r+s)、(a^r)^s=a^(rs)、(ab)^r=a^r b^r。例：2^(1/2)×2^(1/3)=2^(5/6)、(3^(2/3))³=3²=9。",
           "n": 382,
           "kaisetsu": "sugaku-kaisetsu-13.html#sugaku0382"
         },
@@ -314224,7 +314224,7 @@ window.JUKEN_WORDBOOK_DATA ={
         {
           "n": 133,
           "front": "冷帯気候とツンドラ気候",
-          "back": "【地理】冷帯は冬が厳しく針葉樹林が広がり、ツンドラは最暖月でも10℃未満で樹木が育たない。例：シベリアと北極海沿岸。",
+          "back": "【地理】冷帯は冬が厳しく針葉樹林が広がり、ツンドラは最暖月平均気温が0℃以上10℃未満で樹木が育たない。例：シベリアと北極海沿岸。",
           "kaisetsu": "shakai-kaisetsu-05.html#shakai0133"
         },
         {
@@ -317175,7 +317175,7 @@ window.JUKEN_WORDBOOK_DATA ={
         },
         {
           "front": "直接請求権の種類と必要署名数",
-          "back": "【公民】条例の制定・改廃請求や監査請求は有権者の50分の1以上、議会解散や首長解職の請求は3分の1以上の署名が必要。例：リコールは解職請求のこと。",
+          "back": "【公民】条例の制定・改廃請求や監査請求は有権者の50分の1以上、議会解散や首長解職の請求は原則3分の1以上（大規模自治体では逓減特例あり）の署名が必要。例：リコールは解職請求のこと。",
           "n": 625,
           "kaisetsu": "shakai-kaisetsu-21.html#shakai0625"
         },
