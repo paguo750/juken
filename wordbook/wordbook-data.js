@@ -180833,6 +180833,3226 @@ window.JUKEN_WORDBOOK_DATA = {
           "ipa": "ˈzɔndɐˌʃuːlə",
           "back": "特別支援学校。例：Die Sonderschule hilft Kindern.（特別支援学校は子どもを支援する。）",
           "kaisetsu": "doitsugoz-kaisetsu-08.html#doitsugoz0227"
+        },
+        {
+          "n": 2320,
+          "front": "auch",
+          "ipa": "aʊx",
+          "back": "〜も、また。例：Ich lerne auch Deutsch.（私もドイツ語を学ぶ。）",
+          "kaisetsu": "doitsugow-kaisetsu-01.html#doitsugow0001"
+        },
+        {
+          "n": 2321,
+          "front": "hier",
+          "ipa": "hiːɐ",
+          "back": "ここに、ここで。例：Hier ist der Bahnhof.（ここが駅です。）",
+          "kaisetsu": "doitsugow-kaisetsu-01.html#doitsugow0002"
+        },
+        {
+          "n": 2322,
+          "front": "dort",
+          "ipa": "dɔʁt",
+          "back": "そこに、あそこに。例：Dort steht ein altes Haus.（あそこに古い家が建っている。）",
+          "kaisetsu": "doitsugow-kaisetsu-01.html#doitsugow0003"
+        },
+        {
+          "n": 2323,
+          "front": "nur",
+          "ipa": "nuːɐ",
+          "back": "ただ〜だけ、〜しか〜ない。例：Ich habe nur zehn Euro.（10ユーロしか持っていない。）",
+          "kaisetsu": "doitsugow-kaisetsu-01.html#doitsugow0004"
+        },
+        {
+          "n": 2324,
+          "front": "so",
+          "ipa": "zoː",
+          "back": "そのように、そんなに。例：So einfach ist das nicht.（そんなに簡単ではない。）",
+          "kaisetsu": "doitsugow-kaisetsu-01.html#doitsugow0005"
+        },
+        {
+          "n": 2325,
+          "front": "da",
+          "ipa": "daː",
+          "back": "そこに、そのとき、〜なので。例：Da kommt der Bus.（ほら、バスが来る。）",
+          "kaisetsu": "doitsugow-kaisetsu-01.html#doitsugow0006"
+        },
+        {
+          "n": 2326,
+          "front": "dabei",
+          "ipa": "daˈbaɪ",
+          "back": "その際に、それなのに、持って。例：Er war dabei, als es passierte.（それが起きたとき彼はその場にいた。）",
+          "kaisetsu": "doitsugow-kaisetsu-01.html#doitsugow0007"
+        },
+        {
+          "n": 2327,
+          "front": "danach",
+          "ipa": "daˈnaːx",
+          "back": "そのあとで。例：Danach gingen wir nach Hause.（そのあと私たちは帰宅した。）",
+          "kaisetsu": "doitsugow-kaisetsu-01.html#doitsugow0008"
+        },
+        {
+          "n": 2328,
+          "front": "daneben",
+          "ipa": "daˈneːbn",
+          "back": "その隣に、それに加えて。例：Daneben gibt es ein Café.（その隣にカフェがある。）",
+          "kaisetsu": "doitsugow-kaisetsu-01.html#doitsugow0009"
+        },
+        {
+          "n": 2329,
+          "front": "dahin",
+          "ipa": "daˈhɪn",
+          "back": "そちらへ。例：Bis dahin ist es noch weit.（そこまではまだ遠い。）",
+          "kaisetsu": "doitsugow-kaisetsu-01.html#doitsugow0010"
+        },
+        {
+          "n": 2330,
+          "front": "dorthin",
+          "ipa": "ˈdɔʁthɪn",
+          "back": "そちらへ、あちらへ。例：Wir fahren morgen dorthin.（明日そちらへ行く。）",
+          "kaisetsu": "doitsugow-kaisetsu-01.html#doitsugow0011"
+        },
+        {
+          "n": 2331,
+          "front": "doch",
+          "ipa": "dɔx",
+          "back": "しかし、それでも、（否定疑問に）いいえ〜だ。例：Kommst du nicht? – Doch, ich komme.（来ないの？―いや、来るよ。）",
+          "kaisetsu": "doitsugow-kaisetsu-01.html#doitsugow0012"
+        },
+        {
+          "n": 2332,
+          "front": "also",
+          "ipa": "ˈalzo",
+          "back": "つまり、だから、それでは。例：Also, wir treffen uns um acht.（では、8時に会いましょう。）",
+          "kaisetsu": "doitsugow-kaisetsu-01.html#doitsugow0013"
+        },
+        {
+          "n": 2333,
+          "front": "anders",
+          "ipa": "ˈandɐs",
+          "back": "違って、別のやり方で。例：Das ist anders als früher.（それは以前と違う。）",
+          "kaisetsu": "doitsugow-kaisetsu-01.html#doitsugow0014"
+        },
+        {
+          "n": 2334,
+          "front": "andererseits",
+          "ipa": "ˈandɐɐzaɪts",
+          "back": "他方では。例：Einerseits ist es teuer, andererseits ist es gut.（一方では高いが、他方では良い。）",
+          "kaisetsu": "doitsugow-kaisetsu-01.html#doitsugow0015"
+        },
+        {
+          "n": 2335,
+          "front": "allein",
+          "ipa": "aˈlaɪn",
+          "back": "一人で、単独で。例：Sie wohnt allein.（彼女は一人で住んでいる。）",
+          "kaisetsu": "doitsugow-kaisetsu-01.html#doitsugow0016"
+        },
+        {
+          "n": 2336,
+          "front": "absolut",
+          "ipa": "apzoˈluːt",
+          "back": "絶対に、まったく。例：Das ist absolut richtig.（それは絶対に正しい。）",
+          "kaisetsu": "doitsugow-kaisetsu-01.html#doitsugow0017"
+        },
+        {
+          "n": 2337,
+          "front": "bisher",
+          "ipa": "bɪsˈheːɐ",
+          "back": "これまで、今まで。例：Bisher war alles gut.（これまで全て順調だった。）",
+          "kaisetsu": "doitsugow-kaisetsu-01.html#doitsugow0018"
+        },
+        {
+          "n": 2338,
+          "front": "bloß",
+          "ipa": "bloːs",
+          "back": "ただ〜だけ、（命令で）くれぐれも。例：Ich habe bloß eine Frage.（質問が一つだけあります。）",
+          "kaisetsu": "doitsugow-kaisetsu-01.html#doitsugow0019"
+        },
+        {
+          "n": 2339,
+          "front": "dankbar",
+          "ipa": "ˈdaŋkbaːɐ",
+          "back": "感謝している。例：Ich bin dir sehr dankbar.（君にとても感謝している。）",
+          "kaisetsu": "doitsugow-kaisetsu-01.html#doitsugow0020"
+        },
+        {
+          "n": 2340,
+          "front": "derselbe",
+          "ipa": "deːɐˈzɛlbə",
+          "back": "同じ（もの・人）。例：Wir haben denselben Lehrer.（私たちは同じ先生だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-01.html#doitsugow0021"
+        },
+        {
+          "n": 2341,
+          "front": "diesmal",
+          "ipa": "ˈdiːsmaːl",
+          "back": "今回は。例：Diesmal bleibe ich zu Hause.（今回は家にいる。）",
+          "kaisetsu": "doitsugow-kaisetsu-01.html#doitsugow0022"
+        },
+        {
+          "n": 2342,
+          "front": "doppelt",
+          "ipa": "ˈdɔplt",
+          "back": "二重の、2倍の。例：Die Zahl ist doppelt so groß.（その数は2倍大きい。）",
+          "kaisetsu": "doitsugow-kaisetsu-01.html#doitsugow0023"
+        },
+        {
+          "n": 2343,
+          "front": "draußen",
+          "ipa": "ˈdʁaʊsn",
+          "back": "外で、屋外で。例：Die Kinder spielen draußen.（子どもたちは外で遊んでいる。）",
+          "kaisetsu": "doitsugow-kaisetsu-01.html#doitsugow0024"
+        },
+        {
+          "n": 2344,
+          "front": "drinnen",
+          "ipa": "ˈdʁɪnn",
+          "back": "中で、屋内で。例：Drinnen ist es warm.（中は暖かい。）",
+          "kaisetsu": "doitsugow-kaisetsu-01.html#doitsugow0025"
+        },
+        {
+          "n": 2345,
+          "front": "drüben",
+          "ipa": "ˈdʁyːbn",
+          "back": "向こう側で。例：Drüben ist eine Apotheke.（向こう側に薬局がある。）",
+          "kaisetsu": "doitsugow-kaisetsu-01.html#doitsugow0026"
+        },
+        {
+          "n": 2346,
+          "front": "durcheinander",
+          "ipa": "dʊʁçʔaɪˈnandɐ",
+          "back": "ごちゃごちゃに、混乱して。例：Alles ist durcheinander.（全てがごちゃごちゃだ。）",
+          "kaisetsu": "doitsugow-kaisetsu-01.html#doitsugow0027"
+        },
+        {
+          "n": 2347,
+          "front": "ebenfalls",
+          "ipa": "ˈeːbnfals",
+          "back": "同様に、〜も。例：Ich wünsche dir ebenfalls viel Glück.（君にも幸運を祈る。）",
+          "kaisetsu": "doitsugow-kaisetsu-01.html#doitsugow0028"
+        },
+        {
+          "n": 2348,
+          "front": "echt",
+          "ipa": "ɛçt",
+          "back": "本物の、本当に。例：Das ist echtes Gold.（これは本物の金だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-01.html#doitsugow0029"
+        },
+        {
+          "n": 2349,
+          "front": "egal",
+          "ipa": "eˈɡaːl",
+          "back": "どうでもよい、同じ。例：Das ist mir egal.（それは私にはどうでもよい。）",
+          "kaisetsu": "doitsugow-kaisetsu-01.html#doitsugow0030"
+        },
+        {
+          "n": 2350,
+          "front": "eher",
+          "ipa": "ˈeːɐ",
+          "back": "むしろ、どちらかといえば、より早く。例：Ich komme eher morgen.（むしろ明日行く。）",
+          "kaisetsu": "doitsugow-kaisetsu-02.html#doitsugow0031"
+        },
+        {
+          "n": 2351,
+          "front": "eifersüchtig",
+          "ipa": "ˈaɪfɐzʏçtɪç",
+          "back": "嫉妬深い、焼きもちを焼く。例：Er ist eifersüchtig auf seinen Bruder.（彼は弟に嫉妬している。）",
+          "kaisetsu": "doitsugow-kaisetsu-02.html#doitsugow0032"
+        },
+        {
+          "n": 2352,
+          "front": "eilig",
+          "ipa": "ˈaɪlɪç",
+          "back": "急いでいる、緊急の。例：Ich habe es eilig.（私は急いでいる。）",
+          "kaisetsu": "doitsugow-kaisetsu-02.html#doitsugow0033"
+        },
+        {
+          "n": 2353,
+          "front": "einig",
+          "ipa": "ˈaɪnɪç",
+          "back": "一致している、いくつかの。例：Wir sind uns einig.（私たちの意見は一致している。）",
+          "kaisetsu": "doitsugow-kaisetsu-02.html#doitsugow0034"
+        },
+        {
+          "n": 2354,
+          "front": "einsam",
+          "ipa": "ˈaɪnzaːm",
+          "back": "孤独な、寂しい。例：Er fühlt sich einsam.（彼は孤独を感じている。）",
+          "kaisetsu": "doitsugow-kaisetsu-02.html#doitsugow0035"
+        },
+        {
+          "n": 2355,
+          "front": "einverstanden",
+          "ipa": "ˈaɪnfɛɐʃtandn",
+          "back": "同意している、了解した。例：Ich bin damit einverstanden.（それに同意します。）",
+          "kaisetsu": "doitsugow-kaisetsu-02.html#doitsugow0036"
+        },
+        {
+          "n": 2356,
+          "front": "einzig",
+          "ipa": "ˈaɪntsɪç",
+          "back": "唯一の。例：Das ist die einzige Möglichkeit.（それが唯一の方法だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-02.html#doitsugow0037"
+        },
+        {
+          "n": 2357,
+          "front": "endgültig",
+          "ipa": "ˈɛntɡʏltɪç",
+          "back": "最終的な、決定的な。例：Die Entscheidung ist endgültig.（その決定は最終的なものだ。）",
+          "kaisetsu": "doitsugow-kaisetsu-02.html#doitsugow0038"
+        },
+        {
+          "n": 2358,
+          "front": "entfernt",
+          "ipa": "ɛntˈfɛʁnt",
+          "back": "離れた、遠い。例：Die Stadt ist weit entfernt.（その町は遠く離れている。）",
+          "kaisetsu": "doitsugow-kaisetsu-02.html#doitsugow0039"
+        },
+        {
+          "n": 2359,
+          "front": "entschlossen",
+          "ipa": "ɛntˈʃlɔsn",
+          "back": "決心した、断固とした。例：Sie ist fest entschlossen.（彼女は固く決心している。）",
+          "kaisetsu": "doitsugow-kaisetsu-02.html#doitsugow0040"
+        },
+        {
+          "n": 2360,
+          "front": "entspannend",
+          "ipa": "ɛntˈʃpanənt",
+          "back": "くつろげる、リラックスできる。例：Musik ist entspannend.（音楽はくつろげる。）",
+          "kaisetsu": "doitsugow-kaisetsu-02.html#doitsugow0041"
+        },
+        {
+          "n": 2361,
+          "front": "erstaunt",
+          "ipa": "ɛɐˈʃtaʊnt",
+          "back": "驚いた。例：Er war über die Nachricht erstaunt.（彼はその知らせに驚いた。）",
+          "kaisetsu": "doitsugow-kaisetsu-02.html#doitsugow0042"
+        },
+        {
+          "n": 2362,
+          "front": "erwachsen",
+          "ipa": "ɛɐˈvaksn",
+          "back": "大人の、成人した。例：Sie ist schon erwachsen.（彼女はもう大人だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-02.html#doitsugow0043"
+        },
+        {
+          "n": 2363,
+          "front": "etwa",
+          "ipa": "ˈɛtva",
+          "back": "およそ、約、ひょっとして。例：Es dauert etwa eine Stunde.（約1時間かかる。）",
+          "kaisetsu": "doitsugow-kaisetsu-02.html#doitsugow0044"
+        },
+        {
+          "n": 2364,
+          "front": "eventuell",
+          "ipa": "evɛntuˈɛl",
+          "back": "ひょっとすると、場合によっては。例：Eventuell komme ich später.（場合によっては遅れて行く。）",
+          "kaisetsu": "doitsugow-kaisetsu-02.html#doitsugow0045"
+        },
+        {
+          "n": 2365,
+          "front": "ewig",
+          "ipa": "ˈeːvɪç",
+          "back": "永遠の、果てしない。例：Das dauert ewig.（それは果てしなくかかる。）",
+          "kaisetsu": "doitsugow-kaisetsu-02.html#doitsugow0046"
+        },
+        {
+          "n": 2366,
+          "front": "extra",
+          "ipa": "ˈɛkstʁa",
+          "back": "特別に、別に、わざわざ。例：Das ist extra für dich.（これは君のために特別に用意した。）",
+          "kaisetsu": "doitsugow-kaisetsu-02.html#doitsugow0047"
+        },
+        {
+          "n": 2367,
+          "front": "extrem",
+          "ipa": "ɛksˈtʁeːm",
+          "back": "極端な、非常に。例：Es ist extrem kalt.（非常に寒い。）",
+          "kaisetsu": "doitsugow-kaisetsu-02.html#doitsugow0048"
+        },
+        {
+          "n": 2368,
+          "front": "fähig",
+          "ipa": "ˈfɛːɪç",
+          "back": "能力がある、〜できる。例：Er ist fähig, das zu tun.（彼はそれをする能力がある。）",
+          "kaisetsu": "doitsugow-kaisetsu-02.html#doitsugow0049"
+        },
+        {
+          "n": 2369,
+          "front": "fair",
+          "ipa": "fɛːɐ",
+          "back": "公正な、フェアな。例：Das ist nicht fair.（それは公正ではない。）",
+          "kaisetsu": "doitsugow-kaisetsu-02.html#doitsugow0050"
+        },
+        {
+          "n": 2370,
+          "front": "fällig",
+          "ipa": "ˈfɛlɪç",
+          "back": "支払期限の、期限が来た。例：Die Rechnung ist morgen fällig.（請求書は明日が期限だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-02.html#doitsugow0051"
+        },
+        {
+          "n": 2371,
+          "front": "falls",
+          "ipa": "fals",
+          "back": "もし〜なら。例：Falls es regnet, bleiben wir zu Hause.（もし雨なら家にいる。）",
+          "kaisetsu": "doitsugow-kaisetsu-02.html#doitsugow0052"
+        },
+        {
+          "n": 2372,
+          "front": "fantastisch",
+          "ipa": "fanˈtastɪʃ",
+          "back": "素晴らしい、幻想的な。例：Das war fantastisch!（素晴らしかった！）",
+          "kaisetsu": "doitsugow-kaisetsu-02.html#doitsugow0053"
+        },
+        {
+          "n": 2373,
+          "front": "farbig",
+          "ipa": "ˈfaʁbɪç",
+          "back": "色のついた、カラーの。例：Das Bild ist farbig.（その絵はカラーだ。）",
+          "kaisetsu": "doitsugow-kaisetsu-02.html#doitsugow0054"
+        },
+        {
+          "n": 2374,
+          "front": "fett",
+          "ipa": "fɛt",
+          "back": "脂肪の多い、太った。例：Das Fleisch ist sehr fett.（その肉はとても脂っこい。）",
+          "kaisetsu": "doitsugow-kaisetsu-02.html#doitsugow0055"
+        },
+        {
+          "n": 2375,
+          "front": "feucht",
+          "ipa": "fɔʏçt",
+          "back": "湿った、じめじめした。例：Die Luft ist feucht.（空気が湿っている。）",
+          "kaisetsu": "doitsugow-kaisetsu-02.html#doitsugow0056"
+        },
+        {
+          "n": 2376,
+          "front": "flexibel",
+          "ipa": "flɛˈksiːbl",
+          "back": "柔軟な、融通の利く。例：Die Arbeitszeit ist flexibel.（勤務時間は柔軟だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-02.html#doitsugow0057"
+        },
+        {
+          "n": 2377,
+          "front": "fließend",
+          "ipa": "ˈfliːsnt",
+          "back": "流暢な、流れるような。例：Sie spricht fließend Deutsch.（彼女は流暢にドイツ語を話す。）",
+          "kaisetsu": "doitsugow-kaisetsu-02.html#doitsugow0058"
+        },
+        {
+          "n": 2378,
+          "front": "folgend",
+          "ipa": "ˈfɔlɡnt",
+          "back": "次の、以下の。例：Beantworten Sie die folgenden Fragen.（次の質問に答えなさい。）",
+          "kaisetsu": "doitsugow-kaisetsu-02.html#doitsugow0059"
+        },
+        {
+          "n": 2379,
+          "front": "frech",
+          "ipa": "fʁɛç",
+          "back": "生意気な、ずうずうしい。例：Sei nicht so frech!（そんなに生意気になるな！）",
+          "kaisetsu": "doitsugow-kaisetsu-02.html#doitsugow0060"
+        },
+        {
+          "n": 2380,
+          "front": "freiwillig",
+          "ipa": "ˈfʁaɪvɪlɪç",
+          "back": "自発的な、任意の。例：Die Teilnahme ist freiwillig.（参加は任意だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-03.html#doitsugow0061"
+        },
+        {
+          "n": 2381,
+          "front": "fröhlich",
+          "ipa": "ˈfʁøːlɪç",
+          "back": "陽気な、楽しい。例：Die Kinder sind fröhlich.（子どもたちは楽しそうだ。）",
+          "kaisetsu": "doitsugow-kaisetsu-03.html#doitsugow0062"
+        },
+        {
+          "n": 2382,
+          "front": "furchtbar",
+          "ipa": "ˈfʊʁçtbaːɐ",
+          "back": "恐ろしい、ひどい。例：Das Wetter ist furchtbar.（天気はひどい。）",
+          "kaisetsu": "doitsugow-kaisetsu-03.html#doitsugow0063"
+        },
+        {
+          "n": 2383,
+          "front": "ganz",
+          "ipa": "ɡants",
+          "back": "全体の、まったく、かなり。例：Ich habe den ganzen Tag gearbeitet.（一日中働いた。）",
+          "kaisetsu": "doitsugow-kaisetsu-03.html#doitsugow0064"
+        },
+        {
+          "n": 2384,
+          "front": "gar",
+          "ipa": "ɡaːɐ",
+          "back": "まったく（否定と）、火が通った。例：Das ist gar nicht schwer.（それは全然難しくない。）",
+          "kaisetsu": "doitsugow-kaisetsu-03.html#doitsugow0065"
+        },
+        {
+          "n": 2385,
+          "front": "geehrt",
+          "ipa": "ɡəˈeːɐt",
+          "back": "尊敬する（手紙の宛名）。例：Sehr geehrte Damen und Herren（拝啓（手紙の書き出し））",
+          "kaisetsu": "doitsugow-kaisetsu-03.html#doitsugow0066"
+        },
+        {
+          "n": 2386,
+          "front": "geheim",
+          "ipa": "ɡəˈhaɪm",
+          "back": "秘密の。例：Das ist geheim.（それは秘密だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-03.html#doitsugow0067"
+        },
+        {
+          "n": 2387,
+          "front": "gemütlich",
+          "ipa": "ɡəˈmyːtlɪç",
+          "back": "居心地のよい、くつろいだ。例：Das Zimmer ist gemütlich.（その部屋は居心地がよい。）",
+          "kaisetsu": "doitsugow-kaisetsu-03.html#doitsugow0068"
+        },
+        {
+          "n": 2388,
+          "front": "genauso",
+          "ipa": "ɡəˈnaʊzoː",
+          "back": "ちょうど同じように。例：Er ist genauso groß wie ich.（彼は私とちょうど同じ背だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-03.html#doitsugow0069"
+        },
+        {
+          "n": 2389,
+          "front": "geradeaus",
+          "ipa": "ɡəʁaːdəˈaʊs",
+          "back": "まっすぐ（に）。例：Gehen Sie geradeaus.（まっすぐ行ってください。）",
+          "kaisetsu": "doitsugow-kaisetsu-03.html#doitsugow0070"
+        },
+        {
+          "n": 2390,
+          "front": "gerecht",
+          "ipa": "ɡəˈʁɛçt",
+          "back": "公正な、正義の。例：Das Urteil ist gerecht.（その判決は公正だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-03.html#doitsugow0071"
+        },
+        {
+          "n": 2391,
+          "front": "gering",
+          "ipa": "ɡəˈʁɪŋ",
+          "back": "わずかな、少ない。例：Die Kosten sind gering.（費用はわずかだ。）",
+          "kaisetsu": "doitsugow-kaisetsu-03.html#doitsugow0072"
+        },
+        {
+          "n": 2392,
+          "front": "gern",
+          "ipa": "ɡɛʁn",
+          "back": "喜んで、〜するのが好き。例：Ich trinke gern Kaffee.（私はコーヒーを飲むのが好きだ。）",
+          "kaisetsu": "doitsugow-kaisetsu-03.html#doitsugow0073"
+        },
+        {
+          "n": 2393,
+          "front": "geschieden",
+          "ipa": "ɡəˈʃiːdn",
+          "back": "離婚した。例：Sie ist geschieden.（彼女は離婚している。）",
+          "kaisetsu": "doitsugow-kaisetsu-03.html#doitsugow0074"
+        },
+        {
+          "n": 2394,
+          "front": "gespannt",
+          "ipa": "ɡəˈʃpant",
+          "back": "興味津々の、緊張した。例：Ich bin gespannt auf den Film.（その映画が楽しみだ。）",
+          "kaisetsu": "doitsugow-kaisetsu-03.html#doitsugow0075"
+        },
+        {
+          "n": 2395,
+          "front": "gewohnt",
+          "ipa": "ɡəˈvoːnt",
+          "back": "慣れた、いつもの。例：Er ist an die Kälte gewohnt.（彼は寒さに慣れている。）",
+          "kaisetsu": "doitsugow-kaisetsu-03.html#doitsugow0076"
+        },
+        {
+          "n": 2396,
+          "front": "giftig",
+          "ipa": "ˈɡɪftɪç",
+          "back": "有毒な、毒のある。例：Diese Pflanze ist giftig.（この植物は有毒だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-03.html#doitsugow0077"
+        },
+        {
+          "n": 2397,
+          "front": "glatt",
+          "ipa": "ɡlat",
+          "back": "滑らかな、凍って滑る。例：Die Straße ist glatt.（道が凍って滑る。）",
+          "kaisetsu": "doitsugow-kaisetsu-03.html#doitsugow0078"
+        },
+        {
+          "n": 2398,
+          "front": "gleichfalls",
+          "ipa": "ˈɡlaɪçfals",
+          "back": "同様に、あなたも。例：Danke, gleichfalls!（ありがとう、あなたも！）",
+          "kaisetsu": "doitsugow-kaisetsu-03.html#doitsugow0079"
+        },
+        {
+          "n": 2399,
+          "front": "gründlich",
+          "ipa": "ˈɡʁʏntlıç",
+          "back": "徹底的な、入念な。例：Er arbeitet gründlich.（彼は入念に働く。）",
+          "kaisetsu": "doitsugow-kaisetsu-03.html#doitsugow0080"
+        },
+        {
+          "n": 2400,
+          "front": "gültig",
+          "ipa": "ˈɡʏltɪç",
+          "back": "有効な。例：Der Ausweis ist noch gültig.（身分証はまだ有効だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-03.html#doitsugow0081"
+        },
+        {
+          "n": 2401,
+          "front": "günstig",
+          "ipa": "ˈɡʏnstɪç",
+          "back": "有利な、手頃な、都合のよい。例：Das Angebot ist günstig.（その申し出はお得だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-03.html#doitsugow0082"
+        },
+        {
+          "n": 2402,
+          "front": "halt",
+          "ipa": "halt",
+          "back": "まあ、ただ（心態詞）。例：Das ist halt so.（まあ、そういうものだ。）",
+          "kaisetsu": "doitsugow-kaisetsu-03.html#doitsugow0083"
+        },
+        {
+          "n": 2403,
+          "front": "haltbar",
+          "ipa": "ˈhaltbaːɐ",
+          "back": "日持ちする、耐久性のある。例：Die Milch ist lange haltbar.（その牛乳は長く日持ちする。）",
+          "kaisetsu": "doitsugow-kaisetsu-03.html#doitsugow0084"
+        },
+        {
+          "n": 2404,
+          "front": "hallo",
+          "ipa": "haˈloː",
+          "back": "やあ、こんにちは。例：Hallo, wie geht es dir?（やあ、元気？）",
+          "kaisetsu": "doitsugow-kaisetsu-03.html#doitsugow0085"
+        },
+        {
+          "n": 2405,
+          "front": "heimlich",
+          "ipa": "ˈhaɪmlɪç",
+          "back": "秘密の、こっそり。例：Sie trafen sich heimlich.（彼らはこっそり会った。）",
+          "kaisetsu": "doitsugow-kaisetsu-03.html#doitsugow0086"
+        },
+        {
+          "n": 2406,
+          "front": "herzlich",
+          "ipa": "ˈhɛʁtslɪç",
+          "back": "心からの、温かい。例：Herzlichen Dank!（心から感謝します！）",
+          "kaisetsu": "doitsugow-kaisetsu-03.html#doitsugow0087"
+        },
+        {
+          "n": 2407,
+          "front": "heutig",
+          "ipa": "ˈhɔʏtɪç",
+          "back": "今日の、現在の。例：Die heutige Zeitung liegt hier.（今日の新聞がここにある。）",
+          "kaisetsu": "doitsugow-kaisetsu-03.html#doitsugow0088"
+        },
+        {
+          "n": 2408,
+          "front": "hierher",
+          "ipa": "hiːɐˈheːɐ",
+          "back": "こちらへ。例：Komm bitte hierher.（こちらへ来てください。）",
+          "kaisetsu": "doitsugow-kaisetsu-03.html#doitsugow0089"
+        },
+        {
+          "n": 2409,
+          "front": "hinten",
+          "ipa": "ˈhɪntn",
+          "back": "後ろに、後部で。例：Hinten ist noch Platz.（後ろにまだ席がある。）",
+          "kaisetsu": "doitsugow-kaisetsu-03.html#doitsugow0090"
+        },
+        {
+          "n": 2410,
+          "front": "hinterher",
+          "ipa": "hɪntɐˈheːɐ",
+          "back": "あとから、後で。例：Hinterher gingen wir essen.（そのあと食事に行った。）",
+          "kaisetsu": "doitsugow-kaisetsu-04.html#doitsugow0091"
+        },
+        {
+          "n": 2411,
+          "front": "historisch",
+          "ipa": "hɪsˈtoːʁɪʃ",
+          "back": "歴史的な。例：Das ist ein historisches Gebäude.（それは歴史的建造物だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-04.html#doitsugow0092"
+        },
+        {
+          "n": 2412,
+          "front": "hübsch",
+          "ipa": "hʏpʃ",
+          "back": "かわいい、きれいな。例：Das ist ein hübsches Kleid.（かわいいドレスだ。）",
+          "kaisetsu": "doitsugow-kaisetsu-04.html#doitsugow0093"
+        },
+        {
+          "n": 2413,
+          "front": "ideal",
+          "ipa": "ideˈaːl",
+          "back": "理想的な。例：Das Wetter ist ideal.（天気が理想的だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-04.html#doitsugow0094"
+        },
+        {
+          "n": 2414,
+          "front": "immun",
+          "ipa": "ɪˈmuːn",
+          "back": "免疫のある。例：Er ist gegen die Krankheit immun.（彼はその病気に免疫がある。）",
+          "kaisetsu": "doitsugow-kaisetsu-04.html#doitsugow0095"
+        },
+        {
+          "n": 2415,
+          "front": "indem",
+          "ipa": "ɪnˈdeːm",
+          "back": "〜することによって、〜しながら。例：Er lernt, indem er viel liest.（彼はたくさん読むことで学ぶ。）",
+          "kaisetsu": "doitsugow-kaisetsu-04.html#doitsugow0096"
+        },
+        {
+          "n": 2416,
+          "front": "individuell",
+          "ipa": "ɪndividuˈɛl",
+          "back": "個別の、個人の。例：Jeder hat individuelle Wünsche.（誰もが個別の希望を持つ。）",
+          "kaisetsu": "doitsugow-kaisetsu-04.html#doitsugow0097"
+        },
+        {
+          "n": 2417,
+          "front": "inklusive",
+          "ipa": "ɪnkluˈziːvə",
+          "back": "〜を含めて。例：Der Preis ist inklusive Frühstück.（料金は朝食込みだ。）",
+          "kaisetsu": "doitsugow-kaisetsu-04.html#doitsugow0098"
+        },
+        {
+          "n": 2418,
+          "front": "innen",
+          "ipa": "ˈɪnn",
+          "back": "内側に、中で。例：Innen ist das Haus neu.（家の中は新しい。）",
+          "kaisetsu": "doitsugow-kaisetsu-04.html#doitsugow0099"
+        },
+        {
+          "n": 2419,
+          "front": "intelligent",
+          "ipa": "ɪntɛliˈɡɛnt",
+          "back": "知的な、賢い。例：Sie ist sehr intelligent.（彼女はとても賢い。）",
+          "kaisetsu": "doitsugow-kaisetsu-04.html#doitsugow0100"
+        },
+        {
+          "n": 2420,
+          "front": "intensiv",
+          "ipa": "ɪntɛnˈziːf",
+          "back": "集中的な、強烈な。例：Der Kurs ist intensiv.（そのコースは集中的だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-04.html#doitsugow0101"
+        },
+        {
+          "n": 2421,
+          "front": "interessiert",
+          "ipa": "ɪntəʁɛˈsiːɐt",
+          "back": "興味を持っている。例：Ich bin an Musik interessiert.（音楽に興味がある。）",
+          "kaisetsu": "doitsugow-kaisetsu-04.html#doitsugow0102"
+        },
+        {
+          "n": 2422,
+          "front": "interkulturell",
+          "ipa": "ɪntɐkʊltuˈʁɛl",
+          "back": "異文化間の。例：Interkulturelle Kommunikation ist wichtig.（異文化間コミュニケーションは重要だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-04.html#doitsugow0103"
+        },
+        {
+          "n": 2423,
+          "front": "irgendwann",
+          "ipa": "ˈɪʁɡntvan",
+          "back": "いつか（ある時点で）。例：Irgendwann möchte ich Japan besuchen.（いつか日本を訪れたい。）",
+          "kaisetsu": "doitsugow-kaisetsu-04.html#doitsugow0104"
+        },
+        {
+          "n": 2424,
+          "front": "irgendein",
+          "ipa": "ˈɪʁɡntʔaɪn",
+          "back": "何らかの、どれか一つの。例：Irgendein Fehler ist passiert.（何らかのミスが起きた。）",
+          "kaisetsu": "doitsugow-kaisetsu-04.html#doitsugow0105"
+        },
+        {
+          "n": 2425,
+          "front": "je desto",
+          "ipa": "jeː ˈdɛsto",
+          "back": "〜すればするほど…。例：Je mehr man übt, desto besser wird man.（練習すればするほど上手くなる。）",
+          "kaisetsu": "doitsugow-kaisetsu-04.html#doitsugow0106"
+        },
+        {
+          "n": 2426,
+          "front": "jederzeit",
+          "ipa": "ˈjeːdɐtsaɪt",
+          "back": "いつでも。例：Du kannst mich jederzeit anrufen.（いつでも電話してよい。）",
+          "kaisetsu": "doitsugow-kaisetsu-04.html#doitsugow0107"
+        },
+        {
+          "n": 2427,
+          "front": "jemals",
+          "ipa": "ˈjeːmaːls",
+          "back": "かつて、いつか（疑問・否定）。例：Warst du jemals in Berlin?（ベルリンに行ったことがある？）",
+          "kaisetsu": "doitsugow-kaisetsu-04.html#doitsugow0108"
+        },
+        {
+          "n": 2428,
+          "front": "kaputt",
+          "ipa": "kaˈpʊt",
+          "back": "壊れた、故障した。例：Das Handy ist kaputt.（携帯が壊れている。）",
+          "kaisetsu": "doitsugow-kaisetsu-04.html#doitsugow0109"
+        },
+        {
+          "n": 2429,
+          "front": "knapp",
+          "ipa": "knap",
+          "back": "わずかな、ぎりぎりの、不足した。例：Die Zeit ist knapp.（時間がぎりぎりだ。）",
+          "kaisetsu": "doitsugow-kaisetsu-04.html#doitsugow0110"
+        },
+        {
+          "n": 2430,
+          "front": "komisch",
+          "ipa": "ˈkoːmɪʃ",
+          "back": "おかしい、変な。例：Das ist komisch.（それは変だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-04.html#doitsugow0111"
+        },
+        {
+          "n": 2431,
+          "front": "komplett",
+          "ipa": "kɔmˈplɛt",
+          "back": "完全な、全部の。例：Das Haus ist komplett neu.（家は完全に新しい。）",
+          "kaisetsu": "doitsugow-kaisetsu-04.html#doitsugow0112"
+        },
+        {
+          "n": 2432,
+          "front": "kompliziert",
+          "ipa": "kɔmpliˈtsiːɐt",
+          "back": "複雑な、ややこしい。例：Die Aufgabe ist kompliziert.（課題は複雑だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-04.html#doitsugow0113"
+        },
+        {
+          "n": 2433,
+          "front": "korrekt",
+          "ipa": "kɔˈʁɛkt",
+          "back": "正確な、正しい。例：Die Antwort ist korrekt.（答えは正確だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-04.html#doitsugow0114"
+        },
+        {
+          "n": 2434,
+          "front": "körperlich",
+          "ipa": "ˈkœʁpɐlɪç",
+          "back": "身体的な。例：Körperliche Arbeit ist anstrengend.（肉体労働はきつい。）",
+          "kaisetsu": "doitsugow-kaisetsu-04.html#doitsugow0115"
+        },
+        {
+          "n": 2435,
+          "front": "kräftig",
+          "ipa": "ˈkʁɛftɪç",
+          "back": "力強い、丈夫な。例：Er ist sehr kräftig.（彼はとても力強い。）",
+          "kaisetsu": "doitsugow-kaisetsu-04.html#doitsugow0116"
+        },
+        {
+          "n": 2436,
+          "front": "kritisch",
+          "ipa": "ˈkʁiːtɪʃ",
+          "back": "批判的な、危機的な。例：Die Lage ist kritisch.（状況は危機的だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-04.html#doitsugow0117"
+        },
+        {
+          "n": 2437,
+          "front": "kurz",
+          "ipa": "kʊʁts",
+          "back": "短い、短時間の。例：Der Weg ist kurz.（道は短い。）",
+          "kaisetsu": "doitsugow-kaisetsu-04.html#doitsugow0118"
+        },
+        {
+          "n": 2438,
+          "front": "lang",
+          "ipa": "laŋ",
+          "back": "長い。例：Der Film ist lang.（映画は長い。）",
+          "kaisetsu": "doitsugow-kaisetsu-04.html#doitsugow0119"
+        },
+        {
+          "n": 2439,
+          "front": "lange",
+          "ipa": "ˈlaŋə",
+          "back": "長い間。例：Ich warte schon lange.（もう長い間待っている。）",
+          "kaisetsu": "doitsugow-kaisetsu-04.html#doitsugow0120"
+        },
+        {
+          "n": 2440,
+          "front": "längst",
+          "ipa": "lɛŋst",
+          "back": "とっくに、とうの昔に。例：Das weiß ich längst.（それはとっくに知っている。）",
+          "kaisetsu": "doitsugow-kaisetsu-05.html#doitsugow0121"
+        },
+        {
+          "n": 2441,
+          "front": "langweilig",
+          "ipa": "ˈlaŋvaɪlɪç",
+          "back": "退屈な。例：Der Film ist langweilig.（映画は退屈だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-05.html#doitsugow0122"
+        },
+        {
+          "n": 2442,
+          "front": "letzt",
+          "ipa": "lɛtst",
+          "back": "最後の、この前の。例：Letzte Woche war ich krank.（先週病気だった。）",
+          "kaisetsu": "doitsugow-kaisetsu-05.html#doitsugow0123"
+        },
+        {
+          "n": 2443,
+          "front": "lieb",
+          "ipa": "liːp",
+          "back": "親切な、愛しい。例：Das ist sehr lieb von dir.（君はとても親切だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-05.html#doitsugow0124"
+        },
+        {
+          "n": 2444,
+          "front": "links",
+          "ipa": "lɪŋks",
+          "back": "左に、左側で。例：Links ist die Schule.（左側に学校がある。）",
+          "kaisetsu": "doitsugow-kaisetsu-05.html#doitsugow0125"
+        },
+        {
+          "n": 2445,
+          "front": "locker",
+          "ipa": "ˈlɔkɐ",
+          "back": "ゆるい、リラックスした。例：Bleib locker!（リラックスして！）",
+          "kaisetsu": "doitsugow-kaisetsu-05.html#doitsugow0126"
+        },
+        {
+          "n": 2446,
+          "front": "lustig",
+          "ipa": "ˈlʊstɪç",
+          "back": "面白い、楽しい。例：Der Film ist lustig.（映画は面白い。）",
+          "kaisetsu": "doitsugow-kaisetsu-05.html#doitsugow0127"
+        },
+        {
+          "n": 2447,
+          "front": "mager",
+          "ipa": "ˈmaːɡɐ",
+          "back": "痩せた、脂肪の少ない。例：Er ist sehr mager.（彼はとても痩せている。）",
+          "kaisetsu": "doitsugow-kaisetsu-05.html#doitsugow0128"
+        },
+        {
+          "n": 2448,
+          "front": "männlich",
+          "ipa": "ˈmɛnlɪç",
+          "back": "男性の、雄の。例：Männliche Teilnehmer sind weniger.（男性参加者は少ない。）",
+          "kaisetsu": "doitsugow-kaisetsu-05.html#doitsugow0129"
+        },
+        {
+          "n": 2449,
+          "front": "maximal",
+          "ipa": "maksiˈmaːl",
+          "back": "最大の、最大で。例：Maximal zehn Personen dürfen teilnehmen.（最大10人が参加できる。）",
+          "kaisetsu": "doitsugow-kaisetsu-05.html#doitsugow0130"
+        },
+        {
+          "n": 2450,
+          "front": "mehrere",
+          "ipa": "ˈmeːʁəʁə",
+          "back": "いくつかの、複数の。例：Mehrere Leute warten hier.（複数の人がここで待っている。）",
+          "kaisetsu": "doitsugow-kaisetsu-05.html#doitsugow0131"
+        },
+        {
+          "n": 2451,
+          "front": "meinetwegen",
+          "ipa": "ˈmaɪnətveːɡn",
+          "back": "私としては構わない、私のせいで。例：Meinetwegen können wir gehen.（私としては行って構わない。）",
+          "kaisetsu": "doitsugow-kaisetsu-05.html#doitsugow0132"
+        },
+        {
+          "n": 2452,
+          "front": "meistens",
+          "ipa": "ˈmaɪstns",
+          "back": "たいてい、ほとんどの場合。例：Meistens stehe ich um sechs auf.（たいてい6時に起きる。）",
+          "kaisetsu": "doitsugow-kaisetsu-05.html#doitsugow0133"
+        },
+        {
+          "n": 2453,
+          "front": "menschlich",
+          "ipa": "ˈmɛnʃlɪç",
+          "back": "人間の、人間らしい。例：Das ist menschlich.（それは人間らしいことだ。）",
+          "kaisetsu": "doitsugow-kaisetsu-05.html#doitsugow0134"
+        },
+        {
+          "n": 2454,
+          "front": "merkwürdig",
+          "ipa": "ˈmɛʁkvʏʁdɪç",
+          "back": "奇妙な、変な。例：Das ist merkwürdig.（それは奇妙だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-05.html#doitsugow0135"
+        },
+        {
+          "n": 2455,
+          "front": "mild",
+          "ipa": "mɪlt",
+          "back": "穏やかな、まろやかな。例：Das Wetter ist mild.（天気が穏やかだ。）",
+          "kaisetsu": "doitsugow-kaisetsu-05.html#doitsugow0136"
+        },
+        {
+          "n": 2456,
+          "front": "minimal",
+          "ipa": "miniˈmaːl",
+          "back": "最小の、わずかな。例：Der Unterschied ist minimal.（違いはわずかだ。）",
+          "kaisetsu": "doitsugow-kaisetsu-05.html#doitsugow0137"
+        },
+        {
+          "n": 2457,
+          "front": "misstrauisch",
+          "ipa": "ˈmɪstʁaʊɪʃ",
+          "back": "不信感を持つ、疑い深い。例：Er ist Fremden gegenüber misstrauisch.（彼は他人に不信感を持つ。）",
+          "kaisetsu": "doitsugow-kaisetsu-05.html#doitsugow0138"
+        },
+        {
+          "n": 2458,
+          "front": "miteinander",
+          "ipa": "mɪtʔaɪˈnandɐ",
+          "back": "互いに、一緒に。例：Wir arbeiten miteinander.（私たちは一緒に働く。）",
+          "kaisetsu": "doitsugow-kaisetsu-05.html#doitsugow0139"
+        },
+        {
+          "n": 2459,
+          "front": "mitten",
+          "ipa": "ˈmɪtn",
+          "back": "真ん中に、〜の最中に。例：Mitten in der Nacht wachte er auf.（真夜中に彼は目覚めた。）",
+          "kaisetsu": "doitsugow-kaisetsu-05.html#doitsugow0140"
+        },
+        {
+          "n": 2460,
+          "front": "mittlerweile",
+          "ipa": "ˈmɪtlɐvaɪlə",
+          "back": "その間に、今では。例：Mittlerweile ist es dunkel.（今では暗くなった。）",
+          "kaisetsu": "doitsugow-kaisetsu-05.html#doitsugow0141"
+        },
+        {
+          "n": 2461,
+          "front": "möbliert",
+          "ipa": "møˈbliːɐt",
+          "back": "家具付きの。例：Die Wohnung ist möbliert.（住居は家具付きだ。）",
+          "kaisetsu": "doitsugow-kaisetsu-05.html#doitsugow0142"
+        },
+        {
+          "n": 2462,
+          "front": "mobil",
+          "ipa": "moˈbiːl",
+          "back": "移動可能な、携帯の。例：Mit dem Handy ist man mobil.（携帯があれば移動中も連絡できる。）",
+          "kaisetsu": "doitsugow-kaisetsu-05.html#doitsugow0143"
+        },
+        {
+          "n": 2463,
+          "front": "mündlich",
+          "ipa": "ˈmʏntlɪç",
+          "back": "口頭の。例：Die Prüfung ist mündlich.（試験は口頭だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-05.html#doitsugow0144"
+        },
+        {
+          "n": 2464,
+          "front": "musikalisch",
+          "ipa": "muziˈkaːlɪʃ",
+          "back": "音楽的な、音楽の才能がある。例：Sie ist musikalisch.（彼女は音楽の才能がある。）",
+          "kaisetsu": "doitsugow-kaisetsu-05.html#doitsugow0145"
+        },
+        {
+          "n": 2465,
+          "front": "abbiegen",
+          "ipa": "ˈapbiːɡn",
+          "back": "曲がる、方向を変える。例：An der Kreuzung müssen Sie links abbiegen.（交差点で左に曲がらなければなりません。）",
+          "kaisetsu": "doitsugow-kaisetsu-05.html#doitsugow0146"
+        },
+        {
+          "n": 2466,
+          "front": "abgeben",
+          "ipa": "ˈapɡeːbn",
+          "back": "提出する、渡す。例：Geben Sie die Aufgabe morgen ab.（課題を明日提出してください。）",
+          "kaisetsu": "doitsugow-kaisetsu-05.html#doitsugow0147"
+        },
+        {
+          "n": 2467,
+          "front": "abheben",
+          "ipa": "ˈapheːbn",
+          "back": "（お金を）引き出す、持ち上げる。例：Ich hebe Geld am Automaten ab.（ATMでお金を引き出す。）",
+          "kaisetsu": "doitsugow-kaisetsu-05.html#doitsugow0148"
+        },
+        {
+          "n": 2468,
+          "front": "abschreiben",
+          "ipa": "ˈapʃʁaɪbn",
+          "back": "書き写す、カンニングする。例：Er hat die Hausaufgabe abgeschrieben.（彼は宿題を写した。）",
+          "kaisetsu": "doitsugow-kaisetsu-05.html#doitsugow0149"
+        },
+        {
+          "n": 2469,
+          "front": "abmachen",
+          "ipa": "ˈapmaxn",
+          "back": "取り決める、約束する。例：Wir haben einen Termin abgemacht.（私たちは約束を取り決めた。）",
+          "kaisetsu": "doitsugow-kaisetsu-05.html#doitsugow0150"
+        },
+        {
+          "n": 2470,
+          "front": "abonnieren",
+          "ipa": "abɔˈniːʁən",
+          "back": "定期購読する。例：Ich abonniere eine Zeitung.（新聞を定期購読している。）",
+          "kaisetsu": "doitsugow-kaisetsu-06.html#doitsugow0151"
+        },
+        {
+          "n": 2471,
+          "front": "absagen",
+          "ipa": "ˈapzaːɡn",
+          "back": "取り消す、断る。例：Er hat den Termin abgesagt.（彼は約束を取り消した。）",
+          "kaisetsu": "doitsugow-kaisetsu-06.html#doitsugow0152"
+        },
+        {
+          "n": 2472,
+          "front": "abwaschen",
+          "ipa": "ˈapvaʃn",
+          "back": "洗う、食器を洗う。例：Ich wasche das Geschirr ab.（食器を洗う。）",
+          "kaisetsu": "doitsugow-kaisetsu-06.html#doitsugow0153"
+        },
+        {
+          "n": 2473,
+          "front": "akzeptieren",
+          "ipa": "aktsɛpˈtiːʁən",
+          "back": "受け入れる、認める。例：Ich akzeptiere deine Meinung.（君の意見を受け入れる。）",
+          "kaisetsu": "doitsugow-kaisetsu-06.html#doitsugow0154"
+        },
+        {
+          "n": 2474,
+          "front": "sich amüsieren",
+          "ipa": "amʏˈziːʁən",
+          "back": "楽しむ、面白がる。例：Wir haben uns gut amüsiert.（私たちはとても楽しんだ。）",
+          "kaisetsu": "doitsugow-kaisetsu-06.html#doitsugow0155"
+        },
+        {
+          "n": 2475,
+          "front": "analysieren",
+          "ipa": "analʏˈziːʁən",
+          "back": "分析する。例：Wir analysieren die Daten.（データを分析する。）",
+          "kaisetsu": "doitsugow-kaisetsu-06.html#doitsugow0156"
+        },
+        {
+          "n": 2476,
+          "front": "anhaben",
+          "ipa": "ˈanhaːbn",
+          "back": "身につけている。例：Sie hat ein rotes Kleid an.（彼女は赤いドレスを着ている。）",
+          "kaisetsu": "doitsugow-kaisetsu-06.html#doitsugow0157"
+        },
+        {
+          "n": 2477,
+          "front": "anklicken",
+          "ipa": "ˈanklɪkn",
+          "back": "クリックする。例：Klicken Sie auf den Link.（リンクをクリックしてください。）",
+          "kaisetsu": "doitsugow-kaisetsu-06.html#doitsugow0158"
+        },
+        {
+          "n": 2478,
+          "front": "anrufen",
+          "ipa": "ˈanʁuːfn",
+          "back": "電話をかける。例：Ich rufe dich morgen an.（明日君に電話する。）",
+          "kaisetsu": "doitsugow-kaisetsu-06.html#doitsugow0159"
+        },
+        {
+          "n": 2479,
+          "front": "anschnallen",
+          "ipa": "ˈanʃnalən",
+          "back": "シートベルトを締める。例：Schnallen Sie sich bitte an.（シートベルトを締めてください。）",
+          "kaisetsu": "doitsugow-kaisetsu-06.html#doitsugow0160"
+        },
+        {
+          "n": 2480,
+          "front": "ansehen",
+          "ipa": "ˈanzeːən",
+          "back": "見る、眺める。例：Wir sehen uns den Film an.（映画を見る。）",
+          "kaisetsu": "doitsugow-kaisetsu-06.html#doitsugow0161"
+        },
+        {
+          "n": 2481,
+          "front": "anstellen",
+          "ipa": "ˈanʃtɛlən",
+          "back": "雇う、（列に）並ぶ、つける。例：Die Firma stellt neue Leute an.（会社は新しい人を雇う。）",
+          "kaisetsu": "doitsugow-kaisetsu-06.html#doitsugow0162"
+        },
+        {
+          "n": 2482,
+          "front": "sich anstrengen",
+          "ipa": "ˈanʃtʁɛŋən",
+          "back": "努力する、頑張る。例：Streng dich an!（頑張って！）",
+          "kaisetsu": "doitsugow-kaisetsu-06.html#doitsugow0163"
+        },
+        {
+          "n": 2483,
+          "front": "anzeigen",
+          "ipa": "ˈantsaɪɡn",
+          "back": "表示する、通報する。例：Das Gerät zeigt die Temperatur an.（機器が温度を表示する。）",
+          "kaisetsu": "doitsugow-kaisetsu-06.html#doitsugow0164"
+        },
+        {
+          "n": 2484,
+          "front": "auffallen",
+          "ipa": "ˈaʊffalən",
+          "back": "目立つ、気づかれる。例：Ihm fiel ein Fehler auf.（彼はミスに気づいた。）",
+          "kaisetsu": "doitsugow-kaisetsu-06.html#doitsugow0165"
+        },
+        {
+          "n": 2485,
+          "front": "aufführen",
+          "ipa": "ˈaʊffyːʁən",
+          "back": "上演する、挙げる。例：Die Schüler führen ein Theaterstück auf.（生徒たちは劇を上演する。）",
+          "kaisetsu": "doitsugow-kaisetsu-06.html#doitsugow0166"
+        },
+        {
+          "n": 2486,
+          "front": "aufhalten",
+          "ipa": "ˈaʊfhaltən",
+          "back": "引き止める、滞在する。例：Ich halte mich in Berlin auf.（ベルリンに滞在している。）",
+          "kaisetsu": "doitsugow-kaisetsu-06.html#doitsugow0167"
+        },
+        {
+          "n": 2487,
+          "front": "aufladen",
+          "ipa": "ˈaʊflaːdn",
+          "back": "充電する、積み込む。例：Ich lade mein Handy auf.（携帯を充電する。）",
+          "kaisetsu": "doitsugow-kaisetsu-06.html#doitsugow0168"
+        },
+        {
+          "n": 2488,
+          "front": "auflösen",
+          "ipa": "ˈaʊfløːzn",
+          "back": "溶かす、解散する、解決する。例：Das Rätsel wurde aufgelöst.（謎が解かれた。）",
+          "kaisetsu": "doitsugow-kaisetsu-06.html#doitsugow0169"
+        },
+        {
+          "n": 2489,
+          "front": "aufpassen",
+          "ipa": "ˈaʊfpasn",
+          "back": "注意する、見守る。例：Pass auf die Kinder auf!（子どもたちを見守って！）",
+          "kaisetsu": "doitsugow-kaisetsu-06.html#doitsugow0170"
+        },
+        {
+          "n": 2490,
+          "front": "sich aufregen",
+          "ipa": "ˈaʊfʁeːɡn",
+          "back": "興奮する、腹を立てる。例：Reg dich nicht auf!（興奮するな／腹を立てるな！）",
+          "kaisetsu": "doitsugow-kaisetsu-06.html#doitsugow0171"
+        },
+        {
+          "n": 2491,
+          "front": "aufschreiben",
+          "ipa": "ˈaʊfʃʁaɪbn",
+          "back": "書き留める。例：Schreib die Adresse auf.（住所を書き留めて。）",
+          "kaisetsu": "doitsugow-kaisetsu-06.html#doitsugow0172"
+        },
+        {
+          "n": 2492,
+          "front": "aufwachen",
+          "ipa": "ˈaʊfvaxn",
+          "back": "目覚める。例：Ich wache um sechs auf.（6時に目覚める。）",
+          "kaisetsu": "doitsugow-kaisetsu-06.html#doitsugow0173"
+        },
+        {
+          "n": 2493,
+          "front": "ausdrucken",
+          "ipa": "ˈaʊsdʁʊkn",
+          "back": "印刷する。例：Drucken Sie das Formular aus.（用紙を印刷してください。）",
+          "kaisetsu": "doitsugow-kaisetsu-06.html#doitsugow0174"
+        },
+        {
+          "n": 2494,
+          "front": "sich auseinandersetzen",
+          "ipa": "aʊsʔaɪˈnandɐzɛtsn",
+          "back": "取り組む、検討する。例：Wir setzen uns mit dem Thema auseinander.（そのテーマに取り組む。）",
+          "kaisetsu": "doitsugow-kaisetsu-06.html#doitsugow0175"
+        },
+        {
+          "n": 2495,
+          "front": "ausfallen",
+          "ipa": "ˈaʊsfalən",
+          "back": "中止になる、抜ける。例：Der Zug fällt heute aus.（今日その列車は運休だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-06.html#doitsugow0176"
+        },
+        {
+          "n": 2496,
+          "front": "ausrichten",
+          "ipa": "ˈaʊsʁɪçtn",
+          "back": "伝える、向ける。例：Richten Sie ihm Grüße aus.（彼によろしく伝えてください。）",
+          "kaisetsu": "doitsugow-kaisetsu-06.html#doitsugow0177"
+        },
+        {
+          "n": 2497,
+          "front": "aussprechen",
+          "ipa": "ˈaʊsʃpʁɛçn",
+          "back": "発音する、言い表す。例：Wie spricht man das aus?（それはどう発音しますか。）",
+          "kaisetsu": "doitsugow-kaisetsu-06.html#doitsugow0178"
+        },
+        {
+          "n": 2498,
+          "front": "ausstellen",
+          "ipa": "ˈaʊsʃtɛlən",
+          "back": "展示する、発行する。例：Das Museum stellt Bilder aus.（美術館は絵を展示している。）",
+          "kaisetsu": "doitsugow-kaisetsu-06.html#doitsugow0179"
+        },
+        {
+          "n": 2499,
+          "front": "aussuchen",
+          "ipa": "ˈaʊszuːxn",
+          "back": "選ぶ。例：Such dir ein Buch aus.（本を一冊選んで。）",
+          "kaisetsu": "doitsugow-kaisetsu-06.html#doitsugow0180"
+        },
+        {
+          "n": 2500,
+          "front": "beachten",
+          "ipa": "bəˈaxtn",
+          "back": "注意を払う、守る。例：Beachten Sie die Regeln.（規則を守ってください。）",
+          "kaisetsu": "doitsugow-kaisetsu-07.html#doitsugow0181"
+        },
+        {
+          "n": 2501,
+          "front": "bedienen",
+          "ipa": "bəˈdiːnən",
+          "back": "接客する、操作する。例：Wer bedient die Gäste?（誰が客の対応をしますか。）",
+          "kaisetsu": "doitsugow-kaisetsu-07.html#doitsugow0182"
+        },
+        {
+          "n": 2502,
+          "front": "beenden",
+          "ipa": "bəˈɛndn",
+          "back": "終える。例：Wir beenden den Kurs im Mai.（コースを5月に終える。）",
+          "kaisetsu": "doitsugow-kaisetsu-07.html#doitsugow0183"
+        },
+        {
+          "n": 2503,
+          "front": "sich befinden",
+          "ipa": "bəˈfɪndn",
+          "back": "位置する、ある。例：Das Hotel befindet sich im Zentrum.（ホテルは中心部にある。）",
+          "kaisetsu": "doitsugow-kaisetsu-07.html#doitsugow0184"
+        },
+        {
+          "n": 2504,
+          "front": "befördern",
+          "ipa": "bəˈfœʁdɐn",
+          "back": "運ぶ、昇進させる。例：Busse befördern viele Menschen.（バスは多くの人を運ぶ。）",
+          "kaisetsu": "doitsugow-kaisetsu-07.html#doitsugow0185"
+        },
+        {
+          "n": 2505,
+          "front": "begegnen",
+          "ipa": "bəˈɡeːɡnən",
+          "back": "出会う、遭遇する。例：Ich bin ihm gestern begegnet.（昨日彼に出会った。）",
+          "kaisetsu": "doitsugow-kaisetsu-07.html#doitsugow0186"
+        },
+        {
+          "n": 2506,
+          "front": "behindern",
+          "ipa": "bəˈhɪndɐn",
+          "back": "妨げる。例：Der Verkehr behindert die Arbeit.（交通が仕事を妨げる。）",
+          "kaisetsu": "doitsugow-kaisetsu-07.html#doitsugow0187"
+        },
+        {
+          "n": 2507,
+          "front": "beißen",
+          "ipa": "ˈbaɪsn",
+          "back": "噛む。例：Der Hund beißt nicht.（その犬は噛まない。）",
+          "kaisetsu": "doitsugow-kaisetsu-07.html#doitsugow0188"
+        },
+        {
+          "n": 2508,
+          "front": "sich beklagen",
+          "ipa": "bəˈklaːɡn",
+          "back": "不平を言う、訴える。例：Er beklagt sich über den Lärm.（彼は騒音に不平を言う。）",
+          "kaisetsu": "doitsugow-kaisetsu-07.html#doitsugow0189"
+        },
+        {
+          "n": 2509,
+          "front": "beleidigen",
+          "ipa": "bəˈlaɪdɪɡn",
+          "back": "侮辱する。例：Ich wollte dich nicht beleidigen.（君を侮辱するつもりはなかった。）",
+          "kaisetsu": "doitsugow-kaisetsu-07.html#doitsugow0190"
+        },
+        {
+          "n": 2510,
+          "front": "sich bemühen",
+          "ipa": "bəˈmyːən",
+          "back": "努力する。例：Sie bemüht sich um eine Stelle.（彼女は職を得ようと努力している。）",
+          "kaisetsu": "doitsugow-kaisetsu-07.html#doitsugow0191"
+        },
+        {
+          "n": 2511,
+          "front": "benötigen",
+          "ipa": "bəˈnøːtɪɡn",
+          "back": "必要とする。例：Wir benötigen mehr Zeit.（もっと時間が必要だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-07.html#doitsugow0192"
+        },
+        {
+          "n": 2512,
+          "front": "sich beruhigen",
+          "ipa": "bəˈʁuːɪɡn",
+          "back": "落ち着く。例：Beruhige dich bitte.（落ち着いてください。）",
+          "kaisetsu": "doitsugow-kaisetsu-07.html#doitsugow0193"
+        },
+        {
+          "n": 2513,
+          "front": "beschädigen",
+          "ipa": "bəˈʃɛːdɪɡn",
+          "back": "損傷させる。例：Das Auto wurde beschädigt.（車が損傷した。）",
+          "kaisetsu": "doitsugow-kaisetsu-07.html#doitsugow0194"
+        },
+        {
+          "n": 2514,
+          "front": "beschließen",
+          "ipa": "bəˈʃliːsn",
+          "back": "決定する。例：Wir haben beschlossen, früher zu gehen.（早く行くことに決めた。）",
+          "kaisetsu": "doitsugow-kaisetsu-07.html#doitsugow0195"
+        },
+        {
+          "n": 2515,
+          "front": "besprechen",
+          "ipa": "bəˈʃpʁɛçn",
+          "back": "話し合う、論じる。例：Wir besprechen den Plan.（計画を話し合う。）",
+          "kaisetsu": "doitsugow-kaisetsu-07.html#doitsugow0196"
+        },
+        {
+          "n": 2516,
+          "front": "betreuen",
+          "ipa": "bəˈtʁɔʏən",
+          "back": "世話する、担当する。例：Sie betreut die Kinder.（彼女は子どもたちの世話をする。）",
+          "kaisetsu": "doitsugow-kaisetsu-07.html#doitsugow0197"
+        },
+        {
+          "n": 2517,
+          "front": "blühen",
+          "ipa": "ˈblyːən",
+          "back": "咲く、花盛りである。例：Die Blumen blühen im Frühling.（花は春に咲く。）",
+          "kaisetsu": "doitsugow-kaisetsu-07.html#doitsugow0198"
+        },
+        {
+          "n": 2518,
+          "front": "bluten",
+          "ipa": "ˈbluːtn",
+          "back": "出血する。例：Die Wunde blutet.（傷口から血が出ている。）",
+          "kaisetsu": "doitsugow-kaisetsu-07.html#doitsugow0199"
+        },
+        {
+          "n": 2519,
+          "front": "buchstabieren",
+          "ipa": "bʊxʃtaˈbiːʁən",
+          "back": "綴りを言う。例：Können Sie Ihren Namen buchstabieren?（名前の綴りを言えますか。）",
+          "kaisetsu": "doitsugow-kaisetsu-07.html#doitsugow0200"
+        },
+        {
+          "n": 2520,
+          "front": "charakteristisch",
+          "ipa": "kaʁaktəˈʁɪstɪʃ",
+          "back": "特徴的な。例：Das ist charakteristisch für die Region.（それはその地域に特徴的だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-07.html#doitsugow0201"
+        },
+        {
+          "n": 2521,
+          "front": "dekorieren",
+          "ipa": "dekoˈʁiːʁən",
+          "back": "飾る、装飾する。例：Wir dekorieren den Raum.（部屋を飾る。）",
+          "kaisetsu": "doitsugow-kaisetsu-07.html#doitsugow0202"
+        },
+        {
+          "n": 2522,
+          "front": "dienen",
+          "ipa": "ˈdiːnən",
+          "back": "役立つ、仕える。例：Das dient als Beispiel.（それは例として役立つ。）",
+          "kaisetsu": "doitsugow-kaisetsu-07.html#doitsugow0203"
+        },
+        {
+          "n": 2523,
+          "front": "donnern",
+          "ipa": "ˈdɔnɐn",
+          "back": "雷が鳴る。例：Es donnert und blitzt.（雷が鳴って稲妻が光る。）",
+          "kaisetsu": "doitsugow-kaisetsu-07.html#doitsugow0204"
+        },
+        {
+          "n": 2524,
+          "front": "drucken",
+          "ipa": "ˈdʁʊkn",
+          "back": "印刷する。例：Die Zeitung wird hier gedruckt.（新聞はここで印刷される。）",
+          "kaisetsu": "doitsugow-kaisetsu-07.html#doitsugow0205"
+        },
+        {
+          "n": 2525,
+          "front": "duzen",
+          "ipa": "ˈduːtsn",
+          "back": "duで呼ぶ、親しく話す。例：Wir duzen uns.（私たちはduで話す仲だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-07.html#doitsugow0206"
+        },
+        {
+          "n": 2526,
+          "front": "sich eignen",
+          "ipa": "ˈaɪɡnən",
+          "back": "適している。例：Das Buch eignet sich für Anfänger.（その本は初心者に適している。）",
+          "kaisetsu": "doitsugow-kaisetsu-07.html#doitsugow0207"
+        },
+        {
+          "n": 2527,
+          "front": "eilen",
+          "ipa": "ˈaɪlən",
+          "back": "急ぐ。例：Es eilt sehr.（とても急ぎだ。）",
+          "kaisetsu": "doitsugow-kaisetsu-07.html#doitsugow0208"
+        },
+        {
+          "n": 2528,
+          "front": "einbrechen",
+          "ipa": "ˈaɪnbʁɛçn",
+          "back": "侵入する、崩れる。例：Jemand ist in das Haus eingebrochen.（誰かが家に侵入した。）",
+          "kaisetsu": "doitsugow-kaisetsu-07.html#doitsugow0209"
+        },
+        {
+          "n": 2529,
+          "front": "einfallen",
+          "ipa": "ˈaɪnfalən",
+          "back": "思い浮かぶ、崩れる。例：Mir fällt eine Idee ein.（アイデアが思い浮かぶ。）",
+          "kaisetsu": "doitsugow-kaisetsu-07.html#doitsugow0210"
+        },
+        {
+          "n": 2530,
+          "front": "einfügen",
+          "ipa": "ˈaɪnfyːɡn",
+          "back": "挿入する。例：Fügen Sie das Wort ein.（その単語を挿入してください。）",
+          "kaisetsu": "doitsugow-kaisetsu-08.html#doitsugow0211"
+        },
+        {
+          "n": 2531,
+          "front": "sich einigen",
+          "ipa": "ˈaɪnɪɡn",
+          "back": "合意する。例：Wir haben uns auf einen Termin geeinigt.（日程で合意した。）",
+          "kaisetsu": "doitsugow-kaisetsu-08.html#doitsugow0212"
+        },
+        {
+          "n": 2532,
+          "front": "einkaufen",
+          "ipa": "ˈaɪnkaʊfn",
+          "back": "買い物をする。例：Ich kaufe im Supermarkt ein.（スーパーで買い物をする。）",
+          "kaisetsu": "doitsugow-kaisetsu-08.html#doitsugow0213"
+        },
+        {
+          "n": 2533,
+          "front": "einnehmen",
+          "ipa": "ˈaɪnneːmən",
+          "back": "（薬を）飲む、占める。例：Nehmen Sie die Tablette ein.（錠剤を飲んでください。）",
+          "kaisetsu": "doitsugow-kaisetsu-08.html#doitsugow0214"
+        },
+        {
+          "n": 2534,
+          "front": "einpacken",
+          "ipa": "ˈaɪnpakn",
+          "back": "荷造りする、包む。例：Ich packe den Koffer ein.（スーツケースに荷物を詰める。）",
+          "kaisetsu": "doitsugow-kaisetsu-08.html#doitsugow0215"
+        },
+        {
+          "n": 2535,
+          "front": "einrichten",
+          "ipa": "ˈaɪnʁɪçtn",
+          "back": "家具を備える、設置する。例：Wir richten die Wohnung ein.（住居に家具を備える。）",
+          "kaisetsu": "doitsugow-kaisetsu-08.html#doitsugow0216"
+        },
+        {
+          "n": 2536,
+          "front": "einschalten",
+          "ipa": "ˈaɪnʃaltn",
+          "back": "スイッチを入れる。例：Schalten Sie das Licht ein.（明かりをつけてください。）",
+          "kaisetsu": "doitsugow-kaisetsu-08.html#doitsugow0217"
+        },
+        {
+          "n": 2537,
+          "front": "eintragen",
+          "ipa": "ˈaɪntʁaːɡn",
+          "back": "記入する、登録する。例：Tragen Sie Ihren Namen ein.（名前を記入してください。）",
+          "kaisetsu": "doitsugow-kaisetsu-08.html#doitsugow0218"
+        },
+        {
+          "n": 2538,
+          "front": "einzahlen",
+          "ipa": "ˈaɪntsaːlən",
+          "back": "入金する、払い込む。例：Ich zahle Geld auf das Konto ein.（口座に入金する。）",
+          "kaisetsu": "doitsugow-kaisetsu-08.html#doitsugow0219"
+        },
+        {
+          "n": 2539,
+          "front": "entgegenkommen",
+          "ipa": "ɛntˈɡeːɡnkɔmən",
+          "back": "向かって来る、譲歩する。例：Der Bus kommt uns entgegen.（バスがこちらに向かって来る。）",
+          "kaisetsu": "doitsugow-kaisetsu-08.html#doitsugow0220"
+        },
+        {
+          "n": 2540,
+          "front": "entlassen",
+          "ipa": "ɛntˈlasn",
+          "back": "解雇する、退院させる。例：Die Firma hat viele Leute entlassen.（会社は多くの人を解雇した。）",
+          "kaisetsu": "doitsugow-kaisetsu-08.html#doitsugow0221"
+        },
+        {
+          "n": 2541,
+          "front": "sich entschließen",
+          "ipa": "ɛntˈʃliːsn",
+          "back": "決心する。例：Er entschloss sich zu gehen.（彼は行く決心をした。）",
+          "kaisetsu": "doitsugow-kaisetsu-08.html#doitsugow0222"
+        },
+        {
+          "n": 2542,
+          "front": "entsorgen",
+          "ipa": "ɛntˈzɔʁɡn",
+          "back": "廃棄する、処分する。例：Den Müll muss man richtig entsorgen.（ごみは正しく処分しなければならない。）",
+          "kaisetsu": "doitsugow-kaisetsu-08.html#doitsugow0223"
+        },
+        {
+          "n": 2543,
+          "front": "sich entspannen",
+          "ipa": "ɛntˈʃpanən",
+          "back": "くつろぐ、リラックスする。例：Am Wochenende entspanne ich mich.（週末はくつろぐ。）",
+          "kaisetsu": "doitsugow-kaisetsu-08.html#doitsugow0224"
+        },
+        {
+          "n": 2544,
+          "front": "enttäuschen",
+          "ipa": "ɛntˈtɔʏʃn",
+          "back": "失望させる。例：Das Ergebnis hat mich enttäuscht.（結果に失望した。）",
+          "kaisetsu": "doitsugow-kaisetsu-08.html#doitsugow0225"
+        },
+        {
+          "n": 2545,
+          "front": "sich ereignen",
+          "ipa": "ɛɐˈʔaɪɡnən",
+          "back": "起こる、発生する。例：Der Unfall ereignete sich gestern.（事故は昨日起きた。）",
+          "kaisetsu": "doitsugow-kaisetsu-08.html#doitsugow0226"
+        },
+        {
+          "n": 2546,
+          "front": "ergänzen",
+          "ipa": "ɛɐˈɡɛntsn",
+          "back": "補う、補完する。例：Ergänzen Sie den Satz.（文を補ってください。）",
+          "kaisetsu": "doitsugow-kaisetsu-08.html#doitsugow0227"
+        },
+        {
+          "n": 2547,
+          "front": "sich erholen",
+          "ipa": "ɛɐˈhoːlən",
+          "back": "回復する、休養する。例：Ich erhole mich im Urlaub.（休暇で休養する。）",
+          "kaisetsu": "doitsugow-kaisetsu-08.html#doitsugow0228"
+        },
+        {
+          "n": 2548,
+          "front": "sich erkälten",
+          "ipa": "ɛɐˈkɛltn",
+          "back": "風邪をひく。例：Ich habe mich erkältet.（風邪をひいた。）",
+          "kaisetsu": "doitsugow-kaisetsu-08.html#doitsugow0229"
+        },
+        {
+          "n": 2549,
+          "front": "sich erkundigen",
+          "ipa": "ɛɐˈkʊndɪɡn",
+          "back": "尋ねる、問い合わせる。例：Ich erkundige mich nach dem Preis.（価格を問い合わせる。）",
+          "kaisetsu": "doitsugow-kaisetsu-08.html#doitsugow0230"
+        },
+        {
+          "n": 2550,
+          "front": "erledigen",
+          "ipa": "ɛɐˈleːdɪɡn",
+          "back": "済ませる、処理する。例：Ich erledige das heute.（それを今日済ませる。）",
+          "kaisetsu": "doitsugow-kaisetsu-08.html#doitsugow0231"
+        },
+        {
+          "n": 2551,
+          "front": "erschrecken",
+          "ipa": "ɛɐˈʃʁɛkn",
+          "back": "驚く、驚かせる。例：Ich bin sehr erschrocken.（とても驚いた。）",
+          "kaisetsu": "doitsugow-kaisetsu-08.html#doitsugow0232"
+        },
+        {
+          "n": 2552,
+          "front": "erstellen",
+          "ipa": "ɛɐˈʃtɛlən",
+          "back": "作成する。例：Wir erstellen einen Bericht.（報告書を作成する。）",
+          "kaisetsu": "doitsugow-kaisetsu-08.html#doitsugow0233"
+        },
+        {
+          "n": 2553,
+          "front": "erziehen",
+          "ipa": "ɛɐˈtsiːən",
+          "back": "育てる、教育する。例：Sie erzieht drei Kinder.（彼女は3人の子どもを育てる。）",
+          "kaisetsu": "doitsugow-kaisetsu-08.html#doitsugow0234"
+        },
+        {
+          "n": 2554,
+          "front": "faxen",
+          "ipa": "ˈfaksn",
+          "back": "ファクスを送る。例：Faxen Sie mir das Dokument.（書類をファクスしてください。）",
+          "kaisetsu": "doitsugow-kaisetsu-08.html#doitsugow0235"
+        },
+        {
+          "n": 2555,
+          "front": "fassen",
+          "ipa": "ˈfasn",
+          "back": "つかむ、理解する、入る。例：Der Saal fasst 200 Personen.（ホールは200人入る。）",
+          "kaisetsu": "doitsugow-kaisetsu-08.html#doitsugow0236"
+        },
+        {
+          "n": 2556,
+          "front": "faulenzen",
+          "ipa": "ˈfaʊlɛntsn",
+          "back": "怠ける、のんびりする。例：Am Sonntag faulenze ich.（日曜はのんびりする。）",
+          "kaisetsu": "doitsugow-kaisetsu-08.html#doitsugow0237"
+        },
+        {
+          "n": 2557,
+          "front": "fernsehen",
+          "ipa": "ˈfɛʁnzeːən",
+          "back": "テレビを見る。例：Abends sehen wir fern.（夜テレビを見る。）",
+          "kaisetsu": "doitsugow-kaisetsu-08.html#doitsugow0238"
+        },
+        {
+          "n": 2558,
+          "front": "festigen",
+          "ipa": "ˈfɛstɪɡn",
+          "back": "固める、強化する。例：Übungen festigen das Wissen.（練習が知識を固める。）",
+          "kaisetsu": "doitsugow-kaisetsu-08.html#doitsugow0239"
+        },
+        {
+          "n": 2559,
+          "front": "festnehmen",
+          "ipa": "ˈfɛstneːmən",
+          "back": "逮捕する。例：Die Polizei nahm den Mann fest.（警察はその男を逮捕した。）",
+          "kaisetsu": "doitsugow-kaisetsu-08.html#doitsugow0240"
+        },
+        {
+          "n": 2560,
+          "front": "festsetzen",
+          "ipa": "ˈfɛstzɛtsn",
+          "back": "定める、確定する。例：Der Termin wurde festgesetzt.（日程が定められた。）",
+          "kaisetsu": "doitsugow-kaisetsu-09.html#doitsugow0241"
+        },
+        {
+          "n": 2561,
+          "front": "feststehen",
+          "ipa": "ˈfɛstʃteːən",
+          "back": "確定している。例：Es steht fest, dass er kommt.（彼が来ることは確定している。）",
+          "kaisetsu": "doitsugow-kaisetsu-09.html#doitsugow0242"
+        },
+        {
+          "n": 2562,
+          "front": "fliehen",
+          "ipa": "ˈfliːən",
+          "back": "逃げる。例：Die Leute flohen aus der Stadt.（人々は町から逃げた。）",
+          "kaisetsu": "doitsugow-kaisetsu-09.html#doitsugow0243"
+        },
+        {
+          "n": 2563,
+          "front": "fließen",
+          "ipa": "ˈfliːsn",
+          "back": "流れる。例：Der Fluss fließt durch die Stadt.（川は町を流れる。）",
+          "kaisetsu": "doitsugow-kaisetsu-09.html#doitsugow0244"
+        },
+        {
+          "n": 2564,
+          "front": "fortsetzen",
+          "ipa": "ˈfɔʁtzɛtsn",
+          "back": "続ける。例：Wir setzen die Arbeit fort.（仕事を続ける。）",
+          "kaisetsu": "doitsugow-kaisetsu-09.html#doitsugow0245"
+        },
+        {
+          "n": 2565,
+          "front": "fressen",
+          "ipa": "ˈfʁɛsn",
+          "back": "（動物が）食べる、むさぼる。例：Der Hund frisst sein Futter.（犬が餌を食べる。）",
+          "kaisetsu": "doitsugow-kaisetsu-09.html#doitsugow0246"
+        },
+        {
+          "n": 2566,
+          "front": "füttern",
+          "ipa": "ˈfʏtɐn",
+          "back": "餌をやる、食べさせる。例：Sie füttert die Katze.（彼女は猫に餌をやる。）",
+          "kaisetsu": "doitsugow-kaisetsu-09.html#doitsugow0247"
+        },
+        {
+          "n": 2567,
+          "front": "gebrauchen",
+          "ipa": "ɡəˈbʁaʊxn",
+          "back": "使う、用いる。例：Das Wort wird oft gebraucht.（その単語はよく使われる。）",
+          "kaisetsu": "doitsugow-kaisetsu-09.html#doitsugow0248"
+        },
+        {
+          "n": 2568,
+          "front": "gelten",
+          "ipa": "ˈɡɛltn",
+          "back": "有効である、みなされる。例：Das Ticket gilt einen Monat.（切符は1か月有効だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-09.html#doitsugow0249"
+        },
+        {
+          "n": 2569,
+          "front": "genügen",
+          "ipa": "ɡəˈnyːɡn",
+          "back": "足りる、十分である。例：Das Geld genügt nicht.（お金が足りない。）",
+          "kaisetsu": "doitsugow-kaisetsu-09.html#doitsugow0250"
+        },
+        {
+          "n": 2570,
+          "front": "geraten",
+          "ipa": "ɡəˈʁaːtn",
+          "back": "陥る、うまくいく。例：Er geriet in Schwierigkeiten.（彼は困難に陥った。）",
+          "kaisetsu": "doitsugow-kaisetsu-09.html#doitsugow0251"
+        },
+        {
+          "n": 2571,
+          "front": "greifen",
+          "ipa": "ˈɡʁaɪfn",
+          "back": "つかむ、手を伸ばす。例：Sie greift nach dem Buch.（彼女は本に手を伸ばす。）",
+          "kaisetsu": "doitsugow-kaisetsu-09.html#doitsugow0252"
+        },
+        {
+          "n": 2572,
+          "front": "grüßen",
+          "ipa": "ˈɡʁyːsn",
+          "back": "挨拶する。例：Grüßen Sie Ihre Frau von mir.（奥様によろしくお伝えください。）",
+          "kaisetsu": "doitsugow-kaisetsu-09.html#doitsugow0253"
+        },
+        {
+          "n": 2573,
+          "front": "gucken",
+          "ipa": "ˈɡʊkn",
+          "back": "見る（口語）。例：Guck mal!（見て！）",
+          "kaisetsu": "doitsugow-kaisetsu-09.html#doitsugow0254"
+        },
+        {
+          "n": 2574,
+          "front": "hageln",
+          "ipa": "ˈhaːɡln",
+          "back": "雹が降る。例：Es hagelt stark.（雹が激しく降る。）",
+          "kaisetsu": "doitsugow-kaisetsu-09.html#doitsugow0255"
+        },
+        {
+          "n": 2575,
+          "front": "hassen",
+          "ipa": "ˈhasn",
+          "back": "憎む、嫌う。例：Ich hasse den Winter.（冬が嫌いだ。）",
+          "kaisetsu": "doitsugow-kaisetsu-09.html#doitsugow0256"
+        },
+        {
+          "n": 2576,
+          "front": "heben",
+          "ipa": "ˈheːbn",
+          "back": "持ち上げる。例：Heben Sie die Hand.（手を挙げてください。）",
+          "kaisetsu": "doitsugow-kaisetsu-09.html#doitsugow0257"
+        },
+        {
+          "n": 2577,
+          "front": "heißen",
+          "ipa": "ˈhaɪsn",
+          "back": "〜という名前である、意味する。例：Wie heißt das auf Deutsch?（それはドイツ語で何と言いますか。）",
+          "kaisetsu": "doitsugow-kaisetsu-09.html#doitsugow0258"
+        },
+        {
+          "n": 2578,
+          "front": "herausfinden",
+          "ipa": "hɛˈʁaʊsfɪndn",
+          "back": "見つけ出す、突き止める。例：Wir müssen die Ursache herausfinden.（原因を突き止めなければならない。）",
+          "kaisetsu": "doitsugow-kaisetsu-09.html#doitsugow0259"
+        },
+        {
+          "n": 2579,
+          "front": "herunterfahren",
+          "ipa": "hɛˈʁʊntɐfaːʁən",
+          "back": "（PCを）終了する、下る。例：Fahren Sie den Computer herunter.（コンピューターを終了してください。）",
+          "kaisetsu": "doitsugow-kaisetsu-09.html#doitsugow0260"
+        },
+        {
+          "n": 2580,
+          "front": "hinunterwerfen",
+          "ipa": "hɪˈnʊntɐvɛʁfn",
+          "back": "投げ落とす。例：Wirf das nicht hinunter!（それを投げ落とすな！）",
+          "kaisetsu": "doitsugow-kaisetsu-09.html#doitsugow0261"
+        },
+        {
+          "n": 2581,
+          "front": "hinterlassen",
+          "ipa": "hɪntɐˈlasn",
+          "back": "残す、伝言を残す。例：Er hinterließ eine Nachricht.（彼は伝言を残した。）",
+          "kaisetsu": "doitsugow-kaisetsu-09.html#doitsugow0262"
+        },
+        {
+          "n": 2582,
+          "front": "hochladen",
+          "ipa": "ˈhoːxlaːdn",
+          "back": "アップロードする。例：Laden Sie die Datei hoch.（ファイルをアップロードしてください。）",
+          "kaisetsu": "doitsugow-kaisetsu-09.html#doitsugow0263"
+        },
+        {
+          "n": 2583,
+          "front": "hupen",
+          "ipa": "ˈhuːpn",
+          "back": "クラクションを鳴らす。例：Der Fahrer hupt.（運転手がクラクションを鳴らす。）",
+          "kaisetsu": "doitsugow-kaisetsu-09.html#doitsugow0264"
+        },
+        {
+          "n": 2584,
+          "front": "sich irren",
+          "ipa": "ˈɪʁən",
+          "back": "間違える、思い違いをする。例：Ich habe mich geirrt.（思い違いをしていた。）",
+          "kaisetsu": "doitsugow-kaisetsu-09.html#doitsugow0265"
+        },
+        {
+          "n": 2585,
+          "front": "kaputtgehen",
+          "ipa": "kaˈpʊtɡeːən",
+          "back": "壊れる。例：Die Maschine ist kaputtgegangen.（機械が壊れた。）",
+          "kaisetsu": "doitsugow-kaisetsu-09.html#doitsugow0266"
+        },
+        {
+          "n": 2586,
+          "front": "kaputtmachen",
+          "ipa": "kaˈpʊtmaxn",
+          "back": "壊す。例：Mach das nicht kaputt!（それを壊すな！）",
+          "kaisetsu": "doitsugow-kaisetsu-09.html#doitsugow0267"
+        },
+        {
+          "n": 2587,
+          "front": "klappen",
+          "ipa": "ˈklapn",
+          "back": "うまくいく。例：Es hat gut geklappt.（うまくいった。）",
+          "kaisetsu": "doitsugow-kaisetsu-09.html#doitsugow0268"
+        },
+        {
+          "n": 2588,
+          "front": "klären",
+          "ipa": "ˈklɛːʁən",
+          "back": "明らかにする、解決する。例：Wir klären die Frage.（その問題を明らかにする。）",
+          "kaisetsu": "doitsugow-kaisetsu-09.html#doitsugow0269"
+        },
+        {
+          "n": 2589,
+          "front": "kleben",
+          "ipa": "ˈkleːbn",
+          "back": "貼る、くっつく。例：Die Marke klebt auf dem Brief.（切手が手紙に貼ってある。）",
+          "kaisetsu": "doitsugow-kaisetsu-09.html#doitsugow0270"
+        },
+        {
+          "n": 2590,
+          "front": "klicken",
+          "ipa": "ˈklɪkn",
+          "back": "クリックする。例：Klicken Sie hier.（ここをクリックしてください。）",
+          "kaisetsu": "doitsugow-kaisetsu-10.html#doitsugow0271"
+        },
+        {
+          "n": 2591,
+          "front": "konsumieren",
+          "ipa": "kɔnzuˈmiːʁən",
+          "back": "消費する。例：Menschen konsumieren zu viel.（人々は消費しすぎる。）",
+          "kaisetsu": "doitsugow-kaisetsu-10.html#doitsugow0272"
+        },
+        {
+          "n": 2592,
+          "front": "kopieren",
+          "ipa": "koˈpiːʁən",
+          "back": "コピーする。例：Kopieren Sie die Seite.（そのページをコピーしてください。）",
+          "kaisetsu": "doitsugow-kaisetsu-10.html#doitsugow0273"
+        },
+        {
+          "n": 2593,
+          "front": "kriegen",
+          "ipa": "ˈkʁiːɡn",
+          "back": "得る、もらう（口語）。例：Ich kriege morgen eine Antwort.（明日返事をもらう。）",
+          "kaisetsu": "doitsugow-kaisetsu-10.html#doitsugow0274"
+        },
+        {
+          "n": 2594,
+          "front": "küssen",
+          "ipa": "ˈkʏsn",
+          "back": "キスする。例：Sie küsst das Kind.（彼女は子どもにキスする。）",
+          "kaisetsu": "doitsugow-kaisetsu-10.html#doitsugow0275"
+        },
+        {
+          "n": 2595,
+          "front": "landen",
+          "ipa": "ˈlandn",
+          "back": "着陸する、到着する。例：Das Flugzeug landet um acht.（飛行機は8時に着陸する。）",
+          "kaisetsu": "doitsugow-kaisetsu-10.html#doitsugow0276"
+        },
+        {
+          "n": 2596,
+          "front": "sich langweilen",
+          "ipa": "ˈlaŋvaɪlən",
+          "back": "退屈する。例：Ich langweile mich.（退屈している。）",
+          "kaisetsu": "doitsugow-kaisetsu-10.html#doitsugow0277"
+        },
+        {
+          "n": 2597,
+          "front": "leidtun",
+          "ipa": "ˈlaɪttuːn",
+          "back": "気の毒に思う、すまなく思う。例：Es tut mir leid.（すみません／残念です。）",
+          "kaisetsu": "doitsugow-kaisetsu-10.html#doitsugow0278"
+        },
+        {
+          "n": 2598,
+          "front": "leiden",
+          "ipa": "ˈlaɪdn",
+          "back": "苦しむ、患う。例：Er leidet an einer Krankheit.（彼は病気を患っている。）",
+          "kaisetsu": "doitsugow-kaisetsu-10.html#doitsugow0279"
+        },
+        {
+          "n": 2599,
+          "front": "sich lohnen",
+          "ipa": "ˈloːnən",
+          "back": "価値がある、割に合う。例：Es lohnt sich, Deutsch zu lernen.（ドイツ語を学ぶ価値がある。）",
+          "kaisetsu": "doitsugow-kaisetsu-10.html#doitsugow0280"
+        },
+        {
+          "n": 2600,
+          "front": "losfahren",
+          "ipa": "ˈloːsfaːʁən",
+          "back": "出発する。例：Wir fahren um sieben los.（7時に出発する。）",
+          "kaisetsu": "doitsugow-kaisetsu-10.html#doitsugow0281"
+        },
+        {
+          "n": 2601,
+          "front": "meinen",
+          "ipa": "ˈmaɪnən",
+          "back": "思う、意味する。例：Was meinst du damit?（それはどういう意味？）",
+          "kaisetsu": "doitsugow-kaisetsu-10.html#doitsugow0282"
+        },
+        {
+          "n": 2602,
+          "front": "misstrauen",
+          "ipa": "mɪsˈtʁaʊən",
+          "back": "不信感を持つ。例：Er misstraut den Medien.（彼はメディアを信用しない。）",
+          "kaisetsu": "doitsugow-kaisetsu-10.html#doitsugow0283"
+        },
+        {
+          "n": 2603,
+          "front": "nachschlagen",
+          "ipa": "ˈnaːxʃlaːɡn",
+          "back": "（辞書で）引く、調べる。例：Schlagen Sie das Wort im Wörterbuch nach.（辞書でその単語を引いてください。）",
+          "kaisetsu": "doitsugow-kaisetsu-10.html#doitsugow0284"
+        },
+        {
+          "n": 2604,
+          "front": "sich nähern",
+          "ipa": "ˈnɛːɐn",
+          "back": "近づく。例：Der Zug nähert sich der Stadt.（列車は町に近づく。）",
+          "kaisetsu": "doitsugow-kaisetsu-10.html#doitsugow0285"
+        },
+        {
+          "n": 2605,
+          "front": "nützen",
+          "ipa": "ˈnʏtsn",
+          "back": "役立つ。例：Das nützt nichts.（それは何の役にも立たない。）",
+          "kaisetsu": "doitsugow-kaisetsu-10.html#doitsugow0286"
+        },
+        {
+          "n": 2606,
+          "front": "operieren",
+          "ipa": "opeˈʁiːʁən",
+          "back": "手術する。例：Der Arzt operiert den Patienten.（医師は患者を手術する。）",
+          "kaisetsu": "doitsugow-kaisetsu-10.html#doitsugow0287"
+        },
+        {
+          "n": 2607,
+          "front": "pflanzen",
+          "ipa": "ˈpflantsn",
+          "back": "植える。例：Wir pflanzen Bäume.（木を植える。）",
+          "kaisetsu": "doitsugow-kaisetsu-10.html#doitsugow0288"
+        },
+        {
+          "n": 2608,
+          "front": "präsentieren",
+          "ipa": "pʁɛzɛnˈtiːʁən",
+          "back": "発表する、提示する。例：Sie präsentiert die Ergebnisse.（彼女は結果を発表する。）",
+          "kaisetsu": "doitsugow-kaisetsu-10.html#doitsugow0289"
+        },
+        {
+          "n": 2609,
+          "front": "protestieren",
+          "ipa": "pʁotɛsˈtiːʁən",
+          "back": "抗議する。例：Die Leute protestieren gegen den Plan.（人々は計画に抗議する。）",
+          "kaisetsu": "doitsugow-kaisetsu-10.html#doitsugow0290"
+        },
+        {
+          "n": 2610,
+          "front": "raten",
+          "ipa": "ˈʁaːtn",
+          "back": "助言する、推測する。例：Rate mal!（当ててみて！）",
+          "kaisetsu": "doitsugow-kaisetsu-10.html#doitsugow0291"
+        },
+        {
+          "n": 2611,
+          "front": "realisieren",
+          "ipa": "ʁealiˈziːʁən",
+          "back": "実現する、気づく。例：Sie realisierte ihren Plan.（彼女は計画を実現した。）",
+          "kaisetsu": "doitsugow-kaisetsu-10.html#doitsugow0292"
+        },
+        {
+          "n": 2612,
+          "front": "reichen",
+          "ipa": "ˈʁaɪçn",
+          "back": "足りる、渡す、届く。例：Das Geld reicht nicht.（お金が足りない。）",
+          "kaisetsu": "doitsugow-kaisetsu-10.html#doitsugow0293"
+        },
+        {
+          "n": 2613,
+          "front": "rennen",
+          "ipa": "ˈʁɛnən",
+          "back": "走る、駆ける。例：Die Kinder rennen im Park.（子どもたちは公園を走る。）",
+          "kaisetsu": "doitsugow-kaisetsu-10.html#doitsugow0294"
+        },
+        {
+          "n": 2614,
+          "front": "schauen",
+          "ipa": "ˈʃaʊən",
+          "back": "見る。例：Schau mal!（見て！）",
+          "kaisetsu": "doitsugow-kaisetsu-10.html#doitsugow0295"
+        },
+        {
+          "n": 2615,
+          "front": "sich scheiden lassen",
+          "ipa": "ˈʃaɪdn ˈlasn",
+          "back": "離婚する。例：Sie ließen sich scheiden.（彼らは離婚した。）",
+          "kaisetsu": "doitsugow-kaisetsu-10.html#doitsugow0296"
+        },
+        {
+          "n": 2616,
+          "front": "scheinen",
+          "ipa": "ˈʃaɪnən",
+          "back": "輝く、〜のように見える。例：Die Sonne scheint.（太陽が輝いている。）",
+          "kaisetsu": "doitsugow-kaisetsu-10.html#doitsugow0297"
+        },
+        {
+          "n": 2617,
+          "front": "schenken",
+          "ipa": "ˈʃɛŋkn",
+          "back": "贈る。例：Ich schenke ihr ein Buch.（彼女に本を贈る。）",
+          "kaisetsu": "doitsugow-kaisetsu-10.html#doitsugow0298"
+        },
+        {
+          "n": 2618,
+          "front": "schief",
+          "ipa": "ʃiːf",
+          "back": "斜めの、曲がった、うまくいかない。例：Das Bild hängt schief.（絵が斜めにかかっている。）",
+          "kaisetsu": "doitsugow-kaisetsu-10.html#doitsugow0299"
+        },
+        {
+          "n": 2619,
+          "front": "schießen",
+          "ipa": "ˈʃiːsn",
+          "back": "撃つ、シュートする。例：Er schießt ein Tor.（彼はゴールを決める。）",
+          "kaisetsu": "doitsugow-kaisetsu-10.html#doitsugow0300"
+        },
+        {
+          "n": 2620,
+          "front": "schimpfen",
+          "ipa": "ˈʃɪmpfn",
+          "back": "叱る、文句を言う。例：Die Mutter schimpft mit dem Kind.（母親は子どもを叱る。）",
+          "kaisetsu": "doitsugow-kaisetsu-11.html#doitsugow0301"
+        },
+        {
+          "n": 2621,
+          "front": "schlank",
+          "ipa": "ʃlaŋk",
+          "back": "ほっそりした、スリムな。例：Sie ist schlank.（彼女はスリムだ。）",
+          "kaisetsu": "doitsugow-kaisetsu-11.html#doitsugow0302"
+        },
+        {
+          "n": 2622,
+          "front": "schlimm",
+          "ipa": "ʃlɪm",
+          "back": "ひどい、悪い。例：Das ist nicht so schlimm.（そんなにひどくない。）",
+          "kaisetsu": "doitsugow-kaisetsu-11.html#doitsugow0303"
+        },
+        {
+          "n": 2623,
+          "front": "schmal",
+          "ipa": "ʃmaːl",
+          "back": "狭い、細い。例：Die Straße ist schmal.（道は狭い。）",
+          "kaisetsu": "doitsugow-kaisetsu-11.html#doitsugow0304"
+        },
+        {
+          "n": 2624,
+          "front": "schminken",
+          "ipa": "ˈʃmɪŋkn",
+          "back": "化粧する。例：Sie schminkt sich.（彼女は化粧をする。）",
+          "kaisetsu": "doitsugow-kaisetsu-11.html#doitsugow0305"
+        },
+        {
+          "n": 2625,
+          "front": "schweigen",
+          "ipa": "ˈʃvaɪɡn",
+          "back": "黙る、沈黙する。例：Er schwieg lange.（彼は長い間黙っていた。）",
+          "kaisetsu": "doitsugow-kaisetsu-11.html#doitsugow0306"
+        },
+        {
+          "n": 2626,
+          "front": "sich sehnen",
+          "ipa": "ˈzeːnən",
+          "back": "切望する、恋しがる。例：Sie sehnt sich nach Hause.（彼女は家を恋しがる。）",
+          "kaisetsu": "doitsugow-kaisetsu-11.html#doitsugow0307"
+        },
+        {
+          "n": 2627,
+          "front": "siegen",
+          "ipa": "ˈziːɡn",
+          "back": "勝利する。例：Unsere Mannschaft hat gesiegt.（私たちのチームが勝利した。）",
+          "kaisetsu": "doitsugow-kaisetsu-11.html#doitsugow0308"
+        },
+        {
+          "n": 2628,
+          "front": "siezen",
+          "ipa": "ˈziːtsn",
+          "back": "Sieで呼ぶ。例：Wir siezen uns im Büro.（職場ではSieで話す。）",
+          "kaisetsu": "doitsugow-kaisetsu-11.html#doitsugow0309"
+        },
+        {
+          "n": 2629,
+          "front": "speichern",
+          "ipa": "ˈʃpaɪçɐn",
+          "back": "保存する。例：Speichern Sie die Datei.（ファイルを保存してください。）",
+          "kaisetsu": "doitsugow-kaisetsu-11.html#doitsugow0310"
+        },
+        {
+          "n": 2630,
+          "front": "spitz",
+          "ipa": "ʃpɪts",
+          "back": "尖った、鋭い。例：Der Bleistift ist spitz.（鉛筆は尖っている。）",
+          "kaisetsu": "doitsugow-kaisetsu-11.html#doitsugow0311"
+        },
+        {
+          "n": 2631,
+          "front": "spüren",
+          "ipa": "ˈʃpyːʁən",
+          "back": "感じる、察知する。例：Ich spüre den Wind.（風を感じる。）",
+          "kaisetsu": "doitsugow-kaisetsu-11.html#doitsugow0312"
+        },
+        {
+          "n": 2632,
+          "front": "stammen",
+          "ipa": "ˈʃtamən",
+          "back": "由来する、出身である。例：Er stammt aus Japan.（彼は日本出身だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-11.html#doitsugow0313"
+        },
+        {
+          "n": 2633,
+          "front": "starten",
+          "ipa": "ˈʃtaʁtn",
+          "back": "始める、出発する、離陸する。例：Der Kurs startet im April.（コースは4月に始まる。）",
+          "kaisetsu": "doitsugow-kaisetsu-11.html#doitsugow0314"
+        },
+        {
+          "n": 2634,
+          "front": "staunen",
+          "ipa": "ˈʃtaʊnən",
+          "back": "驚く、感嘆する。例：Ich staune über die Aussicht.（景色に驚く。）",
+          "kaisetsu": "doitsugow-kaisetsu-11.html#doitsugow0315"
+        },
+        {
+          "n": 2635,
+          "front": "stechen",
+          "ipa": "ˈʃtɛçn",
+          "back": "刺す。例：Eine Biene hat mich gestochen.（蜂に刺された。）",
+          "kaisetsu": "doitsugow-kaisetsu-11.html#doitsugow0316"
+        },
+        {
+          "n": 2636,
+          "front": "stehen bleiben",
+          "ipa": "ˈʃteːən ˈblaɪbn",
+          "back": "立ち止まる、止まったままである。例：Der Bus bleibt stehen.（バスが止まる。）",
+          "kaisetsu": "doitsugow-kaisetsu-11.html#doitsugow0317"
+        },
+        {
+          "n": 2637,
+          "front": "steil",
+          "ipa": "ʃtaɪl",
+          "back": "急な、険しい。例：Der Weg ist steil.（道は急だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-11.html#doitsugow0318"
+        },
+        {
+          "n": 2638,
+          "front": "stinken",
+          "ipa": "ˈʃtɪŋkn",
+          "back": "悪臭がする。例：Es stinkt hier.（ここは臭い。）",
+          "kaisetsu": "doitsugow-kaisetsu-11.html#doitsugow0319"
+        },
+        {
+          "n": 2639,
+          "front": "stoppen",
+          "ipa": "ˈʃtɔpn",
+          "back": "止める、止まる。例：Stoppen Sie den Wagen.（車を止めてください。）",
+          "kaisetsu": "doitsugow-kaisetsu-11.html#doitsugow0320"
+        },
+        {
+          "n": 2640,
+          "front": "sich stoßen",
+          "ipa": "ˈʃtoːsn",
+          "back": "ぶつかる、衝突する。例：Ich habe mich am Tisch gestoßen.（テーブルにぶつかった。）",
+          "kaisetsu": "doitsugow-kaisetsu-11.html#doitsugow0321"
+        },
+        {
+          "n": 2641,
+          "front": "das Abenteuer",
+          "ipa": "ˈaːbn̩tɔʏɐ",
+          "back": "冒険。例：Der Urlaub war ein Abenteuer.（休暇は冒険だった。）",
+          "kaisetsu": "doitsugow-kaisetsu-11.html#doitsugow0322"
+        },
+        {
+          "n": 2642,
+          "front": "die Abfahrt",
+          "ipa": "ˈapfaːɐt",
+          "back": "出発。例：Die Abfahrt ist um neun Uhr.（出発は9時だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-11.html#doitsugow0323"
+        },
+        {
+          "n": 2643,
+          "front": "das Abgas",
+          "ipa": "ˈapɡaːs",
+          "back": "排気ガス。例：Autos produzieren Abgase.（車は排気ガスを出す。）",
+          "kaisetsu": "doitsugow-kaisetsu-11.html#doitsugow0324"
+        },
+        {
+          "n": 2644,
+          "front": "das Abitur",
+          "ipa": "abiˈtuːɐ",
+          "back": "アビトゥーア（大学入学資格試験）。例：Sie hat das Abitur gemacht.（彼女はアビトゥーアに合格した。）",
+          "kaisetsu": "doitsugow-kaisetsu-11.html#doitsugow0325"
+        },
+        {
+          "n": 2645,
+          "front": "das Abonnement",
+          "ipa": "abɔnəˈmɑ̃ː",
+          "back": "定期購読、定期券。例：Ich habe ein Abonnement für die Zeitung.（新聞の定期購読をしている。）",
+          "kaisetsu": "doitsugow-kaisetsu-11.html#doitsugow0326"
+        },
+        {
+          "n": 2646,
+          "front": "der Abschnitt",
+          "ipa": "ˈapʃnɪt",
+          "back": "部分、区間、段落。例：Lesen Sie den ersten Abschnitt.（最初の段落を読んでください。）",
+          "kaisetsu": "doitsugow-kaisetsu-11.html#doitsugow0327"
+        },
+        {
+          "n": 2647,
+          "front": "der Absender",
+          "ipa": "ˈapzɛndɐ",
+          "back": "差出人、送信者。例：Wer ist der Absender des Briefes?（手紙の差出人は誰ですか。）",
+          "kaisetsu": "doitsugow-kaisetsu-11.html#doitsugow0328"
+        },
+        {
+          "n": 2648,
+          "front": "die Ahnung",
+          "ipa": "ˈaːnʊŋ",
+          "back": "予感、見当。例：Ich habe keine Ahnung.（全く分からない。）",
+          "kaisetsu": "doitsugow-kaisetsu-11.html#doitsugow0329"
+        },
+        {
+          "n": 2649,
+          "front": "die Aktion",
+          "ipa": "akˈtsjoːn",
+          "back": "行動、キャンペーン。例：Die Aktion läuft bis Freitag.（キャンペーンは金曜までだ。）",
+          "kaisetsu": "doitsugow-kaisetsu-11.html#doitsugow0330"
+        },
+        {
+          "n": 2650,
+          "front": "die Aktivität",
+          "ipa": "aktiviˈtɛːt",
+          "back": "活動。例：Sport ist eine gesunde Aktivität.（スポーツは健康的な活動だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-12.html#doitsugow0331"
+        },
+        {
+          "n": 2651,
+          "front": "der Alarm",
+          "ipa": "aˈlaʁm",
+          "back": "警報、アラーム。例：Der Alarm ging um sechs los.（警報は6時に鳴った。）",
+          "kaisetsu": "doitsugow-kaisetsu-12.html#doitsugow0332"
+        },
+        {
+          "n": 2652,
+          "front": "der Alkohol",
+          "ipa": "ˈalkohoːl",
+          "back": "アルコール、酒。例：Er trinkt keinen Alkohol.（彼は酒を飲まない。）",
+          "kaisetsu": "doitsugow-kaisetsu-12.html#doitsugow0333"
+        },
+        {
+          "n": 2653,
+          "front": "das Alphabet",
+          "ipa": "alfaˈbeːt",
+          "back": "アルファベット。例：Das deutsche Alphabet hat 26 Buchstaben.（ドイツ語のアルファベットは26文字だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-12.html#doitsugow0334"
+        },
+        {
+          "n": 2654,
+          "front": "das Altenheim",
+          "ipa": "ˈaltn̩haɪm",
+          "back": "老人ホーム。例：Sie arbeitet in einem Altenheim.（彼女は老人ホームで働く。）",
+          "kaisetsu": "doitsugow-kaisetsu-12.html#doitsugow0335"
+        },
+        {
+          "n": 2655,
+          "front": "die Alternative",
+          "ipa": "altɛʁnaˈtiːvə",
+          "back": "代替案、選択肢。例：Es gibt keine Alternative.（代替案はない。）",
+          "kaisetsu": "doitsugow-kaisetsu-12.html#doitsugow0336"
+        },
+        {
+          "n": 2656,
+          "front": "die Ampel",
+          "ipa": "ˈampl",
+          "back": "信号機。例：Die Ampel ist rot.（信号は赤だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-12.html#doitsugow0337"
+        },
+        {
+          "n": 2657,
+          "front": "das Amt",
+          "ipa": "amt",
+          "back": "役所、官庁、職務。例：Das Amt ist am Sonntag geschlossen.（役所は日曜休みだ。）",
+          "kaisetsu": "doitsugow-kaisetsu-12.html#doitsugow0338"
+        },
+        {
+          "n": 2658,
+          "front": "die Änderung",
+          "ipa": "ˈɛndəʁʊŋ",
+          "back": "変更、変化。例：Es gibt eine Änderung im Plan.（計画に変更がある。）",
+          "kaisetsu": "doitsugow-kaisetsu-12.html#doitsugow0339"
+        },
+        {
+          "n": 2659,
+          "front": "der Angehörige",
+          "ipa": "ˈanɡəhøːʁɪɡə",
+          "back": "親族、所属者。例：Angehörige dürfen den Patienten besuchen.（親族は患者を訪問できる。）",
+          "kaisetsu": "doitsugow-kaisetsu-12.html#doitsugow0340"
+        },
+        {
+          "n": 2660,
+          "front": "die Ankunft",
+          "ipa": "ˈankʊnft",
+          "back": "到着。例：Die Ankunft ist um zehn Uhr.（到着は10時だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-12.html#doitsugow0341"
+        },
+        {
+          "n": 2661,
+          "front": "die Anleitung",
+          "ipa": "ˈanlaɪtʊŋ",
+          "back": "説明書、手引き。例：Lesen Sie die Anleitung.（説明書を読んでください。）",
+          "kaisetsu": "doitsugow-kaisetsu-12.html#doitsugow0342"
+        },
+        {
+          "n": 2662,
+          "front": "die Anrede",
+          "ipa": "ˈanʁeːdə",
+          "back": "呼びかけ、宛名の敬称。例：Die Anrede steht am Anfang des Briefes.（敬称は手紙の冒頭にある。）",
+          "kaisetsu": "doitsugow-kaisetsu-12.html#doitsugow0343"
+        },
+        {
+          "n": 2663,
+          "front": "der Anruf",
+          "ipa": "ˈanʁuːf",
+          "back": "電話（の呼び出し）。例：Ich warte auf deinen Anruf.（君の電話を待っている。）",
+          "kaisetsu": "doitsugow-kaisetsu-12.html#doitsugow0344"
+        },
+        {
+          "n": 2664,
+          "front": "der Anrufbeantworter",
+          "ipa": "ˈanʁuːfbəʔantvɔʁtɐ",
+          "back": "留守番電話。例：Sprich auf den Anrufbeantworter.（留守電にメッセージを残して。）",
+          "kaisetsu": "doitsugow-kaisetsu-12.html#doitsugow0345"
+        },
+        {
+          "n": 2665,
+          "front": "die Ansage",
+          "ipa": "ˈanzaːɡə",
+          "back": "アナウンス、告知。例：Die Ansage war schwer zu verstehen.（アナウンスは聞き取りにくかった。）",
+          "kaisetsu": "doitsugow-kaisetsu-12.html#doitsugow0346"
+        },
+        {
+          "n": 2666,
+          "front": "der Anspruch",
+          "ipa": "ˈanʃpʁʊx",
+          "back": "請求権、要求、権利。例：Sie hat Anspruch auf Urlaub.（彼女には休暇の権利がある。）",
+          "kaisetsu": "doitsugow-kaisetsu-12.html#doitsugow0347"
+        },
+        {
+          "n": 2667,
+          "front": "die Anzahl",
+          "ipa": "ˈantsaːl",
+          "back": "数、数量。例：Die Anzahl der Schüler steigt.（生徒の数が増えている。）",
+          "kaisetsu": "doitsugow-kaisetsu-12.html#doitsugow0348"
+        },
+        {
+          "n": 2668,
+          "front": "der Anzug",
+          "ipa": "ˈantsuːk",
+          "back": "スーツ。例：Er trägt einen Anzug.（彼はスーツを着ている。）",
+          "kaisetsu": "doitsugow-kaisetsu-12.html#doitsugow0349"
+        },
+        {
+          "n": 2669,
+          "front": "das Apartment",
+          "ipa": "aˈpaʁtmənt",
+          "back": "アパートメント、マンションの一室。例：Sie mietet ein Apartment.（彼女は部屋を借りる。）",
+          "kaisetsu": "doitsugow-kaisetsu-12.html#doitsugow0350"
+        },
+        {
+          "n": 2670,
+          "front": "der Apparat",
+          "ipa": "apaˈʁaːt",
+          "back": "機器、装置。例：Der Apparat ist kaputt.（機器が壊れている。）",
+          "kaisetsu": "doitsugow-kaisetsu-12.html#doitsugow0351"
+        },
+        {
+          "n": 2671,
+          "front": "der Appetit",
+          "ipa": "apeˈtiːt",
+          "back": "食欲。例：Guten Appetit!（いただきます／召し上がれ！）",
+          "kaisetsu": "doitsugow-kaisetsu-12.html#doitsugow0352"
+        },
+        {
+          "n": 2672,
+          "front": "der Abschied",
+          "ipa": "ˈapʃiːt",
+          "back": "別れ、さようなら。例：Der Abschied war schwer.（別れはつらかった。）",
+          "kaisetsu": "doitsugow-kaisetsu-12.html#doitsugow0353"
+        },
+        {
+          "n": 2673,
+          "front": "die Arbeitserlaubnis",
+          "ipa": "ˈaʁbaɪtsʔɛɐlaʊbnɪs",
+          "back": "労働許可。例：Er braucht eine Arbeitserlaubnis.（彼は労働許可が必要だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-12.html#doitsugow0354"
+        },
+        {
+          "n": 2674,
+          "front": "das Asyl",
+          "ipa": "aˈzyːl",
+          "back": "亡命、保護施設。例：Sie bittet um Asyl.（彼女は亡命を求める。）",
+          "kaisetsu": "doitsugow-kaisetsu-12.html#doitsugow0355"
+        },
+        {
+          "n": 2675,
+          "front": "die Aufforderung",
+          "ipa": "ˈaʊffɔʁdəʁʊŋ",
+          "back": "要求、呼びかけ。例：Die Aufforderung war deutlich.（要求は明確だった。）",
+          "kaisetsu": "doitsugow-kaisetsu-12.html#doitsugow0356"
+        },
+        {
+          "n": 2676,
+          "front": "der Auftritt",
+          "ipa": "ˈaʊftʁɪt",
+          "back": "出演、登場。例：Ihr Auftritt war erfolgreich.（彼女の出演は成功した。）",
+          "kaisetsu": "doitsugow-kaisetsu-12.html#doitsugow0357"
+        },
+        {
+          "n": 2677,
+          "front": "der Aufzug",
+          "ipa": "ˈaʊftsuːk",
+          "back": "エレベーター。例：Nehmen Sie den Aufzug.（エレベーターを使ってください。）",
+          "kaisetsu": "doitsugow-kaisetsu-12.html#doitsugow0358"
+        },
+        {
+          "n": 2678,
+          "front": "der Augenblick",
+          "ipa": "ˈaʊɡnblɪk",
+          "back": "瞬間、ちょっと。例：Einen Augenblick, bitte.（少々お待ちください。）",
+          "kaisetsu": "doitsugow-kaisetsu-12.html#doitsugow0359"
+        },
+        {
+          "n": 2679,
+          "front": "der Ausdruck",
+          "ipa": "ˈaʊsdʁʊk",
+          "back": "表現、印刷物。例：Das ist ein deutscher Ausdruck.（それはドイツ語の表現だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-12.html#doitsugow0360"
+        },
+        {
+          "n": 2680,
+          "front": "die Ausfahrt",
+          "ipa": "ˈaʊsfaːɐt",
+          "back": "出口（車両用）、高速の出口。例：Die nächste Ausfahrt ist rechts.（次の出口は右だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-13.html#doitsugow0361"
+        },
+        {
+          "n": 2681,
+          "front": "die Ausgabe",
+          "ipa": "ˈaʊsɡaːbə",
+          "back": "支出、発行、版。例：Die Ausgaben steigen jedes Jahr.（支出は毎年増える。）",
+          "kaisetsu": "doitsugow-kaisetsu-13.html#doitsugow0362"
+        },
+        {
+          "n": 2682,
+          "front": "der Ausgang",
+          "ipa": "ˈaʊsɡaŋ",
+          "back": "出口、結末。例：Der Ausgang ist dort.（出口はあちらだ。）",
+          "kaisetsu": "doitsugow-kaisetsu-13.html#doitsugow0363"
+        },
+        {
+          "n": 2683,
+          "front": "die Aushilfe",
+          "ipa": "ˈaʊshɪlfə",
+          "back": "臨時雇い、補助。例：Wir suchen eine Aushilfe.（臨時スタッフを募集している。）",
+          "kaisetsu": "doitsugow-kaisetsu-13.html#doitsugow0364"
+        },
+        {
+          "n": 2684,
+          "front": "das Ausland",
+          "ipa": "ˈaʊslant",
+          "back": "外国、海外。例：Er studiert im Ausland.（彼は海外で勉強する。）",
+          "kaisetsu": "doitsugow-kaisetsu-13.html#doitsugow0365"
+        },
+        {
+          "n": 2685,
+          "front": "der Ausländer",
+          "ipa": "ˈaʊslɛndɐ",
+          "back": "外国人。例：Viele Ausländer lernen Deutsch.（多くの外国人がドイツ語を学ぶ。）",
+          "kaisetsu": "doitsugow-kaisetsu-13.html#doitsugow0366"
+        },
+        {
+          "n": 2686,
+          "front": "die Aussicht",
+          "ipa": "ˈaʊszɪçt",
+          "back": "眺め、見通し。例：Die Aussicht ist wunderschön.（眺めが素晴らしい。）",
+          "kaisetsu": "doitsugow-kaisetsu-13.html#doitsugow0367"
+        },
+        {
+          "n": 2687,
+          "front": "die Aussprache",
+          "ipa": "ˈaʊsʃpʁaːxə",
+          "back": "発音。例：Ihre Aussprache ist gut.（彼女の発音は良い。）",
+          "kaisetsu": "doitsugow-kaisetsu-13.html#doitsugow0368"
+        },
+        {
+          "n": 2688,
+          "front": "die Ausstellung",
+          "ipa": "ˈaʊsʃtɛlʊŋ",
+          "back": "展覧会、展示。例：Die Ausstellung beginnt morgen.（展覧会は明日始まる。）",
+          "kaisetsu": "doitsugow-kaisetsu-13.html#doitsugow0369"
+        },
+        {
+          "n": 2689,
+          "front": "die Autobahn",
+          "ipa": "ˈaʊtobaːn",
+          "back": "アウトバーン、高速道路。例：Die Autobahn ist voll.（高速道路は混んでいる。）",
+          "kaisetsu": "doitsugow-kaisetsu-13.html#doitsugow0370"
+        },
+        {
+          "n": 2690,
+          "front": "der Automat",
+          "ipa": "aʊtoˈmaːt",
+          "back": "自動販売機、ATM等の自動機。例：Der Automat verkauft Getränke.（自販機は飲み物を売る。）",
+          "kaisetsu": "doitsugow-kaisetsu-13.html#doitsugow0371"
+        },
+        {
+          "n": 2691,
+          "front": "der Autor",
+          "ipa": "ˈaʊtoːɐ",
+          "back": "著者、作家。例：Der Autor ist bekannt.（その著者は有名だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-13.html#doitsugow0372"
+        },
+        {
+          "n": 2692,
+          "front": "die Badewanne",
+          "ipa": "ˈbaːdəvanə",
+          "back": "浴槽、バスタブ。例：Die Badewanne ist groß.（浴槽は大きい。）",
+          "kaisetsu": "doitsugow-kaisetsu-13.html#doitsugow0373"
+        },
+        {
+          "n": 2693,
+          "front": "die Bahn",
+          "ipa": "baːn",
+          "back": "鉄道、列車、軌道。例：Wir fahren mit der Bahn.（鉄道で行く。）",
+          "kaisetsu": "doitsugow-kaisetsu-13.html#doitsugow0374"
+        },
+        {
+          "n": 2694,
+          "front": "die S-Bahn",
+          "ipa": "ˈɛsbaːn",
+          "back": "Sバーン（近郊電車）。例：Die S-Bahn kommt gleich.（Sバーンがすぐ来る。）",
+          "kaisetsu": "doitsugow-kaisetsu-13.html#doitsugow0375"
+        },
+        {
+          "n": 2695,
+          "front": "der Bahnsteig",
+          "ipa": "ˈbaːnʃtaɪk",
+          "back": "プラットホーム。例：Der Zug fährt von Bahnsteig 3 ab.（列車は3番線から出発する。）",
+          "kaisetsu": "doitsugow-kaisetsu-13.html#doitsugow0376"
+        },
+        {
+          "n": 2696,
+          "front": "der Balkon",
+          "ipa": "balˈkoːn",
+          "back": "バルコニー。例：Die Wohnung hat einen Balkon.（住居にはバルコニーがある。）",
+          "kaisetsu": "doitsugow-kaisetsu-13.html#doitsugow0377"
+        },
+        {
+          "n": 2697,
+          "front": "der Ball",
+          "ipa": "bal",
+          "back": "ボール、舞踏会。例：Die Kinder spielen mit dem Ball.（子どもたちはボールで遊ぶ。）",
+          "kaisetsu": "doitsugow-kaisetsu-13.html#doitsugow0378"
+        },
+        {
+          "n": 2698,
+          "front": "das Ballett",
+          "ipa": "baˈlɛt",
+          "back": "バレエ。例：Sie tanzt Ballett.（彼女はバレエを踊る。）",
+          "kaisetsu": "doitsugow-kaisetsu-13.html#doitsugow0379"
+        },
+        {
+          "n": 2699,
+          "front": "die Bankleitzahl",
+          "ipa": "ˈbaŋklaɪttsaːl",
+          "back": "銀行コード。例：Geben Sie die Bankleitzahl an.（銀行コードを記入してください。）",
+          "kaisetsu": "doitsugow-kaisetsu-13.html#doitsugow0380"
+        },
+        {
+          "n": 2700,
+          "front": "der Bart",
+          "ipa": "baːɐt",
+          "back": "ひげ（あごひげ）。例：Er hat einen Bart.（彼はひげを生やしている。）",
+          "kaisetsu": "doitsugow-kaisetsu-13.html#doitsugow0381"
+        },
+        {
+          "n": 2701,
+          "front": "der Basketball",
+          "ipa": "ˈbaskətbal",
+          "back": "バスケットボール。例：Wir spielen Basketball.（バスケットボールをする。）",
+          "kaisetsu": "doitsugow-kaisetsu-13.html#doitsugow0382"
+        },
+        {
+          "n": 2702,
+          "front": "die Batterie",
+          "ipa": "batəˈʁiː",
+          "back": "電池、バッテリー。例：Die Batterie ist leer.（電池が切れている。）",
+          "kaisetsu": "doitsugow-kaisetsu-13.html#doitsugow0383"
+        },
+        {
+          "n": 2703,
+          "front": "der Bau",
+          "ipa": "baʊ",
+          "back": "建設、建物。例：Der Bau dauert ein Jahr.（建設は1年かかる。）",
+          "kaisetsu": "doitsugow-kaisetsu-13.html#doitsugow0384"
+        },
+        {
+          "n": 2704,
+          "front": "die Baustelle",
+          "ipa": "ˈbaʊʃtɛlə",
+          "back": "工事現場。例：Die Baustelle ist laut.（工事現場はうるさい。）",
+          "kaisetsu": "doitsugow-kaisetsu-13.html#doitsugow0385"
+        },
+        {
+          "n": 2705,
+          "front": "der Bauernhof",
+          "ipa": "ˈbaʊɐnhoːf",
+          "back": "農場。例：Kinder besuchen den Bauernhof.（子どもたちは農場を訪れる。）",
+          "kaisetsu": "doitsugow-kaisetsu-13.html#doitsugow0386"
+        },
+        {
+          "n": 2706,
+          "front": "der Beamte",
+          "ipa": "bəˈʔamtə",
+          "back": "公務員。例：Er ist Beamter.（彼は公務員だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-13.html#doitsugow0387"
+        },
+        {
+          "n": 2707,
+          "front": "die Bedienungsanleitung",
+          "ipa": "bəˈdiːnʊŋsʔanlaɪtʊŋ",
+          "back": "取扱説明書。例：Lesen Sie die Bedienungsanleitung.（取扱説明書を読んでください。）",
+          "kaisetsu": "doitsugow-kaisetsu-13.html#doitsugow0388"
+        },
+        {
+          "n": 2708,
+          "front": "der Beginn",
+          "ipa": "bəˈɡɪn",
+          "back": "始まり、開始。例：Der Beginn des Kurses ist im April.（コース開始は4月だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-13.html#doitsugow0389"
+        },
+        {
+          "n": 2709,
+          "front": "die Begründung",
+          "ipa": "bəˈɡʁʏndʊŋ",
+          "back": "理由づけ、根拠。例：Die Begründung ist überzeugend.（理由づけは説得力がある。）",
+          "kaisetsu": "doitsugow-kaisetsu-13.html#doitsugow0390"
+        },
+        {
+          "n": 2710,
+          "front": "der Bekannte",
+          "ipa": "bəˈkantə",
+          "back": "知人。例：Ein Bekannter von mir wohnt hier.（私の知人がここに住む。）",
+          "kaisetsu": "doitsugow-kaisetsu-14.html#doitsugow0391"
+        },
+        {
+          "n": 2711,
+          "front": "das Benzin",
+          "ipa": "bɛnˈtsiːn",
+          "back": "ガソリン。例：Benzin ist teuer.（ガソリンは高い。）",
+          "kaisetsu": "doitsugow-kaisetsu-14.html#doitsugow0392"
+        },
+        {
+          "n": 2712,
+          "front": "die Beratung",
+          "ipa": "bəˈʁaːtʊŋ",
+          "back": "相談、助言。例：Die Beratung ist kostenlos.（相談は無料だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-14.html#doitsugow0393"
+        },
+        {
+          "n": 2713,
+          "front": "der Bescheid",
+          "ipa": "bəˈʃaɪt",
+          "back": "知らせ、通知、決定。例：Geben Sie mir bitte Bescheid.（私に知らせてください。）",
+          "kaisetsu": "doitsugow-kaisetsu-14.html#doitsugow0394"
+        },
+        {
+          "n": 2714,
+          "front": "die Beschreibung",
+          "ipa": "bəˈʃʁaɪbʊŋ",
+          "back": "記述、説明。例：Die Beschreibung ist genau.（記述は正確だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-14.html#doitsugow0395"
+        },
+        {
+          "n": 2715,
+          "front": "die Besserung",
+          "ipa": "ˈbɛsəʁʊŋ",
+          "back": "改善、回復。例：Gute Besserung!（お大事に！）",
+          "kaisetsu": "doitsugow-kaisetsu-14.html#doitsugow0396"
+        },
+        {
+          "n": 2716,
+          "front": "der Betrag",
+          "ipa": "bəˈtʁaːk",
+          "back": "金額、額。例：Der Betrag ist 100 Euro.（金額は100ユーロだ。）",
+          "kaisetsu": "doitsugow-kaisetsu-14.html#doitsugow0397"
+        },
+        {
+          "n": 2717,
+          "front": "der Betreuer",
+          "ipa": "bəˈtʁɔʏɐ",
+          "back": "世話係、担当者、指導者。例：Der Betreuer hilft den Kindern.（世話係は子どもたちを助ける。）",
+          "kaisetsu": "doitsugow-kaisetsu-14.html#doitsugow0398"
+        },
+        {
+          "n": 2718,
+          "front": "der Betriebsrat",
+          "ipa": "bəˈtʁiːpsʁaːt",
+          "back": "従業員代表委員会。例：Der Betriebsrat vertritt die Arbeiter.（従業員代表は労働者を代表する。）",
+          "kaisetsu": "doitsugow-kaisetsu-14.html#doitsugow0399"
+        },
+        {
+          "n": 2719,
+          "front": "die Bewegung",
+          "ipa": "bəˈveːɡʊŋ",
+          "back": "動き、運動。例：Bewegung ist gesund.（運動は健康に良い。）",
+          "kaisetsu": "doitsugow-kaisetsu-14.html#doitsugow0400"
+        },
+        {
+          "n": 2720,
+          "front": "der Beweis",
+          "ipa": "bəˈvaɪs",
+          "back": "証拠、証明。例：Es gibt keinen Beweis.（証拠はない。）",
+          "kaisetsu": "doitsugow-kaisetsu-14.html#doitsugow0401"
+        },
+        {
+          "n": 2721,
+          "front": "der Bildschirm",
+          "ipa": "ˈbɪltʃɪʁm",
+          "back": "画面、モニター。例：Der Bildschirm ist groß.（画面は大きい。）",
+          "kaisetsu": "doitsugow-kaisetsu-14.html#doitsugow0402"
+        },
+        {
+          "n": 2722,
+          "front": "die Birne",
+          "ipa": "ˈbɪʁnə",
+          "back": "梨、電球。例：Die Birne ist reif.（梨が熟している。）",
+          "kaisetsu": "doitsugow-kaisetsu-14.html#doitsugow0403"
+        },
+        {
+          "n": 2723,
+          "front": "die Bitte",
+          "ipa": "ˈbɪtə",
+          "back": "お願い、頼み。例：Ich habe eine Bitte.（お願いがあります。）",
+          "kaisetsu": "doitsugow-kaisetsu-14.html#doitsugow0404"
+        },
+        {
+          "n": 2724,
+          "front": "der Bleistift",
+          "ipa": "ˈblaɪʃtɪft",
+          "back": "鉛筆。例：Der Bleistift ist spitz.（鉛筆は尖っている。）",
+          "kaisetsu": "doitsugow-kaisetsu-14.html#doitsugow0405"
+        },
+        {
+          "n": 2725,
+          "front": "der Blick",
+          "ipa": "blɪk",
+          "back": "視線、眺め、一瞥。例：Der Blick aus dem Fenster ist schön.（窓からの眺めは美しい。）",
+          "kaisetsu": "doitsugow-kaisetsu-14.html#doitsugow0406"
+        },
+        {
+          "n": 2726,
+          "front": "der Blitz",
+          "ipa": "blɪts",
+          "back": "稲妻、閃光、フラッシュ。例：Ein Blitz erhellte den Himmel.（稲妻が空を照らした。）",
+          "kaisetsu": "doitsugow-kaisetsu-14.html#doitsugow0407"
+        },
+        {
+          "n": 2727,
+          "front": "die Bluse",
+          "ipa": "ˈbluːzə",
+          "back": "ブラウス。例：Sie trägt eine weiße Bluse.（彼女は白いブラウスを着ている。）",
+          "kaisetsu": "doitsugow-kaisetsu-14.html#doitsugow0408"
+        },
+        {
+          "n": 2728,
+          "front": "der Bogen",
+          "ipa": "ˈboːɡn",
+          "back": "弓、アーチ、用紙1枚。例：Schreiben Sie auf einen Bogen Papier.（紙1枚に書いてください。）",
+          "kaisetsu": "doitsugow-kaisetsu-14.html#doitsugow0409"
+        },
+        {
+          "n": 2729,
+          "front": "die Bohne",
+          "ipa": "ˈboːnə",
+          "back": "豆。例：Bohnen sind gesund.（豆は健康に良い。）",
+          "kaisetsu": "doitsugow-kaisetsu-14.html#doitsugow0410"
+        },
+        {
+          "n": 2730,
+          "front": "das Boot",
+          "ipa": "boːt",
+          "back": "ボート、小船。例：Das Boot fährt auf dem See.（ボートは湖を進む。）",
+          "kaisetsu": "doitsugow-kaisetsu-14.html#doitsugow0411"
+        },
+        {
+          "n": 2731,
+          "front": "die Botschaft",
+          "ipa": "ˈboːtʃaft",
+          "back": "大使館、メッセージ。例：Die Botschaft ist in Berlin.（大使館はベルリンにある。）",
+          "kaisetsu": "doitsugow-kaisetsu-14.html#doitsugow0412"
+        },
+        {
+          "n": 2732,
+          "front": "die Bremse",
+          "ipa": "ˈbʁɛmzə",
+          "back": "ブレーキ。例：Die Bremse funktioniert nicht.（ブレーキが効かない。）",
+          "kaisetsu": "doitsugow-kaisetsu-14.html#doitsugow0413"
+        },
+        {
+          "n": 2733,
+          "front": "der Briefkasten",
+          "ipa": "ˈbʁiːfkastn",
+          "back": "郵便受け、ポスト。例：Der Brief ist im Briefkasten.（手紙は郵便受けにある。）",
+          "kaisetsu": "doitsugow-kaisetsu-14.html#doitsugow0414"
+        },
+        {
+          "n": 2734,
+          "front": "die Briefmarke",
+          "ipa": "ˈbʁiːfmaʁkə",
+          "back": "切手。例：Die Briefmarke kostet einen Euro.（切手は1ユーロだ。）",
+          "kaisetsu": "doitsugow-kaisetsu-14.html#doitsugow0415"
+        },
+        {
+          "n": 2735,
+          "front": "der Briefträger",
+          "ipa": "ˈbʁiːftʁɛːɡɐ",
+          "back": "郵便配達員。例：Der Briefträger kommt morgens.（郵便配達員は朝来る。）",
+          "kaisetsu": "doitsugow-kaisetsu-14.html#doitsugow0416"
+        },
+        {
+          "n": 2736,
+          "front": "der Briefumschlag",
+          "ipa": "ˈbʁiːfʔʊmʃlaːk",
+          "back": "封筒。例：Der Briefumschlag ist weiß.（封筒は白い。）",
+          "kaisetsu": "doitsugow-kaisetsu-14.html#doitsugow0417"
+        },
+        {
+          "n": 2737,
+          "front": "die Brieftasche",
+          "ipa": "ˈbʁiːftaʃə",
+          "back": "財布。例：Meine Brieftasche ist weg.（財布がない。）",
+          "kaisetsu": "doitsugow-kaisetsu-14.html#doitsugow0418"
+        },
+        {
+          "n": 2738,
+          "front": "die Broschüre",
+          "ipa": "bʁɔˈʃyːʁə",
+          "back": "パンフレット、小冊子。例：Die Broschüre informiert über den Kurs.（パンフレットはコースについて知らせる。）",
+          "kaisetsu": "doitsugow-kaisetsu-14.html#doitsugow0419"
+        },
+        {
+          "n": 2739,
+          "front": "das Brötchen",
+          "ipa": "ˈbʁøːtçən",
+          "back": "小型パン、ロールパン。例：Ich esse ein Brötchen.（ロールパンを食べる。）",
+          "kaisetsu": "doitsugow-kaisetsu-14.html#doitsugow0420"
+        },
+        {
+          "n": 2740,
+          "front": "die Brust",
+          "ipa": "bʁʊst",
+          "back": "胸。例：Er hat Schmerzen in der Brust.（彼は胸に痛みがある。）",
+          "kaisetsu": "doitsugow-kaisetsu-15.html#doitsugow0421"
+        },
+        {
+          "n": 2741,
+          "front": "die Buchhandlung",
+          "ipa": "ˈbuːxhandlʊŋ",
+          "back": "書店。例：Die Buchhandlung ist am Markt.（書店は市場にある。）",
+          "kaisetsu": "doitsugow-kaisetsu-15.html#doitsugow0422"
+        },
+        {
+          "n": 2742,
+          "front": "der Buchstabe",
+          "ipa": "ˈbuːxʃtaːbə",
+          "back": "文字、アルファベットの字。例：Der Buchstabe A ist der erste.（Aは最初の文字だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-15.html#doitsugow0423"
+        },
+        {
+          "n": 2743,
+          "front": "die Büchse",
+          "ipa": "ˈbʏksə",
+          "back": "缶、筒。例：Die Büchse ist leer.（缶は空だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-15.html#doitsugow0424"
+        },
+        {
+          "n": 2744,
+          "front": "das Buffet",
+          "ipa": "bʏˈfeː",
+          "back": "ビュッフェ、食器棚。例：Das Buffet beginnt um sieben.（ビュッフェは7時に始まる。）",
+          "kaisetsu": "doitsugow-kaisetsu-15.html#doitsugow0425"
+        },
+        {
+          "n": 2745,
+          "front": "die Bühne",
+          "ipa": "ˈbyːnə",
+          "back": "舞台。例：Die Schauspieler stehen auf der Bühne.（俳優たちは舞台に立つ。）",
+          "kaisetsu": "doitsugow-kaisetsu-15.html#doitsugow0426"
+        },
+        {
+          "n": 2746,
+          "front": "die Burg",
+          "ipa": "bʊʁk",
+          "back": "城、城塞。例：Die Burg ist alt.（その城は古い。）",
+          "kaisetsu": "doitsugow-kaisetsu-15.html#doitsugow0427"
+        },
+        {
+          "n": 2747,
+          "front": "das Büro",
+          "ipa": "byˈʁoː",
+          "back": "事務所、オフィス。例：Sie arbeitet im Büro.（彼女はオフィスで働く。）",
+          "kaisetsu": "doitsugow-kaisetsu-15.html#doitsugow0428"
+        },
+        {
+          "n": 2748,
+          "front": "die Bürste",
+          "ipa": "ˈbʏʁstə",
+          "back": "ブラシ。例：Die Bürste liegt im Bad.（ブラシは浴室にある。）",
+          "kaisetsu": "doitsugow-kaisetsu-15.html#doitsugow0429"
+        },
+        {
+          "n": 2749,
+          "front": "die Cafeteria",
+          "ipa": "kafeteˈʁiːa",
+          "back": "カフェテリア、食堂。例：Die Cafeteria ist in der Schule.（食堂は学校にある。）",
+          "kaisetsu": "doitsugow-kaisetsu-15.html#doitsugow0430"
+        },
+        {
+          "n": 2750,
+          "front": "die Couch",
+          "ipa": "kaʊtʃ",
+          "back": "ソファ。例：Er sitzt auf der Couch.（彼はソファに座る。）",
+          "kaisetsu": "doitsugow-kaisetsu-15.html#doitsugow0431"
+        },
+        {
+          "n": 2751,
+          "front": "die Creme",
+          "ipa": "kʁeːm",
+          "back": "クリーム。例：Die Creme ist für die Haut.（クリームは肌用だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-15.html#doitsugow0432"
+        },
+        {
+          "n": 2752,
+          "front": "das Dach",
+          "ipa": "dax",
+          "back": "屋根。例：Das Dach ist rot.（屋根は赤い。）",
+          "kaisetsu": "doitsugow-kaisetsu-15.html#doitsugow0433"
+        },
+        {
+          "n": 2753,
+          "front": "die Dame",
+          "ipa": "ˈdaːmə",
+          "back": "婦人、女性（丁寧）。例：Die Dame wartet am Eingang.（婦人は入口で待っている。）",
+          "kaisetsu": "doitsugow-kaisetsu-15.html#doitsugow0434"
+        },
+        {
+          "n": 2754,
+          "front": "die Darstellung",
+          "ipa": "ˈdaːɐʃtɛlʊŋ",
+          "back": "描写、表現、図示。例：Die Darstellung ist klar.（描写は明確だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-15.html#doitsugow0435"
+        },
+        {
+          "n": 2755,
+          "front": "die Datei",
+          "ipa": "daˈtaɪ",
+          "back": "ファイル（コンピューター）。例：Die Datei ist zu groß.（ファイルが大きすぎる。）",
+          "kaisetsu": "doitsugow-kaisetsu-15.html#doitsugow0436"
+        },
+        {
+          "n": 2756,
+          "front": "das Datum",
+          "ipa": "ˈdaːtʊm",
+          "back": "日付。例：Welches Datum ist heute?（今日は何日ですか。）",
+          "kaisetsu": "doitsugow-kaisetsu-15.html#doitsugow0437"
+        },
+        {
+          "n": 2757,
+          "front": "die Daten",
+          "ipa": "ˈdaːtn",
+          "back": "データ。例：Die Daten zeigen einen Anstieg.（データは上昇を示す。）",
+          "kaisetsu": "doitsugow-kaisetsu-15.html#doitsugow0438"
+        },
+        {
+          "n": 2758,
+          "front": "die Dauer",
+          "ipa": "ˈdaʊɐ",
+          "back": "期間、持続時間。例：Die Dauer des Kurses ist drei Monate.（コース期間は3か月だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-15.html#doitsugow0439"
+        },
+        {
+          "n": 2759,
+          "front": "das Denkmal",
+          "ipa": "ˈdɛŋkmaːl",
+          "back": "記念碑、史跡。例：Das Denkmal steht im Park.（記念碑は公園にある。）",
+          "kaisetsu": "doitsugow-kaisetsu-15.html#doitsugow0440"
+        },
+        {
+          "n": 2760,
+          "front": "das Detail",
+          "ipa": "deˈtaɪ",
+          "back": "詳細、細部。例：Jedes Detail ist wichtig.（あらゆる細部が重要だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-15.html#doitsugow0441"
+        },
+        {
+          "n": 2761,
+          "front": "die Diät",
+          "ipa": "diˈɛːt",
+          "back": "ダイエット、食事療法。例：Sie macht eine Diät.（彼女はダイエットをしている。）",
+          "kaisetsu": "doitsugow-kaisetsu-15.html#doitsugow0442"
+        },
+        {
+          "n": 2762,
+          "front": "der Dialekt",
+          "ipa": "diaˈlɛkt",
+          "back": "方言。例：Er spricht einen Dialekt.（彼は方言を話す。）",
+          "kaisetsu": "doitsugow-kaisetsu-15.html#doitsugow0443"
+        },
+        {
+          "n": 2763,
+          "front": "der Dialog",
+          "ipa": "diaˈloːk",
+          "back": "対話、会話。例：Der Dialog ist kurz.（対話は短い。）",
+          "kaisetsu": "doitsugow-kaisetsu-15.html#doitsugow0444"
+        },
+        {
+          "n": 2764,
+          "front": "der Dieb",
+          "ipa": "diːp",
+          "back": "泥棒。例：Der Dieb wurde gefasst.（泥棒は捕まった。）",
+          "kaisetsu": "doitsugow-kaisetsu-15.html#doitsugow0445"
+        },
+        {
+          "n": 2765,
+          "front": "der Dienst",
+          "ipa": "diːnst",
+          "back": "勤務、サービス、当番。例：Er hat heute Dienst.（彼は今日勤務だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-15.html#doitsugow0446"
+        },
+        {
+          "n": 2766,
+          "front": "das Ding",
+          "ipa": "dɪŋ",
+          "back": "物、事柄。例：Was ist das für ein Ding?（それは何ですか。）",
+          "kaisetsu": "doitsugow-kaisetsu-15.html#doitsugow0447"
+        },
+        {
+          "n": 2767,
+          "front": "das Diplom",
+          "ipa": "diˈploːm",
+          "back": "卒業証書、学位記。例：Sie hat ein Diplom in Biologie.（彼女は生物学の学位を持つ。）",
+          "kaisetsu": "doitsugow-kaisetsu-15.html#doitsugow0448"
+        },
+        {
+          "n": 2768,
+          "front": "der Direktor",
+          "ipa": "diˈʁɛktoːɐ",
+          "back": "校長、所長、取締役。例：Der Direktor spricht mit den Eltern.（校長は保護者と話す。）",
+          "kaisetsu": "doitsugow-kaisetsu-15.html#doitsugow0449"
+        },
+        {
+          "n": 2769,
+          "front": "die Diskothek",
+          "ipa": "dɪskoˈteːk",
+          "back": "ディスコ。例：Die Diskothek ist laut.（ディスコはうるさい。）",
+          "kaisetsu": "doitsugow-kaisetsu-15.html#doitsugow0450"
+        },
+        {
+          "n": 2770,
+          "front": "der Doktor",
+          "ipa": "ˈdɔktoːɐ",
+          "back": "博士、医師（呼称）。例：Der Doktor untersucht den Patienten.（医師は患者を診察する。）",
+          "kaisetsu": "doitsugow-kaisetsu-16.html#doitsugow0451"
+        },
+        {
+          "n": 2771,
+          "front": "das Dokument",
+          "ipa": "dokuˈmɛnt",
+          "back": "書類、文書。例：Das Dokument ist wichtig.（その書類は重要だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-16.html#doitsugow0452"
+        },
+        {
+          "n": 2772,
+          "front": "der Donner",
+          "ipa": "ˈdɔnɐ",
+          "back": "雷鳴。例：Der Donner war laut.（雷鳴は大きかった。）",
+          "kaisetsu": "doitsugow-kaisetsu-16.html#doitsugow0453"
+        },
+        {
+          "n": 2773,
+          "front": "die Dose",
+          "ipa": "ˈdoːzə",
+          "back": "缶、小箱。例：Die Dose enthält Tee.（缶にはお茶が入っている。）",
+          "kaisetsu": "doitsugow-kaisetsu-16.html#doitsugow0454"
+        },
+        {
+          "n": 2774,
+          "front": "der Dreck",
+          "ipa": "dʁɛk",
+          "back": "汚れ、ごみ。例：Hier liegt viel Dreck.（ここに汚れがたくさんある。）",
+          "kaisetsu": "doitsugow-kaisetsu-16.html#doitsugow0455"
+        },
+        {
+          "n": 2775,
+          "front": "die Droge",
+          "ipa": "ˈdʁoːɡə",
+          "back": "薬物、麻薬。例：Drogen sind gefährlich.（薬物は危険だ。）",
+          "kaisetsu": "doitsugow-kaisetsu-16.html#doitsugow0456"
+        },
+        {
+          "n": 2776,
+          "front": "die Drogerie",
+          "ipa": "dʁoɡəˈʁiː",
+          "back": "ドラッグストア（日用品店）。例：Die Drogerie verkauft Seife.（ドラッグストアは石鹸を売る。）",
+          "kaisetsu": "doitsugow-kaisetsu-16.html#doitsugow0457"
+        },
+        {
+          "n": 2777,
+          "front": "der Drucker",
+          "ipa": "ˈdʁʊkɐ",
+          "back": "プリンター。例：Der Drucker ist kaputt.（プリンターが壊れている。）",
+          "kaisetsu": "doitsugow-kaisetsu-16.html#doitsugow0458"
+        },
+        {
+          "n": 2778,
+          "front": "der Durst",
+          "ipa": "dʊʁst",
+          "back": "喉の渇き。例：Ich habe Durst.（喉が渇いた。）",
+          "kaisetsu": "doitsugow-kaisetsu-16.html#doitsugow0459"
+        },
+        {
+          "n": 2779,
+          "front": "die Dusche",
+          "ipa": "ˈduːʃə",
+          "back": "シャワー。例：Die Dusche ist im Bad.（シャワーは浴室にある。）",
+          "kaisetsu": "doitsugow-kaisetsu-16.html#doitsugow0460"
         }
       ]
     },
@@ -197675,6 +200895,6677 @@ window.JUKEN_WORDBOOK_DATA = {
           "ipa": "ʃɔ.kɑ̃",
           "back": "衝撃的な。例：C'est choquant, non ?（衝撃的だよね？）",
           "kaisetsu": "furansugoz-kaisetsu-11.html#furansugoz0307"
+        },
+        {
+          "n": 2406,
+          "front": "à la place",
+          "ipa": "a la plas",
+          "back": "代わりに、〜の代わりに。例：Je prendrai le train à la place du bus.（バスの代わりに電車に乗ります。）",
+          "kaisetsu": "furansugow-kaisetsu-01.html#furansugow0001"
+        },
+        {
+          "n": 2407,
+          "front": "auxquels",
+          "ipa": "o.kɛl",
+          "back": "それらに・彼らに（関係代名詞）。例：Ce sont les amis auxquels je téléphone souvent.（彼らは私がよく電話する友人たちです。）",
+          "kaisetsu": "furansugow-kaisetsu-01.html#furansugow0002"
+        },
+        {
+          "n": 2408,
+          "front": "bizarre",
+          "ipa": "bi.zaʁ",
+          "back": "奇妙な、変な。例：Ce bruit bizarre vient de la cuisine.（この奇妙な音は台所から聞こえる。）",
+          "kaisetsu": "furansugow-kaisetsu-01.html#furansugow0003"
+        },
+        {
+          "n": 2409,
+          "front": "la blessure",
+          "ipa": "blɛ.syʁ",
+          "back": "けが、傷。例：Sa blessure au genou guérit lentement.（彼の膝のけがはゆっくり治っている。）",
+          "kaisetsu": "furansugow-kaisetsu-01.html#furansugow0004"
+        },
+        {
+          "n": 2410,
+          "front": "le bloc",
+          "ipa": "blɔk",
+          "back": "塊、ブロック、棟。例：Ce bloc de pierre est très lourd.（この石の塊はとても重い。）",
+          "kaisetsu": "furansugow-kaisetsu-01.html#furansugow0005"
+        },
+        {
+          "n": 2411,
+          "front": "chrétien",
+          "ipa": "kʁe.tjɛ̃",
+          "back": "キリスト教の、キリスト教徒。例：Cette fête chrétienne a lieu en décembre.（このキリスト教の祝日は12月にある。）",
+          "kaisetsu": "furansugow-kaisetsu-01.html#furansugow0006"
+        },
+        {
+          "n": 2412,
+          "front": "la cible",
+          "ipa": "sibl",
+          "back": "標的、目標。例：Le projet vise une cible précise.（その計画は明確な目標を狙っている。）",
+          "kaisetsu": "furansugow-kaisetsu-01.html#furansugow0007"
+        },
+        {
+          "n": 2413,
+          "front": "le ciment",
+          "ipa": "si.mɑ̃",
+          "back": "セメント。例：Le ciment du mur est encore frais.（壁のセメントはまだ乾いていない。）",
+          "kaisetsu": "furansugow-kaisetsu-01.html#furansugow0008"
+        },
+        {
+          "n": 2414,
+          "front": "les ciseaux",
+          "ipa": "si.zo",
+          "back": "はさみ。例：Les ciseaux sont dans le tiroir.（はさみは引き出しの中にある。）",
+          "kaisetsu": "furansugow-kaisetsu-01.html#furansugow0009"
+        },
+        {
+          "n": 2415,
+          "front": "la cité",
+          "ipa": "si.te",
+          "back": "都市、市街地、団地。例：Cette cité ancienne attire les touristes.（この古い都市は観光客を惹きつける。）",
+          "kaisetsu": "furansugow-kaisetsu-01.html#furansugow0010"
+        },
+        {
+          "n": 2416,
+          "front": "civil",
+          "ipa": "si.vil",
+          "back": "市民の、民事の、民間の。例：La vie civile reprend après la guerre.（戦争の後、市民生活が戻る。）",
+          "kaisetsu": "furansugow-kaisetsu-01.html#furansugow0011"
+        },
+        {
+          "n": 2417,
+          "front": "clairement",
+          "ipa": "klɛʁ.mɑ̃",
+          "back": "はっきりと、明らかに。例：Expliquez clairement votre idée.（あなたの考えをはっきり説明してください。）",
+          "kaisetsu": "furansugow-kaisetsu-01.html#furansugow0012"
+        },
+        {
+          "n": 2418,
+          "front": "la clinique",
+          "ipa": "kli.nik",
+          "back": "診療所、クリニック。例：La clinique ouvre à huit heures.（その診療所は8時に開く。）",
+          "kaisetsu": "furansugow-kaisetsu-01.html#furansugow0013"
+        },
+        {
+          "n": 2419,
+          "front": "la cloche",
+          "ipa": "klɔʃ",
+          "back": "鐘、ベル。例：La cloche de l'école sonne à midi.（学校の鐘は正午に鳴る。）",
+          "kaisetsu": "furansugow-kaisetsu-01.html#furansugow0014"
+        },
+        {
+          "n": 2420,
+          "front": "le clou",
+          "ipa": "klu",
+          "back": "釘。例：Il enfonce un clou dans le bois.（彼は木に釘を打ち込む。）",
+          "kaisetsu": "furansugow-kaisetsu-01.html#furansugow0015"
+        },
+        {
+          "n": 2421,
+          "front": "le coéquipier",
+          "ipa": "ko.e.ki.pje",
+          "back": "チームメート。例：Mon coéquipier m'a aidé pendant le match.（チームメートが試合中に助けてくれた。）",
+          "kaisetsu": "furansugow-kaisetsu-01.html#furansugow0016"
+        },
+        {
+          "n": 2422,
+          "front": "cogner",
+          "ipa": "kɔ.ɲe",
+          "back": "ぶつける、たたく。例：Attention, tu vas cogner la table.（気をつけて、テーブルにぶつかるよ。）",
+          "kaisetsu": "furansugow-kaisetsu-01.html#furansugow0017"
+        },
+        {
+          "n": 2423,
+          "front": "coincer",
+          "ipa": "kwɛ̃.se",
+          "back": "挟む、動けなくする。例：La clé est coincée dans la serrure.（鍵が錠に挟まって動かない。）",
+          "kaisetsu": "furansugow-kaisetsu-01.html#furansugow0018"
+        },
+        {
+          "n": 2424,
+          "front": "la coïncidence",
+          "ipa": "ko.ɛ̃.si.dɑ̃s",
+          "back": "偶然の一致。例：Quelle coïncidence de te rencontrer ici !（ここで君に会うとは何という偶然だろう。）",
+          "kaisetsu": "furansugow-kaisetsu-01.html#furansugow0019"
+        },
+        {
+          "n": 2425,
+          "front": "collant",
+          "ipa": "kɔ.lɑ̃",
+          "back": "粘着性のある、ぴったりした。例：Ce riz collant est difficile à servir.（この粘り気のあるご飯はよそいにくい。）",
+          "kaisetsu": "furansugow-kaisetsu-01.html#furansugow0020"
+        },
+        {
+          "n": 2426,
+          "front": "collectionner",
+          "ipa": "kɔ.lɛk.sjɔ.ne",
+          "back": "収集する。例：Elle collectionne les cartes postales anciennes.（彼女は古い絵はがきを集めている。）",
+          "kaisetsu": "furansugow-kaisetsu-01.html#furansugow0021"
+        },
+        {
+          "n": 2427,
+          "front": "le colocataire",
+          "ipa": "kɔ.lɔ.ka.tɛʁ",
+          "back": "同居人、ルームメート。例：Mon colocataire cuisine le dimanche.（同居人は日曜日に料理をする。）",
+          "kaisetsu": "furansugow-kaisetsu-01.html#furansugow0022"
+        },
+        {
+          "n": 2428,
+          "front": "la combinaison",
+          "ipa": "kɔ̃.bi.nɛ.zɔ̃",
+          "back": "組み合わせ、つなぎ服。例：Cette combinaison de couleurs est harmonieuse.（この色の組み合わせは調和している。）",
+          "kaisetsu": "furansugow-kaisetsu-01.html#furansugow0023"
+        },
+        {
+          "n": 2429,
+          "front": "combiner",
+          "ipa": "kɔ̃.bi.ne",
+          "back": "組み合わせる。例：On peut combiner travail et études.（仕事と勉強を両立できる。）",
+          "kaisetsu": "furansugow-kaisetsu-01.html#furansugow0024"
+        },
+        {
+          "n": 2430,
+          "front": "la commande",
+          "ipa": "kɔ.mɑ̃d",
+          "back": "注文、命令、操作。例：Votre commande arrivera demain.（ご注文は明日届きます。）",
+          "kaisetsu": "furansugow-kaisetsu-01.html#furansugow0025"
+        },
+        {
+          "n": 2431,
+          "front": "le commencement",
+          "ipa": "kɔ.mɑ̃s.mɑ̃",
+          "back": "始まり、開始。例：Le commencement du film est lent.（映画の始まりはゆっくりしている。）",
+          "kaisetsu": "furansugow-kaisetsu-01.html#furansugow0026"
+        },
+        {
+          "n": 2432,
+          "front": "le commissariat",
+          "ipa": "kɔ.mi.sa.ʁja",
+          "back": "警察署。例：Le commissariat se trouve près de la gare.（警察署は駅の近くにある。）",
+          "kaisetsu": "furansugow-kaisetsu-01.html#furansugow0027"
+        },
+        {
+          "n": 2433,
+          "front": "communiste",
+          "ipa": "kɔ.my.nist",
+          "back": "共産主義の、共産主義者。例：Ce parti communiste présente un candidat.（この共産党は候補者を立てている。）",
+          "kaisetsu": "furansugow-kaisetsu-01.html#furansugow0028"
+        },
+        {
+          "n": 2434,
+          "front": "la compagnie",
+          "ipa": "kɔ̃.pa.ɲi",
+          "back": "会社、仲間、一緒にいること。例：Cette compagnie aérienne dessert le Japon.（この航空会社は日本へ就航している。）",
+          "kaisetsu": "furansugow-kaisetsu-01.html#furansugow0029"
+        },
+        {
+          "n": 2435,
+          "front": "la comparaison",
+          "ipa": "kɔ̃.pa.ʁɛ.zɔ̃",
+          "back": "比較。例：La comparaison des prix prend du temps.（価格の比較には時間がかかる。）",
+          "kaisetsu": "furansugow-kaisetsu-01.html#furansugow0030"
+        },
+        {
+          "n": 2436,
+          "front": "comparatif",
+          "ipa": "kɔ̃.pa.ʁa.tif",
+          "back": "比較の、比較級。例：La forme comparative est plus simple ici.（ここでは比較級の形のほうが簡単だ。）",
+          "kaisetsu": "furansugow-kaisetsu-02.html#furansugow0031"
+        },
+        {
+          "n": 2437,
+          "front": "la compassion",
+          "ipa": "kɔ̃.pa.sjɔ̃",
+          "back": "同情、思いやり。例：Elle écoute les malades avec compassion.（彼女は患者の話を思いやりを持って聞く。）",
+          "kaisetsu": "furansugow-kaisetsu-02.html#furansugow0032"
+        },
+        {
+          "n": 2438,
+          "front": "la compétence",
+          "ipa": "kɔ̃.pe.tɑ̃s",
+          "back": "能力、権限。例：Cette compétence est utile au travail.（この能力は仕事に役立つ。）",
+          "kaisetsu": "furansugow-kaisetsu-02.html#furansugow0033"
+        },
+        {
+          "n": 2439,
+          "front": "complètement",
+          "ipa": "kɔ̃.plɛt.mɑ̃",
+          "back": "完全に、すっかり。例：Je suis complètement d'accord avec toi.（君に完全に賛成だ。）",
+          "kaisetsu": "furansugow-kaisetsu-02.html#furansugow0034"
+        },
+        {
+          "n": 2440,
+          "front": "compliqué",
+          "ipa": "kɔ̃.pli.ke",
+          "back": "複雑な、ややこしい。例：Ce problème compliqué demande du temps.（この複雑な問題には時間がかかる。）",
+          "kaisetsu": "furansugow-kaisetsu-02.html#furansugow0035"
+        },
+        {
+          "n": 2441,
+          "front": "le comportement",
+          "ipa": "kɔ̃.pɔʁ.tə.mɑ̃",
+          "back": "行動、振る舞い。例：Son comportement en classe a changé.（授業での彼の行動が変わった。）",
+          "kaisetsu": "furansugow-kaisetsu-02.html#furansugow0036"
+        },
+        {
+          "n": 2442,
+          "front": "le compteur",
+          "ipa": "kɔ̃.tœʁ",
+          "back": "メーター、カウンター。例：Le compteur indique cent kilomètres.（メーターは100キロを示している。）",
+          "kaisetsu": "furansugow-kaisetsu-02.html#furansugow0037"
+        },
+        {
+          "n": 2443,
+          "front": "le comptoir",
+          "ipa": "kɔ̃.twaʁ",
+          "back": "カウンター、受付。例：Demandez au comptoir de l'hôtel.（ホテルの受付で聞いてください。）",
+          "kaisetsu": "furansugow-kaisetsu-02.html#furansugow0038"
+        },
+        {
+          "n": 2444,
+          "front": "concernant",
+          "ipa": "kɔ̃.sɛʁ.nɑ̃",
+          "back": "〜に関して。例：Voici un article concernant la santé.（健康に関する記事がこちらです。）",
+          "kaisetsu": "furansugow-kaisetsu-02.html#furansugow0039"
+        },
+        {
+          "n": 2445,
+          "front": "concerné",
+          "ipa": "kɔ̃.sɛʁ.ne",
+          "back": "関係のある、当事者の。例：Les élèves concernés recevront un message.（関係する生徒は連絡を受けます。）",
+          "kaisetsu": "furansugow-kaisetsu-02.html#furansugow0040"
+        },
+        {
+          "n": 2446,
+          "front": "concerner",
+          "ipa": "kɔ̃.sɛʁ.ne",
+          "back": "関係する、関わる。例：Cette règle concerne tous les élèves.（この規則は全生徒に関係する。）",
+          "kaisetsu": "furansugow-kaisetsu-02.html#furansugow0041"
+        },
+        {
+          "n": 2447,
+          "front": "la conclusion",
+          "ipa": "kɔ̃.kly.zjɔ̃",
+          "back": "結論、締めくくり。例：La conclusion du rapport est claire.（報告書の結論は明確だ。）",
+          "kaisetsu": "furansugow-kaisetsu-02.html#furansugow0042"
+        },
+        {
+          "n": 2448,
+          "front": "le concours",
+          "ipa": "kɔ̃.kuʁ",
+          "back": "競争、試験、コンクール。例：Elle prépare un concours d'entrée.（彼女は入学試験の準備をしている。）",
+          "kaisetsu": "furansugow-kaisetsu-02.html#furansugow0043"
+        },
+        {
+          "n": 2449,
+          "front": "la condition",
+          "ipa": "kɔ̃.di.sjɔ̃",
+          "back": "条件、状態。例：La condition principale est le prix.（主な条件は価格だ。）",
+          "kaisetsu": "furansugow-kaisetsu-02.html#furansugow0044"
+        },
+        {
+          "n": 2450,
+          "front": "la confiance",
+          "ipa": "kɔ̃.fjɑ̃s",
+          "back": "信頼、自信。例：J'ai confiance en mon professeur.（先生を信頼している。）",
+          "kaisetsu": "furansugow-kaisetsu-02.html#furansugow0045"
+        },
+        {
+          "n": 2451,
+          "front": "confus",
+          "ipa": "kɔ̃.fy",
+          "back": "混乱した、はっきりしない。例：Son explication reste confuse.（彼の説明ははっきりしないままだ。）",
+          "kaisetsu": "furansugow-kaisetsu-02.html#furansugow0046"
+        },
+        {
+          "n": 2452,
+          "front": "la confusion",
+          "ipa": "kɔ̃.fy.zjɔ̃",
+          "back": "混乱、取り違え。例：La confusion vient des deux noms semblables.（混乱は似た二つの名前から来ている。）",
+          "kaisetsu": "furansugow-kaisetsu-02.html#furansugow0047"
+        },
+        {
+          "n": 2453,
+          "front": "la connexion",
+          "ipa": "kɔ̃.nɛk.sjɔ̃",
+          "back": "接続、つながり。例：La connexion internet est lente ce soir.（今夜はインターネット接続が遅い。）",
+          "kaisetsu": "furansugow-kaisetsu-02.html#furansugow0048"
+        },
+        {
+          "n": 2454,
+          "front": "le conseil",
+          "ipa": "kɔ̃.sɛj",
+          "back": "助言、評議会。例：Suis le conseil de ton médecin.（医師の助言に従いなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-02.html#furansugow0049"
+        },
+        {
+          "n": 2455,
+          "front": "consoler",
+          "ipa": "kɔ̃.sɔ.le",
+          "back": "慰める。例：Elle console son petit frère.（彼女は弟を慰める。）",
+          "kaisetsu": "furansugow-kaisetsu-02.html#furansugow0050"
+        },
+        {
+          "n": 2456,
+          "front": "constante",
+          "ipa": "kɔ̃s.tɑ̃t",
+          "back": "一定の、絶え間ない。例：La température reste constante.（気温は一定のままだ。）",
+          "kaisetsu": "furansugow-kaisetsu-02.html#furansugow0051"
+        },
+        {
+          "n": 2457,
+          "front": "contacter",
+          "ipa": "kɔ̃.tak.te",
+          "back": "連絡を取る。例：Contactez le bureau par courriel.（メールで事務所に連絡してください。）",
+          "kaisetsu": "furansugow-kaisetsu-02.html#furansugow0052"
+        },
+        {
+          "n": 2458,
+          "front": "le continent",
+          "ipa": "kɔ̃.ti.nɑ̃",
+          "back": "大陸。例：Ce continent compte de nombreux pays.（この大陸には多くの国がある。）",
+          "kaisetsu": "furansugow-kaisetsu-02.html#furansugow0053"
+        },
+        {
+          "n": 2459,
+          "front": "continuellement",
+          "ipa": "kɔ̃.ti.ny.ɛl.mɑ̃",
+          "back": "絶えず、しょっちゅう。例：Il parle continuellement pendant le cours.（彼は授業中ずっと話している。）",
+          "kaisetsu": "furansugow-kaisetsu-02.html#furansugow0054"
+        },
+        {
+          "n": 2460,
+          "front": "contractuel",
+          "ipa": "kɔ̃.tʁak.ty.ɛl",
+          "back": "契約上の。例：Cette obligation contractuelle dure un an.（この契約上の義務は1年続く。）",
+          "kaisetsu": "furansugow-kaisetsu-02.html#furansugow0055"
+        },
+        {
+          "n": 2461,
+          "front": "convaincu",
+          "ipa": "kɔ̃.vɛ̃.ky",
+          "back": "確信した、納得した。例：Je suis convaincu de son honnêteté.（彼の誠実さを確信している。）",
+          "kaisetsu": "furansugow-kaisetsu-02.html#furansugow0056"
+        },
+        {
+          "n": 2462,
+          "front": "cool",
+          "ipa": "kul",
+          "back": "かっこいい、落ち着いた。例：Ce café est cool et calme.（このカフェはおしゃれで落ち着いている。）",
+          "kaisetsu": "furansugow-kaisetsu-02.html#furansugow0057"
+        },
+        {
+          "n": 2463,
+          "front": "la coquille",
+          "ipa": "kɔ.kij",
+          "back": "貝殻、殻、誤植。例：La coquille est sur le sable.（貝殻が砂の上にある。）",
+          "kaisetsu": "furansugow-kaisetsu-02.html#furansugow0058"
+        },
+        {
+          "n": 2464,
+          "front": "le corbeau",
+          "ipa": "kɔʁ.bo",
+          "back": "カラス。例：Un corbeau se pose sur le toit.（カラスが屋根に止まる。）",
+          "kaisetsu": "furansugow-kaisetsu-02.html#furansugow0059"
+        },
+        {
+          "n": 2465,
+          "front": "correctement",
+          "ipa": "kɔ.ʁɛk.tə.mɑ̃",
+          "back": "正しく、きちんと。例：Répondez correctement à la question.（質問に正しく答えてください。）",
+          "kaisetsu": "furansugow-kaisetsu-02.html#furansugow0060"
+        },
+        {
+          "n": 2466,
+          "front": "coupable",
+          "ipa": "ku.pabl",
+          "back": "有罪の、責任のある。例：Il se sent coupable de son erreur.（彼は自分の誤りに責任を感じている。）",
+          "kaisetsu": "furansugow-kaisetsu-03.html#furansugow0061"
+        },
+        {
+          "n": 2467,
+          "front": "la coupure",
+          "ipa": "ku.pyʁ",
+          "back": "切り傷、切断、停電。例：Une coupure de courant a arrêté le train.（停電で電車が止まった。）",
+          "kaisetsu": "furansugow-kaisetsu-03.html#furansugow0062"
+        },
+        {
+          "n": 2468,
+          "front": "le coureur",
+          "ipa": "ku.ʁœʁ",
+          "back": "走者、ランナー。例：Le coureur arrive en tête.（そのランナーは先頭で到着する。）",
+          "kaisetsu": "furansugow-kaisetsu-03.html#furansugow0063"
+        },
+        {
+          "n": 2469,
+          "front": "craquer",
+          "ipa": "kʁa.ke",
+          "back": "ひびが入る、音を立てる、我慢できなくなる。例：Le bois craque sous nos pas.（足の下で木がきしむ。）",
+          "kaisetsu": "furansugow-kaisetsu-03.html#furansugow0064"
+        },
+        {
+          "n": 2470,
+          "front": "la création",
+          "ipa": "kʁe.a.sjɔ̃",
+          "back": "創造、創作、設立。例：La création de cette école date de 1900.（この学校の設立は1900年だ。）",
+          "kaisetsu": "furansugow-kaisetsu-03.html#furansugow0065"
+        },
+        {
+          "n": 2471,
+          "front": "la créativité",
+          "ipa": "kʁe.a.ti.vi.te",
+          "back": "創造性。例：Ce jeu développe la créativité des enfants.（この遊びは子どもの創造性を伸ばす。）",
+          "kaisetsu": "furansugow-kaisetsu-03.html#furansugow0066"
+        },
+        {
+          "n": 2472,
+          "front": "la créature",
+          "ipa": "kʁe.a.tyʁ",
+          "back": "生き物、創造物。例：Cette petite créature vit dans la forêt.（この小さな生き物は森に住む。）",
+          "kaisetsu": "furansugow-kaisetsu-03.html#furansugow0067"
+        },
+        {
+          "n": 2473,
+          "front": "la crèche",
+          "ipa": "kʁèʃ",
+          "back": "保育園、託児所。例：La crèche accueille les bébés du quartier.（保育園は地域の赤ちゃんを受け入れている。）",
+          "kaisetsu": "furansugow-kaisetsu-03.html#furansugow0068"
+        },
+        {
+          "n": 2474,
+          "front": "creux",
+          "ipa": "kʁø",
+          "back": "中空の、へこんだ。例：Ce tronc creux abrite des oiseaux.（この中空の幹に鳥が住む。）",
+          "kaisetsu": "furansugow-kaisetsu-03.html#furansugow0069"
+        },
+        {
+          "n": 2475,
+          "front": "criminel",
+          "ipa": "kʁi.mi.nɛl",
+          "back": "犯罪の、犯罪者。例：La police cherche le criminel.（警察は犯罪者を探している。）",
+          "kaisetsu": "furansugow-kaisetsu-03.html#furansugow0070"
+        },
+        {
+          "n": 2476,
+          "front": "le crochet",
+          "ipa": "kʁɔ.ʃɛ",
+          "back": "フック、かぎ針編み。例：Suspends ton manteau au crochet.（コートをフックに掛けて。）",
+          "kaisetsu": "furansugow-kaisetsu-03.html#furansugow0071"
+        },
+        {
+          "n": 2477,
+          "front": "la croisière",
+          "ipa": "kʁwa.zjɛʁ",
+          "back": "クルーズ、船旅。例：La croisière dure une semaine.（船旅は1週間続く。）",
+          "kaisetsu": "furansugow-kaisetsu-03.html#furansugow0072"
+        },
+        {
+          "n": 2478,
+          "front": "croyable",
+          "ipa": "kʁwa.jabl",
+          "back": "信じられる。例：Son histoire n'est pas croyable.（彼の話は信じられない。）",
+          "kaisetsu": "furansugow-kaisetsu-03.html#furansugow0073"
+        },
+        {
+          "n": 2479,
+          "front": "croyant",
+          "ipa": "kʁwa.jɑ̃",
+          "back": "信仰のある、信者。例：Elle est croyante mais discrète.（彼女は信仰があるが控えめだ。）",
+          "kaisetsu": "furansugow-kaisetsu-03.html#furansugow0074"
+        },
+        {
+          "n": 2480,
+          "front": "cruel",
+          "ipa": "kʁy.ɛl",
+          "back": "残酷な。例：Ce traitement cruel doit cesser.（この残酷な扱いはやめなければならない。）",
+          "kaisetsu": "furansugow-kaisetsu-03.html#furansugow0075"
+        },
+        {
+          "n": 2481,
+          "front": "cueillir",
+          "ipa": "kœ.jiʁ",
+          "back": "摘む、採る。例：Nous cueillons des pommes en automne.（秋にリンゴを摘む。）",
+          "kaisetsu": "furansugow-kaisetsu-03.html#furansugow0076"
+        },
+        {
+          "n": 2482,
+          "front": "le cycle",
+          "ipa": "cikl",
+          "back": "周期、課程、サイクル。例：Le cycle des saisons recommence.（季節の周期がまた始まる。）",
+          "kaisetsu": "furansugow-kaisetsu-03.html#furansugow0077"
+        },
+        {
+          "n": 2483,
+          "front": "le cyclisme",
+          "ipa": "si.klism",
+          "back": "自転車競技。例：Le cyclisme demande de l'endurance.（自転車競技には持久力が要る。）",
+          "kaisetsu": "furansugow-kaisetsu-03.html#furansugow0078"
+        },
+        {
+          "n": 2484,
+          "front": "débarquer",
+          "ipa": "de.baʁ.ke",
+          "back": "上陸する、到着する、降ろす。例：Les passagers débarquent du ferry.（乗客がフェリーから降りる。）",
+          "kaisetsu": "furansugow-kaisetsu-03.html#furansugow0079"
+        },
+        {
+          "n": 2485,
+          "front": "le débat",
+          "ipa": "de.ba",
+          "back": "討論、議論。例：Le débat porte sur l'éducation.（討論は教育についてだ。）",
+          "kaisetsu": "furansugow-kaisetsu-03.html#furansugow0080"
+        },
+        {
+          "n": 2486,
+          "front": "débattre",
+          "ipa": "de.batʁ",
+          "back": "議論する、討論する。例：Nous débattons de ce projet demain.（明日この計画について議論する。）",
+          "kaisetsu": "furansugow-kaisetsu-03.html#furansugow0081"
+        },
+        {
+          "n": 2487,
+          "front": "la déception",
+          "ipa": "de.sɛp.sjɔ̃",
+          "back": "失望、落胆。例：Sa déception était visible.（彼の失望は明らかだった。）",
+          "kaisetsu": "furansugow-kaisetsu-03.html#furansugow0082"
+        },
+        {
+          "n": 2488,
+          "front": "décevant",
+          "ipa": "de.sə.vɑ̃",
+          "back": "がっかりさせる、期待外れの。例：Le résultat est décevant pour l'équipe.（結果はチームにとって期待外れだ。）",
+          "kaisetsu": "furansugow-kaisetsu-03.html#furansugow0083"
+        },
+        {
+          "n": 2489,
+          "front": "décevoir",
+          "ipa": "de.sə.vwaʁ",
+          "back": "失望させる。例：Je ne veux pas décevoir mes parents.（両親を失望させたくない。）",
+          "kaisetsu": "furansugow-kaisetsu-03.html#furansugow0084"
+        },
+        {
+          "n": 2490,
+          "front": "la décoration",
+          "ipa": "de.kɔ.ʁa.sjɔ̃",
+          "back": "装飾、飾り付け。例：La décoration de la salle est simple.（部屋の装飾はシンプルだ。）",
+          "kaisetsu": "furansugow-kaisetsu-03.html#furansugow0085"
+        },
+        {
+          "n": 2491,
+          "front": "découragé",
+          "ipa": "de.ku.ʁa.ʒe",
+          "back": "落胆した、やる気をなくした。例：Il est découragé par ses notes.（彼は成績に落胆している。）",
+          "kaisetsu": "furansugow-kaisetsu-03.html#furansugow0086"
+        },
+        {
+          "n": 2492,
+          "front": "la découverte",
+          "ipa": "de.ku.vɛʁt",
+          "back": "発見。例：Cette découverte change la recherche.（この発見は研究を変える。）",
+          "kaisetsu": "furansugow-kaisetsu-03.html#furansugow0087"
+        },
+        {
+          "n": 2493,
+          "front": "décrocher",
+          "ipa": "de.kʁɔ.ʃe",
+          "back": "外す、電話に出る、獲得する。例：Elle décroche le téléphone.（彼女は電話に出る。）",
+          "kaisetsu": "furansugow-kaisetsu-03.html#furansugow0088"
+        },
+        {
+          "n": 2494,
+          "front": "défaire",
+          "ipa": "de.fɛʁ",
+          "back": "ほどく、解く、打ち負かす。例：Défais le nœud de ta chaussure.（靴ひもをほどいて。）",
+          "kaisetsu": "furansugow-kaisetsu-03.html#furansugow0089"
+        },
+        {
+          "n": 2495,
+          "front": "le défaut",
+          "ipa": "de.fo",
+          "back": "欠点、欠陥、不足。例：Ce produit a un défaut de fabrication.（この製品には製造上の欠陥がある。）",
+          "kaisetsu": "furansugow-kaisetsu-03.html#furansugow0090"
+        },
+        {
+          "n": 2496,
+          "front": "la défense",
+          "ipa": "de.fɑ̃s",
+          "back": "防御、弁護、禁止。例：La défense de l'équipe est solide.（チームの守備は堅い。）",
+          "kaisetsu": "furansugow-kaisetsu-04.html#furansugow0091"
+        },
+        {
+          "n": 2497,
+          "front": "défier",
+          "ipa": "de.fje",
+          "back": "挑む、挑戦する。例：Il défie son ami aux échecs.（彼は友人にチェスで挑む。）",
+          "kaisetsu": "furansugow-kaisetsu-04.html#furansugow0092"
+        },
+        {
+          "n": 2498,
+          "front": "le défilé",
+          "ipa": "de.fi.le",
+          "back": "行進、パレード、ファッションショー。例：Le défilé traverse la grande avenue.（パレードは大通りを通る。）",
+          "kaisetsu": "furansugow-kaisetsu-04.html#furansugow0093"
+        },
+        {
+          "n": 2499,
+          "front": "le dégât",
+          "ipa": "de.ga",
+          "back": "損害、被害。例：La tempête a causé de gros dégâts.（嵐は大きな被害をもたらした。）",
+          "kaisetsu": "furansugow-kaisetsu-04.html#furansugow0094"
+        },
+        {
+          "n": 2500,
+          "front": "les degrés",
+          "ipa": "de.ɡʁe",
+          "back": "度（温度・角度）。例：Il fait vingt degrés aujourd'hui.（今日は20度だ。）",
+          "kaisetsu": "furansugow-kaisetsu-04.html#furansugow0095"
+        },
+        {
+          "n": 2501,
+          "front": "le département",
+          "ipa": "de.paʁ.tə.mɑ̃",
+          "back": "県、部門、学科。例：Ce département compte trois universités.（この県には大学が3つある。）",
+          "kaisetsu": "furansugow-kaisetsu-04.html#furansugow0096"
+        },
+        {
+          "n": 2502,
+          "front": "la dépêche",
+          "ipa": "de.pɛʃ",
+          "back": "速報、電報、通信。例：Une dépêche annonce le résultat.（速報が結果を伝えている。）",
+          "kaisetsu": "furansugow-kaisetsu-04.html#furansugow0097"
+        },
+        {
+          "n": 2503,
+          "front": "dépendre",
+          "ipa": "de.pɑ̃dʁ",
+          "back": "依存する、〜次第である。例：Le prix dépend de la saison.（価格は季節次第だ。）",
+          "kaisetsu": "furansugow-kaisetsu-04.html#furansugow0098"
+        },
+        {
+          "n": 2504,
+          "front": "la dépense",
+          "ipa": "de.pɑ̃s",
+          "back": "支出、費用。例：Cette dépense dépasse notre budget.（この支出は予算を超える。）",
+          "kaisetsu": "furansugow-kaisetsu-04.html#furansugow0099"
+        },
+        {
+          "n": 2505,
+          "front": "le dépôt",
+          "ipa": "de.po",
+          "back": "預金、保管、倉庫、提出。例：Le dépôt des dossiers finit vendredi.（書類の提出は金曜日に終わる。）",
+          "kaisetsu": "furansugow-kaisetsu-04.html#furansugow0100"
+        },
+        {
+          "n": 2506,
+          "front": "déprimant",
+          "ipa": "de.pʁi.mɑ̃",
+          "back": "憂うつにさせる。例：Ce temps gris est déprimant.（この曇り空は憂うつにさせる。）",
+          "kaisetsu": "furansugow-kaisetsu-04.html#furansugow0101"
+        },
+        {
+          "n": 2507,
+          "front": "dernièrement",
+          "ipa": "dɛʁ.njɛʁ.mɑ̃",
+          "back": "最近、この間。例：Je l'ai vu dernièrement à la bibliothèque.（最近図書館で彼を見た。）",
+          "kaisetsu": "furansugow-kaisetsu-04.html#furansugow0102"
+        },
+        {
+          "n": 2508,
+          "front": "dès",
+          "ipa": "dɛ",
+          "back": "〜から、〜するやいなや。例：Dès demain, nous changeons d'horaire.（明日から時間割が変わる。）",
+          "kaisetsu": "furansugow-kaisetsu-04.html#furansugow0103"
+        },
+        {
+          "n": 2509,
+          "front": "désagréable",
+          "ipa": "de.za.ɡʁe.abl",
+          "back": "不快な、嫌な。例：Une odeur désagréable vient de la rue.（不快なにおいが通りからする。）",
+          "kaisetsu": "furansugow-kaisetsu-04.html#furansugow0104"
+        },
+        {
+          "n": 2510,
+          "front": "la descente",
+          "ipa": "de.sɑ̃t",
+          "back": "下降、下り、降車。例：La descente de la montagne est raide.（山の下りは急だ。）",
+          "kaisetsu": "furansugow-kaisetsu-04.html#furansugow0105"
+        },
+        {
+          "n": 2511,
+          "front": "le désert",
+          "ipa": "de.zɛʁ",
+          "back": "砂漠、人気のない場所。例：Le désert s'étend à perte de vue.（砂漠が見渡す限り広がる。）",
+          "kaisetsu": "furansugow-kaisetsu-04.html#furansugow0106"
+        },
+        {
+          "n": 2512,
+          "front": "désespéré",
+          "ipa": "de.zɛs.pe.ʁe",
+          "back": "絶望した、必死の。例：Elle cherche désespérément ses clés.（彼女は必死に鍵を探している。）",
+          "kaisetsu": "furansugow-kaisetsu-04.html#furansugow0107"
+        },
+        {
+          "n": 2513,
+          "front": "le désir",
+          "ipa": "de.ziʁ",
+          "back": "欲求、願望。例：Son désir de voyager grandit.（彼の旅行したい気持ちが強まる。）",
+          "kaisetsu": "furansugow-kaisetsu-04.html#furansugow0108"
+        },
+        {
+          "n": 2514,
+          "front": "le désordre",
+          "ipa": "de.zɔʁdʁ",
+          "back": "無秩序、散らかり。例：Le désordre de sa chambre m'étonne.（彼の部屋の散らかりに驚く。）",
+          "kaisetsu": "furansugow-kaisetsu-04.html#furansugow0109"
+        },
+        {
+          "n": 2515,
+          "front": "le dessin",
+          "ipa": "de.sɛ̃",
+          "back": "絵、図面、デザイン。例：Ce dessin montre le plan de la maison.（この図面は家の間取りを示す。）",
+          "kaisetsu": "furansugow-kaisetsu-04.html#furansugow0110"
+        },
+        {
+          "n": 2516,
+          "front": "le détail",
+          "ipa": "de.taj",
+          "back": "詳細、細部。例：Chaque détail du texte compte.（文章の細部の一つ一つが重要だ。）",
+          "kaisetsu": "furansugow-kaisetsu-04.html#furansugow0111"
+        },
+        {
+          "n": 2517,
+          "front": "détenu",
+          "ipa": "de.tə.ny",
+          "back": "拘留された、収監者。例：Le détenu attend son procès.（収監者は裁判を待っている。）",
+          "kaisetsu": "furansugow-kaisetsu-04.html#furansugow0112"
+        },
+        {
+          "n": 2518,
+          "front": "la détermination",
+          "ipa": "de.tɛʁ.mi.na.sjɔ̃",
+          "back": "決意、決定。例：Sa détermination impressionne ses professeurs.（彼の決意は先生たちを感心させる。）",
+          "kaisetsu": "furansugow-kaisetsu-04.html#furansugow0113"
+        },
+        {
+          "n": 2519,
+          "front": "déterminé",
+          "ipa": "de.tɛʁ.mi.ne",
+          "back": "決意した、特定の。例：Elle est déterminée à réussir.（彼女は成功しようと決意している。）",
+          "kaisetsu": "furansugow-kaisetsu-04.html#furansugow0114"
+        },
+        {
+          "n": 2520,
+          "front": "le deuil",
+          "ipa": "dœj",
+          "back": "喪、悲しみ。例：La famille est en deuil.（家族は喪に服している。）",
+          "kaisetsu": "furansugow-kaisetsu-04.html#furansugow0115"
+        },
+        {
+          "n": 2521,
+          "front": "deuxièmement",
+          "ipa": "dø.zjɛm.mɑ̃",
+          "back": "第二に。例：Premièrement, écoutez ; deuxièmement, notez.（第一に聞き、第二にメモしなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-04.html#furansugow0116"
+        },
+        {
+          "n": 2522,
+          "front": "le dialogue",
+          "ipa": "dja.lɔɡ",
+          "back": "対話、会話。例：Le dialogue entre les deux pays continue.（両国間の対話は続いている。）",
+          "kaisetsu": "furansugow-kaisetsu-04.html#furansugow0117"
+        },
+        {
+          "n": 2523,
+          "front": "la difficulté",
+          "ipa": "di.fi.kyl.te",
+          "back": "困難、難しさ。例：La difficulté principale est le temps.（主な困難は時間だ。）",
+          "kaisetsu": "furansugow-kaisetsu-04.html#furansugow0118"
+        },
+        {
+          "n": 2524,
+          "front": "la diminution",
+          "ipa": "di.mi.ny.sjɔ̃",
+          "back": "減少。例：La diminution des prix aide les familles.（価格の低下は家庭を助ける。）",
+          "kaisetsu": "furansugow-kaisetsu-04.html#furansugow0119"
+        },
+        {
+          "n": 2525,
+          "front": "le diplôme",
+          "ipa": "di.plom",
+          "back": "卒業証書、学位、資格。例：Elle obtient son diplôme en juin.（彼女は6月に学位を取得する。）",
+          "kaisetsu": "furansugow-kaisetsu-04.html#furansugow0120"
+        },
+        {
+          "n": 2526,
+          "front": "diplômé",
+          "ipa": "di.plo.me",
+          "back": "学位を持った、卒業生。例：Ce jeune diplômé cherche un emploi.（この若い卒業生は仕事を探している。）",
+          "kaisetsu": "furansugow-kaisetsu-05.html#furansugow0121"
+        },
+        {
+          "n": 2527,
+          "front": "directement",
+          "ipa": "di.ʁɛk.tə.mɑ̃",
+          "back": "直接に、まっすぐに。例：Répondez directement à la question.（質問に直接答えてください。）",
+          "kaisetsu": "furansugow-kaisetsu-05.html#furansugow0122"
+        },
+        {
+          "n": 2528,
+          "front": "la dispute",
+          "ipa": "dis.pyt",
+          "back": "口論、争い。例：Une dispute éclate entre voisins.（隣人同士で口論が起こる。）",
+          "kaisetsu": "furansugow-kaisetsu-05.html#furansugow0123"
+        },
+        {
+          "n": 2529,
+          "front": "le distributeur",
+          "ipa": "dis.tʁi.by.tœʁ",
+          "back": "自動販売機、配布者、販売業者。例：Le distributeur de billets est en panne.（現金自動預払機が故障している。）",
+          "kaisetsu": "furansugow-kaisetsu-05.html#furansugow0124"
+        },
+        {
+          "n": 2530,
+          "front": "la division",
+          "ipa": "di.vi.zjɔ̃",
+          "back": "割り算、分割、分裂。例：La division de la classe en groupes aide.（クラスをグループに分けることが役立つ。）",
+          "kaisetsu": "furansugow-kaisetsu-05.html#furansugow0125"
+        },
+        {
+          "n": 2531,
+          "front": "divorcer",
+          "ipa": "di.vɔʁ.se",
+          "back": "離婚する。例：Ils ont décidé de divorcer.（彼らは離婚を決めた。）",
+          "kaisetsu": "furansugow-kaisetsu-05.html#furansugow0126"
+        },
+        {
+          "n": 2532,
+          "front": "docile",
+          "ipa": "dɔ.sil",
+          "back": "従順な、おとなしい。例：Ce chien docile obéit à son maître.（この従順な犬は飼い主に従う。）",
+          "kaisetsu": "furansugow-kaisetsu-05.html#furansugow0127"
+        },
+        {
+          "n": 2533,
+          "front": "le document",
+          "ipa": "dɔ.ky.mɑ̃",
+          "back": "書類、資料、文書。例：Ce document explique les règles.（この資料は規則を説明している。）",
+          "kaisetsu": "furansugow-kaisetsu-05.html#furansugow0128"
+        },
+        {
+          "n": 2534,
+          "front": "le documentaire",
+          "ipa": "dɔ.ky.mɑ̃.tɛʁ",
+          "back": "ドキュメンタリー。例：Le documentaire parle des océans.（そのドキュメンタリーは海についてだ。）",
+          "kaisetsu": "furansugow-kaisetsu-05.html#furansugow0129"
+        },
+        {
+          "n": 2535,
+          "front": "le domicile",
+          "ipa": "dɔ.mi.sil",
+          "back": "住居、自宅。例：Il travaille à domicile le vendredi.（彼は金曜日に在宅勤務をする。）",
+          "kaisetsu": "furansugow-kaisetsu-05.html#furansugow0130"
+        },
+        {
+          "n": 2536,
+          "front": "la domination",
+          "ipa": "dɔ.mi.na.sjɔ̃",
+          "back": "支配、優位。例：La domination de cette équipe dure depuis dix ans.（このチームの優位は10年続いている。）",
+          "kaisetsu": "furansugow-kaisetsu-05.html#furansugow0131"
+        },
+        {
+          "n": 2537,
+          "front": "le dommage",
+          "ipa": "dɔ.maʒ",
+          "back": "損害、残念なこと。例：C'est dommage de partir si tôt.（そんなに早く帰るのは残念だ。）",
+          "kaisetsu": "furansugow-kaisetsu-05.html#furansugow0132"
+        },
+        {
+          "n": 2538,
+          "front": "les données",
+          "ipa": "dɔ.ne",
+          "back": "データ、資料。例：Les données montrent une hausse nette.（データは明確な上昇を示している。）",
+          "kaisetsu": "furansugow-kaisetsu-05.html#furansugow0133"
+        },
+        {
+          "n": 2539,
+          "front": "la dose",
+          "ipa": "doz",
+          "back": "量、一回分、用量。例：La dose de sucre est trop forte.（砂糖の量が多すぎる。）",
+          "kaisetsu": "furansugow-kaisetsu-05.html#furansugow0134"
+        },
+        {
+          "n": 2540,
+          "front": "le dossier",
+          "ipa": "dɔ.sje",
+          "back": "書類一式、ファイル、事件。例：Le dossier du candidat est complet.（候補者の書類はそろっている。）",
+          "kaisetsu": "furansugow-kaisetsu-05.html#furansugow0135"
+        },
+        {
+          "n": 2541,
+          "front": "la drogue",
+          "ipa": "dʁɔɡ",
+          "back": "薬物、麻薬。例：La lutte contre la drogue continue.（薬物との戦いは続いている。）",
+          "kaisetsu": "furansugow-kaisetsu-05.html#furansugow0136"
+        },
+        {
+          "n": 2542,
+          "front": "le drone",
+          "ipa": "dʁon",
+          "back": "ドローン。例：Un drone filme la côte.（ドローンが海岸を撮影する。）",
+          "kaisetsu": "furansugow-kaisetsu-05.html#furansugow0137"
+        },
+        {
+          "n": 2543,
+          "front": "durant",
+          "ipa": "dy.ʁɑ̃",
+          "back": "〜の間、〜中。例：Durant l'été, la ville est calme.（夏の間、その町は静かだ。）",
+          "kaisetsu": "furansugow-kaisetsu-05.html#furansugow0138"
+        },
+        {
+          "n": 2544,
+          "front": "la durée",
+          "ipa": "dy.ʁe",
+          "back": "期間、持続時間。例：La durée du trajet est de deux heures.（移動時間は2時間だ。）",
+          "kaisetsu": "furansugow-kaisetsu-05.html#furansugow0139"
+        },
+        {
+          "n": 2545,
+          "front": "écarter",
+          "ipa": "e.kaʁ.te",
+          "back": "離す、遠ざける、排除する。例：Écartez les chaises du passage.（椅子を通路から離してください。）",
+          "kaisetsu": "furansugow-kaisetsu-05.html#furansugow0140"
+        },
+        {
+          "n": 2546,
+          "front": "l'échange",
+          "ipa": "e.ʃɑ̃ʒ",
+          "back": "交換、やり取り。例：L'échange d'idées enrichit le débat.（意見の交換は議論を豊かにする。）",
+          "kaisetsu": "furansugow-kaisetsu-05.html#furansugow0141"
+        },
+        {
+          "n": 2547,
+          "front": "l'écran",
+          "ipa": "e.kʁɑ̃",
+          "back": "画面、スクリーン。例：L'écran affiche le tableau des résultats.（画面に結果の表が表示される。）",
+          "kaisetsu": "furansugow-kaisetsu-05.html#furansugow0142"
+        },
+        {
+          "n": 2548,
+          "front": "l'éducation",
+          "ipa": "e.dy.ka.sjɔ̃",
+          "back": "教育、しつけ。例：L'éducation des enfants concerne toute la société.（子どもの教育は社会全体に関わる。）",
+          "kaisetsu": "furansugow-kaisetsu-05.html#furansugow0143"
+        },
+        {
+          "n": 2549,
+          "front": "l'effort",
+          "ipa": "e.fɔʁ",
+          "back": "努力。例：Un effort régulier donne des résultats.（継続的な努力は結果を生む。）",
+          "kaisetsu": "furansugow-kaisetsu-05.html#furansugow0144"
+        },
+        {
+          "n": 2550,
+          "front": "effrayer",
+          "ipa": "e.fʁe.je",
+          "back": "怖がらせる。例：Le tonnerre effraie les petits enfants.（雷は小さい子どもを怖がらせる。）",
+          "kaisetsu": "furansugow-kaisetsu-05.html#furansugow0145"
+        },
+        {
+          "n": 2551,
+          "front": "l'égalité",
+          "ipa": "e.ɡa.li.te",
+          "back": "平等、同点。例：L'égalité des chances est un objectif.（機会の平等が目標だ。）",
+          "kaisetsu": "furansugow-kaisetsu-05.html#furansugow0146"
+        },
+        {
+          "n": 2552,
+          "front": "l'égoïsme",
+          "ipa": "e.ɡɔ.ism",
+          "back": "利己主義、自己中心性。例：Son égoïsme blesse ses amis.（彼の自己中心性は友人を傷つける。）",
+          "kaisetsu": "furansugow-kaisetsu-05.html#furansugow0147"
+        },
+        {
+          "n": 2553,
+          "front": "l'élément",
+          "ipa": "e.le.mɑ̃",
+          "back": "要素、成分。例：Le temps est un élément essentiel.（時間は不可欠な要素だ。）",
+          "kaisetsu": "furansugow-kaisetsu-05.html#furansugow0148"
+        },
+        {
+          "n": 2554,
+          "front": "l'emballage",
+          "ipa": "ɑ̃.ba.laʒ",
+          "back": "包装、容器。例：L'emballage de ce produit est recyclable.（この製品の包装はリサイクルできる。）",
+          "kaisetsu": "furansugow-kaisetsu-05.html#furansugow0149"
+        },
+        {
+          "n": 2555,
+          "front": "emménager",
+          "ipa": "ɑ̃.me.na.ʒe",
+          "back": "引っ越して入居する。例：Nous emménageons dans un nouvel appartement.（新しいアパートに引っ越して入る。）",
+          "kaisetsu": "furansugow-kaisetsu-05.html#furansugow0150"
+        },
+        {
+          "n": 2556,
+          "front": "l'emploi",
+          "ipa": "ɑ̃.plwa",
+          "back": "仕事、雇用、使用。例：Elle cherche un emploi à temps partiel.（彼女はパートタイムの仕事を探している。）",
+          "kaisetsu": "furansugow-kaisetsu-06.html#furansugow0151"
+        },
+        {
+          "n": 2557,
+          "front": "l'encouragement",
+          "ipa": "ɑ̃.ku.ʁaʒ.mɑ̃",
+          "back": "励まし、激励。例：Ses encouragements m'ont aidé.（彼の励ましが私を助けた。）",
+          "kaisetsu": "furansugow-kaisetsu-06.html#furansugow0152"
+        },
+        {
+          "n": 2558,
+          "front": "endormi",
+          "ipa": "ɑ̃.dɔʁ.mi",
+          "back": "眠った、眠そうな。例：Le bébé endormi respire calmement.（眠った赤ちゃんは穏やかに呼吸している。）",
+          "kaisetsu": "furansugow-kaisetsu-06.html#furansugow0153"
+        },
+        {
+          "n": 2559,
+          "front": "énervé",
+          "ipa": "e.nɛʁ.ve",
+          "back": "いらいらした、興奮した。例：Il est énervé par le retard du train.（彼は電車の遅れにいらいらしている。）",
+          "kaisetsu": "furansugow-kaisetsu-06.html#furansugow0154"
+        },
+        {
+          "n": 2560,
+          "front": "ennuyeux",
+          "ipa": "ɑ̃.nɥi.jø",
+          "back": "退屈な、面倒な。例：Ce long discours est ennuyeux.（この長い演説は退屈だ。）",
+          "kaisetsu": "furansugow-kaisetsu-06.html#furansugow0155"
+        },
+        {
+          "n": 2561,
+          "front": "l'enseignant",
+          "ipa": "ɑ̃.sɛ.ɲɑ̃",
+          "back": "教師、教員。例：L'enseignant explique la règle au tableau.（教師は黒板で規則を説明する。）",
+          "kaisetsu": "furansugow-kaisetsu-06.html#furansugow0156"
+        },
+        {
+          "n": 2562,
+          "front": "l'enterrement",
+          "ipa": "ɑ̃.tɛʁ.mɑ̃",
+          "back": "葬儀、埋葬。例：L'enterrement a lieu samedi matin.（葬儀は土曜の朝に行われる。）",
+          "kaisetsu": "furansugow-kaisetsu-06.html#furansugow0157"
+        },
+        {
+          "n": 2563,
+          "front": "enterrer",
+          "ipa": "ɑ̃.te.ʁe",
+          "back": "埋める、葬る。例：Ils enterrent le trésor sous l'arbre.（彼らは宝を木の下に埋める。）",
+          "kaisetsu": "furansugow-kaisetsu-06.html#furansugow0158"
+        },
+        {
+          "n": 2564,
+          "front": "enthousiaste",
+          "ipa": "ɑ̃.tu.zjast",
+          "back": "熱心な、熱狂的な。例：Les élèves sont enthousiastes pour le projet.（生徒たちは計画に熱心だ。）",
+          "kaisetsu": "furansugow-kaisetsu-06.html#furansugow0159"
+        },
+        {
+          "n": 2565,
+          "front": "entier",
+          "ipa": "ɑ̃.tje",
+          "back": "全体の、丸ごとの。例：Il a lu le livre entier en un jour.（彼は本全体を1日で読んだ。）",
+          "kaisetsu": "furansugow-kaisetsu-06.html#furansugow0160"
+        },
+        {
+          "n": 2566,
+          "front": "envers",
+          "ipa": "ɑ̃.vɛʁ",
+          "back": "〜に対して、〜に向けて。例：Soyez patient envers les débutants.（初心者に対して忍耐強くいてください。）",
+          "kaisetsu": "furansugow-kaisetsu-06.html#furansugow0161"
+        },
+        {
+          "n": 2567,
+          "front": "épouser",
+          "ipa": "e.pu.ze",
+          "back": "結婚する、娶る・嫁ぐ。例：Elle épouse son ami d'enfance.（彼女は幼なじみと結婚する。）",
+          "kaisetsu": "furansugow-kaisetsu-06.html#furansugow0162"
+        },
+        {
+          "n": 2568,
+          "front": "épouvantable",
+          "ipa": "e.pu.vɑ̃.tabl",
+          "back": "恐ろしい、ひどい。例：Ce bruit épouvantable dure toute la nuit.（この恐ろしい音は一晩中続く。）",
+          "kaisetsu": "furansugow-kaisetsu-06.html#furansugow0163"
+        },
+        {
+          "n": 2569,
+          "front": "épuisé",
+          "ipa": "e.pɥi.ze",
+          "back": "疲れ果てた、尽きた。例：Après la course, je suis épuisé.（走った後、私は疲れ果てている。）",
+          "kaisetsu": "furansugow-kaisetsu-06.html#furansugow0164"
+        },
+        {
+          "n": 2570,
+          "front": "l'équipier",
+          "ipa": "e.ki.pje",
+          "back": "チームの一員。例：Chaque équipier a un rôle précis.（チームの各員に明確な役割がある。）",
+          "kaisetsu": "furansugow-kaisetsu-06.html#furansugow0165"
+        },
+        {
+          "n": 2571,
+          "front": "l'escalade",
+          "ipa": "ɛs.ka.lad",
+          "back": "登山、クライミング、激化。例：L'escalade de ce mur est interdite.（この壁を登ることは禁止されている。）",
+          "kaisetsu": "furansugow-kaisetsu-06.html#furansugow0166"
+        },
+        {
+          "n": 2572,
+          "front": "l'esclave",
+          "ipa": "ɛs.klav",
+          "back": "奴隷。例：L'histoire de cet esclave est connue.（この奴隷の話は知られている。）",
+          "kaisetsu": "furansugow-kaisetsu-06.html#furansugow0167"
+        },
+        {
+          "n": 2573,
+          "front": "l'espèce",
+          "ipa": "ɛs.pɛs",
+          "back": "種類、種。例：Cette espèce d'oiseau est rare.（この種類の鳥は珍しい。）",
+          "kaisetsu": "furansugow-kaisetsu-06.html#furansugow0168"
+        },
+        {
+          "n": 2574,
+          "front": "espionner",
+          "ipa": "ɛs.pjɔ.ne",
+          "back": "スパイする、監視する。例：Il espionne ses voisins par la fenêtre.（彼は窓から隣人をのぞき見している。）",
+          "kaisetsu": "furansugow-kaisetsu-06.html#furansugow0169"
+        },
+        {
+          "n": 2575,
+          "front": "l'esprit",
+          "ipa": "ɛs.pʁi",
+          "back": "精神、心、機知。例：L'esprit critique aide à apprendre.（批判的精神は学びに役立つ。）",
+          "kaisetsu": "furansugow-kaisetsu-06.html#furansugow0170"
+        },
+        {
+          "n": 2576,
+          "front": "l'essai",
+          "ipa": "e.sɛ",
+          "back": "試み、試験、随筆。例：Le premier essai a échoué.（最初の試みは失敗した。）",
+          "kaisetsu": "furansugow-kaisetsu-06.html#furansugow0171"
+        },
+        {
+          "n": 2577,
+          "front": "l'essence",
+          "ipa": "e.sɑ̃s",
+          "back": "ガソリン、本質。例：La voiture manque d'essence.（車のガソリンが足りない。）",
+          "kaisetsu": "furansugow-kaisetsu-06.html#furansugow0172"
+        },
+        {
+          "n": 2578,
+          "front": "l'estimation",
+          "ipa": "ɛs.ti.ma.sjɔ̃",
+          "back": "見積もり、推定、評価。例：L'estimation du coût semble exacte.（費用の見積もりは正確そうだ。）",
+          "kaisetsu": "furansugow-kaisetsu-06.html#furansugow0173"
+        },
+        {
+          "n": 2579,
+          "front": "estimé",
+          "ipa": "ɛs.ti.me",
+          "back": "見積もられた、尊敬された。例：Le temps estimé est de trente minutes.（推定時間は30分だ。）",
+          "kaisetsu": "furansugow-kaisetsu-06.html#furansugow0174"
+        },
+        {
+          "n": 2580,
+          "front": "établi",
+          "ipa": "e.ta.bli",
+          "back": "確立された、定められた。例：C'est un fait établi par les chercheurs.（それは研究者によって確立された事実だ。）",
+          "kaisetsu": "furansugow-kaisetsu-06.html#furansugow0175"
+        },
+        {
+          "n": 2581,
+          "front": "l'étang",
+          "ipa": "e.tɑ̃",
+          "back": "池。例：Les canards nagent sur l'étang.（アヒルが池で泳ぐ。）",
+          "kaisetsu": "furansugow-kaisetsu-06.html#furansugow0176"
+        },
+        {
+          "n": 2582,
+          "front": "l'étape",
+          "ipa": "e.tap",
+          "back": "段階、行程、停留地。例：La première étape du projet est terminée.（計画の第一段階は終わった。）",
+          "kaisetsu": "furansugow-kaisetsu-06.html#furansugow0177"
+        },
+        {
+          "n": 2583,
+          "front": "l'éternité",
+          "ipa": "e.tɛʁ.ni.te",
+          "back": "永遠。例：Cette attente semble durer une éternité.（この待ち時間は永遠に続くように思える。）",
+          "kaisetsu": "furansugow-kaisetsu-06.html#furansugow0178"
+        },
+        {
+          "n": 2584,
+          "front": "étonnant",
+          "ipa": "e.tɔ.nɑ̃",
+          "back": "驚くべき、意外な。例：C'est un résultat étonnant pour un débutant.（初心者としては驚くべき結果だ。）",
+          "kaisetsu": "furansugow-kaisetsu-06.html#furansugow0179"
+        },
+        {
+          "n": 2585,
+          "front": "étonné",
+          "ipa": "e.tɔ.ne",
+          "back": "驚いた。例：Elle est étonnée par la nouvelle.（彼女はその知らせに驚いている。）",
+          "kaisetsu": "furansugow-kaisetsu-06.html#furansugow0180"
+        },
+        {
+          "n": 2586,
+          "front": "étrange",
+          "ipa": "e.tʁɑ̃ʒ",
+          "back": "奇妙な、見知らぬ。例：Un bruit étrange vient du grenier.（屋根裏から奇妙な音がする。）",
+          "kaisetsu": "furansugow-kaisetsu-07.html#furansugow0181"
+        },
+        {
+          "n": 2587,
+          "front": "l'étude",
+          "ipa": "e.tyd",
+          "back": "勉強、研究、調査。例：L'étude des langues demande de la patience.（言語の勉強には忍耐が要る。）",
+          "kaisetsu": "furansugow-kaisetsu-07.html#furansugow0182"
+        },
+        {
+          "n": 2588,
+          "front": "les études",
+          "ipa": "e.tyd",
+          "back": "学業、勉学。例：Elle poursuit ses études à l'université.（彼女は大学で学業を続けている。）",
+          "kaisetsu": "furansugow-kaisetsu-07.html#furansugow0183"
+        },
+        {
+          "n": 2589,
+          "front": "évadé",
+          "ipa": "e.va.de",
+          "back": "脱走した、脱走者。例：Le prisonnier évadé a été retrouvé.（脱走した囚人は見つかった。）",
+          "kaisetsu": "furansugow-kaisetsu-07.html#furansugow0184"
+        },
+        {
+          "n": 2590,
+          "front": "exactement",
+          "ipa": "ɛɡ.zak.tə.mɑ̃",
+          "back": "正確に、まさに。例：C'est exactement ce que je voulais dire.（それはまさに私が言いたかったことだ。）",
+          "kaisetsu": "furansugow-kaisetsu-07.html#furansugow0185"
+        },
+        {
+          "n": 2591,
+          "front": "exagérer",
+          "ipa": "ɛɡ.za.ʒe.ʁe",
+          "back": "誇張する、大げさに言う。例：N'exagérez pas le problème.（問題を大げさに言わないでください。）",
+          "kaisetsu": "furansugow-kaisetsu-07.html#furansugow0186"
+        },
+        {
+          "n": 2592,
+          "front": "examiné",
+          "ipa": "ɛɡ.za.mi.ne",
+          "back": "調べられた、審査された。例：Le dossier examiné sera renvoyé demain.（審査された書類は明日返送される。）",
+          "kaisetsu": "furansugow-kaisetsu-07.html#furansugow0187"
+        },
+        {
+          "n": 2593,
+          "front": "l'existence",
+          "ipa": "ɛɡ.zis.tɑ̃s",
+          "back": "存在、生活。例：L'existence de cette espèce est menacée.（この種の存在は脅かされている。）",
+          "kaisetsu": "furansugow-kaisetsu-07.html#furansugow0188"
+        },
+        {
+          "n": 2594,
+          "front": "l'expédition",
+          "ipa": "ɛks.pe.di.sjɔ̃",
+          "back": "遠征、発送、探検隊。例：L'expédition part pour le pôle Nord.（探検隊は北極へ出発する。）",
+          "kaisetsu": "furansugow-kaisetsu-07.html#furansugow0189"
+        },
+        {
+          "n": 2595,
+          "front": "l'explication",
+          "ipa": "ɛks.pli.ka.sjɔ̃",
+          "back": "説明。例：Votre explication est très claire.（あなたの説明はとても明確です。）",
+          "kaisetsu": "furansugow-kaisetsu-07.html#furansugow0190"
+        },
+        {
+          "n": 2596,
+          "front": "l'exploration",
+          "ipa": "ɛks.plɔ.ʁa.sjɔ̃",
+          "back": "探検、調査。例：L'exploration de la grotte commence demain.（洞窟の調査は明日始まる。）",
+          "kaisetsu": "furansugow-kaisetsu-07.html#furansugow0191"
+        },
+        {
+          "n": 2597,
+          "front": "l'expo",
+          "ipa": "ɛks.po",
+          "back": "展覧会（口語）。例：L'expo de photos ferme dimanche.（写真展は日曜日に閉まる。）",
+          "kaisetsu": "furansugow-kaisetsu-07.html#furansugow0192"
+        },
+        {
+          "n": 2598,
+          "front": "exprès",
+          "ipa": "ɛks.pʁɛ",
+          "back": "わざと、故意に。例：Il a fait exprès de partir tôt.（彼はわざと早く帰った。）",
+          "kaisetsu": "furansugow-kaisetsu-07.html#furansugow0193"
+        },
+        {
+          "n": 2599,
+          "front": "l'expression",
+          "ipa": "ɛks.pʁɛ.sjɔ̃",
+          "back": "表現、表情、言い回し。例：Cette expression signifie « bonne chance ».（この表現は「幸運を」という意味だ。）",
+          "kaisetsu": "furansugow-kaisetsu-07.html#furansugow0194"
+        },
+        {
+          "n": 2600,
+          "front": "extrêmement",
+          "ipa": "ɛks.tʁɛm.mɑ̃",
+          "back": "非常に、極めて。例：Ce travail est extrêmement important.（この仕事は非常に重要だ。）",
+          "kaisetsu": "furansugow-kaisetsu-07.html#furansugow0195"
+        },
+        {
+          "n": 2601,
+          "front": "facilement",
+          "ipa": "fa.sil.mɑ̃",
+          "back": "簡単に、容易に。例：On peut facilement comprendre cette règle.（この規則は簡単に理解できる。）",
+          "kaisetsu": "furansugow-kaisetsu-07.html#furansugow0196"
+        },
+        {
+          "n": 2602,
+          "front": "la facilité",
+          "ipa": "fa.si.li.te",
+          "back": "容易さ、才能、気軽さ。例：Elle apprend les langues avec facilité.（彼女は言語を容易に学ぶ。）",
+          "kaisetsu": "furansugow-kaisetsu-07.html#furansugow0197"
+        },
+        {
+          "n": 2603,
+          "front": "la façon",
+          "ipa": "fa.sɔ̃",
+          "back": "やり方、方法、様子。例：Chacun apprend à sa façon.（それぞれ自分のやり方で学ぶ。）",
+          "kaisetsu": "furansugow-kaisetsu-07.html#furansugow0198"
+        },
+        {
+          "n": 2604,
+          "front": "la falaise",
+          "ipa": "fa.lɛz",
+          "back": "崖、断崖。例：La falaise domine la mer.（崖が海を見下ろしている。）",
+          "kaisetsu": "furansugow-kaisetsu-07.html#furansugow0199"
+        },
+        {
+          "n": 2605,
+          "front": "familier",
+          "ipa": "fa.mi.lje",
+          "back": "親しい、なじみのある、くだけた。例：Ce mot familier s'emploie entre amis.（このくだけた言葉は友人同士で使われる。）",
+          "kaisetsu": "furansugow-kaisetsu-07.html#furansugow0200"
+        },
+        {
+          "n": 2606,
+          "front": "la farce",
+          "ipa": "faʁs",
+          "back": "いたずら、冗談、詰め物。例：Les enfants font une farce à leur maître.（子どもたちは先生にいたずらをする。）",
+          "kaisetsu": "furansugow-kaisetsu-07.html#furansugow0201"
+        },
+        {
+          "n": 2607,
+          "front": "fatigant",
+          "ipa": "fa.ti.ɡɑ̃",
+          "back": "疲れる、うんざりさせる。例：Ce voyage fatigant dure dix heures.（この疲れる旅は10時間続く。）",
+          "kaisetsu": "furansugow-kaisetsu-07.html#furansugow0202"
+        },
+        {
+          "n": 2608,
+          "front": "la félicitation",
+          "ipa": "fe.li.si.ta.sjɔ̃",
+          "back": "祝い、称賛。例：Recevez mes félicitations pour ce succès.（この成功へのお祝いを受け取ってください。）",
+          "kaisetsu": "furansugow-kaisetsu-07.html#furansugow0203"
+        },
+        {
+          "n": 2609,
+          "front": "femelle",
+          "ipa": "fə.mɛl",
+          "back": "雌の、雌。例：La femelle protège ses petits.（雌は子どもを守る。）",
+          "kaisetsu": "furansugow-kaisetsu-07.html#furansugow0204"
+        },
+        {
+          "n": 2610,
+          "front": "le fermier",
+          "ipa": "fɛʁ.mje",
+          "back": "農家、農場主。例：Le fermier vend ses légumes au marché.（農家は市場で野菜を売る。）",
+          "kaisetsu": "furansugow-kaisetsu-07.html#furansugow0205"
+        },
+        {
+          "n": 2611,
+          "front": "fertile",
+          "ipa": "fɛʁ.til",
+          "back": "肥沃な、豊かな。例：Cette terre fertile donne de belles récoltes.（この肥沃な土地は豊かな収穫をもたらす。）",
+          "kaisetsu": "furansugow-kaisetsu-07.html#furansugow0206"
+        },
+        {
+          "n": 2612,
+          "front": "le fiancé",
+          "ipa": "fjɑ̃.se",
+          "back": "婚約者（男性）。例：Son fiancé travaille à Lyon.（彼女の婚約者はリヨンで働いている。）",
+          "kaisetsu": "furansugow-kaisetsu-07.html#furansugow0207"
+        },
+        {
+          "n": 2613,
+          "front": "la fibre",
+          "ipa": "fibʁ",
+          "back": "繊維、食物繊維。例：Ce tissu contient des fibres naturelles.（この布は天然繊維を含んでいる。）",
+          "kaisetsu": "furansugow-kaisetsu-07.html#furansugow0208"
+        },
+        {
+          "n": 2614,
+          "front": "la fiche",
+          "ipa": "fiʃ",
+          "back": "カード、用紙、シート。例：Remplissez cette fiche d'inscription.（この申込用紙に記入してください。）",
+          "kaisetsu": "furansugow-kaisetsu-07.html#furansugow0209"
+        },
+        {
+          "n": 2615,
+          "front": "la fiction",
+          "ipa": "fik.sjɔ̃",
+          "back": "フィクション、作り話。例：Ce roman mêle histoire et fiction.（この小説は歴史とフィクションを混ぜている。）",
+          "kaisetsu": "furansugow-kaisetsu-07.html#furansugow0210"
+        },
+        {
+          "n": 2616,
+          "front": "la fidélité",
+          "ipa": "fi.de.li.te",
+          "back": "忠実さ、正確さ。例：La fidélité de cette traduction est remarquable.（この翻訳の正確さは目立っている。）",
+          "kaisetsu": "furansugow-kaisetsu-08.html#furansugow0211"
+        },
+        {
+          "n": 2617,
+          "front": "figé",
+          "ipa": "fi.ʒe",
+          "back": "固まった、固定した。例：Son sourire figé cache son inquiétude.（彼の固まった笑顔は不安を隠している。）",
+          "kaisetsu": "furansugow-kaisetsu-08.html#furansugow0212"
+        },
+        {
+          "n": 2618,
+          "front": "filer",
+          "ipa": "fi.le",
+          "back": "糸を紡ぐ、急いで去る、尾行する。例：Je dois filer, le train part bientôt.（急いで行かなきゃ、電車がすぐ出る。）",
+          "kaisetsu": "furansugow-kaisetsu-08.html#furansugow0213"
+        },
+        {
+          "n": 2619,
+          "front": "la finale",
+          "ipa": "fi.nal",
+          "back": "決勝、最終回。例：La finale du tournoi a lieu dimanche.（大会の決勝は日曜日に行われる。）",
+          "kaisetsu": "furansugow-kaisetsu-08.html#furansugow0214"
+        },
+        {
+          "n": 2620,
+          "front": "finalement",
+          "ipa": "fi.nal.mɑ̃",
+          "back": "最終的に、結局。例：Finalement, nous avons choisi le train.（結局、私たちは電車を選んだ。）",
+          "kaisetsu": "furansugow-kaisetsu-08.html#furansugow0215"
+        },
+        {
+          "n": 2621,
+          "front": "le flash",
+          "ipa": "flaʃ",
+          "back": "フラッシュ、速報。例：Un flash annonce la nouvelle à la radio.（速報がラジオでニュースを伝える。）",
+          "kaisetsu": "furansugow-kaisetsu-08.html#furansugow0216"
+        },
+        {
+          "n": 2622,
+          "front": "la flotte",
+          "ipa": "flɔt",
+          "back": "艦隊、船団。例：La flotte de pêche rentre au port.（漁船団が港に戻る。）",
+          "kaisetsu": "furansugow-kaisetsu-08.html#furansugow0217"
+        },
+        {
+          "n": 2623,
+          "front": "flou",
+          "ipa": "flu",
+          "back": "ぼやけた、あいまいな。例：La photo est floue à cause du mouvement.（動きのせいで写真がぼやけている。）",
+          "kaisetsu": "furansugow-kaisetsu-08.html#furansugow0218"
+        },
+        {
+          "n": 2624,
+          "front": "la foi",
+          "ipa": "fwa",
+          "back": "信仰、信頼。例：Elle garde foi en l'avenir.（彼女は未来への信頼を保っている。）",
+          "kaisetsu": "furansugow-kaisetsu-08.html#furansugow0219"
+        },
+        {
+          "n": 2625,
+          "front": "le foie",
+          "ipa": "fwa",
+          "back": "肝臓、レバー。例：Le médecin examine son foie.（医師は彼の肝臓を診察する。）",
+          "kaisetsu": "furansugow-kaisetsu-08.html#furansugow0220"
+        },
+        {
+          "n": 2626,
+          "front": "le foin",
+          "ipa": "fwɛ̃",
+          "back": "干し草。例：Le cheval mange du foin.（馬は干し草を食べる。）",
+          "kaisetsu": "furansugow-kaisetsu-08.html#furansugow0221"
+        },
+        {
+          "n": 2627,
+          "front": "la foire",
+          "ipa": "fwaʁ",
+          "back": "見本市、縁日。例：La foire du livre ouvre vendredi.（ブックフェアは金曜日に開く。）",
+          "kaisetsu": "furansugow-kaisetsu-08.html#furansugow0222"
+        },
+        {
+          "n": 2628,
+          "front": "la folie",
+          "ipa": "fɔ.li",
+          "back": "狂気、熱狂、無謀さ。例：C'est une folie de partir sans eau.（水なしで出発するのは無謀だ。）",
+          "kaisetsu": "furansugow-kaisetsu-08.html#furansugow0223"
+        },
+        {
+          "n": 2629,
+          "front": "foncer",
+          "ipa": "fɔ̃.se",
+          "back": "突進する、濃くする。例：La voiture fonce vers la sortie.（車は出口へ突進する。）",
+          "kaisetsu": "furansugow-kaisetsu-08.html#furansugow0224"
+        },
+        {
+          "n": 2630,
+          "front": "fondre",
+          "ipa": "fɔ̃dʁ",
+          "back": "溶ける、溶かす。例：La neige fond au soleil.（雪は日光で溶ける。）",
+          "kaisetsu": "furansugow-kaisetsu-08.html#furansugow0225"
+        },
+        {
+          "n": 2631,
+          "front": "forcément",
+          "ipa": "fɔʁ.se.mɑ̃",
+          "back": "必然的に、当然。例：Ce n'est pas forcément vrai.（それは必ずしも真実ではない。）",
+          "kaisetsu": "furansugow-kaisetsu-08.html#furansugow0226"
+        },
+        {
+          "n": 2632,
+          "front": "forger",
+          "ipa": "fɔʁ.ʒe",
+          "back": "鍛える、作り上げる。例：Cette expérience forge son caractère.（この経験が彼の性格を作り上げる。）",
+          "kaisetsu": "furansugow-kaisetsu-08.html#furansugow0227"
+        },
+        {
+          "n": 2633,
+          "front": "la formation",
+          "ipa": "fɔʁ.ma.sjɔ̃",
+          "back": "研修、訓練、形成。例：La formation des enseignants dure deux ans.（教員研修は2年続く。）",
+          "kaisetsu": "furansugow-kaisetsu-08.html#furansugow0228"
+        },
+        {
+          "n": 2634,
+          "front": "fortement",
+          "ipa": "fɔʁ.tə.mɑ̃",
+          "back": "強く、大いに。例：Je recommande fortement ce livre.（この本を強く勧めます。）",
+          "kaisetsu": "furansugow-kaisetsu-08.html#furansugow0229"
+        },
+        {
+          "n": 2635,
+          "front": "la fortune",
+          "ipa": "fɔʁ.tyn",
+          "back": "財産、運、幸運。例：Il a fait fortune dans le commerce.（彼は商売で財産を築いた。）",
+          "kaisetsu": "furansugow-kaisetsu-08.html#furansugow0230"
+        },
+        {
+          "n": 2636,
+          "front": "la fosse",
+          "ipa": "fos",
+          "back": "穴、くぼみ、墓穴。例：Les ouvriers creusent une fosse.（作業員が穴を掘る。）",
+          "kaisetsu": "furansugow-kaisetsu-08.html#furansugow0231"
+        },
+        {
+          "n": 2637,
+          "front": "le fouet",
+          "ipa": "fwɛ",
+          "back": "鞭、泡立て器。例：Battez les œufs au fouet.（泡立て器で卵を泡立ててください。）",
+          "kaisetsu": "furansugow-kaisetsu-08.html#furansugow0232"
+        },
+        {
+          "n": 2638,
+          "front": "fouiller",
+          "ipa": "fu.je",
+          "back": "探す、捜索する、掘り返す。例：La police fouille la maison.（警察は家を捜索する。）",
+          "kaisetsu": "furansugow-kaisetsu-08.html#furansugow0233"
+        },
+        {
+          "n": 2639,
+          "front": "la foule",
+          "ipa": "ful",
+          "back": "群衆、人混み。例：La foule attend devant le stade.（群衆がスタジアムの前で待っている。）",
+          "kaisetsu": "furansugow-kaisetsu-08.html#furansugow0234"
+        },
+        {
+          "n": 2640,
+          "front": "le fournisseur",
+          "ipa": "fuʁ.ni.sœʁ",
+          "back": "供給業者、プロバイダー。例：Notre fournisseur livre chaque lundi.（供給業者は毎週月曜日に配達する。）",
+          "kaisetsu": "furansugow-kaisetsu-08.html#furansugow0235"
+        },
+        {
+          "n": 2641,
+          "front": "franc",
+          "ipa": "fʁɑ̃",
+          "back": "率直な、自由な、フラン（旧通貨）。例：Soyez franc avec moi.（私に率直でいてください。）",
+          "kaisetsu": "furansugow-kaisetsu-08.html#furansugow0236"
+        },
+        {
+          "n": 2642,
+          "front": "frappant",
+          "ipa": "fʁa.pɑ̃",
+          "back": "印象的な、目を引く。例：La ressemblance est frappante.（類似は印象的だ。）",
+          "kaisetsu": "furansugow-kaisetsu-08.html#furansugow0237"
+        },
+        {
+          "n": 2643,
+          "front": "freiner",
+          "ipa": "fʁe.ne",
+          "back": "ブレーキをかける、抑える。例：Le conducteur freine devant l'école.（運転者は学校の前でブレーキをかける。）",
+          "kaisetsu": "furansugow-kaisetsu-08.html#furansugow0238"
+        },
+        {
+          "n": 2644,
+          "front": "fréquemment",
+          "ipa": "fʁe.ka.mɑ̃",
+          "back": "頻繁に、しばしば。例：Il voyage fréquemment pour son travail.（彼は仕事で頻繁に旅行する。）",
+          "kaisetsu": "furansugow-kaisetsu-08.html#furansugow0239"
+        },
+        {
+          "n": 2645,
+          "front": "le front",
+          "ipa": "fʁɔ̃",
+          "back": "額、前線、正面。例：Il essuie son front avec un mouchoir.（彼はハンカチで額を拭う。）",
+          "kaisetsu": "furansugow-kaisetsu-08.html#furansugow0240"
+        },
+        {
+          "n": 2646,
+          "front": "frustré",
+          "ipa": "fʁys.tʁe",
+          "back": "欲求不満の、挫折した。例：Il est frustré par ce retard.（彼はこの遅れにいら立っている。）",
+          "kaisetsu": "furansugow-kaisetsu-09.html#furansugow0241"
+        },
+        {
+          "n": 2647,
+          "front": "la fuite",
+          "ipa": "fɥit",
+          "back": "逃亡、漏れ。例：La fuite d'eau inonde la cuisine.（水漏れが台所を浸す。）",
+          "kaisetsu": "furansugow-kaisetsu-09.html#furansugow0242"
+        },
+        {
+          "n": 2648,
+          "front": "furieux",
+          "ipa": "fy.ʁjø",
+          "back": "激怒した、猛烈な。例：Elle est furieuse contre son frère.（彼女は弟に激怒している。）",
+          "kaisetsu": "furansugow-kaisetsu-09.html#furansugow0243"
+        },
+        {
+          "n": 2649,
+          "front": "gâcher",
+          "ipa": "ɡa.ʃe",
+          "back": "台無しにする、無駄にする。例：Ne gâche pas cette occasion.（この機会を無駄にしないで。）",
+          "kaisetsu": "furansugow-kaisetsu-09.html#furansugow0244"
+        },
+        {
+          "n": 2650,
+          "front": "la gaffe",
+          "ipa": "ɡaf",
+          "back": "失言、へま。例：Il a fait une gaffe pendant la réunion.（彼は会議中に失言した。）",
+          "kaisetsu": "furansugow-kaisetsu-09.html#furansugow0245"
+        },
+        {
+          "n": 2651,
+          "front": "gagnant",
+          "ipa": "ɡa.ɲɑ̃",
+          "back": "勝った、勝者。例：Le numéro gagnant est affiché.（当選番号が掲示されている。）",
+          "kaisetsu": "furansugow-kaisetsu-09.html#furansugow0246"
+        },
+        {
+          "n": 2652,
+          "front": "gai",
+          "ipa": "ɡe",
+          "back": "陽気な、明るい。例：Son visage gai rassure les enfants.（彼の陽気な顔は子どもを安心させる。）",
+          "kaisetsu": "furansugow-kaisetsu-09.html#furansugow0247"
+        },
+        {
+          "n": 2653,
+          "front": "le gars",
+          "ipa": "ɡa",
+          "back": "男、やつ（口語）。例：Ce gars est mon voisin.（この男は私の隣人だ。）",
+          "kaisetsu": "furansugow-kaisetsu-09.html#furansugow0248"
+        },
+        {
+          "n": 2654,
+          "front": "gaspiller",
+          "ipa": "ɡas.pi.je",
+          "back": "浪費する、無駄遣いする。例：Ne gaspille pas l'eau.（水を浪費しないで。）",
+          "kaisetsu": "furansugow-kaisetsu-09.html#furansugow0249"
+        },
+        {
+          "n": 2655,
+          "front": "le gel",
+          "ipa": "ʒɛl",
+          "back": "凍結、霜、ジェル。例：Le gel a abîmé les fleurs.（霜が花を傷めた。）",
+          "kaisetsu": "furansugow-kaisetsu-09.html#furansugow0250"
+        },
+        {
+          "n": 2656,
+          "front": "la gelée",
+          "ipa": "ʒə.le",
+          "back": "霜、ゼリー。例：La gelée couvre les champs ce matin.（今朝、霜が畑を覆っている。）",
+          "kaisetsu": "furansugow-kaisetsu-09.html#furansugow0251"
+        },
+        {
+          "n": 2657,
+          "front": "gênant",
+          "ipa": "ʒe.nɑ̃",
+          "back": "困らせる、気まずい。例：C'est gênant de demander de l'argent.（お金を頼むのは気まずい。）",
+          "kaisetsu": "furansugow-kaisetsu-09.html#furansugow0252"
+        },
+        {
+          "n": 2658,
+          "front": "gêné",
+          "ipa": "ʒe.ne",
+          "back": "困った、恥ずかしそうな。例：Elle est gênée par cette question.（彼女はこの質問に困っている。）",
+          "kaisetsu": "furansugow-kaisetsu-09.html#furansugow0253"
+        },
+        {
+          "n": 2659,
+          "front": "généreux",
+          "ipa": "ʒe.ne.ʁø",
+          "back": "寛大な、気前のよい。例：Il est généreux avec ses amis.（彼は友人に気前がよい。）",
+          "kaisetsu": "furansugow-kaisetsu-09.html#furansugow0254"
+        },
+        {
+          "n": 2660,
+          "front": "la générosité",
+          "ipa": "ʒe.ne.ʁɔ.zi.te",
+          "back": "寛大さ、気前のよさ。例：Sa générosité aide tout le village.（彼の寛大さは村全体を助ける。）",
+          "kaisetsu": "furansugow-kaisetsu-09.html#furansugow0255"
+        },
+        {
+          "n": 2661,
+          "front": "le gérant",
+          "ipa": "ʒe.ʁɑ̃",
+          "back": "経営者、管理人。例：Le gérant du magasin répond aux clients.（店の経営者が客に答える。）",
+          "kaisetsu": "furansugow-kaisetsu-09.html#furansugow0256"
+        },
+        {
+          "n": 2662,
+          "front": "la gestion",
+          "ipa": "ʒɛs.tjɔ̃",
+          "back": "経営、管理。例：La gestion du temps est essentielle.（時間管理は不可欠だ。）",
+          "kaisetsu": "furansugow-kaisetsu-09.html#furansugow0257"
+        },
+        {
+          "n": 2663,
+          "front": "le globe",
+          "ipa": "ɡlɔb",
+          "back": "地球、球体、地球儀。例：Le globe terrestre tourne sur son axe.（地球は軸を中心に回る。）",
+          "kaisetsu": "furansugow-kaisetsu-09.html#furansugow0258"
+        },
+        {
+          "n": 2664,
+          "front": "la gloire",
+          "ipa": "ɡlwaʁ",
+          "back": "栄光、名声。例：La gloire de ce poète dure encore.（この詩人の名声は今も続いている。）",
+          "kaisetsu": "furansugow-kaisetsu-09.html#furansugow0259"
+        },
+        {
+          "n": 2665,
+          "front": "gommer",
+          "ipa": "ɡɔ.me",
+          "back": "消す、消しゴムで消す。例：Gomme cette faute sur ta copie.（答案のこの誤りを消しなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-09.html#furansugow0260"
+        },
+        {
+          "n": 2666,
+          "front": "la gorgée",
+          "ipa": "ɡɔʁ.ʒe",
+          "back": "一口、ひと飲み。例：Elle boit une gorgée d'eau.（彼女は水を一口飲む。）",
+          "kaisetsu": "furansugow-kaisetsu-09.html#furansugow0261"
+        },
+        {
+          "n": 2667,
+          "front": "la grâce",
+          "ipa": "ɡʁas",
+          "back": "優雅さ、恩恵、猶予。例：Grâce à ton aide, j'ai réussi.（君の助けのおかげで成功した。）",
+          "kaisetsu": "furansugow-kaisetsu-09.html#furansugow0262"
+        },
+        {
+          "n": 2668,
+          "front": "le grade",
+          "ipa": "ɡʁad",
+          "back": "階級、等級。例：Il obtient le grade de capitaine.（彼は大尉の階級を得る。）",
+          "kaisetsu": "furansugow-kaisetsu-09.html#furansugow0263"
+        },
+        {
+          "n": 2669,
+          "front": "le grain",
+          "ipa": "ɡʁɛ̃",
+          "back": "粒、穀粒、ほんの少し。例：Un grain de sable est dans ma chaussure.（砂粒が靴の中にある。）",
+          "kaisetsu": "furansugow-kaisetsu-09.html#furansugow0264"
+        },
+        {
+          "n": 2670,
+          "front": "gratuitement",
+          "ipa": "ɡʁa.tɥit.mɑ̃",
+          "back": "無料で、無償で。例：Ce cours est offert gratuitement.（この講座は無料で提供される。）",
+          "kaisetsu": "furansugow-kaisetsu-09.html#furansugow0265"
+        },
+        {
+          "n": 2671,
+          "front": "la grenade",
+          "ipa": "ɡʁə.nad",
+          "back": "ザクロ、手榴弾。例：Elle coupe une grenade en deux.（彼女はザクロを半分に切る。）",
+          "kaisetsu": "furansugow-kaisetsu-09.html#furansugow0266"
+        },
+        {
+          "n": 2672,
+          "front": "la grève",
+          "ipa": "ɡʁɛv",
+          "back": "ストライキ。例：La grève des trains dure deux jours.（電車のストライキは2日続く。）",
+          "kaisetsu": "furansugow-kaisetsu-09.html#furansugow0267"
+        },
+        {
+          "n": 2673,
+          "front": "la griffe",
+          "ipa": "ɡʁif",
+          "back": "爪、ブランドの印。例：Le chat montre ses griffes.（猫は爪を見せる。）",
+          "kaisetsu": "furansugow-kaisetsu-09.html#furansugow0268"
+        },
+        {
+          "n": 2674,
+          "front": "grimacer",
+          "ipa": "ɡʁi.ma.se",
+          "back": "顔をしかめる。例：Il grimace en goûtant le citron.（彼はレモンを味わって顔をしかめる。）",
+          "kaisetsu": "furansugow-kaisetsu-09.html#furansugow0269"
+        },
+        {
+          "n": 2675,
+          "front": "la grossesse",
+          "ipa": "ɡʁɔ.sɛs",
+          "back": "妊娠。例：La grossesse demande un suivi médical.（妊娠には医療的な経過観察が要る。）",
+          "kaisetsu": "furansugow-kaisetsu-09.html#furansugow0270"
+        },
+        {
+          "n": 2676,
+          "front": "la grotte",
+          "ipa": "ɡʁɔt",
+          "back": "洞窟。例：La grotte est fraîche en été.（洞窟は夏に涼しい。）",
+          "kaisetsu": "furansugow-kaisetsu-10.html#furansugow0271"
+        },
+        {
+          "n": 2677,
+          "front": "guéri",
+          "ipa": "ɡe.ʁi",
+          "back": "治った、回復した。例：Le malade est enfin guéri.（患者はついに治った。）",
+          "kaisetsu": "furansugow-kaisetsu-10.html#furansugow0272"
+        },
+        {
+          "n": 2678,
+          "front": "le gymnase",
+          "ipa": "ʒim.naz",
+          "back": "体育館。例：Le gymnase ouvre pour les cours de sport.（体育館は体育の授業のために開く。）",
+          "kaisetsu": "furansugow-kaisetsu-10.html#furansugow0273"
+        },
+        {
+          "n": 2679,
+          "front": "l'habitude",
+          "ipa": "a.bi.tyd",
+          "back": "習慣。例：L'habitude de lire aide à apprendre.（読書の習慣は学習に役立つ。）",
+          "kaisetsu": "furansugow-kaisetsu-10.html#furansugow0274"
+        },
+        {
+          "n": 2680,
+          "front": "le hall",
+          "ipa": "ɔl",
+          "back": "ホール、玄関広間。例：Attendez dans le hall de l'hôtel.（ホテルのホールで待ってください。）",
+          "kaisetsu": "furansugow-kaisetsu-10.html#furansugow0275"
+        },
+        {
+          "n": 2681,
+          "front": "la halte",
+          "ipa": "alt",
+          "back": "休止、停車、休憩所。例：Nous faisons une halte près du lac.（湖の近くで休憩する。）",
+          "kaisetsu": "furansugow-kaisetsu-10.html#furansugow0276"
+        },
+        {
+          "n": 2682,
+          "front": "le hangar",
+          "ipa": "ɑ̃.ɡaʁ",
+          "back": "倉庫、格納庫。例：Les avions dorment dans le hangar.（飛行機は格納庫に収まっている。）",
+          "kaisetsu": "furansugow-kaisetsu-10.html#furansugow0277"
+        },
+        {
+          "n": 2683,
+          "front": "le hasard",
+          "ipa": "a.zaʁ",
+          "back": "偶然、運。例：Par hasard, je l'ai rencontré à la gare.（偶然、駅で彼に会った。）",
+          "kaisetsu": "furansugow-kaisetsu-10.html#furansugow0278"
+        },
+        {
+          "n": 2684,
+          "front": "la hâte",
+          "ipa": "ɑt",
+          "back": "急ぎ、焦り。例：Nous avons hâte de partir.（私たちは出発したくてたまらない。）",
+          "kaisetsu": "furansugow-kaisetsu-10.html#furansugow0279"
+        },
+        {
+          "n": 2685,
+          "front": "hériter",
+          "ipa": "e.ʁi.te",
+          "back": "相続する、受け継ぐ。例：Elle hérite de la maison de sa grand-mère.（彼女は祖母の家を相続する。）",
+          "kaisetsu": "furansugow-kaisetsu-10.html#furansugow0280"
+        },
+        {
+          "n": 2686,
+          "front": "hésitant",
+          "ipa": "e.zi.tɑ̃",
+          "back": "ためらう、迷っている。例：Il est hésitant avant de répondre.（彼は答える前にためらっている。）",
+          "kaisetsu": "furansugow-kaisetsu-10.html#furansugow0281"
+        },
+        {
+          "n": 2687,
+          "front": "hésiter",
+          "ipa": "e.zi.te",
+          "back": "ためらう、迷う。例：N'hésite pas à poser des questions.（遠慮なく質問して。）",
+          "kaisetsu": "furansugow-kaisetsu-10.html#furansugow0282"
+        },
+        {
+          "n": 2688,
+          "front": "honorer",
+          "ipa": "ɔ.nɔ.ʁe",
+          "back": "敬う、称える、果たす。例：La ville honore ses héros.（市は英雄たちを称える。）",
+          "kaisetsu": "furansugow-kaisetsu-10.html#furansugow0283"
+        },
+        {
+          "n": 2689,
+          "front": "l'horizon",
+          "ipa": "ɔ.ʁi.zɔ̃",
+          "back": "地平線、視野、見通し。例：Le soleil se lève à l'horizon.（太陽が地平線に昇る。）",
+          "kaisetsu": "furansugow-kaisetsu-10.html#furansugow0284"
+        },
+        {
+          "n": 2690,
+          "front": "humain",
+          "ipa": "y.mɛ̃",
+          "back": "人間の、人間らしい。例：L'erreur est humaine.（誤りは人間らしいことだ。）",
+          "kaisetsu": "furansugow-kaisetsu-10.html#furansugow0285"
+        },
+        {
+          "n": 2691,
+          "front": "l'humanité",
+          "ipa": "y.ma.ni.te",
+          "back": "人類、人間性。例：L'humanité doit protéger la planète.（人類は地球を守らなければならない。）",
+          "kaisetsu": "furansugow-kaisetsu-10.html#furansugow0286"
+        },
+        {
+          "n": 2692,
+          "front": "humble",
+          "ipa": "œ̃bl",
+          "back": "謙虚な、つつましい。例：Malgré son succès, il reste humble.（成功にもかかわらず彼は謙虚だ。）",
+          "kaisetsu": "furansugow-kaisetsu-10.html#furansugow0287"
+        },
+        {
+          "n": 2693,
+          "front": "l'humeur",
+          "ipa": "y.mœʁ",
+          "back": "気分、機嫌。例：Elle est de bonne humeur aujourd'hui.（彼女は今日機嫌がよい。）",
+          "kaisetsu": "furansugow-kaisetsu-10.html#furansugow0288"
+        },
+        {
+          "n": 2694,
+          "front": "hurler",
+          "ipa": "yʁ.le",
+          "back": "叫ぶ、ほえる。例：Le vent hurle dans les arbres.（風が木々の中でうなる。）",
+          "kaisetsu": "furansugow-kaisetsu-10.html#furansugow0289"
+        },
+        {
+          "n": 2695,
+          "front": "identifier",
+          "ipa": "i.dɑ̃.ti.fje",
+          "back": "特定する、識別する。例：Identifiez l'idée principale du texte.（文章の中心的な考えを特定しなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-10.html#furansugow0290"
+        },
+        {
+          "n": 2696,
+          "front": "identique",
+          "ipa": "i.dɑ̃.tik",
+          "back": "同一の、まったく同じ。例：Les deux copies sont identiques.（2つのコピーはまったく同じだ。）",
+          "kaisetsu": "furansugow-kaisetsu-10.html#furansugow0291"
+        },
+        {
+          "n": 2697,
+          "front": "l'identité",
+          "ipa": "i.dɑ̃.ti.te",
+          "back": "身元、同一性、アイデンティティ。例：Montrez votre carte d'identité.（身分証明書を見せてください。）",
+          "kaisetsu": "furansugow-kaisetsu-10.html#furansugow0292"
+        },
+        {
+          "n": 2698,
+          "front": "ignorer",
+          "ipa": "i.ɲɔ.ʁe",
+          "back": "知らない、無視する。例：J'ignore la réponse à cette question.（この質問の答えを知らない。）",
+          "kaisetsu": "furansugow-kaisetsu-10.html#furansugow0293"
+        },
+        {
+          "n": 2699,
+          "front": "l'illusion",
+          "ipa": "i.ly.zjɔ̃",
+          "back": "錯覚、幻想。例：L'illusion d'optique trompe l'œil.（錯視は目をだます。）",
+          "kaisetsu": "furansugow-kaisetsu-10.html#furansugow0294"
+        },
+        {
+          "n": 2700,
+          "front": "l'illustration",
+          "ipa": "i.lys.tʁa.sjɔ̃",
+          "back": "挿絵、図解、例証。例：L'illustration aide à comprendre le texte.（挿絵は文章理解を助ける。）",
+          "kaisetsu": "furansugow-kaisetsu-10.html#furansugow0295"
+        },
+        {
+          "n": 2701,
+          "front": "illustrer",
+          "ipa": "i.lys.tʁe",
+          "back": "図解する、例示する。例：Un exemple illustre bien cette règle.（例がこの規則をよく示している。）",
+          "kaisetsu": "furansugow-kaisetsu-10.html#furansugow0296"
+        },
+        {
+          "n": 2702,
+          "front": "l'imagination",
+          "ipa": "i.ma.ʒi.na.sjɔ̃",
+          "back": "想像力、想像。例：L'imagination des enfants est riche.（子どもの想像力は豊かだ。）",
+          "kaisetsu": "furansugow-kaisetsu-10.html#furansugow0297"
+        },
+        {
+          "n": 2703,
+          "front": "imiter",
+          "ipa": "i.mi.te",
+          "back": "まねる、模倣する。例：L'enfant imite la voix de son père.（子どもは父親の声をまねる。）",
+          "kaisetsu": "furansugow-kaisetsu-10.html#furansugow0298"
+        },
+        {
+          "n": 2704,
+          "front": "immédiatement",
+          "ipa": "i.me.djat.mɑ̃",
+          "back": "すぐに、直ちに。例：Répondez immédiatement à ce message.（このメッセージにすぐ返信してください。）",
+          "kaisetsu": "furansugow-kaisetsu-10.html#furansugow0299"
+        },
+        {
+          "n": 2705,
+          "front": "l'immigration",
+          "ipa": "i.mi.ɡʁa.sjɔ̃",
+          "back": "移民、入国移住。例：L'immigration change la population des villes.（移民は都市の人口を変える。）",
+          "kaisetsu": "furansugow-kaisetsu-10.html#furansugow0300"
+        },
+        {
+          "n": 2706,
+          "front": "immobile",
+          "ipa": "i.mɔ.bil",
+          "back": "動かない、静止した。例：Le chat reste immobile devant la souris.（猫はネズミの前で動かない。）",
+          "kaisetsu": "furansugow-kaisetsu-11.html#furansugow0301"
+        },
+        {
+          "n": 2707,
+          "front": "immobilier",
+          "ipa": "i.mɔ.bi.lje",
+          "back": "不動産の。例：Le marché immobilier monte dans cette ville.（この町では不動産市場が上昇している。）",
+          "kaisetsu": "furansugow-kaisetsu-11.html#furansugow0302"
+        },
+        {
+          "n": 2708,
+          "front": "l'impact",
+          "ipa": "ɛ̃.pakt",
+          "back": "衝撃、影響。例：L'impact de cette décision est énorme.（この決定の影響は大きい。）",
+          "kaisetsu": "furansugow-kaisetsu-11.html#furansugow0303"
+        },
+        {
+          "n": 2709,
+          "front": "impatient",
+          "ipa": "ɛ̃.pa.sjɑ̃",
+          "back": "待ちきれない、せっかちな。例：Les enfants sont impatients de partir.（子どもたちは出発を待ちきれない。）",
+          "kaisetsu": "furansugow-kaisetsu-11.html#furansugow0304"
+        },
+        {
+          "n": 2710,
+          "front": "impliquer",
+          "ipa": "ɛ̃.pli.ke",
+          "back": "含む、関与させる、意味する。例：Ce choix implique des efforts.（この選択は努力を伴う。）",
+          "kaisetsu": "furansugow-kaisetsu-11.html#furansugow0305"
+        },
+        {
+          "n": 2711,
+          "front": "impoli",
+          "ipa": "ɛ̃.pɔ.li",
+          "back": "無礼な、失礼な。例：Il est impoli d'interrompre les autres.（他人の話を遮るのは失礼だ。）",
+          "kaisetsu": "furansugow-kaisetsu-11.html#furansugow0306"
+        },
+        {
+          "n": 2712,
+          "front": "l'importance",
+          "ipa": "ɛ̃.pɔʁ.tɑ̃s",
+          "back": "重要性、大きさ。例：L'importance de ce sujet grandit.（この主題の重要性が高まっている。）",
+          "kaisetsu": "furansugow-kaisetsu-11.html#furansugow0307"
+        },
+        {
+          "n": 2713,
+          "front": "l'impression",
+          "ipa": "ɛ̃.pʁɛ.sjɔ̃",
+          "back": "印象、印刷。例：L'impression du livre prend une semaine.（本の印刷には1週間かかる。）",
+          "kaisetsu": "furansugow-kaisetsu-11.html#furansugow0308"
+        },
+        {
+          "n": 2714,
+          "front": "improviser",
+          "ipa": "ɛ̃.pʁɔ.vi.ze",
+          "back": "即興でする、即席に作る。例：Elle improvise un discours sans notes.（彼女はメモなしで即興の演説をする。）",
+          "kaisetsu": "furansugow-kaisetsu-11.html#furansugow0309"
+        },
+        {
+          "n": 2715,
+          "front": "inadapté",
+          "ipa": "i.na.dap.te",
+          "back": "不適応の、合っていない。例：Ce logement est inadapté aux familles.（この住居は家族に合っていない。）",
+          "kaisetsu": "furansugow-kaisetsu-11.html#furansugow0310"
+        },
+        {
+          "n": 2716,
+          "front": "incapable",
+          "ipa": "ɛ̃.ka.pabl",
+          "back": "できない、無能な。例：Il est incapable de mentir.（彼はうそをつけない。）",
+          "kaisetsu": "furansugow-kaisetsu-11.html#furansugow0311"
+        },
+        {
+          "n": 2717,
+          "front": "l'incident",
+          "ipa": "ɛ̃.si.dɑ̃",
+          "back": "出来事、事故、事件。例：L'incident a retardé le train.（その事故で電車が遅れた。）",
+          "kaisetsu": "furansugow-kaisetsu-11.html#furansugow0312"
+        },
+        {
+          "n": 2718,
+          "front": "inclure",
+          "ipa": "ɛ̃.klyʁ",
+          "back": "含める、含む。例：Le prix inclut le petit déjeuner.（価格には朝食が含まれている。）",
+          "kaisetsu": "furansugow-kaisetsu-11.html#furansugow0313"
+        },
+        {
+          "n": 2719,
+          "front": "inclus",
+          "ipa": "ɛ̃.kly",
+          "back": "含まれた、添付の。例：Le service est inclus dans le prix.（サービス料は価格に含まれている。）",
+          "kaisetsu": "furansugow-kaisetsu-11.html#furansugow0314"
+        },
+        {
+          "n": 2720,
+          "front": "indéfini",
+          "ipa": "ɛ̃.de.fi.ni",
+          "back": "不定の、不明確な。例：Un article indéfini précède ce nom.（不定冠詞がこの名詞の前にある。）",
+          "kaisetsu": "furansugow-kaisetsu-11.html#furansugow0315"
+        },
+        {
+          "n": 2721,
+          "front": "indiquer",
+          "ipa": "ɛ̃.di.ke",
+          "back": "示す、指示する。例：Indiquez votre nom sur la fiche.（用紙に名前を記してください。）",
+          "kaisetsu": "furansugow-kaisetsu-11.html#furansugow0316"
+        },
+        {
+          "n": 2722,
+          "front": "indispensable",
+          "ipa": "ɛ̃.dis.pɑ̃.sabl",
+          "back": "不可欠な、欠かせない。例：L'eau est indispensable à la vie.（水は生命に不可欠だ。）",
+          "kaisetsu": "furansugow-kaisetsu-11.html#furansugow0317"
+        },
+        {
+          "n": 2723,
+          "front": "l'individu",
+          "ipa": "ɛ̃.di.vi.dy",
+          "back": "個人、個体。例：Chaque individu a des droits.（各個人には権利がある。）",
+          "kaisetsu": "furansugow-kaisetsu-11.html#furansugow0318"
+        },
+        {
+          "n": 2724,
+          "front": "indulgent",
+          "ipa": "ɛ̃.dyl.ʒɑ̃",
+          "back": "寛容な、甘い。例：Le professeur est indulgent avec les retardataires.（先生は遅刻者に寛容だ。）",
+          "kaisetsu": "furansugow-kaisetsu-11.html#furansugow0319"
+        },
+        {
+          "n": 2725,
+          "front": "industriel",
+          "ipa": "ɛ̃.dys.tʁi.ɛl",
+          "back": "産業の、工業の、実業家。例：Cette zone industrielle emploie mille personnes.（この工業地帯は千人を雇っている。）",
+          "kaisetsu": "furansugow-kaisetsu-11.html#furansugow0320"
+        },
+        {
+          "n": 2726,
+          "front": "inférieur",
+          "ipa": "ɛ̃.fe.ʁjœʁ",
+          "back": "より低い、下の、劣った。例：Le prix est inférieur à celui de l'an dernier.（価格は昨年より低い。）",
+          "kaisetsu": "furansugow-kaisetsu-11.html#furansugow0321"
+        },
+        {
+          "n": 2727,
+          "front": "l'infirmerie",
+          "ipa": "ɛ̃.fiʁ.mə.ʁi",
+          "back": "医務室、保健室。例：L'élève malade attend à l'infirmerie.（病気の生徒は保健室で待っている。）",
+          "kaisetsu": "furansugow-kaisetsu-11.html#furansugow0322"
+        },
+        {
+          "n": 2728,
+          "front": "informer",
+          "ipa": "ɛ̃.fɔʁ.me",
+          "back": "知らせる、情報を与える。例：Informez-nous de tout changement.（変更があれば知らせてください。）",
+          "kaisetsu": "furansugow-kaisetsu-11.html#furansugow0323"
+        },
+        {
+          "n": 2729,
+          "front": "l'ingrédient",
+          "ipa": "ɛ̃.ɡʁe.djɑ̃",
+          "back": "材料、成分。例：Le sel est un ingrédient de base.（塩は基本の材料だ。）",
+          "kaisetsu": "furansugow-kaisetsu-11.html#furansugow0324"
+        },
+        {
+          "n": 2730,
+          "front": "initiale",
+          "ipa": "i.ni.sjal",
+          "back": "最初の、頭文字。例：La lettre initiale de son nom est M.（彼の名前の頭文字はMだ。）",
+          "kaisetsu": "furansugow-kaisetsu-11.html#furansugow0325"
+        },
+        {
+          "n": 2731,
+          "front": "injuste",
+          "ipa": "ɛ̃.ʒyst",
+          "back": "不公平な、不正な。例：Cette décision injuste provoque des protestations.（この不公平な決定は抗議を引き起こす。）",
+          "kaisetsu": "furansugow-kaisetsu-11.html#furansugow0326"
+        },
+        {
+          "n": 2732,
+          "front": "innocent",
+          "ipa": "i.nɔ.sɑ̃",
+          "back": "無実の、無邪気な。例：Le tribunal déclare l'accusé innocent.（裁判所は被告を無実と宣言する。）",
+          "kaisetsu": "furansugow-kaisetsu-11.html#furansugow0327"
+        },
+        {
+          "n": 2733,
+          "front": "inquiéter",
+          "ipa": "ɛ̃.kje.te",
+          "back": "心配させる。例：Ce retard inquiète les parents.（この遅れは親を心配させる。）",
+          "kaisetsu": "furansugow-kaisetsu-11.html#furansugow0328"
+        },
+        {
+          "n": 2734,
+          "front": "insister",
+          "ipa": "ɛ̃.sis.te",
+          "back": "主張する、強く求める、強調する。例：Il insiste sur l'importance du sport.（彼はスポーツの重要性を強調する。）",
+          "kaisetsu": "furansugow-kaisetsu-11.html#furansugow0329"
+        },
+        {
+          "n": 2735,
+          "front": "inspirer",
+          "ipa": "ɛ̃s.pi.ʁe",
+          "back": "霊感を与える、引き起こす、吸い込む。例：Ce paysage inspire les peintres.（この風景は画家に霊感を与える。）",
+          "kaisetsu": "furansugow-kaisetsu-11.html#furansugow0330"
+        },
+        {
+          "n": 2736,
+          "front": "l'instruction",
+          "ipa": "ɛ̃s.tʁyk.sjɔ̃",
+          "back": "指示、教育、教養。例：Suivez les instructions du formulaire.（用紙の指示に従ってください。）",
+          "kaisetsu": "furansugow-kaisetsu-12.html#furansugow0331"
+        },
+        {
+          "n": 2737,
+          "front": "l'instrument",
+          "ipa": "ɛ̃s.tʁy.mɑ̃",
+          "back": "道具、楽器、器具。例：Le violon est un instrument à cordes.（バイオリンは弦楽器だ。）",
+          "kaisetsu": "furansugow-kaisetsu-12.html#furansugow0332"
+        },
+        {
+          "n": 2738,
+          "front": "intense",
+          "ipa": "ɛ̃.tɑ̃s",
+          "back": "強い、激しい、濃い。例：Une chaleur intense règne en août.（8月は強い暑さが続く。）",
+          "kaisetsu": "furansugow-kaisetsu-12.html#furansugow0333"
+        },
+        {
+          "n": 2739,
+          "front": "intensifier",
+          "ipa": "ɛ̃.tɑ̃.si.fje",
+          "back": "強める、激しくする。例：La pluie intensifie le danger sur la route.（雨は道路の危険を強める。）",
+          "kaisetsu": "furansugow-kaisetsu-12.html#furansugow0334"
+        },
+        {
+          "n": 2740,
+          "front": "l'interdiction",
+          "ipa": "ɛ̃.tɛʁ.dik.sjɔ̃",
+          "back": "禁止。例：L'interdiction de fumer s'applique ici.（ここでは喫煙禁止が適用される。）",
+          "kaisetsu": "furansugow-kaisetsu-12.html#furansugow0335"
+        },
+        {
+          "n": 2741,
+          "front": "intéressant",
+          "ipa": "ɛ̃.te.ʁɛ.sɑ̃",
+          "back": "面白い、興味深い。例：Ce livre intéressant parle de l'histoire.（この面白い本は歴史についてだ。）",
+          "kaisetsu": "furansugow-kaisetsu-12.html#furansugow0336"
+        },
+        {
+          "n": 2742,
+          "front": "intéresser",
+          "ipa": "ɛ̃.te.ʁe.se",
+          "back": "興味を持たせる、関係する。例：Ce sujet intéresse les étudiants.（この主題は学生の興味を引く。）",
+          "kaisetsu": "furansugow-kaisetsu-12.html#furansugow0337"
+        },
+        {
+          "n": 2743,
+          "front": "interne",
+          "ipa": "ɛ̃.tɛʁn",
+          "back": "内部の、内側の。例：La règle interne de l'école change.（学校の内部規則が変わる。）",
+          "kaisetsu": "furansugow-kaisetsu-12.html#furansugow0338"
+        },
+        {
+          "n": 2744,
+          "front": "interrompre",
+          "ipa": "ɛ̃.te.ʁɔ̃pʁ",
+          "back": "遮る、中断する。例：N'interrompez pas le professeur.（先生の話を遮らないでください。）",
+          "kaisetsu": "furansugow-kaisetsu-12.html#furansugow0339"
+        },
+        {
+          "n": 2745,
+          "front": "intime",
+          "ipa": "ɛ̃.tim",
+          "back": "親密な、私的な。例：Ils partagent un journal intime.（彼らは私的な日記を共有している。）",
+          "kaisetsu": "furansugow-kaisetsu-12.html#furansugow0340"
+        },
+        {
+          "n": 2746,
+          "front": "introduire",
+          "ipa": "ɛ̃.tʁɔ.dɥiʁ",
+          "back": "導入する、入れる、紹介する。例：On introduit une nouvelle règle à l'école.（学校に新しい規則を導入する。）",
+          "kaisetsu": "furansugow-kaisetsu-12.html#furansugow0341"
+        },
+        {
+          "n": 2747,
+          "front": "l'invention",
+          "ipa": "ɛ̃.vɑ̃.sjɔ̃",
+          "back": "発明、作り話。例：L'invention de l'imprimerie change l'Europe.（印刷術の発明はヨーロッパを変える。）",
+          "kaisetsu": "furansugow-kaisetsu-12.html#furansugow0342"
+        },
+        {
+          "n": 2748,
+          "front": "inverse",
+          "ipa": "ɛ̃.vɛʁs",
+          "back": "逆の、反対の。例：Le résultat inverse surprend tout le monde.（逆の結果が皆を驚かせる。）",
+          "kaisetsu": "furansugow-kaisetsu-12.html#furansugow0343"
+        },
+        {
+          "n": 2749,
+          "front": "inverser",
+          "ipa": "ɛ̃.vɛʁ.se",
+          "back": "逆にする、入れ替える。例：Inversez l'ordre des deux phrases.（2つの文の順序を入れ替えなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-12.html#furansugow0344"
+        },
+        {
+          "n": 2750,
+          "front": "invisible",
+          "ipa": "ɛ̃.vi.zibl",
+          "back": "見えない。例：Les microbes sont invisibles à l'œil nu.（微生物は肉眼では見えない。）",
+          "kaisetsu": "furansugow-kaisetsu-12.html#furansugow0345"
+        },
+        {
+          "n": 2751,
+          "front": "isolé",
+          "ipa": "i.zɔ.le",
+          "back": "孤立した、離れた。例：Ce village isolé n'a pas de gare.（この離れた村には駅がない。）",
+          "kaisetsu": "furansugow-kaisetsu-12.html#furansugow0346"
+        },
+        {
+          "n": 2752,
+          "front": "isoler",
+          "ipa": "i.zɔ.le",
+          "back": "孤立させる、切り離す、断熱する。例：On isole les murs contre le froid.（寒さに対して壁を断熱する。）",
+          "kaisetsu": "furansugow-kaisetsu-12.html#furansugow0347"
+        },
+        {
+          "n": 2753,
+          "front": "la jalousie",
+          "ipa": "ʒa.lu.zi",
+          "back": "嫉妬、やきもち。例：La jalousie nuit à leur amitié.（嫉妬は彼らの友情を害する。）",
+          "kaisetsu": "furansugow-kaisetsu-12.html#furansugow0348"
+        },
+        {
+          "n": 2754,
+          "front": "jaloux",
+          "ipa": "ʒa.lu",
+          "back": "嫉妬深い、うらやましがる。例：Il est jaloux de son frère.（彼は弟をうらやんでいる。）",
+          "kaisetsu": "furansugow-kaisetsu-12.html#furansugow0349"
+        },
+        {
+          "n": 2755,
+          "front": "le jardinage",
+          "ipa": "ʒaʁ.di.naʒ",
+          "back": "園芸、庭仕事。例：Le jardinage occupe ses dimanches.（庭仕事が彼の日曜日を占める。）",
+          "kaisetsu": "furansugow-kaisetsu-12.html#furansugow0350"
+        },
+        {
+          "n": 2756,
+          "front": "jardiner",
+          "ipa": "ʒaʁ.di.ne",
+          "back": "庭仕事をする。例：Nous jardinons au printemps.（春に庭仕事をする。）",
+          "kaisetsu": "furansugow-kaisetsu-12.html#furansugow0351"
+        },
+        {
+          "n": 2757,
+          "front": "le jet",
+          "ipa": "ʒɛt",
+          "back": "噴射、ジェット機、投げ。例：Un jet d'eau sort du tuyau.（水の噴射がホースから出る。）",
+          "kaisetsu": "furansugow-kaisetsu-12.html#furansugow0352"
+        },
+        {
+          "n": 2758,
+          "front": "le joueur",
+          "ipa": "ʒwœʁ",
+          "back": "選手、遊ぶ人、賭博者。例：Le joueur marque un but.（選手がゴールを決める。）",
+          "kaisetsu": "furansugow-kaisetsu-12.html#furansugow0353"
+        },
+        {
+          "n": 2759,
+          "front": "juger",
+          "ipa": "ʒy.ʒe",
+          "back": "判断する、裁判する、評価する。例：Jugez le texte par son contenu.（内容で文章を判断しなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-12.html#furansugow0354"
+        },
+        {
+          "n": 2760,
+          "front": "la jungle",
+          "ipa": "ʒœ̃ɡl",
+          "back": "ジャングル、弱肉強食の世界。例：La jungle abrite de nombreux animaux.（ジャングルには多くの動物が住む。）",
+          "kaisetsu": "furansugow-kaisetsu-12.html#furansugow0355"
+        },
+        {
+          "n": 2761,
+          "front": "jurer",
+          "ipa": "ʒy.ʁe",
+          "back": "誓う、ののしる。例：Il jure de dire la vérité.（彼は真実を言うと誓う。）",
+          "kaisetsu": "furansugow-kaisetsu-12.html#furansugow0356"
+        },
+        {
+          "n": 2762,
+          "front": "justement",
+          "ipa": "ʒys.tə.mɑ̃",
+          "back": "まさに、ちょうど、正当に。例：C'est justement ce que je cherche.（それはまさに私が探しているものだ。）",
+          "kaisetsu": "furansugow-kaisetsu-12.html#furansugow0357"
+        },
+        {
+          "n": 2763,
+          "front": "justifier",
+          "ipa": "ʒys.ti.fje",
+          "back": "正当化する、理由を示す。例：Justifiez votre réponse par un exemple.（例で答えの理由を示しなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-12.html#furansugow0358"
+        },
+        {
+          "n": 2764,
+          "front": "le kit",
+          "ipa": "kit",
+          "back": "キット、一式。例：Le kit de secours est dans la voiture.（救急キットは車の中にある。）",
+          "kaisetsu": "furansugow-kaisetsu-12.html#furansugow0359"
+        },
+        {
+          "n": 2765,
+          "front": "le labo",
+          "ipa": "la.bo",
+          "back": "研究室、実験室（口語）。例：Le labo de chimie ouvre à neuf heures.（化学の実験室は9時に開く。）",
+          "kaisetsu": "furansugow-kaisetsu-12.html#furansugow0360"
+        },
+        {
+          "n": 2766,
+          "front": "lâcher",
+          "ipa": "la.ʃe",
+          "back": "放す、緩める、見捨てる。例：Lâche la corde doucement.（ロープをそっと放して。）",
+          "kaisetsu": "furansugow-kaisetsu-13.html#furansugow0361"
+        },
+        {
+          "n": 2767,
+          "front": "la lame",
+          "ipa": "lam",
+          "back": "刃、波、板。例：La lame du couteau est aiguisée.（ナイフの刃は研がれている。）",
+          "kaisetsu": "furansugow-kaisetsu-13.html#furansugow0362"
+        },
+        {
+          "n": 2768,
+          "front": "le lancement",
+          "ipa": "lɑ̃s.mɑ̃",
+          "back": "打ち上げ、発売、開始。例：Le lancement du produit a lieu en mai.（製品の発売は5月に行われる。）",
+          "kaisetsu": "furansugow-kaisetsu-13.html#furansugow0363"
+        },
+        {
+          "n": 2769,
+          "front": "largement",
+          "ipa": "laʁ.ʒə.mɑ̃",
+          "back": "広く、大いに、十分に。例：Ce livre est largement connu.（この本は広く知られている。）",
+          "kaisetsu": "furansugow-kaisetsu-13.html#furansugow0364"
+        },
+        {
+          "n": 2770,
+          "front": "larguer",
+          "ipa": "laʁ.ɡe",
+          "back": "落とす、切り離す、見捨てる。例：L'avion largue des vivres sur le village.（飛行機は村に食料を落とす。）",
+          "kaisetsu": "furansugow-kaisetsu-13.html#furansugow0365"
+        },
+        {
+          "n": 2771,
+          "front": "la larme",
+          "ipa": "laʁm",
+          "back": "涙。例：Une larme coule sur sa joue.（涙が頬を流れる。）",
+          "kaisetsu": "furansugow-kaisetsu-13.html#furansugow0366"
+        },
+        {
+          "n": 2772,
+          "front": "lasser",
+          "ipa": "la.se",
+          "back": "うんざりさせる、飽きさせる。例：Ce bruit finit par lasser tout le monde.（この音はついに皆をうんざりさせる。）",
+          "kaisetsu": "furansugow-kaisetsu-13.html#furansugow0367"
+        },
+        {
+          "n": 2773,
+          "front": "le latin",
+          "ipa": "la.tɛ̃",
+          "back": "ラテン語。例：Le latin est à l'origine du français.（ラテン語はフランス語の起源だ。）",
+          "kaisetsu": "furansugow-kaisetsu-13.html#furansugow0368"
+        },
+        {
+          "n": 2774,
+          "front": "lécher",
+          "ipa": "le.ʃe",
+          "back": "なめる。例：Le chat lèche son lait.（猫はミルクをなめる。）",
+          "kaisetsu": "furansugow-kaisetsu-13.html#furansugow0369"
+        },
+        {
+          "n": 2775,
+          "front": "léger",
+          "ipa": "le.ʒe",
+          "back": "軽い、わずかな、軽やかな。例：Ce sac léger est facile à porter.（この軽いかばんは持ちやすい。）",
+          "kaisetsu": "furansugow-kaisetsu-13.html#furansugow0370"
+        },
+        {
+          "n": 2776,
+          "front": "libérer",
+          "ipa": "li.be.ʁe",
+          "back": "解放する、空ける。例：Libérez la sortie de secours.（非常口を空けてください。）",
+          "kaisetsu": "furansugow-kaisetsu-13.html#furansugow0371"
+        },
+        {
+          "n": 2777,
+          "front": "la librairie",
+          "ipa": "li.bʁɛ.ʁi",
+          "back": "書店。例：La librairie vend des romans étrangers.（書店は外国の小説を売っている。）",
+          "kaisetsu": "furansugow-kaisetsu-13.html#furansugow0372"
+        },
+        {
+          "n": 2778,
+          "front": "lié",
+          "ipa": "lje",
+          "back": "結びついた、関係した。例：Ce problème est lié au climat.（この問題は気候と関係している。）",
+          "kaisetsu": "furansugow-kaisetsu-13.html#furansugow0373"
+        },
+        {
+          "n": 2779,
+          "front": "la limitation",
+          "ipa": "li.mi.ta.sjɔ̃",
+          "back": "制限、限界。例：La limitation de vitesse protège les piétons.（速度制限は歩行者を守る。）",
+          "kaisetsu": "furansugow-kaisetsu-13.html#furansugow0374"
+        },
+        {
+          "n": 2780,
+          "front": "la limite",
+          "ipa": "li.mit",
+          "back": "限界、境界。例：La limite entre les deux champs est un ruisseau.（2つの畑の境界は小川だ。）",
+          "kaisetsu": "furansugow-kaisetsu-13.html#furansugow0375"
+        },
+        {
+          "n": 2781,
+          "front": "limité",
+          "ipa": "li.mi.te",
+          "back": "限られた、限定の。例：Le nombre de places est limité.（席数は限られている。）",
+          "kaisetsu": "furansugow-kaisetsu-13.html#furansugow0376"
+        },
+        {
+          "n": 2782,
+          "front": "la livraison",
+          "ipa": "li.vʁɛ.zɔ̃",
+          "back": "配達、納品。例：La livraison du colis prend trois jours.（小包の配達には3日かかる。）",
+          "kaisetsu": "furansugow-kaisetsu-13.html#furansugow0377"
+        },
+        {
+          "n": 2783,
+          "front": "local",
+          "ipa": "lo.kal",
+          "back": "地元の、局所の、場所。例：Le marché local ouvre le samedi.（地元の市場は土曜日に開く。）",
+          "kaisetsu": "furansugow-kaisetsu-13.html#furansugow0378"
+        },
+        {
+          "n": 2784,
+          "front": "localiser",
+          "ipa": "lo.ka.li.ze",
+          "back": "位置を特定する、局在させる。例：Localisez la ville sur la carte.（地図上でその町を特定しなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-13.html#furansugow0379"
+        },
+        {
+          "n": 2785,
+          "front": "le locataire",
+          "ipa": "lo.ka.tɛʁ",
+          "back": "借家人、賃借人。例：Le locataire paie le loyer chaque mois.（借家人は毎月家賃を払う。）",
+          "kaisetsu": "furansugow-kaisetsu-13.html#furansugow0380"
+        },
+        {
+          "n": 2786,
+          "front": "le logement",
+          "ipa": "loʒ.mɑ̃",
+          "back": "住居、宿泊。例：Le logement des étudiants coûte cher.（学生の住居は費用が高い。）",
+          "kaisetsu": "furansugow-kaisetsu-13.html#furansugow0381"
+        },
+        {
+          "n": 2787,
+          "front": "loger",
+          "ipa": "lo.ʒe",
+          "back": "泊める、住む、収める。例：Nous logeons chez des amis à Paris.（パリでは友人の家に泊まる。）",
+          "kaisetsu": "furansugow-kaisetsu-13.html#furansugow0382"
+        },
+        {
+          "n": 2788,
+          "front": "le lot",
+          "ipa": "lo",
+          "back": "分け前、一式、区画。例：Chaque gagnant reçoit un lot de livres.（当選者はそれぞれ本一式を受け取る。）",
+          "kaisetsu": "furansugow-kaisetsu-13.html#furansugow0383"
+        },
+        {
+          "n": 2789,
+          "front": "louper",
+          "ipa": "lu.pe",
+          "back": "逃す、失敗する（口語）。例：Il a loupé son train ce matin.（彼は今朝電車に乗り遅れた。）",
+          "kaisetsu": "furansugow-kaisetsu-13.html#furansugow0384"
+        },
+        {
+          "n": 2790,
+          "front": "lourd",
+          "ipa": "lur",
+          "back": "重い、重苦しい、鈍い。例：Ce carton lourd demande deux personnes.（この重い箱には2人必要だ。）",
+          "kaisetsu": "furansugow-kaisetsu-13.html#furansugow0385"
+        },
+        {
+          "n": 2791,
+          "front": "lumineux",
+          "ipa": "ly.mi.nø",
+          "back": "明るい、光る、輝かしい。例：Cette pièce lumineuse donne sur le jardin.（この明るい部屋は庭に面している。）",
+          "kaisetsu": "furansugow-kaisetsu-13.html#furansugow0386"
+        },
+        {
+          "n": 2792,
+          "front": "la lutte",
+          "ipa": "lyt",
+          "back": "闘い、格闘、対策。例：La lutte contre la pauvreté continue.（貧困との闘いは続いている。）",
+          "kaisetsu": "furansugow-kaisetsu-13.html#furansugow0387"
+        },
+        {
+          "n": 2793,
+          "front": "la mâchoire",
+          "ipa": "ma.ʃwaʁ",
+          "back": "あご。例：Sa mâchoire lui fait mal.（彼のあごが痛い。）",
+          "kaisetsu": "furansugow-kaisetsu-13.html#furansugow0388"
+        },
+        {
+          "n": 2794,
+          "front": "maigre",
+          "ipa": "mɛɡʁ",
+          "back": "痩せた、乏しい。例：Ce repas maigre ne suffit pas.（この乏しい食事では足りない。）",
+          "kaisetsu": "furansugow-kaisetsu-13.html#furansugow0389"
+        },
+        {
+          "n": 2795,
+          "front": "la majorité",
+          "ipa": "ma.ʒɔ.ʁi.te",
+          "back": "大多数、過半数、成年。例：La majorité des élèves vient en bus.（生徒の大半はバスで来る。）",
+          "kaisetsu": "furansugow-kaisetsu-13.html#furansugow0390"
+        },
+        {
+          "n": 2796,
+          "front": "le malaise",
+          "ipa": "ma.lɛz",
+          "back": "不調、気分の悪さ、居心地の悪さ。例：Un malaise règne dans la réunion.（会議には居心地の悪さが漂っている。）",
+          "kaisetsu": "furansugow-kaisetsu-14.html#furansugow0391"
+        },
+        {
+          "n": 2797,
+          "front": "malheureux",
+          "ipa": "ma.lø.ʁø",
+          "back": "不幸な、残念な。例：C'est un choix malheureux pour l'équipe.（それはチームにとって残念な選択だ。）",
+          "kaisetsu": "furansugow-kaisetsu-14.html#furansugow0392"
+        },
+        {
+          "n": 2798,
+          "front": "malin",
+          "ipa": "ma.lɛ̃",
+          "back": "賢い、ずる賢い、悪性の。例：C'est un élève malin et rapide.（彼は賢くて速い生徒だ。）",
+          "kaisetsu": "furansugow-kaisetsu-14.html#furansugow0393"
+        },
+        {
+          "n": 2799,
+          "front": "la manière",
+          "ipa": "ma.njèʁ",
+          "back": "方法、やり方、態度。例：De cette manière, on gagne du temps.（この方法で時間が節約できる。）",
+          "kaisetsu": "furansugow-kaisetsu-14.html#furansugow0394"
+        },
+        {
+          "n": 2800,
+          "front": "la manifestation",
+          "ipa": "ma.ni.fɛs.ta.sjɔ̃",
+          "back": "デモ、表明、現れ。例：La manifestation traverse le centre-ville.（デモは市中心部を通る。）",
+          "kaisetsu": "furansugow-kaisetsu-14.html#furansugow0395"
+        },
+        {
+          "n": 2801,
+          "front": "le manque",
+          "ipa": "mɑ̃k",
+          "back": "不足、欠如。例：Le manque d'eau menace les récoltes.（水不足が収穫を脅かす。）",
+          "kaisetsu": "furansugow-kaisetsu-14.html#furansugow0396"
+        },
+        {
+          "n": 2802,
+          "front": "manuel",
+          "ipa": "ma.ny.ɛl",
+          "back": "手作業の、手動の、教科書。例：Ce travail manuel demande de la patience.（この手作業には忍耐が要る。）",
+          "kaisetsu": "furansugow-kaisetsu-14.html#furansugow0397"
+        },
+        {
+          "n": 2803,
+          "front": "le marathon",
+          "ipa": "ma.ʁa.tɔ̃",
+          "back": "マラソン。例：Le marathon traverse toute la ville.（マラソンは町全体を通る。）",
+          "kaisetsu": "furansugow-kaisetsu-14.html#furansugow0398"
+        },
+        {
+          "n": 2804,
+          "front": "le marchand",
+          "ipa": "maʁ.ʃɑ̃",
+          "back": "商人、店主。例：Le marchand vend des fruits frais.（商人は新鮮な果物を売る。）",
+          "kaisetsu": "furansugow-kaisetsu-14.html#furansugow0399"
+        },
+        {
+          "n": 2805,
+          "front": "la marge",
+          "ipa": "maʁʒ",
+          "back": "余白、余地、利幅。例：Laissez une marge à gauche de la page.（ページの左に余白を残しなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-14.html#furansugow0400"
+        },
+        {
+          "n": 2806,
+          "front": "le marketing",
+          "ipa": "maʁ.ke.tiŋ",
+          "back": "マーケティング。例：Le marketing de ce produit vise les jeunes.（この製品のマーケティングは若者を狙う。）",
+          "kaisetsu": "furansugow-kaisetsu-14.html#furansugow0401"
+        },
+        {
+          "n": 2807,
+          "front": "la marine",
+          "ipa": "ma.ʁin",
+          "back": "海軍、船舶、海の。例：La marine protège les côtes du pays.（海軍は国の海岸を守る。）",
+          "kaisetsu": "furansugow-kaisetsu-14.html#furansugow0402"
+        },
+        {
+          "n": 2808,
+          "front": "la masse",
+          "ipa": "mas",
+          "back": "塊、量、大衆。例：Une masse de gens attend devant la gare.（大勢の人が駅の前で待っている。）",
+          "kaisetsu": "furansugow-kaisetsu-14.html#furansugow0403"
+        },
+        {
+          "n": 2809,
+          "front": "le média",
+          "ipa": "me.dja",
+          "back": "メディア、媒体。例：Ce média publie des articles en ligne.（このメディアはオンラインで記事を公開する。）",
+          "kaisetsu": "furansugow-kaisetsu-14.html#furansugow0404"
+        },
+        {
+          "n": 2810,
+          "front": "médical",
+          "ipa": "me.di.kal",
+          "back": "医療の、医学の。例：Le centre médical ouvre le dimanche.（医療センターは日曜日に開く。）",
+          "kaisetsu": "furansugow-kaisetsu-14.html#furansugow0405"
+        },
+        {
+          "n": 2811,
+          "front": "mêler",
+          "ipa": "me.le",
+          "back": "混ぜる、巻き込む。例：Mêlez la farine au sucre.（小麦粉を砂糖に混ぜてください。）",
+          "kaisetsu": "furansugow-kaisetsu-14.html#furansugow0406"
+        },
+        {
+          "n": 2812,
+          "front": "le membre",
+          "ipa": "mɑ̃bʁ",
+          "back": "会員、一員、手足。例：Chaque membre du club paie une cotisation.（クラブの各会員は会費を払う。）",
+          "kaisetsu": "furansugow-kaisetsu-14.html#furansugow0407"
+        },
+        {
+          "n": 2813,
+          "front": "ménager",
+          "ipa": "me.na.ʒe",
+          "back": "節約する、大切に扱う、家庭の。例：Ménagez vos forces pour la fin.（最後のために力を温存しなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-14.html#furansugow0408"
+        },
+        {
+          "n": 2814,
+          "front": "mener",
+          "ipa": "mə.ne",
+          "back": "率いる、導く、行う。例：Elle mène une enquête sur les transports.（彼女は交通について調査を行っている。）",
+          "kaisetsu": "furansugow-kaisetsu-14.html#furansugow0409"
+        },
+        {
+          "n": 2815,
+          "front": "mental",
+          "ipa": "mɑ̃.tal",
+          "back": "精神の、心の。例：La santé mentale concerne tout le monde.（心の健康は皆に関わる。）",
+          "kaisetsu": "furansugow-kaisetsu-14.html#furansugow0410"
+        },
+        {
+          "n": 2816,
+          "front": "la mention",
+          "ipa": "mɑ̃.sjɔ̃",
+          "back": "言及、記載、評価。例：Faites mention de la source dans votre texte.（文章の中で出典に言及しなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-14.html#furansugow0411"
+        },
+        {
+          "n": 2817,
+          "front": "la mesure",
+          "ipa": "mə.zyʁ",
+          "back": "測定、寸法、措置。例：Le gouvernement prend une mesure nouvelle.（政府は新しい措置を取る。）",
+          "kaisetsu": "furansugow-kaisetsu-14.html#furansugow0412"
+        },
+        {
+          "n": 2818,
+          "front": "le métier",
+          "ipa": "me.tje",
+          "back": "職業、仕事、手仕事。例：Quel métier veux-tu faire plus tard ?（将来どんな職業に就きたいですか。）",
+          "kaisetsu": "furansugow-kaisetsu-14.html#furansugow0413"
+        },
+        {
+          "n": 2819,
+          "front": "mettre en évidence",
+          "ipa": "mɛtʁ ɑ̃ e.vi.dɑ̃s",
+          "back": "明らかにする、際立たせる。例：Le tableau met en évidence une hausse.（表は上昇を明らかにしている。）",
+          "kaisetsu": "furansugow-kaisetsu-14.html#furansugow0414"
+        },
+        {
+          "n": 2820,
+          "front": "le meurtre",
+          "ipa": "mœʁtʁ",
+          "back": "殺人。例：Le roman commence par un meurtre.（小説は殺人から始まる。）",
+          "kaisetsu": "furansugow-kaisetsu-14.html#furansugow0415"
+        },
+        {
+          "n": 2821,
+          "front": "la migraine",
+          "ipa": "mi.ɡʁɛn",
+          "back": "偏頭痛。例：Une migraine l'empêche de travailler.（偏頭痛が彼の仕事を妨げる。）",
+          "kaisetsu": "furansugow-kaisetsu-14.html#furansugow0416"
+        },
+        {
+          "n": 2822,
+          "front": "le milieu",
+          "ipa": "mi.ljø",
+          "back": "真ん中、環境、界隈。例：La table est au milieu de la pièce.（テーブルは部屋の真ん中にある。）",
+          "kaisetsu": "furansugow-kaisetsu-14.html#furansugow0417"
+        },
+        {
+          "n": 2823,
+          "front": "militaire",
+          "ipa": "mi.li.tɛʁ",
+          "back": "軍の、軍人。例：Le service militaire dure un an dans ce pays.（この国では兵役は1年続く。）",
+          "kaisetsu": "furansugow-kaisetsu-14.html#furansugow0418"
+        },
+        {
+          "n": 2824,
+          "front": "le millier",
+          "ipa": "mi.lje",
+          "back": "約千、千単位。例：Un millier de personnes assistent au concert.（約千人がコンサートに参加する。）",
+          "kaisetsu": "furansugow-kaisetsu-14.html#furansugow0419"
+        },
+        {
+          "n": 2825,
+          "front": "la mine",
+          "ipa": "min",
+          "back": "鉱山、顔色、芯。例：Il a bonne mine ce matin.（彼は今朝顔色がよい。）",
+          "kaisetsu": "furansugow-kaisetsu-14.html#furansugow0420"
+        },
+        {
+          "n": 2826,
+          "front": "mineur",
+          "ipa": "mi.nœʁ",
+          "back": "未成年の、小さな、重要でない。例：C'est un problème mineur pour le projet.（それは計画にとって小さな問題だ。）",
+          "kaisetsu": "furansugow-kaisetsu-15.html#furansugow0421"
+        },
+        {
+          "n": 2827,
+          "front": "misérable",
+          "ipa": "mi.ze.ʁabl",
+          "back": "みじめな、貧しい、取るに足りない。例：Ils vivent dans des conditions misérables.（彼らはみじめな条件で暮らしている。）",
+          "kaisetsu": "furansugow-kaisetsu-15.html#furansugow0422"
+        },
+        {
+          "n": 2828,
+          "front": "le modèle",
+          "ipa": "mɔ.dɛl",
+          "back": "模型、手本、モデル。例：Ce modèle de lettre aide les élèves.（この手紙の見本は生徒を助ける。）",
+          "kaisetsu": "furansugow-kaisetsu-15.html#furansugow0423"
+        },
+        {
+          "n": 2829,
+          "front": "modeste",
+          "ipa": "mɔ.dɛst",
+          "back": "謙虚な、控えめな、つつましい。例：Elle reste modeste malgré son prix.（彼女は賞にもかかわらず控えめだ。）",
+          "kaisetsu": "furansugow-kaisetsu-15.html#furansugow0424"
+        },
+        {
+          "n": 2830,
+          "front": "moindre",
+          "ipa": "mwɛ̃dʁ",
+          "back": "より小さい、最小の。例：Sans le moindre doute, il a raison.（少しの疑いもなく彼は正しい。）",
+          "kaisetsu": "furansugow-kaisetsu-15.html#furansugow0425"
+        },
+        {
+          "n": 2831,
+          "front": "mondial",
+          "ipa": "mɔ̃.djal",
+          "back": "世界の、世界的な。例：La coupe mondiale attire des millions de spectateurs.（ワールドカップは何百万もの観客を惹きつける。）",
+          "kaisetsu": "furansugow-kaisetsu-15.html#furansugow0426"
+        },
+        {
+          "n": 2832,
+          "front": "le montage",
+          "ipa": "mɔ̃.taʒ",
+          "back": "組み立て、編集、モンタージュ。例：Le montage du film prend deux mois.（映画の編集には2か月かかる。）",
+          "kaisetsu": "furansugow-kaisetsu-15.html#furansugow0427"
+        },
+        {
+          "n": 2833,
+          "front": "le monument",
+          "ipa": "mɔ.ny.mɑ̃",
+          "back": "記念建造物、名所。例：Ce monument historique date du Moyen Âge.（この歴史的建造物は中世のものだ。）",
+          "kaisetsu": "furansugow-kaisetsu-15.html#furansugow0428"
+        },
+        {
+          "n": 2834,
+          "front": "moquer",
+          "ipa": "mɔ.ke",
+          "back": "からかう（se moquer de）。例：Ne te moque pas de ton camarade.（仲間をからかわないで。）",
+          "kaisetsu": "furansugow-kaisetsu-15.html#furansugow0429"
+        },
+        {
+          "n": 2835,
+          "front": "moral",
+          "ipa": "mɔ.ʁal",
+          "back": "道徳の、精神的な、士気。例：Le moral de l'équipe est excellent.（チームの士気はすばらしい。）",
+          "kaisetsu": "furansugow-kaisetsu-15.html#furansugow0430"
+        },
+        {
+          "n": 2836,
+          "front": "mordre",
+          "ipa": "mɔʁdʁ",
+          "back": "噛む、かじる。例：Le chien ne mord jamais les enfants.（その犬は子どもを決して噛まない。）",
+          "kaisetsu": "furansugow-kaisetsu-15.html#furansugow0431"
+        },
+        {
+          "n": 2837,
+          "front": "mortel",
+          "ipa": "mɔʁ.tɛl",
+          "back": "死ぬ運命の、致命的な、退屈な。例：Cette maladie mortelle demande un traitement rapide.（この致命的な病気には迅速な治療が要る。）",
+          "kaisetsu": "furansugow-kaisetsu-15.html#furansugow0432"
+        },
+        {
+          "n": 2838,
+          "front": "le motif",
+          "ipa": "mɔ.tif",
+          "back": "理由、動機、模様。例：Quel est le motif de votre visite ?（訪問の理由は何ですか。）",
+          "kaisetsu": "furansugow-kaisetsu-15.html#furansugow0433"
+        },
+        {
+          "n": 2839,
+          "front": "motivé",
+          "ipa": "mɔ.ti.ve",
+          "back": "意欲のある、理由のある。例：Les élèves motivés progressent vite.（意欲のある生徒は速く進歩する。）",
+          "kaisetsu": "furansugow-kaisetsu-15.html#furansugow0434"
+        },
+        {
+          "n": 2840,
+          "front": "motiver",
+          "ipa": "mɔ.ti.ve",
+          "back": "動機づける、理由を述べる。例：Ce projet motive toute la classe.（この計画はクラス全体の意欲を高める。）",
+          "kaisetsu": "furansugow-kaisetsu-15.html#furansugow0435"
+        },
+        {
+          "n": 2841,
+          "front": "mourant",
+          "ipa": "mu.ʁɑ̃",
+          "back": "死にかけた、瀕死の。例：Le feu mourant éclaire encore la pièce.（消えかけた火がまだ部屋を照らす。）",
+          "kaisetsu": "furansugow-kaisetsu-15.html#furansugow0436"
+        },
+        {
+          "n": 2842,
+          "front": "la mousse",
+          "ipa": "mus",
+          "back": "泡、苔、ムース。例：La mousse couvre le rocher humide.（苔が湿った岩を覆う。）",
+          "kaisetsu": "furansugow-kaisetsu-15.html#furansugow0437"
+        },
+        {
+          "n": 2843,
+          "front": "le mouvement",
+          "ipa": "muv.mɑ̃",
+          "back": "動き、運動、動向。例：Le mouvement des prix inquiète les familles.（価格の動向が家庭を心配させる。）",
+          "kaisetsu": "furansugow-kaisetsu-15.html#furansugow0438"
+        },
+        {
+          "n": 2844,
+          "front": "le moyen",
+          "ipa": "mwa.jɛ̃",
+          "back": "手段、方法、中間の。例：Le vélo est un moyen de transport pratique.（自転車は実用的な移動手段だ。）",
+          "kaisetsu": "furansugow-kaisetsu-15.html#furansugow0439"
+        },
+        {
+          "n": 2845,
+          "front": "muet",
+          "ipa": "my.ɛ",
+          "back": "無言の、声の出ない。例：Il reste muet devant la question.（彼は質問の前で無言のままだ。）",
+          "kaisetsu": "furansugow-kaisetsu-15.html#furansugow0440"
+        },
+        {
+          "n": 2846,
+          "front": "multiple",
+          "ipa": "myl.tipl",
+          "back": "多数の、多様な、倍数。例：Ce mot a de multiples sens.（この語には多様な意味がある。）",
+          "kaisetsu": "furansugow-kaisetsu-15.html#furansugow0441"
+        },
+        {
+          "n": 2847,
+          "front": "multiplier",
+          "ipa": "myl.ti.plje",
+          "back": "掛ける、増やす、倍増させる。例：Multipliez ce nombre par trois.（この数を3倍しなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-15.html#furansugow0442"
+        },
+        {
+          "n": 2848,
+          "front": "municipal",
+          "ipa": "my.ni.si.pal",
+          "back": "市の、地方自治体の。例：Le conseil municipal vote le budget.（市議会は予算を採決する。）",
+          "kaisetsu": "furansugow-kaisetsu-15.html#furansugow0443"
+        },
+        {
+          "n": 2849,
+          "front": "mûrir",
+          "ipa": "my.ʁiʁ",
+          "back": "熟す、成熟する。例：Les fruits mûrissent au soleil.（果物は日光で熟す。）",
+          "kaisetsu": "furansugow-kaisetsu-15.html#furansugow0444"
+        },
+        {
+          "n": 2850,
+          "front": "musical",
+          "ipa": "my.zi.kal",
+          "back": "音楽の、音楽的な。例：Ce spectacle musical plaît aux enfants.（この音楽劇は子どもに好まれる。）",
+          "kaisetsu": "furansugow-kaisetsu-15.html#furansugow0445"
+        },
+        {
+          "n": 2851,
+          "front": "le mystère",
+          "ipa": "mis.tɛʁ",
+          "back": "謎、神秘。例：Le mystère de cette disparition demeure.（この失踪の謎は残っている。）",
+          "kaisetsu": "furansugow-kaisetsu-15.html#furansugow0446"
+        },
+        {
+          "n": 2852,
+          "front": "la nation",
+          "ipa": "na.sjɔ̃",
+          "back": "国家、国民。例：La nation entière suit le match.（国民全体が試合を見守る。）",
+          "kaisetsu": "furansugow-kaisetsu-15.html#furansugow0447"
+        },
+        {
+          "n": 2853,
+          "front": "national",
+          "ipa": "na.sjɔ.nal",
+          "back": "国家の、国民の、国立の。例：La fête nationale a lieu en juillet.（国民の祝日は7月にある。）",
+          "kaisetsu": "furansugow-kaisetsu-15.html#furansugow0448"
+        },
+        {
+          "n": 2854,
+          "front": "la nationalité",
+          "ipa": "na.sjɔ.na.li.te",
+          "back": "国籍。例：Elle a la double nationalité.（彼女は二重国籍を持っている。）",
+          "kaisetsu": "furansugow-kaisetsu-15.html#furansugow0449"
+        },
+        {
+          "n": 2855,
+          "front": "naturellement",
+          "ipa": "na.ty.ʁɛl.mɑ̃",
+          "back": "自然に、もちろん。例：Naturellement, je viendrai t'aider.（もちろん、君を助けに行くよ。）",
+          "kaisetsu": "furansugow-kaisetsu-15.html#furansugow0450"
+        },
+        {
+          "n": 2856,
+          "front": "la nausée",
+          "ipa": "no.ze",
+          "back": "吐き気、むかつき。例：La nausée l'empêche de manger.（吐き気が彼の食事を妨げる。）",
+          "kaisetsu": "furansugow-kaisetsu-16.html#furansugow0451"
+        },
+        {
+          "n": 2857,
+          "front": "la navette",
+          "ipa": "na.vɛt",
+          "back": "シャトル、往復便。例：Une navette relie l'aéroport au centre-ville.（シャトルが空港と市中心部を結ぶ。）",
+          "kaisetsu": "furansugow-kaisetsu-16.html#furansugow0452"
+        },
+        {
+          "n": 2858,
+          "front": "la navigation",
+          "ipa": "na.vi.ɡa.sjɔ̃",
+          "back": "航行、航海、ブラウジング。例：La navigation sur ce fleuve est difficile.（この川の航行は難しい。）",
+          "kaisetsu": "furansugow-kaisetsu-16.html#furansugow0453"
+        },
+        {
+          "n": 2859,
+          "front": "naviguer",
+          "ipa": "na.vi.ɡe",
+          "back": "航行する、ネットサーフィンする。例：Nous naviguons le long de la côte.（海岸沿いを航行する。）",
+          "kaisetsu": "furansugow-kaisetsu-16.html#furansugow0454"
+        },
+        {
+          "n": 2860,
+          "front": "le navire",
+          "ipa": "na.viʁ",
+          "back": "船、船舶。例：Le navire quitte le port à l'aube.（船は夜明けに港を出る。）",
+          "kaisetsu": "furansugow-kaisetsu-16.html#furansugow0455"
+        },
+        {
+          "n": 2861,
+          "front": "neigeux",
+          "ipa": "nɛ.ʒø",
+          "back": "雪の多い、雪の。例：Un hiver neigeux couvre les routes.（雪の多い冬が道路を覆う。）",
+          "kaisetsu": "furansugow-kaisetsu-16.html#furansugow0456"
+        },
+        {
+          "n": 2862,
+          "front": "le nerf",
+          "ipa": "nɛʁ",
+          "back": "神経、筋。例：Le nerf transmet le signal au cerveau.（神経は信号を脳に伝える。）",
+          "kaisetsu": "furansugow-kaisetsu-16.html#furansugow0457"
+        },
+        {
+          "n": 2863,
+          "front": "net",
+          "ipa": "nɛt",
+          "back": "はっきりした、明確な、正味の。例：La réponse est claire et nette.（答えは明瞭だ。）",
+          "kaisetsu": "furansugow-kaisetsu-16.html#furansugow0458"
+        },
+        {
+          "n": 2864,
+          "front": "le niveau",
+          "ipa": "ni.vo",
+          "back": "水準、レベル、階。例：Le niveau de l'eau monte après la pluie.（雨の後、水位が上がる。）",
+          "kaisetsu": "furansugow-kaisetsu-16.html#furansugow0459"
+        },
+        {
+          "n": 2865,
+          "front": "nombreux",
+          "ipa": "nɔ̃.bʁø",
+          "back": "多数の、多くの。例：De nombreux élèves participent au concours.（多くの生徒がコンクールに参加する。）",
+          "kaisetsu": "furansugow-kaisetsu-16.html#furansugow0460"
+        },
+        {
+          "n": 2866,
+          "front": "non plus",
+          "ipa": "nɔ̃ ply",
+          "back": "〜もまた〜ない。例：Je ne veux pas de café, et elle non plus.（私はコーヒーが欲しくないし、彼女もそうだ。）",
+          "kaisetsu": "furansugow-kaisetsu-16.html#furansugow0461"
+        },
+        {
+          "n": 2867,
+          "front": "normalement",
+          "ipa": "nɔʁ.mal.mɑ̃",
+          "back": "通常は、普通は。例：Normalement, le magasin ouvre à dix heures.（通常、店は10時に開く。）",
+          "kaisetsu": "furansugow-kaisetsu-16.html#furansugow0462"
+        },
+        {
+          "n": 2868,
+          "front": "la norme",
+          "ipa": "nɔʁm",
+          "back": "基準、規範、規格。例：Cette norme protège les consommateurs.（この基準は消費者を守る。）",
+          "kaisetsu": "furansugow-kaisetsu-16.html#furansugow0463"
+        },
+        {
+          "n": 2869,
+          "front": "la nostalgie",
+          "ipa": "nɔs.tal.ʒi",
+          "back": "郷愁、懐かしさ。例：Il parle de son enfance avec nostalgie.（彼は懐かしさを持って子ども時代を話す。）",
+          "kaisetsu": "furansugow-kaisetsu-16.html#furansugow0464"
+        },
+        {
+          "n": 2870,
+          "front": "noter",
+          "ipa": "nɔ.te",
+          "back": "メモする、評価する、気づく。例：Notez la date de l'examen.（試験の日付をメモしなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-16.html#furansugow0465"
+        },
+        {
+          "n": 2871,
+          "front": "nourri",
+          "ipa": "nu.ʁi",
+          "back": "栄養を与えられた、豊富な。例：Un texte nourri d'exemples convainc mieux.（例の豊富な文章はより説得力がある。）",
+          "kaisetsu": "furansugow-kaisetsu-16.html#furansugow0466"
+        },
+        {
+          "n": 2872,
+          "front": "nuire",
+          "ipa": "nɥiʁ",
+          "back": "害する、損なう。例：Le bruit nuit à la concentration.（騒音は集中を損なう。）",
+          "kaisetsu": "furansugow-kaisetsu-16.html#furansugow0467"
+        },
+        {
+          "n": 2873,
+          "front": "nuisible",
+          "ipa": "nɥi.zibl",
+          "back": "有害な。例：Ce produit nuisible pollue la rivière.（この有害な製品は川を汚染する。）",
+          "kaisetsu": "furansugow-kaisetsu-16.html#furansugow0468"
+        },
+        {
+          "n": 2874,
+          "front": "nulle part",
+          "ipa": "nyl paʁ",
+          "back": "どこにも〜ない。例：Je ne trouve mes clés nulle part.（鍵がどこにも見つからない。）",
+          "kaisetsu": "furansugow-kaisetsu-16.html#furansugow0469"
+        },
+        {
+          "n": 2875,
+          "front": "la nuque",
+          "ipa": "nyk",
+          "back": "うなじ、首筋。例：Le soleil chauffe sa nuque.（太陽が彼のうなじを暖める。）",
+          "kaisetsu": "furansugow-kaisetsu-16.html#furansugow0470"
+        },
+        {
+          "n": 2876,
+          "front": "l'obligation",
+          "ipa": "ɔ.bli.ɡa.sjɔ̃",
+          "back": "義務、必要性。例：L'obligation de porter un casque protège les cyclistes.（ヘルメット着用の義務は自転車利用者を守る。）",
+          "kaisetsu": "furansugow-kaisetsu-16.html#furansugow0471"
+        },
+        {
+          "n": 2877,
+          "front": "l'occasion",
+          "ipa": "ɔ.ka.zjɔ̃",
+          "back": "機会、場合、中古品。例：C'est une bonne occasion de pratiquer.（これは練習するよい機会だ。）",
+          "kaisetsu": "furansugow-kaisetsu-16.html#furansugow0472"
+        },
+        {
+          "n": 2878,
+          "front": "l'office",
+          "ipa": "ɔ.fis",
+          "back": "事務所、職務、礼拝。例：L'office de tourisme donne des cartes gratuites.（観光案内所は無料の地図を配る。）",
+          "kaisetsu": "furansugow-kaisetsu-16.html#furansugow0473"
+        },
+        {
+          "n": 2879,
+          "front": "officiellement",
+          "ipa": "ɔ.fi.sjɛl.mɑ̃",
+          "back": "公式に。例：Le résultat sera annoncé officiellement demain.（結果は明日公式に発表される。）",
+          "kaisetsu": "furansugow-kaisetsu-16.html#furansugow0474"
+        },
+        {
+          "n": 2880,
+          "front": "l'officier",
+          "ipa": "ɔ.fi.sje",
+          "back": "将校、役人。例：L'officier donne un ordre aux soldats.（将校は兵士に命令を与える。）",
+          "kaisetsu": "furansugow-kaisetsu-16.html#furansugow0475"
+        },
+        {
+          "n": 2881,
+          "front": "opérer",
+          "ipa": "ɔ.pe.ʁe",
+          "back": "手術する、行う、作用する。例：Le médecin opère le patient demain.（医師は明日患者を手術する。）",
+          "kaisetsu": "furansugow-kaisetsu-16.html#furansugow0476"
+        },
+        {
+          "n": 2882,
+          "front": "l'opposition",
+          "ipa": "ɔ.po.zi.sjɔ̃",
+          "back": "反対、対立、野党。例：L'opposition critique le projet du gouvernement.（野党は政府の計画を批判する。）",
+          "kaisetsu": "furansugow-kaisetsu-16.html#furansugow0477"
+        },
+        {
+          "n": 2883,
+          "front": "optimiste",
+          "ipa": "ɔp.ti.mist",
+          "back": "楽観的な、楽観主義者。例：Elle reste optimiste malgré les difficultés.（困難にもかかわらず彼女は楽観的だ。）",
+          "kaisetsu": "furansugow-kaisetsu-16.html#furansugow0478"
+        },
+        {
+          "n": 2884,
+          "front": "l'option",
+          "ipa": "ɔp.sjɔ̃",
+          "back": "選択肢、オプション。例：L'option la moins chère est le train.（最も安い選択肢は電車だ。）",
+          "kaisetsu": "furansugow-kaisetsu-16.html#furansugow0479"
+        },
+        {
+          "n": 2885,
+          "front": "optionnel",
+          "ipa": "ɔp.sjɔ.nɛl",
+          "back": "任意の、選択制の。例：Ce cours optionnel commence en octobre.（この選択科目は10月に始まる。）",
+          "kaisetsu": "furansugow-kaisetsu-16.html#furansugow0480"
+        },
+        {
+          "n": 2886,
+          "front": "orageux",
+          "ipa": "ɔ.ʁa.ʒø",
+          "back": "嵐の、荒れ模様の。例：Un ciel orageux annonce la pluie.（嵐の空は雨を告げる。）",
+          "kaisetsu": "furansugow-kaisetsu-17.html#furansugow0481"
+        },
+        {
+          "n": 2887,
+          "front": "l'ordonnance",
+          "ipa": "ɔʁ.dɔ.nɑ̃s",
+          "back": "処方箋、命令、条例。例：Le pharmacien lit l'ordonnance du médecin.（薬剤師は医師の処方箋を読む。）",
+          "kaisetsu": "furansugow-kaisetsu-17.html#furansugow0482"
+        },
+        {
+          "n": 2888,
+          "front": "l'organisation",
+          "ipa": "ɔʁ.ɡa.ni.za.sjɔ̃",
+          "back": "組織、団体、運営。例：L'organisation du festival demande des bénévoles.（祭りの運営にはボランティアが要る。）",
+          "kaisetsu": "furansugow-kaisetsu-17.html#furansugow0483"
+        },
+        {
+          "n": 2889,
+          "front": "l'organisme",
+          "ipa": "ɔʁ.ɡa.nism",
+          "back": "生物、有機体、機関。例：Un organisme vivant a besoin d'eau.（生き物には水が要る。）",
+          "kaisetsu": "furansugow-kaisetsu-17.html#furansugow0484"
+        },
+        {
+          "n": 2890,
+          "front": "orienté",
+          "ipa": "ɔ.ʁjɑ̃.te",
+          "back": "向いた、方向づけられた。例：La fenêtre est orientée vers le sud.（窓は南を向いている。）",
+          "kaisetsu": "furansugow-kaisetsu-17.html#furansugow0485"
+        },
+        {
+          "n": 2891,
+          "front": "l'origine",
+          "ipa": "ɔ.ʁi.ʒin",
+          "back": "起源、出身、原因。例：L'origine de ce mot est latine.（この語の起源はラテン語だ。）",
+          "kaisetsu": "furansugow-kaisetsu-17.html#furansugow0486"
+        },
+        {
+          "n": 2892,
+          "front": "orphelin",
+          "ipa": "ɔʁ.fə.lɛ̃",
+          "back": "孤児の、孤児。例：Cet enfant orphelin vit chez sa tante.（この孤児はおばの家で暮らしている。）",
+          "kaisetsu": "furansugow-kaisetsu-17.html#furansugow0487"
+        },
+        {
+          "n": 2893,
+          "front": "oser",
+          "ipa": "o.ze",
+          "back": "あえてする、勇気がある。例：Osez poser vos questions en classe.（授業で思い切って質問しなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-17.html#furansugow0488"
+        },
+        {
+          "n": 2894,
+          "front": "l'outil",
+          "ipa": "u.ti",
+          "back": "道具、ツール。例：Cet outil sert à mesurer la distance.（この道具は距離を測るのに役立つ。）",
+          "kaisetsu": "furansugow-kaisetsu-17.html#furansugow0489"
+        },
+        {
+          "n": 2895,
+          "front": "l'ouverture",
+          "ipa": "u.vɛʁ.tyʁ",
+          "back": "開くこと、開口部、開放性。例：L'ouverture du magasin a lieu à neuf heures.（店の開店は9時だ。）",
+          "kaisetsu": "furansugow-kaisetsu-17.html#furansugow0490"
+        },
+        {
+          "n": 2896,
+          "front": "paisible",
+          "ipa": "pe.zibl",
+          "back": "穏やかな、平和な。例：Un village paisible borde la rivière.（穏やかな村が川に沿っている。）",
+          "kaisetsu": "furansugow-kaisetsu-17.html#furansugow0491"
+        },
+        {
+          "n": 2897,
+          "front": "le panneau",
+          "ipa": "pa.no",
+          "back": "標識、掲示板、パネル。例：Le panneau indique la sortie.（標識は出口を示している。）",
+          "kaisetsu": "furansugow-kaisetsu-17.html#furansugow0492"
+        },
+        {
+          "n": 2898,
+          "front": "parfaitement",
+          "ipa": "paʁ.fɛt.mɑ̃",
+          "back": "完全に、完璧に。例：Je comprends parfaitement votre question.（あなたの質問を完全に理解しています。）",
+          "kaisetsu": "furansugow-kaisetsu-17.html#furansugow0493"
+        },
+        {
+          "n": 2899,
+          "front": "le parlement",
+          "ipa": "paʁ.lə.mɑ̃",
+          "back": "議会、国会。例：Le parlement vote la nouvelle loi.（議会は新しい法律を採決する。）",
+          "kaisetsu": "furansugow-kaisetsu-17.html#furansugow0494"
+        },
+        {
+          "n": 2900,
+          "front": "le partage",
+          "ipa": "paʁ.taʒ",
+          "back": "共有、分配。例：Le partage des tâches évite les conflits.（仕事の分担は対立を避ける。）",
+          "kaisetsu": "furansugow-kaisetsu-17.html#furansugow0495"
+        },
+        {
+          "n": 2901,
+          "front": "le passager",
+          "ipa": "pa.sa.ʒe",
+          "back": "乗客、一時的な。例：Chaque passager montre son billet.（各乗客は切符を見せる。）",
+          "kaisetsu": "furansugow-kaisetsu-17.html#furansugow0496"
+        },
+        {
+          "n": 2902,
+          "front": "la passion",
+          "ipa": "pa.sjɔ̃",
+          "back": "情熱、熱中。例：Sa passion pour la musique grandit.（音楽への情熱が高まる。）",
+          "kaisetsu": "furansugow-kaisetsu-17.html#furansugow0497"
+        },
+        {
+          "n": 2903,
+          "front": "passionnant",
+          "ipa": "pa.sjɔ.nɑ̃",
+          "back": "わくわくさせる、とても面白い。例：Ce roman passionnant se lit vite.（このわくわくする小説は速く読める。）",
+          "kaisetsu": "furansugow-kaisetsu-17.html#furansugow0498"
+        },
+        {
+          "n": 2904,
+          "front": "patiemment",
+          "ipa": "pa.sja.mɑ̃",
+          "back": "忍耐強く。例：Attendez patiemment votre tour.（自分の順番を忍耐強く待ちなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-17.html#furansugow0499"
+        },
+        {
+          "n": 2905,
+          "front": "la patience",
+          "ipa": "pa.sjɑ̃s",
+          "back": "忍耐、我慢。例：La patience est nécessaire pour apprendre.（学ぶには忍耐が必要だ。）",
+          "kaisetsu": "furansugow-kaisetsu-17.html#furansugow0500"
+        },
+        {
+          "n": 2906,
+          "front": "patienter",
+          "ipa": "pa.sjɑ̃.te",
+          "back": "待つ、我慢して待つ。例：Veuillez patienter quelques minutes.（数分お待ちください。）",
+          "kaisetsu": "furansugow-kaisetsu-17.html#furansugow0501"
+        },
+        {
+          "n": 2907,
+          "front": "le patron",
+          "ipa": "pa.tʁɔ̃",
+          "back": "経営者、雇い主、型紙。例：Le patron de l'usine parle aux ouvriers.（工場の経営者は労働者に話す。）",
+          "kaisetsu": "furansugow-kaisetsu-17.html#furansugow0502"
+        },
+        {
+          "n": 2908,
+          "front": "la pauvreté",
+          "ipa": "po.vʁə.te",
+          "back": "貧困。例：La pauvreté touche de nombreuses familles.（貧困は多くの家庭に影響する。）",
+          "kaisetsu": "furansugow-kaisetsu-17.html#furansugow0503"
+        },
+        {
+          "n": 2909,
+          "front": "le paysage",
+          "ipa": "pe.i.zaʒ",
+          "back": "風景、景色。例：Le paysage de montagne est magnifique.（山の風景はすばらしい。）",
+          "kaisetsu": "furansugow-kaisetsu-17.html#furansugow0504"
+        },
+        {
+          "n": 2910,
+          "front": "pénible",
+          "ipa": "pe.nibl",
+          "back": "つらい、骨の折れる、うっとうしい。例：Ce travail pénible dure toute la journée.（この骨の折れる仕事は一日中続く。）",
+          "kaisetsu": "furansugow-kaisetsu-17.html#furansugow0505"
+        },
+        {
+          "n": 2911,
+          "front": "la pensée",
+          "ipa": "pɑ̃.se",
+          "back": "考え、思考、思想。例：La pensée de ce philosophe influence encore.（この哲学者の思想は今も影響する。）",
+          "kaisetsu": "furansugow-kaisetsu-17.html#furansugow0506"
+        },
+        {
+          "n": 2912,
+          "front": "la pente",
+          "ipa": "pɑ̃t",
+          "back": "坂、傾斜。例：La pente de la route est forte.（道路の傾斜は強い。）",
+          "kaisetsu": "furansugow-kaisetsu-17.html#furansugow0507"
+        },
+        {
+          "n": 2913,
+          "front": "la permission",
+          "ipa": "pɛʁ.mi.sjɔ̃",
+          "back": "許可。例：Demandez la permission avant de sortir.（出かける前に許可を求めなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-17.html#furansugow0508"
+        },
+        {
+          "n": 2914,
+          "front": "le personnage",
+          "ipa": "pɛʁ.sɔ.naʒ",
+          "back": "登場人物、人物。例：Le personnage principal quitte la ville.（主人公は町を去る。）",
+          "kaisetsu": "furansugow-kaisetsu-17.html#furansugow0509"
+        },
+        {
+          "n": 2915,
+          "front": "personnellement",
+          "ipa": "pɛʁ.sɔ.nɛl.mɑ̃",
+          "back": "個人的に、自分としては。例：Personnellement, je préfère le train.（個人的には電車のほうが好きだ。）",
+          "kaisetsu": "furansugow-kaisetsu-17.html#furansugow0510"
+        },
+        {
+          "n": 2916,
+          "front": "la photographie",
+          "ipa": "fo.to.ɡʁa.fi",
+          "back": "写真、写真術。例：La photographie montre la ville en 1900.（写真は1900年の町を示している。）",
+          "kaisetsu": "furansugow-kaisetsu-18.html#furansugow0511"
+        },
+        {
+          "n": 2917,
+          "front": "la pitié",
+          "ipa": "pi.tje",
+          "back": "同情、哀れみ。例：Elle a pitié des animaux abandonnés.（彼女は捨てられた動物をかわいそうに思う。）",
+          "kaisetsu": "furansugow-kaisetsu-18.html#furansugow0512"
+        },
+        {
+          "n": 2918,
+          "front": "plaire",
+          "ipa": "plɛʁ",
+          "back": "気に入られる、喜ばせる。例：Ce cadeau va plaire à ta mère.（この贈り物は君の母に気に入られるだろう。）",
+          "kaisetsu": "furansugow-kaisetsu-18.html#furansugow0513"
+        },
+        {
+          "n": 2919,
+          "front": "plaisanter",
+          "ipa": "plɛ.zɑ̃.te",
+          "back": "冗談を言う。例：Il plaisante toujours avec ses amis.（彼は友人といつも冗談を言う。）",
+          "kaisetsu": "furansugow-kaisetsu-18.html#furansugow0514"
+        },
+        {
+          "n": 2920,
+          "front": "le plancher",
+          "ipa": "plɑ̃.ʃe",
+          "back": "床。例：Le plancher de bois craque sous les pas.（木の床が足の下できしむ。）",
+          "kaisetsu": "furansugow-kaisetsu-18.html#furansugow0515"
+        },
+        {
+          "n": 2921,
+          "front": "la plaque",
+          "ipa": "plak",
+          "back": "板、標識、プレート。例：La plaque indique le nom de la rue.（標識は通りの名前を示している。）",
+          "kaisetsu": "furansugow-kaisetsu-18.html#furansugow0516"
+        },
+        {
+          "n": 2922,
+          "front": "plutôt",
+          "ipa": "ply.to",
+          "back": "むしろ、かなり。例：Je préfère plutôt le thé que le café.（コーヒーよりむしろお茶が好きだ。）",
+          "kaisetsu": "furansugow-kaisetsu-18.html#furansugow0517"
+        },
+        {
+          "n": 2923,
+          "front": "le poing",
+          "ipa": "pwɛ̃",
+          "back": "拳。例：Il serre le poing de colère.（彼は怒りで拳を握る。）",
+          "kaisetsu": "furansugow-kaisetsu-18.html#furansugow0518"
+        },
+        {
+          "n": 2924,
+          "front": "la pointure",
+          "ipa": "pwɛ̃.tyʁ",
+          "back": "靴のサイズ。例：Quelle est ta pointure ?（君の靴のサイズは何ですか。）",
+          "kaisetsu": "furansugow-kaisetsu-18.html#furansugow0519"
+        },
+        {
+          "n": 2925,
+          "front": "la poitrine",
+          "ipa": "pwa.tʁin",
+          "back": "胸、胸部。例：Il ressent une douleur à la poitrine.（彼は胸に痛みを感じる。）",
+          "kaisetsu": "furansugow-kaisetsu-18.html#furansugow0520"
+        },
+        {
+          "n": 2926,
+          "front": "le pôle",
+          "ipa": "pol",
+          "back": "極、中心地。例：Le pôle Nord est couvert de glace.（北極は氷に覆われている。）",
+          "kaisetsu": "furansugow-kaisetsu-18.html#furansugow0521"
+        },
+        {
+          "n": 2927,
+          "front": "la pompe",
+          "ipa": "pɔ̃p",
+          "back": "ポンプ、給油機、華やかさ。例：La pompe à essence est fermée.（ガソリンスタンドの給油機は閉まっている。）",
+          "kaisetsu": "furansugow-kaisetsu-18.html#furansugow0522"
+        },
+        {
+          "n": 2928,
+          "front": "le portail",
+          "ipa": "pɔʁ.taj",
+          "back": "門、ポータルサイト。例：Le portail du jardin est ouvert.（庭の門は開いている。）",
+          "kaisetsu": "furansugow-kaisetsu-18.html#furansugow0523"
+        },
+        {
+          "n": 2929,
+          "front": "le portefeuille",
+          "ipa": "pɔʁ.tə.fœj",
+          "back": "財布、書類入れ。例：Mon portefeuille est dans ma poche.（財布はポケットの中にある。）",
+          "kaisetsu": "furansugow-kaisetsu-18.html#furansugow0524"
+        },
+        {
+          "n": 2930,
+          "front": "la position",
+          "ipa": "po.zi.sjɔ̃",
+          "back": "位置、姿勢、立場。例：La position de la ville sur la carte est claire.（地図上の町の位置は明確だ。）",
+          "kaisetsu": "furansugow-kaisetsu-18.html#furansugow0525"
+        },
+        {
+          "n": 2931,
+          "front": "postal",
+          "ipa": "pɔs.tal",
+          "back": "郵便の。例：Écrivez le code postal sur l'enveloppe.（封筒に郵便番号を書きなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-18.html#furansugow0526"
+        },
+        {
+          "n": 2932,
+          "front": "poster",
+          "ipa": "pɔs.te",
+          "back": "投函する、投稿する、配置する。例：Postez cette lettre avant midi.（正午前にこの手紙を投函しなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-18.html#furansugow0527"
+        },
+        {
+          "n": 2933,
+          "front": "le poteau",
+          "ipa": "pɔ.to",
+          "back": "柱、ポール。例：Le poteau électrique borde la route.（電柱が道路に沿っている。）",
+          "kaisetsu": "furansugow-kaisetsu-18.html#furansugow0528"
+        },
+        {
+          "n": 2934,
+          "front": "la poudre",
+          "ipa": "pudʁ",
+          "back": "粉、火薬。例：La poudre de riz est dans le bol.（米粉はボウルの中にある。）",
+          "kaisetsu": "furansugow-kaisetsu-18.html#furansugow0529"
+        },
+        {
+          "n": 2935,
+          "front": "le poumon",
+          "ipa": "pu.mɔ̃",
+          "back": "肺。例：Le tabac abîme les poumons.（タバコは肺を傷める。）",
+          "kaisetsu": "furansugow-kaisetsu-18.html#furansugow0530"
+        },
+        {
+          "n": 2936,
+          "front": "pourri",
+          "ipa": "pu.ʁi",
+          "back": "腐った、だめになった。例：Ce fruit pourri sent mauvais.（この腐った果物は嫌なにおいがする。）",
+          "kaisetsu": "furansugow-kaisetsu-18.html#furansugow0531"
+        },
+        {
+          "n": 2937,
+          "front": "pratiquement",
+          "ipa": "pʁa.tik.mɑ̃",
+          "back": "実質的に、ほとんど。例：Le travail est pratiquement terminé.（仕事はほとんど終わっている。）",
+          "kaisetsu": "furansugow-kaisetsu-18.html#furansugow0532"
+        },
+        {
+          "n": 2938,
+          "front": "la précision",
+          "ipa": "pʁe.si.zjɔ̃",
+          "back": "正確さ、詳細、明示。例：La précision des données est essentielle.（データの正確さは不可欠だ。）",
+          "kaisetsu": "furansugow-kaisetsu-18.html#furansugow0533"
+        },
+        {
+          "n": 2939,
+          "front": "prédire",
+          "ipa": "pʁe.diʁ",
+          "back": "予言する、予測する。例：On ne peut pas prédire l'avenir avec certitude.（未来を確実に予測することはできない。）",
+          "kaisetsu": "furansugow-kaisetsu-18.html#furansugow0534"
+        },
+        {
+          "n": 2940,
+          "front": "la préférence",
+          "ipa": "pʁe.fe.ʁɑ̃s",
+          "back": "好み、優先。例：Quelle est ta préférence pour le dessert ?（デザートの好みは何ですか。）",
+          "kaisetsu": "furansugow-kaisetsu-18.html#furansugow0535"
+        },
+        {
+          "n": 2941,
+          "front": "la présence",
+          "ipa": "pʁe.zɑ̃s",
+          "back": "存在、出席、いること。例：La présence des parents rassure l'enfant.（親がいることが子どもを安心させる。）",
+          "kaisetsu": "furansugow-kaisetsu-18.html#furansugow0536"
+        },
+        {
+          "n": 2942,
+          "front": "la presse",
+          "ipa": "pʁɛs",
+          "back": "報道機関、新聞・雑誌、圧搾機。例：La presse annonce les résultats du vote.（報道機関は投票結果を発表する。）",
+          "kaisetsu": "furansugow-kaisetsu-18.html#furansugow0537"
+        },
+        {
+          "n": 2943,
+          "front": "presser",
+          "ipa": "pʁɛ.se",
+          "back": "押す、絞る、急がせる。例：Pressez le citron dans le verre.（レモンをグラスに絞ってください。）",
+          "kaisetsu": "furansugow-kaisetsu-18.html#furansugow0538"
+        },
+        {
+          "n": 2944,
+          "front": "la preuve",
+          "ipa": "pʁœv",
+          "back": "証拠、証明。例：Cette photo est une preuve du fait.（この写真は事実の証拠だ。）",
+          "kaisetsu": "furansugow-kaisetsu-18.html#furansugow0539"
+        },
+        {
+          "n": 2945,
+          "front": "prier",
+          "ipa": "pʁi.je",
+          "back": "祈る、頼む。例：Je vous prie de répondre avant vendredi.（金曜日前に返信をお願いします。）",
+          "kaisetsu": "furansugow-kaisetsu-18.html#furansugow0540"
+        },
+        {
+          "n": 2946,
+          "front": "priver",
+          "ipa": "pʁi.ve",
+          "back": "奪う、与えない。例：Ne prive pas les enfants de sommeil.（子どもから睡眠を奪わないで。）",
+          "kaisetsu": "furansugow-kaisetsu-19.html#furansugow0541"
+        },
+        {
+          "n": 2947,
+          "front": "le producteur",
+          "ipa": "pʁɔ.dyk.tœʁ",
+          "back": "生産者、製作者、プロデューサー。例：Le producteur de lait vend au marché local.（牛乳生産者は地元の市場で売る。）",
+          "kaisetsu": "furansugow-kaisetsu-19.html#furansugow0542"
+        },
+        {
+          "n": 2948,
+          "front": "la profession",
+          "ipa": "pʁɔ.fɛ.sjɔ̃",
+          "back": "職業。例：Sa profession demande de longs voyages.（彼の職業は長い旅行を必要とする。）",
+          "kaisetsu": "furansugow-kaisetsu-19.html#furansugow0543"
+        },
+        {
+          "n": 2949,
+          "front": "professionnel",
+          "ipa": "pʁɔ.fɛ.sjɔ.nɛl",
+          "back": "職業の、専門的な、専門家。例：Un conseil professionnel vaut mieux qu'une rumeur.（専門家の助言はうわさより価値がある。）",
+          "kaisetsu": "furansugow-kaisetsu-19.html#furansugow0544"
+        },
+        {
+          "n": 2950,
+          "front": "le profil",
+          "ipa": "pʁɔ.fil",
+          "back": "横顔、プロフィール、輪郭。例：Son profil apparaît sur la photo.（彼の横顔が写真に写っている。）",
+          "kaisetsu": "furansugow-kaisetsu-19.html#furansugow0545"
+        },
+        {
+          "n": 2951,
+          "front": "le profit",
+          "ipa": "pʁɔ.fi",
+          "back": "利益、得。例：L'entreprise fait un profit cette année.（会社は今年利益を出す。）",
+          "kaisetsu": "furansugow-kaisetsu-19.html#furansugow0546"
+        },
+        {
+          "n": 2952,
+          "front": "le progrès",
+          "ipa": "pʁɔ.ɡʁɛ",
+          "back": "進歩、進展。例：Les progrès de la médecine sauvent des vies.（医学の進歩は命を救う。）",
+          "kaisetsu": "furansugow-kaisetsu-19.html#furansugow0547"
+        },
+        {
+          "n": 2953,
+          "front": "progresser",
+          "ipa": "pʁɔ.ɡʁɛ.se",
+          "back": "進歩する、進む。例：Elle progresse vite en français.（彼女はフランス語で速く進歩する。）",
+          "kaisetsu": "furansugow-kaisetsu-19.html#furansugow0548"
+        },
+        {
+          "n": 2954,
+          "front": "la proie",
+          "ipa": "pʁwa",
+          "back": "獲物、餌食。例：Le renard attrape sa proie.（キツネは獲物を捕らえる。）",
+          "kaisetsu": "furansugow-kaisetsu-19.html#furansugow0549"
+        },
+        {
+          "n": 2955,
+          "front": "le projet",
+          "ipa": "pʁɔ.ʒɛ",
+          "back": "計画、企画、プロジェクト。例：Notre projet de voyage commence en juin.（旅行計画は6月に始まる。）",
+          "kaisetsu": "furansugow-kaisetsu-19.html#furansugow0550"
+        },
+        {
+          "n": 2956,
+          "front": "prolonger",
+          "ipa": "pʁɔ.lɔ̃.ʒe",
+          "back": "延長する、延ばす。例：On prolonge le délai d'une semaine.（期限を1週間延長する。）",
+          "kaisetsu": "furansugow-kaisetsu-19.html#furansugow0551"
+        },
+        {
+          "n": 2957,
+          "front": "la promotion",
+          "ipa": "pʁɔ.mɔ.sjɔ̃",
+          "back": "昇進、販売促進、卒業年度。例：Sa promotion au poste de directeur est annoncée.（部長職への昇進が発表される。）",
+          "kaisetsu": "furansugow-kaisetsu-19.html#furansugow0552"
+        },
+        {
+          "n": 2958,
+          "front": "le propos",
+          "ipa": "pʁɔ.po",
+          "back": "話、言葉、意図。例：À propos, as-tu reçu mon message ?（ところで、私のメッセージを受け取ったか。）",
+          "kaisetsu": "furansugow-kaisetsu-19.html#furansugow0553"
+        },
+        {
+          "n": 2959,
+          "front": "proposer",
+          "ipa": "pʁɔ.po.ze",
+          "back": "提案する、申し出る。例：Je propose de partir plus tôt.（もっと早く出発することを提案する。）",
+          "kaisetsu": "furansugow-kaisetsu-19.html#furansugow0554"
+        },
+        {
+          "n": 2960,
+          "front": "la proposition",
+          "ipa": "pʁɔ.po.zi.sjɔ̃",
+          "back": "提案、文、命題。例：Votre proposition intéresse le comité.（あなたの提案は委員会の興味を引く。）",
+          "kaisetsu": "furansugow-kaisetsu-19.html#furansugow0555"
+        },
+        {
+          "n": 2961,
+          "front": "la propriété",
+          "ipa": "pʁɔ.pʁi.e.te",
+          "back": "所有物、財産、性質。例：Cette propriété appartient à la ville.（この財産は市に属する。）",
+          "kaisetsu": "furansugow-kaisetsu-19.html#furansugow0556"
+        },
+        {
+          "n": 2962,
+          "front": "la protection",
+          "ipa": "pʁɔ.tɛk.sjɔ̃",
+          "back": "保護、防護。例：La protection de l'environnement concerne tous.（環境保護は皆に関わる。）",
+          "kaisetsu": "furansugow-kaisetsu-19.html#furansugow0557"
+        },
+        {
+          "n": 2963,
+          "front": "protégé",
+          "ipa": "pʁɔ.te.ʒe",
+          "back": "守られた、保護された。例：Les enfants protégés jouent en sécurité.（守られた子どもたちは安全に遊ぶ。）",
+          "kaisetsu": "furansugow-kaisetsu-19.html#furansugow0558"
+        },
+        {
+          "n": 2964,
+          "front": "protester",
+          "ipa": "pʁɔ.tɛs.te",
+          "back": "抗議する、主張する。例：Les habitants protestent contre le projet.（住民は計画に抗議する。）",
+          "kaisetsu": "furansugow-kaisetsu-19.html#furansugow0559"
+        },
+        {
+          "n": 2965,
+          "front": "provenir",
+          "ipa": "pʁɔ.və.niʁ",
+          "back": "由来する、来る。例：Ce mot provient du latin.（この語はラテン語に由来する。）",
+          "kaisetsu": "furansugow-kaisetsu-19.html#furansugow0560"
+        },
+        {
+          "n": 2966,
+          "front": "la provision",
+          "ipa": "pʁɔ.vi.zjɔ̃",
+          "back": "蓄え、備蓄、引当金。例：Nous avons une provision de riz pour l'hiver.（冬のために米の蓄えがある。）",
+          "kaisetsu": "furansugow-kaisetsu-19.html#furansugow0561"
+        },
+        {
+          "n": 2967,
+          "front": "provoquer",
+          "ipa": "pʁɔ.vɔ.ke",
+          "back": "引き起こす、挑発する。例：La pluie provoque des inondations.（雨は洪水を引き起こす。）",
+          "kaisetsu": "furansugow-kaisetsu-19.html#furansugow0562"
+        },
+        {
+          "n": 2968,
+          "front": "la proximité",
+          "ipa": "pʁɔk.si.mi.te",
+          "back": "近さ、近接。例：La proximité de la gare est un avantage.（駅に近いことは利点だ。）",
+          "kaisetsu": "furansugow-kaisetsu-19.html#furansugow0563"
+        },
+        {
+          "n": 2969,
+          "front": "publier",
+          "ipa": "py.bli.je",
+          "back": "出版する、公表する。例：Elle publie un article chaque mois.（彼女は毎月記事を発表する。）",
+          "kaisetsu": "furansugow-kaisetsu-19.html#furansugow0564"
+        },
+        {
+          "n": 2970,
+          "front": "puisque",
+          "ipa": "pɥisk",
+          "back": "〜であるから、〜なので。例：Puisque tu es fatigué, repose-toi.（疲れているのだから、休みなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-19.html#furansugow0565"
+        },
+        {
+          "n": 2971,
+          "front": "puissant",
+          "ipa": "pɥi.sɑ̃",
+          "back": "力強い、強力な。例：Ce moteur puissant consomme beaucoup.（この強力なエンジンは多く消費する。）",
+          "kaisetsu": "furansugow-kaisetsu-19.html#furansugow0566"
+        },
+        {
+          "n": 2972,
+          "front": "le puits",
+          "ipa": "pɥi",
+          "back": "井戸。例：Le puits du village est très profond.（村の井戸はとても深い。）",
+          "kaisetsu": "furansugow-kaisetsu-19.html#furansugow0567"
+        },
+        {
+          "n": 2973,
+          "front": "pur",
+          "ipa": "pyʁ",
+          "back": "純粋な、純な。例：L'air pur de la montagne fait du bien.（山の澄んだ空気は気持ちがよい。）",
+          "kaisetsu": "furansugow-kaisetsu-19.html#furansugow0568"
+        },
+        {
+          "n": 2974,
+          "front": "la qualité",
+          "ipa": "ka.li.te",
+          "back": "質、性質、資格。例：La qualité du service s'améliore.（サービスの質が向上している。）",
+          "kaisetsu": "furansugow-kaisetsu-19.html#furansugow0569"
+        },
+        {
+          "n": 2975,
+          "front": "quasiment",
+          "ipa": "ka.zi.mɑ̃",
+          "back": "ほとんど、ほぼ。例：Le travail est quasiment fini.（仕事はほぼ終わっている。）",
+          "kaisetsu": "furansugow-kaisetsu-19.html#furansugow0570"
+        },
+        {
+          "n": 2976,
+          "front": "quelque part",
+          "ipa": "kɛl.kə paʁ",
+          "back": "どこかに。例：J'ai laissé mes clés quelque part.（鍵をどこかに置いてきた。）",
+          "kaisetsu": "furansugow-kaisetsu-20.html#furansugow0571"
+        },
+        {
+          "n": 2977,
+          "front": "la querelle",
+          "ipa": "kə.ʁɛl",
+          "back": "口論、争い。例：Une querelle éclate entre les deux frères.（兄弟の間で口論が起こる。）",
+          "kaisetsu": "furansugow-kaisetsu-20.html#furansugow0572"
+        },
+        {
+          "n": 2978,
+          "front": "questionner",
+          "ipa": "kɛs.tjɔ.ne",
+          "back": "質問する、尋問する。例：Le journaliste questionne le ministre.（記者は大臣に質問する。）",
+          "kaisetsu": "furansugow-kaisetsu-20.html#furansugow0573"
+        },
+        {
+          "n": 2979,
+          "front": "quitter",
+          "ipa": "ki.te",
+          "back": "去る、離れる、辞める。例：Elle quitte la maison à sept heures.（彼女は7時に家を出る。）",
+          "kaisetsu": "furansugow-kaisetsu-20.html#furansugow0574"
+        },
+        {
+          "n": 2980,
+          "front": "raccrocher",
+          "ipa": "ʁa.kʁɔ.ʃe",
+          "back": "電話を切る、掛け直す。例：Ne raccroche pas, je cherche le document.（切らないで、書類を探している。）",
+          "kaisetsu": "furansugow-kaisetsu-20.html#furansugow0575"
+        },
+        {
+          "n": 2981,
+          "front": "la race",
+          "ipa": "ʁas",
+          "back": "人種、品種、種族。例：Cette race de chien est très active.（この犬種はとても活発だ。）",
+          "kaisetsu": "furansugow-kaisetsu-20.html#furansugow0576"
+        },
+        {
+          "n": 2982,
+          "front": "racheter",
+          "ipa": "ʁaʃ.te",
+          "back": "買い戻す、買い直す、償う。例：Il rachète une voiture après l'accident.（彼は事故の後、車を買い直す。）",
+          "kaisetsu": "furansugow-kaisetsu-20.html#furansugow0577"
+        },
+        {
+          "n": 2983,
+          "front": "rafraîchir",
+          "ipa": "ʁa.fʁe.ʃiʁ",
+          "back": "冷やす、涼しくする、更新する。例：Un vent léger rafraîchit la pièce.（弱い風が部屋を涼しくする。）",
+          "kaisetsu": "furansugow-kaisetsu-20.html#furansugow0578"
+        },
+        {
+          "n": 2984,
+          "front": "la rage",
+          "ipa": "ʁaʒ",
+          "back": "怒り、狂犬病。例：Sa rage contre l'injustice est forte.（不正への怒りは強い。）",
+          "kaisetsu": "furansugow-kaisetsu-20.html#furansugow0579"
+        },
+        {
+          "n": 2985,
+          "front": "raide",
+          "ipa": "ʁɛd",
+          "back": "急な、硬い、まっすぐな。例：La pente raide fatigue les marcheurs.（急な坂は歩行者を疲れさせる。）",
+          "kaisetsu": "furansugow-kaisetsu-20.html#furansugow0580"
+        },
+        {
+          "n": 2986,
+          "front": "le rail",
+          "ipa": "ʁaj",
+          "back": "レール、線路。例：Le train suit le rail jusqu'à la gare.（電車は駅まで線路を進む。）",
+          "kaisetsu": "furansugow-kaisetsu-20.html#furansugow0581"
+        },
+        {
+          "n": 2987,
+          "front": "raisonnable",
+          "ipa": "ʁɛ.zɔ.nabl",
+          "back": "理にかなった、妥当な、手頃な。例：Ce prix raisonnable attire les clients.（この手頃な価格は客を惹きつける。）",
+          "kaisetsu": "furansugow-kaisetsu-20.html#furansugow0582"
+        },
+        {
+          "n": 2988,
+          "front": "ralentir",
+          "ipa": "ʁa.lɑ̃.tiʁ",
+          "back": "遅くする、減速する。例：Ralentissez près de l'école.（学校の近くでは減速しなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-20.html#furansugow0583"
+        },
+        {
+          "n": 2989,
+          "front": "la randonnée",
+          "ipa": "ʁɑ̃.dɔ.ne",
+          "back": "ハイキング、長距離歩行。例：La randonnée en montagne dure six heures.（山のハイキングは6時間続く。）",
+          "kaisetsu": "furansugow-kaisetsu-20.html#furansugow0584"
+        },
+        {
+          "n": 2990,
+          "front": "le rang",
+          "ipa": "ʁɑ̃",
+          "back": "列、順位、階級。例：Les élèves se mettent en rang.（生徒たちは列に並ぶ。）",
+          "kaisetsu": "furansugow-kaisetsu-20.html#furansugow0585"
+        },
+        {
+          "n": 2991,
+          "front": "rapidement",
+          "ipa": "ʁa.pid.mɑ̃",
+          "back": "速く、すぐに。例：Répondez rapidement à ce courriel.（このメールに速く返信してください。）",
+          "kaisetsu": "furansugow-kaisetsu-20.html#furansugow0586"
+        },
+        {
+          "n": 2992,
+          "front": "rappeler",
+          "ipa": "ʁa.ple",
+          "back": "思い出させる、電話をかけ直す。例：Rappelle-moi la date de l'examen.（試験の日付を思い出させて。）",
+          "kaisetsu": "furansugow-kaisetsu-20.html#furansugow0587"
+        },
+        {
+          "n": 2993,
+          "front": "rapprocher",
+          "ipa": "ʁa.pʁɔ.ʃe",
+          "back": "近づける、近づく。例：Rapprochez la chaise de la table.（椅子をテーブルに近づけてください。）",
+          "kaisetsu": "furansugow-kaisetsu-20.html#furansugow0588"
+        },
+        {
+          "n": 2994,
+          "front": "le rasoir",
+          "ipa": "ʁa.zwaʁ",
+          "back": "かみそり。例：Le rasoir électrique est dans la salle de bain.（電気かみそりは浴室にある。）",
+          "kaisetsu": "furansugow-kaisetsu-20.html#furansugow0589"
+        },
+        {
+          "n": 2995,
+          "front": "le rassemblement",
+          "ipa": "ʁa.sɑ̃.blə.mɑ̃",
+          "back": "集会、集合。例：Le rassemblement commence à midi sur la place.（集会は正午に広場で始まる。）",
+          "kaisetsu": "furansugow-kaisetsu-20.html#furansugow0590"
+        },
+        {
+          "n": 2996,
+          "front": "rater",
+          "ipa": "ʁa.te",
+          "back": "逃す、失敗する。例：Ne rate pas le début du film.（映画の始まりを見逃さないで。）",
+          "kaisetsu": "furansugow-kaisetsu-20.html#furansugow0591"
+        },
+        {
+          "n": 2997,
+          "front": "rattraper",
+          "ipa": "ʁa.tʁa.pe",
+          "back": "追いつく、取り戻す、捕まえる。例：Il court pour rattraper son ami.（彼は友人に追いつくために走る。）",
+          "kaisetsu": "furansugow-kaisetsu-20.html#furansugow0592"
+        },
+        {
+          "n": 2998,
+          "front": "rayé",
+          "ipa": "ʁe.je",
+          "back": "縞模様の、傷ついた。例：Elle porte une chemise rayée.（彼女は縞模様のシャツを着ている。）",
+          "kaisetsu": "furansugow-kaisetsu-20.html#furansugow0593"
+        },
+        {
+          "n": 2999,
+          "front": "le rayon",
+          "ipa": "ʁɛ.jɔ̃",
+          "back": "光線、半径、売り場、棚。例：Le rayon des livres est au premier étage.（本の売り場は2階にある。）",
+          "kaisetsu": "furansugow-kaisetsu-20.html#furansugow0594"
+        },
+        {
+          "n": 3000,
+          "front": "réaliser",
+          "ipa": "ʁe.a.li.ze",
+          "back": "実現する、作る、気づく。例：Elle réalise son rêve de voyager.（彼女は旅行の夢を実現する。）",
+          "kaisetsu": "furansugow-kaisetsu-20.html#furansugow0595"
+        },
+        {
+          "n": 3001,
+          "front": "la réalité",
+          "ipa": "ʁe.a.li.te",
+          "back": "現実、実態。例：La réalité est plus complexe que le récit.（現実は物語より複雑だ。）",
+          "kaisetsu": "furansugow-kaisetsu-20.html#furansugow0596"
+        },
+        {
+          "n": 3002,
+          "front": "rebelle",
+          "ipa": "ʁə.bɛl",
+          "back": "反抗的な、反逆者。例：Cet adolescent rebelle conteste les règles.（この反抗的な若者は規則に異議を唱える。）",
+          "kaisetsu": "furansugow-kaisetsu-20.html#furansugow0597"
+        },
+        {
+          "n": 3003,
+          "front": "la réception",
+          "ipa": "ʁe.sɛp.sjɔ̃",
+          "back": "受付、受け取り、レセプション。例：La réception de l'hôtel est ouverte jour et nuit.（ホテルの受付は昼夜開いている。）",
+          "kaisetsu": "furansugow-kaisetsu-20.html#furansugow0598"
+        },
+        {
+          "n": 3004,
+          "front": "réchauffer",
+          "ipa": "ʁe.ʃo.fe",
+          "back": "温め直す、暖める。例：Réchauffez la soupe avant le repas.（食事の前にスープを温め直してください。）",
+          "kaisetsu": "furansugow-kaisetsu-20.html#furansugow0599"
+        },
+        {
+          "n": 3005,
+          "front": "le récit",
+          "ipa": "ʁe.si",
+          "back": "物語、話、報告。例：Le récit de son voyage passionne les élèves.（彼の旅行の話は生徒を夢中にさせる。）",
+          "kaisetsu": "furansugow-kaisetsu-20.html#furansugow0600"
+        },
+        {
+          "n": 3006,
+          "front": "réclamer",
+          "ipa": "ʁe.kla.me",
+          "back": "要求する、求める。例：Les clients réclament un remboursement.（客は返金を要求する。）",
+          "kaisetsu": "furansugow-kaisetsu-21.html#furansugow0601"
+        },
+        {
+          "n": 3007,
+          "front": "la récolte",
+          "ipa": "ʁe.kɔlt",
+          "back": "収穫、収穫物。例：La récolte de blé est bonne cette année.（今年の小麦の収穫はよい。）",
+          "kaisetsu": "furansugow-kaisetsu-21.html#furansugow0602"
+        },
+        {
+          "n": 3008,
+          "front": "récolter",
+          "ipa": "ʁe.kɔl.te",
+          "back": "収穫する、集める。例：On récolte les pommes en septembre.（9月にリンゴを収穫する。）",
+          "kaisetsu": "furansugow-kaisetsu-21.html#furansugow0603"
+        },
+        {
+          "n": 3009,
+          "front": "recommander",
+          "ipa": "ʁə.kɔ.mɑ̃.de",
+          "back": "勧める、推薦する。例：Je recommande ce restaurant aux visiteurs.（訪問者にこのレストランを勧める。）",
+          "kaisetsu": "furansugow-kaisetsu-21.html#furansugow0604"
+        },
+        {
+          "n": 3010,
+          "front": "la récompense",
+          "ipa": "ʁe.kɔ̃.pɑ̃s",
+          "back": "報酬、賞。例：La récompense du concours est un voyage.（コンクールの賞は旅行だ。）",
+          "kaisetsu": "furansugow-kaisetsu-21.html#furansugow0605"
+        },
+        {
+          "n": 3011,
+          "front": "reconnaissant",
+          "ipa": "ʁə.kɔ.nɛ.sɑ̃",
+          "back": "感謝している。例：Je suis reconnaissant pour votre aide.（あなたの助けに感謝しています。）",
+          "kaisetsu": "furansugow-kaisetsu-21.html#furansugow0606"
+        },
+        {
+          "n": 3012,
+          "front": "reconnu",
+          "ipa": "ʁə.kɔ.ny",
+          "back": "認められた、公認の。例：C'est un expert reconnu dans son domaine.（彼はその分野で認められた専門家だ。）",
+          "kaisetsu": "furansugow-kaisetsu-21.html#furansugow0607"
+        },
+        {
+          "n": 3013,
+          "front": "le record",
+          "ipa": "ʁə.kɔʁ",
+          "back": "記録、最高記録。例：Elle bat le record du monde.（彼女は世界記録を破る。）",
+          "kaisetsu": "furansugow-kaisetsu-21.html#furansugow0608"
+        },
+        {
+          "n": 3014,
+          "front": "la récréation",
+          "ipa": "ʁe.kʁe.a.sjɔ̃",
+          "back": "休み時間、レクリエーション。例：Les élèves jouent pendant la récréation.（生徒たちは休み時間に遊ぶ。）",
+          "kaisetsu": "furansugow-kaisetsu-21.html#furansugow0609"
+        },
+        {
+          "n": 3015,
+          "front": "redevenir",
+          "ipa": "ʁə.də.və.niʁ",
+          "back": "再び〜になる。例：Après la pluie, le ciel redevient bleu.（雨の後、空は再び青くなる。）",
+          "kaisetsu": "furansugow-kaisetsu-21.html#furansugow0610"
+        },
+        {
+          "n": 3016,
+          "front": "rédiger",
+          "ipa": "ʁe.di.ʒe",
+          "back": "書く、作成する。例：Rédigez un résumé du texte.（文章の要約を書きなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-21.html#furansugow0611"
+        },
+        {
+          "n": 3017,
+          "front": "redire",
+          "ipa": "ʁə.diʁ",
+          "back": "言い直す、繰り返し言う。例：Peux-tu redire la phrase lentement ?（文をゆっくり言い直せますか。）",
+          "kaisetsu": "furansugow-kaisetsu-21.html#furansugow0612"
+        },
+        {
+          "n": 3018,
+          "front": "réduire",
+          "ipa": "ʁe.dɥiʁ",
+          "back": "減らす、縮小する。例：Réduisez la quantité de sucre.（砂糖の量を減らしなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-21.html#furansugow0613"
+        },
+        {
+          "n": 3019,
+          "front": "réduit",
+          "ipa": "ʁe.dɥi",
+          "back": "減らされた、小さい。例：Le prix réduit attire les acheteurs.（値下げされた価格は買い手を引きつける。）",
+          "kaisetsu": "furansugow-kaisetsu-21.html#furansugow0614"
+        },
+        {
+          "n": 3020,
+          "front": "réel",
+          "ipa": "ʁe.ɛl",
+          "back": "現実の、本当の。例：Le danger réel est plus grand que prévu.（現実の危険は予想より大きい。）",
+          "kaisetsu": "furansugow-kaisetsu-21.html#furansugow0615"
+        },
+        {
+          "n": 3021,
+          "front": "réfléchi",
+          "ipa": "ʁe.fle.ʃi",
+          "back": "よく考えた、再帰の。例：C'est une décision réfléchie.（それはよく考えた決定だ。）",
+          "kaisetsu": "furansugow-kaisetsu-21.html#furansugow0616"
+        },
+        {
+          "n": 3022,
+          "front": "réfléchir",
+          "ipa": "ʁe.fle.ʃiʁ",
+          "back": "考える、反射する。例：Réfléchis avant de répondre.（答える前に考えなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-21.html#furansugow0617"
+        },
+        {
+          "n": 3023,
+          "front": "le reflet",
+          "ipa": "ʁə.flɛ",
+          "back": "反射、映り、反映。例：Le reflet de la lune brille sur le lac.（月の映りが湖で輝く。）",
+          "kaisetsu": "furansugow-kaisetsu-21.html#furansugow0618"
+        },
+        {
+          "n": 3024,
+          "front": "la réflexion",
+          "ipa": "ʁe.flɛk.sjɔ̃",
+          "back": "考察、反省、反射。例：Sa réflexion sur le sujet est profonde.（その主題についての彼の考察は深い。）",
+          "kaisetsu": "furansugow-kaisetsu-21.html#furansugow0619"
+        },
+        {
+          "n": 3025,
+          "front": "le réfrigérateur",
+          "ipa": "ʁe.fʁi.ʒe.ʁa.tœʁ",
+          "back": "冷蔵庫。例：Le réfrigérateur contient des légumes frais.（冷蔵庫には新鮮な野菜が入っている。）",
+          "kaisetsu": "furansugow-kaisetsu-21.html#furansugow0620"
+        },
+        {
+          "n": 3026,
+          "front": "refroidir",
+          "ipa": "ʁə.fʁwa.diʁ",
+          "back": "冷える、冷やす。例：La soupe refroidit sur la table.（スープはテーブルの上で冷える。）",
+          "kaisetsu": "furansugow-kaisetsu-21.html#furansugow0621"
+        },
+        {
+          "n": 3027,
+          "front": "régler",
+          "ipa": "ʁe.ɡle",
+          "back": "調整する、解決する、支払う。例：Réglez le volume de la radio.（ラジオの音量を調整しなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-21.html#furansugow0622"
+        },
+        {
+          "n": 3028,
+          "front": "le regret",
+          "ipa": "ʁə.ɡʁɛ",
+          "back": "後悔、残念な気持ち。例：Il parle de son choix avec regret.（彼は後悔を持って自分の選択を話す。）",
+          "kaisetsu": "furansugow-kaisetsu-21.html#furansugow0623"
+        },
+        {
+          "n": 3029,
+          "front": "regretter",
+          "ipa": "ʁə.ɡʁɛ.te",
+          "back": "後悔する、残念に思う。例：Je regrette de ne pas avoir étudié.（勉強しなかったことを後悔している。）",
+          "kaisetsu": "furansugow-kaisetsu-21.html#furansugow0624"
+        },
+        {
+          "n": 3030,
+          "front": "régulièrement",
+          "ipa": "ʁe.ɡy.ljɛʁ.mɑ̃",
+          "back": "定期的に、規則正しく。例：Elle fait du sport régulièrement.（彼女は定期的にスポーツをする。）",
+          "kaisetsu": "furansugow-kaisetsu-21.html#furansugow0625"
+        },
+        {
+          "n": 3031,
+          "front": "le rein",
+          "ipa": "ʁɛ̃",
+          "back": "腎臓、腰。例：Le médecin examine ses reins.（医師は彼の腎臓を診察する。）",
+          "kaisetsu": "furansugow-kaisetsu-21.html#furansugow0626"
+        },
+        {
+          "n": 3032,
+          "front": "rejeter",
+          "ipa": "ʁə.ʒə.te",
+          "back": "拒否する、捨てる、排出する。例：Le comité rejette cette proposition.（委員会はこの提案を拒否する。）",
+          "kaisetsu": "furansugow-kaisetsu-21.html#furansugow0627"
+        },
+        {
+          "n": 3033,
+          "front": "rejoindre",
+          "ipa": "ʁə.ʒwɛ̃dʁ",
+          "back": "合流する、追いつく、連絡がつく。例：Rejoins-nous devant la gare.（駅の前で私たちに合流して。）",
+          "kaisetsu": "furansugow-kaisetsu-21.html#furansugow0628"
+        },
+        {
+          "n": 3034,
+          "front": "le relais",
+          "ipa": "ʁə.lɛ",
+          "back": "中継、交代、リレー。例：Le relais de télévision couvre la région.（テレビ中継は地域をカバーする。）",
+          "kaisetsu": "furansugow-kaisetsu-21.html#furansugow0629"
+        },
+        {
+          "n": 3035,
+          "front": "relaxant",
+          "ipa": "ʁə.lak.sɑ̃",
+          "back": "くつろげる、リラックスできる。例：Un bain relaxant aide à dormir.（くつろげる風呂は眠りを助ける。）",
+          "kaisetsu": "furansugow-kaisetsu-21.html#furansugow0630"
+        },
+        {
+          "n": 3036,
+          "front": "relaxer",
+          "ipa": "ʁə.lak.se",
+          "back": "くつろがせる、緩める。例：La musique relaxe les patients.（音楽は患者をくつろがせる。）",
+          "kaisetsu": "furansugow-kaisetsu-22.html#furansugow0631"
+        },
+        {
+          "n": 3037,
+          "front": "la relève",
+          "ipa": "ʁə.lɛv",
+          "back": "交代、後継、交代要員。例：La relève des gardes a lieu à midi.（衛兵の交代は正午に行われる。）",
+          "kaisetsu": "furansugow-kaisetsu-22.html#furansugow0632"
+        },
+        {
+          "n": 3038,
+          "front": "relever",
+          "ipa": "ʁə.lə.ve",
+          "back": "持ち上げる、立ち上がらせる、指摘する。例：Relevez les erreurs dans ce texte.（この文章の誤りを指摘しなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-22.html#furansugow0633"
+        },
+        {
+          "n": 3039,
+          "front": "religieux",
+          "ipa": "ʁə.li.ʒjø",
+          "back": "宗教の、信心深い。例：Ce bâtiment religieux date du douzième siècle.（この宗教建築は12世紀のものだ。）",
+          "kaisetsu": "furansugow-kaisetsu-22.html#furansugow0634"
+        },
+        {
+          "n": 3040,
+          "front": "rembourser",
+          "ipa": "ʁɑ̃.buʁ.se",
+          "back": "返金する、払い戻す。例：Le magasin rembourse les articles défectueux.（店は欠陥品を返金する。）",
+          "kaisetsu": "furansugow-kaisetsu-22.html#furansugow0635"
+        },
+        {
+          "n": 3041,
+          "front": "le remerciement",
+          "ipa": "ʁə.mɛʁ.si.mɑ̃",
+          "back": "感謝、お礼。例：Recevez mes remerciements pour votre accueil.（お迎えへの感謝を受け取ってください。）",
+          "kaisetsu": "furansugow-kaisetsu-22.html#furansugow0636"
+        },
+        {
+          "n": 3042,
+          "front": "remettre",
+          "ipa": "ʁə.mɛtʁ",
+          "back": "戻す、再び置く、延期する、渡す。例：Remettez le livre à sa place.（本を元の場所に戻しなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-22.html#furansugow0637"
+        },
+        {
+          "n": 3043,
+          "front": "le remplaçant",
+          "ipa": "ʁɑ̃.pla.sɑ̃",
+          "back": "代わり、代理、交代選手。例：Le remplaçant entre sur le terrain.（交代選手がグラウンドに入る。）",
+          "kaisetsu": "furansugow-kaisetsu-22.html#furansugow0638"
+        },
+        {
+          "n": 3044,
+          "front": "remuer",
+          "ipa": "ʁə.my.e",
+          "back": "動かす、かき混ぜる。例：Remuez la soupe doucement.（スープをそっとかき混ぜてください。）",
+          "kaisetsu": "furansugow-kaisetsu-22.html#furansugow0639"
+        },
+        {
+          "n": 3045,
+          "front": "renaître",
+          "ipa": "ʁə.nɛtʁ",
+          "back": "生まれ変わる、よみがえる。例：La ville renaît après la guerre.（町は戦争の後によみがえる。）",
+          "kaisetsu": "furansugow-kaisetsu-22.html#furansugow0640"
+        },
+        {
+          "n": 3046,
+          "front": "rendre",
+          "ipa": "ʁɑ̃dʁ",
+          "back": "返す、〜にする、届ける。例：Rends le livre à la bibliothèque.（本を図書館に返しなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-22.html#furansugow0641"
+        },
+        {
+          "n": 3047,
+          "front": "renseigner",
+          "ipa": "ʁɑ̃.sɛ.ɲe",
+          "back": "情報を与える、案内する。例：Renseignez-vous à l'accueil.（受付でお尋ねください。）",
+          "kaisetsu": "furansugow-kaisetsu-22.html#furansugow0642"
+        },
+        {
+          "n": 3048,
+          "front": "renvoyer",
+          "ipa": "ʁɑ̃.vwa.je",
+          "back": "送り返す、解雇する、参照させる。例：L'école renvoie les élèves à midi.（学校は正午に生徒を帰す。）",
+          "kaisetsu": "furansugow-kaisetsu-22.html#furansugow0643"
+        },
+        {
+          "n": 3049,
+          "front": "repartir",
+          "ipa": "ʁə.paʁ.tiʁ",
+          "back": "再び出発する、帰る。例：Le train repart après un arrêt.（電車は停車の後、再び出発する。）",
+          "kaisetsu": "furansugow-kaisetsu-22.html#furansugow0644"
+        },
+        {
+          "n": 3050,
+          "front": "repérer",
+          "ipa": "ʁə.pe.ʁe",
+          "back": "見つける、目印をつける、位置を定める。例：Repérez les verbes dans la phrase.（文の中の動詞を見つけなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-22.html#furansugow0645"
+        },
+        {
+          "n": 3051,
+          "front": "la répétition",
+          "ipa": "ʁe.pe.ti.sjɔ̃",
+          "back": "繰り返し、リハーサル。例：La répétition aide à mémoriser les mots.（繰り返しは語を覚えるのに役立つ。）",
+          "kaisetsu": "furansugow-kaisetsu-22.html#furansugow0646"
+        },
+        {
+          "n": 3052,
+          "front": "le reportage",
+          "ipa": "ʁə.pɔʁ.taʒ",
+          "back": "ルポルタージュ、報道記事。例：Le reportage montre la vie des pêcheurs.（報道記事は漁師の生活を示している。）",
+          "kaisetsu": "furansugow-kaisetsu-22.html#furansugow0647"
+        },
+        {
+          "n": 3053,
+          "front": "le repos",
+          "ipa": "ʁə.po",
+          "back": "休息、休養。例：Le repos est nécessaire après le sport.（スポーツの後には休息が必要だ。）",
+          "kaisetsu": "furansugow-kaisetsu-22.html#furansugow0648"
+        },
+        {
+          "n": 3054,
+          "front": "reprendre",
+          "ipa": "ʁə.pʁɑ̃dʁ",
+          "back": "取り戻す、再開する、引き継ぐ。例：Nous reprenons le cours après la pause.（休憩の後に授業を再開する。）",
+          "kaisetsu": "furansugow-kaisetsu-22.html#furansugow0649"
+        },
+        {
+          "n": 3055,
+          "front": "le reproche",
+          "ipa": "ʁə.pʁɔʃ",
+          "back": "非難、とがめ。例：Son reproche concerne le retard du train.（彼の非難は電車の遅れに関するものだ。）",
+          "kaisetsu": "furansugow-kaisetsu-22.html#furansugow0650"
+        },
+        {
+          "n": 3056,
+          "front": "républicain",
+          "ipa": "ʁe.py.bli.kɛ̃",
+          "back": "共和国の、共和主義者。例：Les valeurs républicaines incluent la liberté.（共和国の価値には自由が含まれる。）",
+          "kaisetsu": "furansugow-kaisetsu-22.html#furansugow0651"
+        },
+        {
+          "n": 3057,
+          "front": "la réputation",
+          "ipa": "ʁe.py.ta.sjɔ̃",
+          "back": "評判、名声。例：Ce restaurant a une bonne réputation.（このレストランは評判がよい。）",
+          "kaisetsu": "furansugow-kaisetsu-22.html#furansugow0652"
+        },
+        {
+          "n": 3058,
+          "front": "le réseau",
+          "ipa": "ʁe.zo",
+          "back": "ネットワーク、網、組織。例：Le réseau de bus couvre toute la ville.（バス網は町全体をカバーする。）",
+          "kaisetsu": "furansugow-kaisetsu-22.html#furansugow0653"
+        },
+        {
+          "n": 3059,
+          "front": "la réservation",
+          "ipa": "ʁe.zɛʁ.va.sjɔ̃",
+          "back": "予約。例：Votre réservation est confirmée par courriel.（ご予約はメールで確認されています。）",
+          "kaisetsu": "furansugow-kaisetsu-22.html#furansugow0654"
+        },
+        {
+          "n": 3060,
+          "front": "réservé",
+          "ipa": "ʁe.zɛʁ.ve",
+          "back": "予約された、控えめな。例：Cette table est réservée pour huit heures.（このテーブルは8時に予約されている。）",
+          "kaisetsu": "furansugow-kaisetsu-22.html#furansugow0655"
+        },
+        {
+          "n": 3061,
+          "front": "le réservoir",
+          "ipa": "ʁe.zɛʁ.vwaʁ",
+          "back": "タンク、貯水池。例：Le réservoir d'essence est presque vide.（ガソリンタンクはほぼ空だ。）",
+          "kaisetsu": "furansugow-kaisetsu-22.html#furansugow0656"
+        },
+        {
+          "n": 3062,
+          "front": "la résidence",
+          "ipa": "ʁe.zi.dɑ̃s",
+          "back": "住居、滞在、学生寮。例：La résidence universitaire accueille cent étudiants.（学生寮は100人の学生を受け入れる。）",
+          "kaisetsu": "furansugow-kaisetsu-22.html#furansugow0657"
+        },
+        {
+          "n": 3063,
+          "front": "la résistance",
+          "ipa": "ʁe.zis.tɑ̃s",
+          "back": "抵抗、耐久力。例：La résistance du matériau est testée.（材料の耐久力が試験される。）",
+          "kaisetsu": "furansugow-kaisetsu-22.html#furansugow0658"
+        },
+        {
+          "n": 3064,
+          "front": "le respect",
+          "ipa": "ʁɛs.pɛ",
+          "back": "尊敬、尊重。例：Le respect des règles protège tout le monde.（規則の尊重は皆を守る。）",
+          "kaisetsu": "furansugow-kaisetsu-22.html#furansugow0659"
+        },
+        {
+          "n": 3065,
+          "front": "respecter",
+          "ipa": "ʁɛs.pɛk.te",
+          "back": "尊重する、守る。例：Respectez les horaires de la bibliothèque.（図書館の時間を守りなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-22.html#furansugow0660"
+        },
+        {
+          "n": 3066,
+          "front": "respectueux",
+          "ipa": "ʁɛs.pɛk.ty.ø",
+          "back": "礼儀正しい、尊重する。例：Soyez respectueux envers les autres.（他人に対して礼儀正しくいなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-23.html#furansugow0661"
+        },
+        {
+          "n": 3067,
+          "front": "la respiration",
+          "ipa": "ʁɛs.pi.ʁa.sjɔ̃",
+          "back": "呼吸。例：La respiration devient lente pendant le sommeil.（睡眠中、呼吸はゆっくりになる。）",
+          "kaisetsu": "furansugow-kaisetsu-23.html#furansugow0662"
+        },
+        {
+          "n": 3068,
+          "front": "ressentir",
+          "ipa": "ʁə.sɑ̃.tiʁ",
+          "back": "感じる、覚える。例：Elle ressent une grande joie.（彼女は大きな喜びを感じる。）",
+          "kaisetsu": "furansugow-kaisetsu-23.html#furansugow0663"
+        },
+        {
+          "n": 3069,
+          "front": "le ressort",
+          "ipa": "ʁə.sɔʁ",
+          "back": "ばね、弾力、原動力。例：Le ressort de la montre est cassé.（時計のばねが壊れている。）",
+          "kaisetsu": "furansugow-kaisetsu-23.html#furansugow0664"
+        },
+        {
+          "n": 3070,
+          "front": "ressortir",
+          "ipa": "ʁə.sɔʁ.tiʁ",
+          "back": "再び出る、際立つ。例：La couleur rouge ressort sur le fond blanc.（赤色が白い背景に際立つ。）",
+          "kaisetsu": "furansugow-kaisetsu-23.html#furansugow0665"
+        },
+        {
+          "n": 3071,
+          "front": "le résultat",
+          "ipa": "ʁe.zyl.ta",
+          "back": "結果、成果。例：Le résultat de l'enquête paraît demain.（調査結果は明日発表される。）",
+          "kaisetsu": "furansugow-kaisetsu-23.html#furansugow0666"
+        },
+        {
+          "n": 3072,
+          "front": "retenir",
+          "ipa": "ʁə.tə.niʁ",
+          "back": "覚える、引き止める、予約する。例：Retenez cette date importante.（この重要な日付を覚えておきなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-23.html#furansugow0667"
+        },
+        {
+          "n": 3073,
+          "front": "retirer",
+          "ipa": "ʁə.ti.ʁe",
+          "back": "取り除く、引き出す、脱ぐ。例：Retirez vos chaussures à l'entrée.（入口で靴を脱いでください。）",
+          "kaisetsu": "furansugow-kaisetsu-23.html#furansugow0668"
+        },
+        {
+          "n": 3074,
+          "front": "le retour",
+          "ipa": "ʁə.tuʁ",
+          "back": "帰り、戻り、返信。例：Le retour à la maison prend une heure.（家への帰りには1時間かかる。）",
+          "kaisetsu": "furansugow-kaisetsu-23.html#furansugow0669"
+        },
+        {
+          "n": 3075,
+          "front": "réunir",
+          "ipa": "ʁe.y.niʁ",
+          "back": "集める、結びつける。例：Le professeur réunit les élèves dans la cour.（先生は生徒を校庭に集める。）",
+          "kaisetsu": "furansugow-kaisetsu-23.html#furansugow0670"
+        },
+        {
+          "n": 3076,
+          "front": "la revanche",
+          "ipa": "ʁə.vɑ̃ʃ",
+          "back": "復讐、雪辱、再戦。例：L'équipe cherche sa revanche après la défaite.（チームは敗北の後に雪辱を狙う。）",
+          "kaisetsu": "furansugow-kaisetsu-23.html#furansugow0671"
+        },
+        {
+          "n": 3077,
+          "front": "réviser",
+          "ipa": "ʁe.vi.ze",
+          "back": "復習する、見直す、点検する。例：Révisez vos notes avant l'examen.（試験前にノートを復習しなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-23.html#furansugow0672"
+        },
+        {
+          "n": 3078,
+          "front": "la révolte",
+          "ipa": "ʁe.vɔlt",
+          "back": "反乱、反抗。例：La révolte des paysans éclate en été.（農民の反乱が夏に起こる。）",
+          "kaisetsu": "furansugow-kaisetsu-23.html#furansugow0673"
+        },
+        {
+          "n": 3079,
+          "front": "le revolver",
+          "ipa": "ʁe.vɔl.vɛʁ",
+          "back": "リボルバー、回転式拳銃。例：Le policier porte un revolver à la ceinture.（警官はベルトに拳銃を着けている。）",
+          "kaisetsu": "furansugow-kaisetsu-23.html#furansugow0674"
+        },
+        {
+          "n": 3080,
+          "front": "la richesse",
+          "ipa": "ʁi.ʃɛs",
+          "back": "富、豊かさ。例：La richesse de cette langue est grande.（この言語の豊かさは大きい。）",
+          "kaisetsu": "furansugow-kaisetsu-23.html#furansugow0675"
+        },
+        {
+          "n": 3081,
+          "front": "rigoler",
+          "ipa": "ʁi.ɡɔ.le",
+          "back": "笑う、冗談を言う、楽しむ（口語）。例：On rigole bien pendant la pause.（休憩中によく笑う。）",
+          "kaisetsu": "furansugow-kaisetsu-23.html#furansugow0676"
+        },
+        {
+          "n": 3082,
+          "front": "risquer",
+          "ipa": "ʁis.ke",
+          "back": "危険を冒す、〜しかねない。例：Tu risques de manquer le train.（電車に乗り遅れかねない。）",
+          "kaisetsu": "furansugow-kaisetsu-23.html#furansugow0677"
+        },
+        {
+          "n": 3083,
+          "front": "le rival",
+          "ipa": "ʁi.val",
+          "back": "ライバル、競争相手。例：Son rival gagne le premier match.（彼のライバルが最初の試合に勝つ。）",
+          "kaisetsu": "furansugow-kaisetsu-23.html#furansugow0678"
+        },
+        {
+          "n": 3084,
+          "front": "la roche",
+          "ipa": "ʁɔʃ",
+          "back": "岩、岩石。例：La roche de cette montagne est dure.（この山の岩石は硬い。）",
+          "kaisetsu": "furansugow-kaisetsu-23.html#furansugow0679"
+        },
+        {
+          "n": 3085,
+          "front": "le rocher",
+          "ipa": "ʁɔ.ʃe",
+          "back": "岩。例：Un rocher bloque le chemin.（岩が道をふさいでいる。）",
+          "kaisetsu": "furansugow-kaisetsu-23.html#furansugow0680"
+        },
+        {
+          "n": 3086,
+          "front": "la romance",
+          "ipa": "ʁɔ.mɑ̃s",
+          "back": "恋愛物語、ロマンス。例：Cette romance se passe à Paris.（この恋愛物語はパリで起こる。）",
+          "kaisetsu": "furansugow-kaisetsu-23.html#furansugow0681"
+        },
+        {
+          "n": 3087,
+          "front": "roulant",
+          "ipa": "ʁu.lɑ̃",
+          "back": "転がる、移動式の、エスカレーターの。例：L'escalier roulant monte au deuxième étage.（エスカレーターは3階へ上がる。）",
+          "kaisetsu": "furansugow-kaisetsu-23.html#furansugow0682"
+        },
+        {
+          "n": 3088,
+          "front": "le rouleau",
+          "ipa": "ʁu.lo",
+          "back": "巻物、ロール、麺棒。例：Un rouleau de papier est sur la table.（紙のロールがテーブルの上にある。）",
+          "kaisetsu": "furansugow-kaisetsu-23.html#furansugow0683"
+        },
+        {
+          "n": 3089,
+          "front": "la route",
+          "ipa": "ʁut",
+          "back": "道、道路、進路。例：La route vers la mer est longue.（海への道は長い。）",
+          "kaisetsu": "furansugow-kaisetsu-23.html#furansugow0684"
+        },
+        {
+          "n": 3090,
+          "front": "la routine",
+          "ipa": "ʁu.tin",
+          "back": "日常の決まり、ルーティン。例：Sa routine du matin commence par un café.（彼の朝のルーティンはコーヒーから始まる。）",
+          "kaisetsu": "furansugow-kaisetsu-23.html#furansugow0685"
+        },
+        {
+          "n": 3091,
+          "front": "le ruban",
+          "ipa": "ʁy.bɑ̃",
+          "back": "リボン、テープ。例：Elle attache ses cheveux avec un ruban.（彼女はリボンで髪を結ぶ。）",
+          "kaisetsu": "furansugow-kaisetsu-23.html#furansugow0686"
+        },
+        {
+          "n": 3092,
+          "front": "rude",
+          "ipa": "ʁyd",
+          "back": "粗い、厳しい、つらい。例：L'hiver rude fatigue les habitants.（厳しい冬は住民を疲れさせる。）",
+          "kaisetsu": "furansugow-kaisetsu-23.html#furansugow0687"
+        },
+        {
+          "n": 3093,
+          "front": "la ruelle",
+          "ipa": "ʁy.ɛl",
+          "back": "小路、路地。例：Une ruelle étroite mène à la place.（狭い小路が広場へ通じる。）",
+          "kaisetsu": "furansugow-kaisetsu-23.html#furansugow0688"
+        },
+        {
+          "n": 3094,
+          "front": "la ruine",
+          "ipa": "ʁɥin",
+          "back": "廃墟、破滅。例：Les ruines du château attirent les visiteurs.（城の廃墟は訪問者を引きつける。）",
+          "kaisetsu": "furansugow-kaisetsu-23.html#furansugow0689"
+        },
+        {
+          "n": 3095,
+          "front": "ruiner",
+          "ipa": "ʁɥi.ne",
+          "back": "破滅させる、台無しにする。例：La pluie ruine notre pique-nique.（雨がピクニックを台無しにする。）",
+          "kaisetsu": "furansugow-kaisetsu-23.html#furansugow0690"
+        },
+        {
+          "n": 3096,
+          "front": "sain",
+          "ipa": "sɛ̃",
+          "back": "健康な、健全な、無事な。例：Une alimentation saine aide le corps.（健康的な食事は体を助ける。）",
+          "kaisetsu": "furansugow-kaisetsu-24.html#furansugow0691"
+        },
+        {
+          "n": 3097,
+          "front": "saisir",
+          "ipa": "sɛ.ziʁ",
+          "back": "つかむ、把握する、差し押さえる。例：Saisissez l'occasion de parler français.（フランス語を話す機会をつかみなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-24.html#furansugow0692"
+        },
+        {
+          "n": 3098,
+          "front": "saler",
+          "ipa": "sa.le",
+          "back": "塩を加える、塩漬けにする。例：Salez légèrement la soupe.（スープに軽く塩を加えてください。）",
+          "kaisetsu": "furansugow-kaisetsu-24.html#furansugow0693"
+        },
+        {
+          "n": 3099,
+          "front": "la saleté",
+          "ipa": "sal.te",
+          "back": "汚れ、不潔さ。例：La saleté de la rue choque les visiteurs.（通りの汚れは訪問者を驚かせる。）",
+          "kaisetsu": "furansugow-kaisetsu-24.html#furansugow0694"
+        },
+        {
+          "n": 3100,
+          "front": "le salon",
+          "ipa": "sa.lɔ̃",
+          "back": "居間、サロン、展示会。例：Le salon du livre ouvre vendredi.（ブックフェアは金曜日に開く。）",
+          "kaisetsu": "furansugow-kaisetsu-24.html#furansugow0695"
+        },
+        {
+          "n": 3101,
+          "front": "la salutation",
+          "ipa": "sa.ly.ta.sjɔ̃",
+          "back": "挨拶。例：Recevez mes salutations distinguées.（敬具（手紙の結び）。）",
+          "kaisetsu": "furansugow-kaisetsu-24.html#furansugow0696"
+        },
+        {
+          "n": 3102,
+          "front": "le satellite",
+          "ipa": "sa.te.lit",
+          "back": "衛星、人工衛星。例：Le satellite transmet des images de la Terre.（衛星は地球の画像を送る。）",
+          "kaisetsu": "furansugow-kaisetsu-24.html#furansugow0697"
+        },
+        {
+          "n": 3103,
+          "front": "la satisfaction",
+          "ipa": "sa.tis.fak.sjɔ̃",
+          "back": "満足。例：La satisfaction des clients est notre objectif.（客の満足が私たちの目標だ。）",
+          "kaisetsu": "furansugow-kaisetsu-24.html#furansugow0698"
+        },
+        {
+          "n": 3104,
+          "front": "le sauveur",
+          "ipa": "so.vœʁ",
+          "back": "救世主、救助者。例：Ce chien est le sauveur de l'enfant.（この犬は子どもの救助者だ。）",
+          "kaisetsu": "furansugow-kaisetsu-24.html#furansugow0699"
+        },
+        {
+          "n": 3105,
+          "front": "la saveur",
+          "ipa": "sa.vœʁ",
+          "back": "味、風味。例：La saveur de ce fruit est douce.（この果物の風味は甘い。）",
+          "kaisetsu": "furansugow-kaisetsu-24.html#furansugow0700"
+        },
+        {
+          "n": 3106,
+          "front": "le schéma",
+          "ipa": "ʃe.ma",
+          "back": "図式、模式図、計画。例：Le schéma montre les étapes du projet.（図式は計画の段階を示している。）",
+          "kaisetsu": "furansugow-kaisetsu-24.html#furansugow0701"
+        },
+        {
+          "n": 3107,
+          "front": "scientifique",
+          "ipa": "sjɑ̃.ti.fik",
+          "back": "科学の、科学者。例：Une découverte scientifique change la médecine.（科学的発見が医学を変える。）",
+          "kaisetsu": "furansugow-kaisetsu-24.html#furansugow0702"
+        },
+        {
+          "n": 3108,
+          "front": "le score",
+          "ipa": "skɔʁ",
+          "back": "得点、スコア。例：Le score du match est de deux à un.（試合のスコアは2対1だ。）",
+          "kaisetsu": "furansugow-kaisetsu-24.html#furansugow0703"
+        },
+        {
+          "n": 3109,
+          "front": "la séance",
+          "ipa": "se.ɑ̃s",
+          "back": "会、回、セッション、上映。例：La séance de cinéma commence à vingt heures.（映画の上映は20時に始まる。）",
+          "kaisetsu": "furansugow-kaisetsu-24.html#furansugow0704"
+        },
+        {
+          "n": 3110,
+          "front": "sécher",
+          "ipa": "se.ʃe",
+          "back": "乾かす、乾く。例：Le linge sèche au soleil.（洗濯物は日光で乾く。）",
+          "kaisetsu": "furansugow-kaisetsu-24.html#furansugow0705"
+        },
+        {
+          "n": 3111,
+          "front": "secondaire",
+          "ipa": "sə.ɡɔ̃.dɛʁ",
+          "back": "副次的な、中等教育の。例：Ce détail secondaire ne change rien.（この副次的な細部は何も変えない。）",
+          "kaisetsu": "furansugow-kaisetsu-24.html#furansugow0706"
+        },
+        {
+          "n": 3112,
+          "front": "secouer",
+          "ipa": "sə.kwe",
+          "back": "振る、揺らす、奮起させる。例：Secouez la bouteille avant de boire.（飲む前に瓶を振ってください。）",
+          "kaisetsu": "furansugow-kaisetsu-24.html#furansugow0707"
+        },
+        {
+          "n": 3113,
+          "front": "secourir",
+          "ipa": "sə.ku.ʁiʁ",
+          "back": "救助する、助ける。例：Les pompiers secourent les habitants.（消防士は住民を救助する。）",
+          "kaisetsu": "furansugow-kaisetsu-24.html#furansugow0708"
+        },
+        {
+          "n": 3114,
+          "front": "secrètement",
+          "ipa": "sə.kʁɛt.mɑ̃",
+          "back": "秘密に、こっそり。例：Ils se rencontrent secrètement le soir.（彼らは夜にこっそり会う。）",
+          "kaisetsu": "furansugow-kaisetsu-24.html#furansugow0709"
+        },
+        {
+          "n": 3115,
+          "front": "la section",
+          "ipa": "sɛk.sjɔ̃",
+          "back": "部分、部門、課、断面。例：La section des livres étrangers est au fond.（外国書の部門は奥にある。）",
+          "kaisetsu": "furansugow-kaisetsu-24.html#furansugow0710"
+        },
+        {
+          "n": 3116,
+          "front": "séduisant",
+          "ipa": "se.dɥi.zɑ̃",
+          "back": "魅力的な、誘惑的な。例：Cette offre séduisante attire les clients.（この魅力的な申し出は客を引きつける。）",
+          "kaisetsu": "furansugow-kaisetsu-24.html#furansugow0711"
+        },
+        {
+          "n": 3117,
+          "front": "le sein",
+          "ipa": "sɛ̃",
+          "back": "胸、内部、中心。例：Au sein de l'équipe, la confiance grandit.（チームの中で信頼が高まる。）",
+          "kaisetsu": "furansugow-kaisetsu-24.html#furansugow0712"
+        },
+        {
+          "n": 3118,
+          "front": "le séjour",
+          "ipa": "se.ʒuʁ",
+          "back": "滞在、滞在期間。例：Notre séjour à Kyoto dure cinq jours.（京都への滞在は5日続く。）",
+          "kaisetsu": "furansugow-kaisetsu-24.html#furansugow0713"
+        },
+        {
+          "n": 3119,
+          "front": "la sélection",
+          "ipa": "sɛ.lɛk.sjɔ̃",
+          "back": "選択、選抜、選集。例：La sélection des candidats commence lundi.（候補者の選抜は月曜日に始まる。）",
+          "kaisetsu": "furansugow-kaisetsu-24.html#furansugow0714"
+        },
+        {
+          "n": 3120,
+          "front": "sélectionner",
+          "ipa": "sɛ.lɛk.sjɔ.ne",
+          "back": "選ぶ、選抜する。例：Sélectionnez la bonne réponse.（正しい答えを選びなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-24.html#furansugow0715"
+        },
+        {
+          "n": 3121,
+          "front": "le semblant",
+          "ipa": "sɑ̃.blɑ̃",
+          "back": "見せかけ、ふり。例：Il fait semblant de dormir.（彼は眠っているふりをする。）",
+          "kaisetsu": "furansugow-kaisetsu-24.html#furansugow0716"
+        },
+        {
+          "n": 3122,
+          "front": "le semestre",
+          "ipa": "sə.mɛstʁ",
+          "back": "学期、半年。例：Le premier semestre finit en janvier.（前期は1月に終わる。）",
+          "kaisetsu": "furansugow-kaisetsu-24.html#furansugow0717"
+        },
+        {
+          "n": 3123,
+          "front": "sensé",
+          "ipa": "sɑ̃.se",
+          "back": "分別のある、理にかなった。例：C'est une décision sensée pour l'avenir.（それは将来にとって理にかなった決定だ。）",
+          "kaisetsu": "furansugow-kaisetsu-24.html#furansugow0718"
+        },
+        {
+          "n": 3124,
+          "front": "sensible",
+          "ipa": "sɑ̃.sibl",
+          "back": "敏感な、感じやすい、繊細な。例：Elle est sensible au bruit.（彼女は騒音に敏感だ。）",
+          "kaisetsu": "furansugow-kaisetsu-24.html#furansugow0719"
+        },
+        {
+          "n": 3125,
+          "front": "le sentier",
+          "ipa": "sɑ̃.tje",
+          "back": "小道、山道。例：Le sentier monte vers le sommet.（小道は頂上へ登る。）",
+          "kaisetsu": "furansugow-kaisetsu-24.html#furansugow0720"
+        },
+        {
+          "n": 3126,
+          "front": "le sentiment",
+          "ipa": "sɑ̃.ti.mɑ̃",
+          "back": "感情、気持ち、感覚。例：Un sentiment de joie remplit la salle.（喜びの感情が部屋を満たす。）",
+          "kaisetsu": "furansugow-kaisetsu-25.html#furansugow0721"
+        },
+        {
+          "n": 3127,
+          "front": "sentimental",
+          "ipa": "sɑ̃.ti.mɑ̃.tal",
+          "back": "感傷的な、恋愛の。例：Ce film sentimental fait pleurer le public.（この感傷的な映画は観客を泣かせる。）",
+          "kaisetsu": "furansugow-kaisetsu-25.html#furansugow0722"
+        },
+        {
+          "n": 3128,
+          "front": "le sergent",
+          "ipa": "sɛʁ.ʒɑ̃",
+          "back": "軍曹。例：Le sergent donne des ordres aux soldats.（軍曹は兵士に命令を与える。）",
+          "kaisetsu": "furansugow-kaisetsu-25.html#furansugow0723"
+        },
+        {
+          "n": 3129,
+          "front": "sérieusement",
+          "ipa": "se.ʁjøz.mɑ̃",
+          "back": "真剣に、まじめに。例：Prenez ce problème sérieusement.（この問題を真剣に受け止めなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-25.html#furansugow0724"
+        },
+        {
+          "n": 3130,
+          "front": "la seringue",
+          "ipa": "sə.ʁɛ̃ɡ",
+          "back": "注射器。例：L'infirmière prépare une seringue.（看護師は注射器を用意する。）",
+          "kaisetsu": "furansugow-kaisetsu-25.html#furansugow0725"
+        },
+        {
+          "n": 3131,
+          "front": "servir",
+          "ipa": "sɛʁ.viʁ",
+          "back": "仕える、出す、役立つ。例：Ce couteau sert à couper le pain.（このナイフはパンを切るのに役立つ。）",
+          "kaisetsu": "furansugow-kaisetsu-25.html#furansugow0726"
+        },
+        {
+          "n": 3132,
+          "front": "le sexe",
+          "ipa": "sɛks",
+          "back": "性、性別。例：Le formulaire demande l'âge et le sexe.（用紙は年齢と性別を尋ねる。）",
+          "kaisetsu": "furansugow-kaisetsu-25.html#furansugow0727"
+        },
+        {
+          "n": 3133,
+          "front": "sexuel",
+          "ipa": "sɛk.sy.ɛl",
+          "back": "性的な、性の。例：L'éducation sexuelle fait partie du programme.（性教育はカリキュラムの一部だ。）",
+          "kaisetsu": "furansugow-kaisetsu-25.html#furansugow0728"
+        },
+        {
+          "n": 3134,
+          "front": "le siège",
+          "ipa": "sjɛʒ",
+          "back": "座席、本部、包囲。例：Le siège de l'entreprise est à Paris.（会社の本部はパリにある。）",
+          "kaisetsu": "furansugow-kaisetsu-25.html#furansugow0729"
+        },
+        {
+          "n": 3135,
+          "front": "siffler",
+          "ipa": "si.fle",
+          "back": "口笛を吹く、笛を吹く、野次る。例：L'arbitre siffle la fin du match.（審判は試合終了の笛を吹く。）",
+          "kaisetsu": "furansugow-kaisetsu-25.html#furansugow0730"
+        },
+        {
+          "n": 3136,
+          "front": "le signal",
+          "ipa": "si.ɲal",
+          "back": "信号、合図。例：Le signal vert autorise le départ.（青信号が出発を許可する。）",
+          "kaisetsu": "furansugow-kaisetsu-25.html#furansugow0731"
+        },
+        {
+          "n": 3137,
+          "front": "la signature",
+          "ipa": "si.ɲa.tyʁ",
+          "back": "署名、サイン。例：Votre signature est nécessaire sur le contrat.（契約書にはあなたの署名が必要です。）",
+          "kaisetsu": "furansugow-kaisetsu-25.html#furansugow0732"
+        },
+        {
+          "n": 3138,
+          "front": "simplement",
+          "ipa": "sɛ̃.plə.mɑ̃",
+          "back": "単に、簡単に、ただ。例：Je veux simplement comprendre la règle.（私はただ規則を理解したいだけだ。）",
+          "kaisetsu": "furansugow-kaisetsu-25.html#furansugow0733"
+        },
+        {
+          "n": 3139,
+          "front": "simplifier",
+          "ipa": "sɛ̃.pli.fje",
+          "back": "簡素化する、簡単にすること。例：Simplifiez cette phrase trop longue.（この長すぎる文を簡単にしなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-25.html#furansugow0734"
+        },
+        {
+          "n": 3140,
+          "front": "sincère",
+          "ipa": "sɛ̃.sɛʁ",
+          "back": "誠実な、正直な。例：Son sourire sincère rassure les enfants.（彼の誠実な笑顔は子どもを安心させる。）",
+          "kaisetsu": "furansugow-kaisetsu-25.html#furansugow0735"
+        },
+        {
+          "n": 3141,
+          "front": "sincèrement",
+          "ipa": "sɛ̃.sɛʁ.mɑ̃",
+          "back": "心から、誠実に。例：Je vous remercie sincèrement.（心から感謝します。）",
+          "kaisetsu": "furansugow-kaisetsu-25.html#furansugow0736"
+        },
+        {
+          "n": 3142,
+          "front": "la sincérité",
+          "ipa": "sɛ̃.se.ʁi.te",
+          "back": "誠実さ、正直さ。例：La sincérité de sa réponse touche le jury.（彼の答えの誠実さは審査員を感動させる。）",
+          "kaisetsu": "furansugow-kaisetsu-25.html#furansugow0737"
+        },
+        {
+          "n": 3143,
+          "front": "sinon",
+          "ipa": "si.nɔ̃",
+          "back": "さもなければ、そうでなければ。例：Pars maintenant, sinon tu seras en retard.（今出発しなさい、さもなければ遅れるよ。）",
+          "kaisetsu": "furansugow-kaisetsu-25.html#furansugow0738"
+        },
+        {
+          "n": 3144,
+          "front": "la sirène",
+          "ipa": "si.ʁɛn",
+          "back": "サイレン、セイレーン。例：La sirène de l'ambulance retentit.（救急車のサイレンが鳴り響く。）",
+          "kaisetsu": "furansugow-kaisetsu-25.html#furansugow0739"
+        },
+        {
+          "n": 3145,
+          "front": "le site",
+          "ipa": "sit",
+          "back": "場所、遺跡、サイト。例：Ce site historique attire les touristes.（この史跡は観光客を引きつける。）",
+          "kaisetsu": "furansugow-kaisetsu-25.html#furansugow0740"
+        },
+        {
+          "n": 3146,
+          "front": "la situation",
+          "ipa": "si.ty.a.sjɔ̃",
+          "back": "状況、立地、境遇。例：La situation économique s'améliore lentement.（経済状況はゆっくり改善している。）",
+          "kaisetsu": "furansugow-kaisetsu-25.html#furansugow0741"
+        },
+        {
+          "n": 3147,
+          "front": "situer",
+          "ipa": "si.ty.e",
+          "back": "位置づける、置く。例：Situez la ville sur la carte.（地図上で町を位置づけなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-25.html#furansugow0742"
+        },
+        {
+          "n": 3148,
+          "front": "le slogan",
+          "ipa": "slo.ɡɑ̃",
+          "back": "スローガン、標語。例：Le slogan de la campagne est simple.（キャンペーンのスローガンはシンプルだ。）",
+          "kaisetsu": "furansugow-kaisetsu-25.html#furansugow0743"
+        },
+        {
+          "n": 3149,
+          "front": "sobre",
+          "ipa": "sɔbʁ",
+          "back": "控えめな、簡素な、酔っていない。例：Un style sobre convient à ce rapport.（簡素な文体がこの報告書に合う。）",
+          "kaisetsu": "furansugow-kaisetsu-25.html#furansugow0744"
+        },
+        {
+          "n": 3150,
+          "front": "soi",
+          "ipa": "swa",
+          "back": "自分自身（強勢形）。例：Chacun travaille pour soi.（各自が自分のために働く。）",
+          "kaisetsu": "furansugow-kaisetsu-25.html#furansugow0745"
+        },
+        {
+          "n": 3151,
+          "front": "le soja",
+          "ipa": "sɔ.ʒa",
+          "back": "大豆、しょうゆ。例：Le lait de soja remplace le lait de vache.（豆乳は牛乳の代わりになる。）",
+          "kaisetsu": "furansugow-kaisetsu-25.html#furansugow0746"
+        },
+        {
+          "n": 3152,
+          "front": "le solde",
+          "ipa": "sɔld",
+          "back": "残高、差額、セール品。例：Le solde de votre compte est positif.（口座残高はプラスです。）",
+          "kaisetsu": "furansugow-kaisetsu-25.html#furansugow0747"
+        },
+        {
+          "n": 3153,
+          "front": "les soldes",
+          "ipa": "sɔld",
+          "back": "バーゲンセール。例：Les soldes d'hiver commencent en janvier.（冬のセールは1月に始まる。）",
+          "kaisetsu": "furansugow-kaisetsu-25.html#furansugow0748"
+        },
+        {
+          "n": 3154,
+          "front": "solidaire",
+          "ipa": "sɔ.li.dɛʁ",
+          "back": "連帯した、結束した。例：Les voisins sont solidaires après l'inondation.（洪水の後、隣人たちは結束している。）",
+          "kaisetsu": "furansugow-kaisetsu-25.html#furansugow0749"
+        },
+        {
+          "n": 3155,
+          "front": "la solitude",
+          "ipa": "sɔ.li.tyd",
+          "back": "孤独、寂しさ。例：La solitude des personnes âgées inquiète la ville.（高齢者の孤独が市を心配させる。）",
+          "kaisetsu": "furansugow-kaisetsu-25.html#furansugow0750"
+        },
+        {
+          "n": 3156,
+          "front": "le solo",
+          "ipa": "so.lo",
+          "back": "独奏、ソロ。例：Le solo de piano ouvre le concert.（ピアノの独奏がコンサートを開く。）",
+          "kaisetsu": "furansugow-kaisetsu-26.html#furansugow0751"
+        },
+        {
+          "n": 3157,
+          "front": "soudain",
+          "ipa": "su.dɛ̃",
+          "back": "突然の、急な。例：Un bruit soudain réveille l'enfant.（突然の音が子どもを起こす。）",
+          "kaisetsu": "furansugow-kaisetsu-26.html#furansugow0752"
+        },
+        {
+          "n": 3158,
+          "front": "souffler",
+          "ipa": "su.fle",
+          "back": "吹く、息を吹きかける、ささやく。例：Le vent souffle fort sur la côte.（風が海岸で強く吹く。）",
+          "kaisetsu": "furansugow-kaisetsu-26.html#furansugow0753"
+        },
+        {
+          "n": 3159,
+          "front": "le souhait",
+          "ipa": "swɛ",
+          "back": "願い、希望。例：Mon souhait est de visiter le Japon.（私の願いは日本を訪れることだ。）",
+          "kaisetsu": "furansugow-kaisetsu-26.html#furansugow0754"
+        },
+        {
+          "n": 3160,
+          "front": "souhaiter",
+          "ipa": "swɛ.te",
+          "back": "願う、望む。例：Je souhaite réussir cet examen.（この試験に合格したいと願う。）",
+          "kaisetsu": "furansugow-kaisetsu-26.html#furansugow0755"
+        },
+        {
+          "n": 3161,
+          "front": "soulagé",
+          "ipa": "su.la.ʒe",
+          "back": "ほっとした、楽になった。例：Elle est soulagée par la bonne nouvelle.（彼女はよい知らせにほっとしている。）",
+          "kaisetsu": "furansugow-kaisetsu-26.html#furansugow0756"
+        },
+        {
+          "n": 3162,
+          "front": "soulager",
+          "ipa": "su.la.ʒe",
+          "back": "楽にする、和らげる。例：Ce médicament soulage la douleur.（この薬は痛みを和らげる。）",
+          "kaisetsu": "furansugow-kaisetsu-26.html#furansugow0757"
+        },
+        {
+          "n": 3163,
+          "front": "soupirer",
+          "ipa": "su.pi.ʁe",
+          "back": "ため息をつく。例：Il soupire en regardant la pluie.（彼は雨を見ながらため息をつく。）",
+          "kaisetsu": "furansugow-kaisetsu-26.html#furansugow0758"
+        },
+        {
+          "n": 3164,
+          "front": "la source",
+          "ipa": "suʁs",
+          "back": "源、出典、水源。例：Citez la source de vos informations.（情報の出典を引用しなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-26.html#furansugow0759"
+        },
+        {
+          "n": 3165,
+          "front": "le sourcil",
+          "ipa": "suʁ.si",
+          "back": "眉毛。例：Elle lève les sourcils de surprise.（彼女は驚いて眉を上げる。）",
+          "kaisetsu": "furansugow-kaisetsu-26.html#furansugow0760"
+        },
+        {
+          "n": 3166,
+          "front": "sous-estimer",
+          "ipa": "su.zɛs.ti.me",
+          "back": "過小評価する。例：Ne sous-estimez pas la difficulté du texte.（文章の難しさを過小評価しないでください。）",
+          "kaisetsu": "furansugow-kaisetsu-26.html#furansugow0761"
+        },
+        {
+          "n": 3167,
+          "front": "soutenir",
+          "ipa": "su.tə.niʁ",
+          "back": "支える、支持する、主張する。例：La famille soutient l'élève pendant l'examen.（家族は試験の間、生徒を支える。）",
+          "kaisetsu": "furansugow-kaisetsu-26.html#furansugow0762"
+        },
+        {
+          "n": 3168,
+          "front": "le spectacle",
+          "ipa": "spɛk.takl",
+          "back": "公演、見世物、光景。例：Le spectacle commence à vingt heures.（公演は20時に始まる。）",
+          "kaisetsu": "furansugow-kaisetsu-26.html#furansugow0763"
+        },
+        {
+          "n": 3169,
+          "front": "splendide",
+          "ipa": "splɑ̃.did",
+          "back": "すばらしい、輝かしい。例：Un temps splendide accompagne la fête.（すばらしい天気が祭りを伴う。）",
+          "kaisetsu": "furansugow-kaisetsu-26.html#furansugow0764"
+        },
+        {
+          "n": 3170,
+          "front": "le square",
+          "ipa": "skwaʁ",
+          "back": "小公園、広場。例：Les enfants jouent dans le square.（子どもたちは小公園で遊ぶ。）",
+          "kaisetsu": "furansugow-kaisetsu-26.html#furansugow0765"
+        },
+        {
+          "n": 3171,
+          "front": "le squelette",
+          "ipa": "skə.lɛt",
+          "back": "骨格、骨組み。例：Le squelette humain compte deux cents os.（人間の骨格は200の骨からなる。）",
+          "kaisetsu": "furansugow-kaisetsu-26.html#furansugow0766"
+        },
+        {
+          "n": 3172,
+          "front": "la stabilité",
+          "ipa": "sta.bi.li.te",
+          "back": "安定、安定性。例：La stabilité des prix aide les familles.（価格の安定は家庭を助ける。）",
+          "kaisetsu": "furansugow-kaisetsu-26.html#furansugow0767"
+        },
+        {
+          "n": 3173,
+          "front": "stable",
+          "ipa": "stabl",
+          "back": "安定した、しっかりした。例：La température reste stable cette semaine.（気温は今週安定している。）",
+          "kaisetsu": "furansugow-kaisetsu-26.html#furansugow0768"
+        },
+        {
+          "n": 3174,
+          "front": "stressé",
+          "ipa": "stʁɛ.se",
+          "back": "ストレスを感じた、緊張した。例：Il est stressé avant l'entretien.（彼は面接の前に緊張している。）",
+          "kaisetsu": "furansugow-kaisetsu-26.html#furansugow0769"
+        },
+        {
+          "n": 3175,
+          "front": "la structure",
+          "ipa": "stʁyk.tyʁ",
+          "back": "構造、組織、施設。例：La structure du texte est claire.（文章の構造は明確だ。）",
+          "kaisetsu": "furansugow-kaisetsu-26.html#furansugow0770"
+        },
+        {
+          "n": 3176,
+          "front": "le style",
+          "ipa": "stil",
+          "back": "文体、様式、スタイル。例：Son style d'écriture est simple et direct.（彼の文体はシンプルで直接的だ。）",
+          "kaisetsu": "furansugow-kaisetsu-26.html#furansugow0771"
+        },
+        {
+          "n": 3177,
+          "front": "sucrer",
+          "ipa": "sy.kʁe",
+          "back": "砂糖を入れる、甘くする。例：Sucrez votre café selon votre goût.（好みに合わせてコーヒーに砂糖を入れてください。）",
+          "kaisetsu": "furansugow-kaisetsu-26.html#furansugow0772"
+        },
+        {
+          "n": 3178,
+          "front": "la sueur",
+          "ipa": "sɥœʁ",
+          "back": "汗。例：La sueur coule sur son front.（汗が彼の額を流れる。）",
+          "kaisetsu": "furansugow-kaisetsu-26.html#furansugow0773"
+        },
+        {
+          "n": 3179,
+          "front": "suffisant",
+          "ipa": "sy.fi.zɑ̃",
+          "back": "十分な、足りる。例：Un temps suffisant est donné pour l'exercice.（練習には十分な時間が与えられる。）",
+          "kaisetsu": "furansugow-kaisetsu-26.html#furansugow0774"
+        },
+        {
+          "n": 3180,
+          "front": "le sujet",
+          "ipa": "sy.ʒɛ",
+          "back": "主題、科目、主語、話題。例：Le sujet de la dissertation est difficile.（論文の主題は難しい。）",
+          "kaisetsu": "furansugow-kaisetsu-26.html#furansugow0775"
+        },
+        {
+          "n": 3181,
+          "front": "supérieur",
+          "ipa": "sy.pe.ʁjœʁ",
+          "back": "より高い、上の、上司。例：Le niveau supérieur demande plus de travail.（上級レベルはより多くの勉強を必要とする。）",
+          "kaisetsu": "furansugow-kaisetsu-26.html#furansugow0776"
+        },
+        {
+          "n": 3182,
+          "front": "le support",
+          "ipa": "sy.pɔʁ",
+          "back": "支え、媒体、台。例：Ce support numérique contient le cours.（このデジタル媒体には授業が入っている。）",
+          "kaisetsu": "furansugow-kaisetsu-26.html#furansugow0777"
+        },
+        {
+          "n": 3183,
+          "front": "supporter",
+          "ipa": "sy.pɔʁ.te",
+          "back": "支える、我慢する、応援する。例：Je ne supporte pas ce bruit.（この騒音に我慢できない。）",
+          "kaisetsu": "furansugow-kaisetsu-26.html#furansugow0778"
+        },
+        {
+          "n": 3184,
+          "front": "supposé",
+          "ipa": "sy.po.ze",
+          "back": "想定された、〜とされる。例：Le train est supposé arriver à midi.（電車は正午に到着することになっている。）",
+          "kaisetsu": "furansugow-kaisetsu-26.html#furansugow0779"
+        },
+        {
+          "n": 3185,
+          "front": "surgir",
+          "ipa": "syʁ.ʒiʁ",
+          "back": "突然現れる、起こる。例：Un problème surgit pendant le voyage.（旅行中に問題が起こる。）",
+          "kaisetsu": "furansugow-kaisetsu-26.html#furansugow0780"
+        },
+        {
+          "n": 3186,
+          "front": "surprendre",
+          "ipa": "syʁ.pʁɑ̃dʁ",
+          "back": "驚かせる、不意を突く。例：La nouvelle surprend tout le monde.（知らせは皆を驚かせる。）",
+          "kaisetsu": "furansugow-kaisetsu-27.html#furansugow0781"
+        },
+        {
+          "n": 3187,
+          "front": "la survie",
+          "ipa": "syʁ.vi",
+          "back": "生存、生き残り。例：La survie de l'espèce dépend de son habitat.（種の生存は生息地に依存する。）",
+          "kaisetsu": "furansugow-kaisetsu-27.html#furansugow0782"
+        },
+        {
+          "n": 3188,
+          "front": "le survivant",
+          "ipa": "syʁ.vi.vɑ̃",
+          "back": "生存者、生き残った人。例：Les survivants racontent leur histoire.（生存者たちは自分たちの話を語る。）",
+          "kaisetsu": "furansugow-kaisetsu-27.html#furansugow0783"
+        },
+        {
+          "n": 3189,
+          "front": "suspect",
+          "ipa": "sys.pɛ",
+          "back": "疑わしい、容疑者。例：Un homme suspect attend près de la banque.（疑わしい男が銀行の近くで待っている。）",
+          "kaisetsu": "furansugow-kaisetsu-27.html#furansugow0784"
+        },
+        {
+          "n": 3190,
+          "front": "le symbole",
+          "ipa": "sɛ̃.bɔl",
+          "back": "象徴、記号。例：La colombe est un symbole de paix.（鳩は平和の象徴だ。）",
+          "kaisetsu": "furansugow-kaisetsu-27.html#furansugow0785"
+        },
+        {
+          "n": 3191,
+          "front": "sympathique",
+          "ipa": "sɛ̃.pa.tik",
+          "back": "感じのよい、好感の持てる。例：Notre nouveau professeur est très sympathique.（新しい先生はとても感じがよい。）",
+          "kaisetsu": "furansugow-kaisetsu-27.html#furansugow0786"
+        },
+        {
+          "n": 3192,
+          "front": "la tâche",
+          "ipa": "taʃ",
+          "back": "仕事、課題、任務。例：Chaque élève reçoit une tâche précise.（各生徒は明確な課題を受け取る。）",
+          "kaisetsu": "furansugow-kaisetsu-27.html#furansugow0787"
+        },
+        {
+          "n": 3193,
+          "front": "tâcher",
+          "ipa": "ta.ʃe",
+          "back": "努める、試みる。例：Tâchez de finir avant midi.（正午前に終えるよう努めなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-27.html#furansugow0788"
+        },
+        {
+          "n": 3194,
+          "front": "tailler",
+          "ipa": "ta.je",
+          "back": "切る、削る、剪定する。例：Il taille les branches de l'arbre.（彼は木の枝を剪定する。）",
+          "kaisetsu": "furansugow-kaisetsu-27.html#furansugow0789"
+        },
+        {
+          "n": 3195,
+          "front": "le tailleur",
+          "ipa": "ta.jœʁ",
+          "back": "仕立て屋、テーラードスーツ。例：Le tailleur ajuste le costume du client.（仕立て屋は客のスーツを調整する。）",
+          "kaisetsu": "furansugow-kaisetsu-27.html#furansugow0790"
+        },
+        {
+          "n": 3196,
+          "front": "le talent",
+          "ipa": "ta.lɑ̃",
+          "back": "才能、素質。例：Son talent pour la musique est évident.（音楽の才能は明らかだ。）",
+          "kaisetsu": "furansugow-kaisetsu-27.html#furansugow0791"
+        },
+        {
+          "n": 3197,
+          "front": "talentueux",
+          "ipa": "ta.lɑ̃.ty.ø",
+          "back": "才能のある。例：Un élève talentueux gagne le concours.（才能のある生徒がコンクールに勝つ。）",
+          "kaisetsu": "furansugow-kaisetsu-27.html#furansugow0792"
+        },
+        {
+          "n": 3198,
+          "front": "tandis que",
+          "ipa": "tɑ̃.di kə",
+          "back": "〜である一方で、〜の間に。例：Elle lit tandis que son frère joue.（弟が遊ぶ一方で彼女は読書する。）",
+          "kaisetsu": "furansugow-kaisetsu-27.html#furansugow0793"
+        },
+        {
+          "n": 3199,
+          "front": "le tas",
+          "ipa": "ta",
+          "back": "山、積み重ね、たくさん。例：Un tas de livres couvre la table.（本の山がテーブルを覆っている。）",
+          "kaisetsu": "furansugow-kaisetsu-27.html#furansugow0794"
+        },
+        {
+          "n": 3200,
+          "front": "le taux",
+          "ipa": "to",
+          "back": "率、割合、利率。例：Le taux de réussite augmente cette année.（合格率が今年上がる。）",
+          "kaisetsu": "furansugow-kaisetsu-27.html#furansugow0795"
+        },
+        {
+          "n": 3201,
+          "front": "le technicien",
+          "ipa": "tɛk.ni.sjɛ̃",
+          "back": "技術者、技師。例：Le technicien répare la machine.（技術者は機械を修理する。）",
+          "kaisetsu": "furansugow-kaisetsu-27.html#furansugow0796"
+        },
+        {
+          "n": 3202,
+          "front": "tel",
+          "ipa": "tɛl",
+          "back": "そのような、〜のような。例：Un tel résultat demande beaucoup de travail.（そのような結果には多くの努力が要る。）",
+          "kaisetsu": "furansugow-kaisetsu-27.html#furansugow0797"
+        },
+        {
+          "n": 3203,
+          "front": "tellement",
+          "ipa": "tɛl.mɑ̃",
+          "back": "とても、それほど。例：Il est tellement fatigué qu'il s'endort.（彼はとても疲れているので眠ってしまう。）",
+          "kaisetsu": "furansugow-kaisetsu-27.html#furansugow0798"
+        },
+        {
+          "n": 3204,
+          "front": "le témoin",
+          "ipa": "te.mwɛ̃",
+          "back": "証人、目撃者。例：Le témoin décrit l'accident à la police.（目撃者は事故を警察に説明する。）",
+          "kaisetsu": "furansugow-kaisetsu-27.html#furansugow0799"
+        },
+        {
+          "n": 3205,
+          "front": "le temple",
+          "ipa": "tɑ̃pl",
+          "back": "寺院、神殿、教会堂。例：Le temple se trouve au sommet de la colline.（寺院は丘の頂上にある。）",
+          "kaisetsu": "furansugow-kaisetsu-27.html#furansugow0800"
+        },
+        {
+          "n": 3206,
+          "front": "tendre",
+          "ipa": "tɑ̃dʁ",
+          "back": "柔らかい、優しい、張る、差し出す。例：La viande tendre se coupe facilement.（柔らかい肉は簡単に切れる。）",
+          "kaisetsu": "furansugow-kaisetsu-27.html#furansugow0801"
+        },
+        {
+          "n": 3207,
+          "front": "tenter",
+          "ipa": "tɑ̃.te",
+          "back": "試みる、誘惑する。例：Tentez de répondre sans dictionnaire.（辞書なしで答えることを試みなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-27.html#furansugow0802"
+        },
+        {
+          "n": 3208,
+          "front": "le terme",
+          "ipa": "tɛʁm",
+          "back": "用語、期限、終わり。例：Ce terme technique est expliqué dans le texte.（この専門用語は文章で説明されている。）",
+          "kaisetsu": "furansugow-kaisetsu-27.html#furansugow0803"
+        },
+        {
+          "n": 3209,
+          "front": "le terminal",
+          "ipa": "tɛʁ.mi.nal",
+          "back": "ターミナル、終点、端末。例：Le terminal de l'aéroport est moderne.（空港ターミナルは近代的だ。）",
+          "kaisetsu": "furansugow-kaisetsu-27.html#furansugow0804"
+        },
+        {
+          "n": 3210,
+          "front": "le terrain",
+          "ipa": "tɛ.ʁɛ̃",
+          "back": "土地、グラウンド、現場。例：Le terrain de sport est près de l'école.（運動場は学校の近くにある。）",
+          "kaisetsu": "furansugow-kaisetsu-27.html#furansugow0805"
+        },
+        {
+          "n": 3211,
+          "front": "terrestre",
+          "ipa": "te.ʁɛstʁ",
+          "back": "地球の、陸の、地上の。例：La vie terrestre dépend de l'eau.（地球の生命は水に依存する。）",
+          "kaisetsu": "furansugow-kaisetsu-27.html#furansugow0806"
+        },
+        {
+          "n": 3212,
+          "front": "la terreur",
+          "ipa": "te.ʁœʁ",
+          "back": "恐怖、テロ。例：La terreur règne après l'explosion.（爆発の後、恐怖が支配する。）",
+          "kaisetsu": "furansugow-kaisetsu-27.html#furansugow0807"
+        },
+        {
+          "n": 3213,
+          "front": "le territoire",
+          "ipa": "te.ʁi.twaʁ",
+          "back": "領土、地域、縄張り。例：Ce territoire couvre trois vallées.（この地域は3つの谷を含む。）",
+          "kaisetsu": "furansugow-kaisetsu-27.html#furansugow0808"
+        },
+        {
+          "n": 3214,
+          "front": "tester",
+          "ipa": "tɛs.te",
+          "back": "試す、検査する。例：Testez la machine avant de l'acheter.（買う前に機械を試しなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-27.html#furansugow0809"
+        },
+        {
+          "n": 3215,
+          "front": "têtu",
+          "ipa": "te.ty",
+          "back": "頑固な。例：Un enfant têtu refuse de partir.（頑固な子どもは出発を拒む。）",
+          "kaisetsu": "furansugow-kaisetsu-27.html#furansugow0810"
+        },
+        {
+          "n": 3216,
+          "front": "le timbre",
+          "ipa": "tɛ̃bʁ",
+          "back": "切手、音色、印。例：Le timbre du violon est doux.（バイオリンの音色は柔らかい。）",
+          "kaisetsu": "furansugow-kaisetsu-28.html#furansugow0811"
+        },
+        {
+          "n": 3217,
+          "front": "timide",
+          "ipa": "ti.mid",
+          "back": "内気な、恥ずかしがりな。例：L'élève timide parle doucement.（内気な生徒は静かに話す。）",
+          "kaisetsu": "furansugow-kaisetsu-28.html#furansugow0812"
+        },
+        {
+          "n": 3218,
+          "front": "tisser",
+          "ipa": "ti.se",
+          "back": "織る、編む。例：Elle tisse un tissu de laine.（彼女は毛織物を織る。）",
+          "kaisetsu": "furansugow-kaisetsu-28.html#furansugow0813"
+        },
+        {
+          "n": 3219,
+          "front": "tolérable",
+          "ipa": "to.le.ʁabl",
+          "back": "我慢できる、許容できる。例：La chaleur reste tolérable en soirée.（暑さは夕方には我慢できる程度だ。）",
+          "kaisetsu": "furansugow-kaisetsu-28.html#furansugow0814"
+        },
+        {
+          "n": 3220,
+          "front": "la tolérance",
+          "ipa": "to.le.ʁɑ̃s",
+          "back": "寛容、許容、公差。例：La tolérance envers les autres est essentielle.（他人への寛容は不可欠だ。）",
+          "kaisetsu": "furansugow-kaisetsu-28.html#furansugow0815"
+        },
+        {
+          "n": 3221,
+          "front": "totalement",
+          "ipa": "to.tal.mɑ̃",
+          "back": "完全に、全く。例：Je suis totalement d'accord avec cette idée.（この考えに完全に賛成だ。）",
+          "kaisetsu": "furansugow-kaisetsu-28.html#furansugow0816"
+        },
+        {
+          "n": 3222,
+          "front": "touchant",
+          "ipa": "tu.ʃɑ̃",
+          "back": "感動的な、心を打つ。例：Un récit touchant parle de son enfance.（感動的な物語が彼の子ども時代を語る。）",
+          "kaisetsu": "furansugow-kaisetsu-28.html#furansugow0817"
+        },
+        {
+          "n": 3223,
+          "front": "le tournoi",
+          "ipa": "tuʁ.nwa",
+          "back": "トーナメント、大会。例：Le tournoi de tennis commence lundi.（テニス大会は月曜日に始まる。）",
+          "kaisetsu": "furansugow-kaisetsu-28.html#furansugow0818"
+        },
+        {
+          "n": 3224,
+          "front": "le tracteur",
+          "ipa": "tʁak.tœʁ",
+          "back": "トラクター。例：Le tracteur traverse le champ.（トラクターが畑を横切る。）",
+          "kaisetsu": "furansugow-kaisetsu-28.html#furansugow0819"
+        },
+        {
+          "n": 3225,
+          "front": "la tradition",
+          "ipa": "tʁa.di.sjɔ̃",
+          "back": "伝統、慣習。例：Cette tradition familiale continue depuis cent ans.（この家族の伝統は100年続いている。）",
+          "kaisetsu": "furansugow-kaisetsu-28.html#furansugow0820"
+        },
+        {
+          "n": 3226,
+          "front": "la traduction",
+          "ipa": "tʁa.dyk.sjɔ̃",
+          "back": "翻訳、訳。例：La traduction du poème est fidèle.（詩の翻訳は忠実だ。）",
+          "kaisetsu": "furansugow-kaisetsu-28.html#furansugow0821"
+        },
+        {
+          "n": 3227,
+          "front": "le trafic",
+          "ipa": "tʁa.fik",
+          "back": "交通、取引、密売。例：Le trafic est dense à cette heure.（この時間は交通が混んでいる。）",
+          "kaisetsu": "furansugow-kaisetsu-28.html#furansugow0822"
+        },
+        {
+          "n": 3228,
+          "front": "traîner",
+          "ipa": "tʁɛ.ne",
+          "back": "引きずる、ぶらつく、長引く。例：Ne traîne pas, le train va partir.（ぐずぐずしないで、電車が出発する。）",
+          "kaisetsu": "furansugow-kaisetsu-28.html#furansugow0823"
+        },
+        {
+          "n": 3229,
+          "front": "le trait",
+          "ipa": "tʁɛ",
+          "back": "線、特徴、顔立ち。例：Un trait de caractère le distingue.（性格の特徴が彼を際立たせる。）",
+          "kaisetsu": "furansugow-kaisetsu-28.html#furansugow0824"
+        },
+        {
+          "n": 3230,
+          "front": "traiter",
+          "ipa": "tʁɛ.te",
+          "back": "扱う、処理する、治療する。例：Ce livre traite de l'histoire du Japon.（この本は日本の歴史を扱っている。）",
+          "kaisetsu": "furansugow-kaisetsu-28.html#furansugow0825"
+        },
+        {
+          "n": 3231,
+          "front": "tranchant",
+          "ipa": "tʁɑ̃.ʃɑ̃",
+          "back": "鋭い、切れる、断定的な。例：Un couteau tranchant coupe facilement.（鋭いナイフは簡単に切れる。）",
+          "kaisetsu": "furansugow-kaisetsu-28.html#furansugow0826"
+        },
+        {
+          "n": 3232,
+          "front": "tranquille",
+          "ipa": "tʁɑ̃.kil",
+          "back": "静かな、穏やかな、安心した。例：Un quartier tranquille borde le parc.（静かな地区が公園に沿っている。）",
+          "kaisetsu": "furansugow-kaisetsu-28.html#furansugow0827"
+        },
+        {
+          "n": 3233,
+          "front": "transférer",
+          "ipa": "tʁɑ̃s.fe.ʁe",
+          "back": "移す、転送する、振り込む。例：Transférez le fichier sur cet ordinateur.（ファイルをこのコンピュータに転送しなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-28.html#furansugow0828"
+        },
+        {
+          "n": 3234,
+          "front": "transformer",
+          "ipa": "tʁɑ̃s.fɔʁ.me",
+          "back": "変える、変形させる。例：On transforme l'ancienne école en bibliothèque.（古い学校を図書館に変える。）",
+          "kaisetsu": "furansugow-kaisetsu-28.html#furansugow0829"
+        },
+        {
+          "n": 3235,
+          "front": "la transition",
+          "ipa": "tʁɑ̃.zi.sjɔ̃",
+          "back": "移行、遷移、つなぎ。例：La transition vers l'énergie propre prend du temps.（クリーンエネルギーへの移行には時間がかかる。）",
+          "kaisetsu": "furansugow-kaisetsu-28.html#furansugow0830"
+        },
+        {
+          "n": 3236,
+          "front": "la transmission",
+          "ipa": "tʁɑ̃s.mi.sjɔ̃",
+          "back": "伝達、伝染、変速機。例：La transmission du savoir passe par l'école.（知識の伝達は学校を通して行われる。）",
+          "kaisetsu": "furansugow-kaisetsu-28.html#furansugow0831"
+        },
+        {
+          "n": 3237,
+          "front": "transparent",
+          "ipa": "tʁɑ̃s.pa.ʁɑ̃",
+          "back": "透明な、明白な。例：Un verre transparent laisse passer la lumière.（透明なガラスは光を通す。）",
+          "kaisetsu": "furansugow-kaisetsu-28.html#furansugow0832"
+        },
+        {
+          "n": 3238,
+          "front": "la traversée",
+          "ipa": "tʁa.vɛʁ.se",
+          "back": "横断、航海、渡ること。例：La traversée du fleuve prend dix minutes.（川を渡るのに10分かかる。）",
+          "kaisetsu": "furansugow-kaisetsu-28.html#furansugow0833"
+        },
+        {
+          "n": 3239,
+          "front": "traverser",
+          "ipa": "tʁa.vɛʁ.se",
+          "back": "横切る、渡る、経験する。例：Traversez la rue au passage piéton.（横断歩道で通りを渡りなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-28.html#furansugow0834"
+        },
+        {
+          "n": 3240,
+          "front": "le tremblement",
+          "ipa": "tʁɑ̃.blə.mɑ̃",
+          "back": "震え、揺れ。例：Un tremblement de terre secoue la ville.（地震が町を揺らす。）",
+          "kaisetsu": "furansugow-kaisetsu-28.html#furansugow0835"
+        },
+        {
+          "n": 3241,
+          "front": "le trimestre",
+          "ipa": "tʁi.mɛstʁ",
+          "back": "3か月、学期、四半期。例：Le premier trimestre finit en décembre.（第1学期は12月に終わる。）",
+          "kaisetsu": "furansugow-kaisetsu-28.html#furansugow0836"
+        },
+        {
+          "n": 3242,
+          "front": "triple",
+          "ipa": "tʁipl",
+          "back": "3倍の、三重の。例：Le prix est le triple de l'ancien.（価格は以前の3倍だ。）",
+          "kaisetsu": "furansugow-kaisetsu-28.html#furansugow0837"
+        },
+        {
+          "n": 3243,
+          "front": "le trophée",
+          "ipa": "tʁo.fe",
+          "back": "トロフィー、優勝杯。例：Le vainqueur soulève le trophée.（優勝者はトロフィーを掲げる。）",
+          "kaisetsu": "furansugow-kaisetsu-28.html#furansugow0838"
+        },
+        {
+          "n": 3244,
+          "front": "le trouble",
+          "ipa": "tʁubl",
+          "back": "混乱、障害、濁った。例：Un trouble de la vision demande un examen.（視覚の障害は検査を必要とする。）",
+          "kaisetsu": "furansugow-kaisetsu-28.html#furansugow0839"
+        },
+        {
+          "n": 3245,
+          "front": "troubler",
+          "ipa": "tʁu.ble",
+          "back": "乱す、動揺させる、濁らせる。例：Le bruit trouble la concentration des élèves.（騒音は生徒の集中を乱す。）",
+          "kaisetsu": "furansugow-kaisetsu-28.html#furansugow0840"
+        },
+        {
+          "n": 3246,
+          "front": "le troupeau",
+          "ipa": "tʁu.po",
+          "back": "群れ、家畜の群れ。例：Un troupeau de moutons traverse la route.（羊の群れが道を横切る。）",
+          "kaisetsu": "furansugow-kaisetsu-29.html#furansugow0841"
+        },
+        {
+          "n": 3247,
+          "front": "le truc",
+          "ipa": "tʁyk",
+          "back": "もの、こと、コツ（口語）。例：Ce truc sert à ouvrir les bouteilles.（このものは瓶を開けるのに役立つ。）",
+          "kaisetsu": "furansugow-kaisetsu-29.html#furansugow0842"
+        },
+        {
+          "n": 3248,
+          "front": "le tunnel",
+          "ipa": "ty.nɛl",
+          "back": "トンネル。例：Le tunnel passe sous la montagne.（トンネルは山の下を通る。）",
+          "kaisetsu": "furansugow-kaisetsu-29.html#furansugow0843"
+        },
+        {
+          "n": 3249,
+          "front": "le tuyau",
+          "ipa": "tɥi.jo",
+          "back": "管、ホース、情報（口語）。例：L'eau coule dans le tuyau.（水が管の中を流れる。）",
+          "kaisetsu": "furansugow-kaisetsu-29.html#furansugow0844"
+        },
+        {
+          "n": 3250,
+          "front": "typique",
+          "ipa": "ti.pik",
+          "back": "典型的な、特有の。例：Un plat typique de la région est servi.（地域の典型的な料理が出される。）",
+          "kaisetsu": "furansugow-kaisetsu-29.html#furansugow0845"
+        },
+        {
+          "n": 3251,
+          "front": "uni",
+          "ipa": "y.ni",
+          "back": "結びついた、無地の、均一な。例：Elle porte une robe d'un bleu uni.（彼女は無地の青いドレスを着ている。）",
+          "kaisetsu": "furansugow-kaisetsu-29.html#furansugow0846"
+        },
+        {
+          "n": 3252,
+          "front": "l'uniforme",
+          "ipa": "y.ni.fɔʁm",
+          "back": "制服、均一な。例：Les élèves portent un uniforme bleu.（生徒たちは青い制服を着ている。）",
+          "kaisetsu": "furansugow-kaisetsu-29.html#furansugow0847"
+        },
+        {
+          "n": 3253,
+          "front": "unique",
+          "ipa": "y.nik",
+          "back": "唯一の、独特の。例：Chaque empreinte est unique.（各指紋は唯一無二だ。）",
+          "kaisetsu": "furansugow-kaisetsu-29.html#furansugow0848"
+        },
+        {
+          "n": 3254,
+          "front": "uniquement",
+          "ipa": "y.nik.mɑ̃",
+          "back": "ただ〜だけ、もっぱら。例：Ce billet est valable uniquement aujourd'hui.（この切符は今日だけ有効だ。）",
+          "kaisetsu": "furansugow-kaisetsu-29.html#furansugow0849"
+        },
+        {
+          "n": 3255,
+          "front": "unir",
+          "ipa": "y.niʁ",
+          "back": "結びつける、団結させる。例：Ce projet unit les deux écoles.（この計画は2つの学校を結びつける。）",
+          "kaisetsu": "furansugow-kaisetsu-29.html#furansugow0850"
+        },
+        {
+          "n": 3256,
+          "front": "l'unité",
+          "ipa": "y.ni.te",
+          "back": "単位、統一、一体感。例：L'unité de mesure est le mètre.（測定単位はメートルだ。）",
+          "kaisetsu": "furansugow-kaisetsu-29.html#furansugow0851"
+        },
+        {
+          "n": 3257,
+          "front": "l'univers",
+          "ipa": "y.ni.vɛʁ",
+          "back": "宇宙、世界、領域。例：L'univers des enfants est plein de questions.（子どもの世界は疑問でいっぱいだ。）",
+          "kaisetsu": "furansugow-kaisetsu-29.html#furansugow0852"
+        },
+        {
+          "n": 3258,
+          "front": "l'urgence",
+          "ipa": "yʁ.ʒɑ̃s",
+          "back": "緊急、急ぎ。例：En cas d'urgence, appelez ce numéro.（緊急の場合はこの番号に電話しなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-29.html#furansugow0853"
+        },
+        {
+          "n": 3259,
+          "front": "l'urine",
+          "ipa": "y.ʁin",
+          "back": "尿。例：Le médecin analyse l'urine du patient.（医師は患者の尿を分析する。）",
+          "kaisetsu": "furansugow-kaisetsu-29.html#furansugow0854"
+        },
+        {
+          "n": 3260,
+          "front": "vaguement",
+          "ipa": "vaɡ.mɑ̃",
+          "back": "漠然と、ぼんやりと。例：Je me souviens vaguement de ce film.（この映画をぼんやり覚えている。）",
+          "kaisetsu": "furansugow-kaisetsu-29.html#furansugow0855"
+        },
+        {
+          "n": 3261,
+          "front": "le vainqueur",
+          "ipa": "vɛ̃.kœʁ",
+          "back": "勝者、優勝者。例：Le vainqueur du tournoi reçoit une coupe.（大会の優勝者はカップを受け取る。）",
+          "kaisetsu": "furansugow-kaisetsu-29.html#furansugow0856"
+        },
+        {
+          "n": 3262,
+          "front": "valable",
+          "ipa": "va.labl",
+          "back": "有効な、妥当な。例：Ce passeport est valable dix ans.（このパスポートは10年間有効だ。）",
+          "kaisetsu": "furansugow-kaisetsu-29.html#furansugow0857"
+        },
+        {
+          "n": 3263,
+          "front": "la valeur",
+          "ipa": "va.lœʁ",
+          "back": "価値、値、数値。例：La valeur de ce tableau augmente.（この絵の価値が上がる。）",
+          "kaisetsu": "furansugow-kaisetsu-29.html#furansugow0858"
+        },
+        {
+          "n": 3264,
+          "front": "valider",
+          "ipa": "va.li.de",
+          "back": "有効にする、承認する、検印する。例：Validez votre billet avant de monter.（乗る前に切符を検印しなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-29.html#furansugow0859"
+        },
+        {
+          "n": 3265,
+          "front": "la vapeur",
+          "ipa": "va.pœʁ",
+          "back": "蒸気、水蒸気。例：La vapeur monte de la casserole.（蒸気が鍋から上がる。）",
+          "kaisetsu": "furansugow-kaisetsu-29.html#furansugow0860"
+        },
+        {
+          "n": 3266,
+          "front": "la variante",
+          "ipa": "va.ʁjɑ̃t",
+          "back": "変種、異形、バリエーション。例：Cette variante du mot est régionale.（この語の異形は地方的なものだ。）",
+          "kaisetsu": "furansugow-kaisetsu-29.html#furansugow0861"
+        },
+        {
+          "n": 3267,
+          "front": "la variété",
+          "ipa": "va.ʁi.e.te",
+          "back": "多様性、種類、品種。例：La variété des plantes protège le jardin.（植物の多様性は庭を守る。）",
+          "kaisetsu": "furansugow-kaisetsu-29.html#furansugow0862"
+        },
+        {
+          "n": 3268,
+          "front": "vécu",
+          "ipa": "ve.ky",
+          "back": "経験した、実体験。例：Son vécu de voyageur enrichit ses récits.（旅行者としての実体験が彼の物語を豊かにする。）",
+          "kaisetsu": "furansugow-kaisetsu-29.html#furansugow0863"
+        },
+        {
+          "n": 3269,
+          "front": "la vedette",
+          "ipa": "və.dɛt",
+          "back": "スター、主役、見張り船。例：La vedette du film arrive au festival.（映画のスターが祭典に到着する。）",
+          "kaisetsu": "furansugow-kaisetsu-29.html#furansugow0864"
+        },
+        {
+          "n": 3270,
+          "front": "la veille",
+          "ipa": "vɛj",
+          "back": "前日、前夜、見張り。例：La veille de l'examen, elle se couche tôt.（試験の前日、彼女は早く寝る。）",
+          "kaisetsu": "furansugow-kaisetsu-29.html#furansugow0865"
+        },
+        {
+          "n": 3271,
+          "front": "veiller",
+          "ipa": "vɛ.je",
+          "back": "起きている、見守る、気を配る。例：Veillez à fermer la porte en partant.（出発時にドアを閉めるよう気を配りなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-29.html#furansugow0866"
+        },
+        {
+          "n": 3272,
+          "front": "venteux",
+          "ipa": "vɑ̃.tø",
+          "back": "風の強い。例：Un jour venteux rend la mer agitée.（風の強い日は海を荒らす。）",
+          "kaisetsu": "furansugow-kaisetsu-29.html#furansugow0867"
+        },
+        {
+          "n": 3273,
+          "front": "la venue",
+          "ipa": "və.ny",
+          "back": "到来、来訪。例：La venue du printemps réjouit les jardiniers.（春の到来は庭師を喜ばせる。）",
+          "kaisetsu": "furansugow-kaisetsu-29.html#furansugow0868"
+        },
+        {
+          "n": 3274,
+          "front": "verrouiller",
+          "ipa": "vɛ.ʁu.je",
+          "back": "鍵をかける、施錠する。例：Verrouillez la porte avant de partir.（出発前にドアに鍵をかけなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-29.html#furansugow0869"
+        },
+        {
+          "n": 3275,
+          "front": "verser",
+          "ipa": "vɛʁ.se",
+          "back": "注ぐ、払い込む、流す。例：Versez l'eau dans le verre.（グラスに水を注ぎなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-29.html#furansugow0870"
+        },
+        {
+          "n": 3276,
+          "front": "la version",
+          "ipa": "vɛʁ.sjɔ̃",
+          "back": "版、バージョン、訳。例：La nouvelle version du texte est plus claire.（文章の新しい版はより明確だ。）",
+          "kaisetsu": "furansugow-kaisetsu-30.html#furansugow0871"
+        },
+        {
+          "n": 3277,
+          "front": "la vertu",
+          "ipa": "vɛʁ.ty",
+          "back": "美徳、効能、力。例：La patience est une vertu utile.（忍耐は役立つ美徳だ。）",
+          "kaisetsu": "furansugow-kaisetsu-30.html#furansugow0872"
+        },
+        {
+          "n": 3278,
+          "front": "le vestiaire",
+          "ipa": "vɛs.tjɛʁ",
+          "back": "更衣室、クローク。例：Les manteaux sont au vestiaire.（コートはクロークにある。）",
+          "kaisetsu": "furansugow-kaisetsu-30.html#furansugow0873"
+        },
+        {
+          "n": 3279,
+          "front": "via",
+          "ipa": "vja",
+          "back": "〜経由で、〜を通じて。例：Nous voyageons via Paris.（パリ経由で旅行する。）",
+          "kaisetsu": "furansugow-kaisetsu-30.html#furansugow0874"
+        },
+        {
+          "n": 3280,
+          "front": "la victime",
+          "ipa": "vik.tim",
+          "back": "犠牲者、被害者。例：La victime de l'accident est à l'hôpital.（事故の被害者は病院にいる。）",
+          "kaisetsu": "furansugow-kaisetsu-30.html#furansugow0875"
+        },
+        {
+          "n": 3281,
+          "front": "la vie privée",
+          "ipa": "vi pʁi.ve",
+          "back": "私生活、プライバシー。例：Respectez la vie privée des autres.（他人の私生活を尊重しなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-30.html#furansugow0876"
+        },
+        {
+          "n": 3282,
+          "front": "vif",
+          "ipa": "vif",
+          "back": "生き生きした、鮮やかな、激しい。例：Un débat vif oppose les deux candidats.（激しい討論が2人の候補者を対立させる。）",
+          "kaisetsu": "furansugow-kaisetsu-30.html#furansugow0877"
+        },
+        {
+          "n": 3283,
+          "front": "la vigueur",
+          "ipa": "vi.ɡœʁ",
+          "back": "活力、効力、勢い。例：La loi entre en vigueur demain.（法律は明日施行される。）",
+          "kaisetsu": "furansugow-kaisetsu-30.html#furansugow0878"
+        },
+        {
+          "n": 3284,
+          "front": "le villageois",
+          "ipa": "vi.la.ʒwa",
+          "back": "村人、村の。例：Les villageois se réunissent sur la place.（村人たちは広場に集まる。）",
+          "kaisetsu": "furansugow-kaisetsu-30.html#furansugow0879"
+        },
+        {
+          "n": 3285,
+          "front": "violent",
+          "ipa": "vjɔ.lɑ̃",
+          "back": "暴力的な、激しい。例：Un vent violent casse les branches.（激しい風が枝を折る。）",
+          "kaisetsu": "furansugow-kaisetsu-30.html#furansugow0880"
+        },
+        {
+          "n": 3286,
+          "front": "le virus",
+          "ipa": "vi.ʁys",
+          "back": "ウイルス。例：Ce virus se transmet par l'air.（このウイルスは空気を通して伝わる。）",
+          "kaisetsu": "furansugow-kaisetsu-30.html#furansugow0881"
+        },
+        {
+          "n": 3287,
+          "front": "viser",
+          "ipa": "vi.ze",
+          "back": "狙う、目指す、対象とする。例：Ce cours vise les débutants.（この講座は初心者を対象とする。）",
+          "kaisetsu": "furansugow-kaisetsu-30.html#furansugow0882"
+        },
+        {
+          "n": 3288,
+          "front": "visible",
+          "ipa": "vi.zibl",
+          "back": "見える、目に見える、明らかな。例：La lune est visible ce soir.（今夜、月が見える。）",
+          "kaisetsu": "furansugow-kaisetsu-30.html#furansugow0883"
+        },
+        {
+          "n": 3289,
+          "front": "la vitamine",
+          "ipa": "vi.ta.min",
+          "back": "ビタミン。例：Les oranges sont riches en vitamine C.（オレンジはビタミンCが豊富だ。）",
+          "kaisetsu": "furansugow-kaisetsu-30.html#furansugow0884"
+        },
+        {
+          "n": 3290,
+          "front": "la vitrine",
+          "ipa": "vi.tʁin",
+          "back": "ショーウィンドー、陳列棚。例：La vitrine du magasin expose des livres.（店のショーウィンドーは本を展示している。）",
+          "kaisetsu": "furansugow-kaisetsu-30.html#furansugow0885"
+        },
+        {
+          "n": 3291,
+          "front": "vivement",
+          "ipa": "viv.mɑ̃",
+          "back": "活発に、強く、早く〜したい。例：Je souhaite vivement vous revoir.（またお会いしたいと強く願います。）",
+          "kaisetsu": "furansugow-kaisetsu-30.html#furansugow0886"
+        },
+        {
+          "n": 3292,
+          "front": "le voisinage",
+          "ipa": "vwa.zi.naʒ",
+          "back": "近所、近隣。例：Le voisinage est calme le soir.（近所は夜に静かだ。）",
+          "kaisetsu": "furansugow-kaisetsu-30.html#furansugow0887"
+        },
+        {
+          "n": 3293,
+          "front": "le volcan",
+          "ipa": "vɔl.kɑ̃",
+          "back": "火山。例：Le volcan entre en éruption.（火山が噴火する。）",
+          "kaisetsu": "furansugow-kaisetsu-30.html#furansugow0888"
+        },
+        {
+          "n": 3294,
+          "front": "volontaire",
+          "ipa": "vɔ.lɔ̃.tɛʁ",
+          "back": "自発的な、志願者。例：Un volontaire aide à la bibliothèque.（志願者が図書館で手伝う。）",
+          "kaisetsu": "furansugow-kaisetsu-30.html#furansugow0889"
+        },
+        {
+          "n": 3295,
+          "front": "volontiers",
+          "ipa": "vɔ.lɔ̃.tje",
+          "back": "喜んで、快く。例：Je vous aiderai volontiers demain.（明日喜んでお手伝いします。）",
+          "kaisetsu": "furansugow-kaisetsu-30.html#furansugow0890"
+        },
+        {
+          "n": 3296,
+          "front": "le voyant",
+          "ipa": "vwa.jɑ̃",
+          "back": "表示灯、占い師、目立つ。例：Le voyant rouge indique un danger.（赤い表示灯は危険を示している。）",
+          "kaisetsu": "furansugow-kaisetsu-30.html#furansugow0891"
+        },
+        {
+          "n": 3297,
+          "front": "le web",
+          "ipa": "wɛb",
+          "back": "ウェブ。例：Ce site web donne les horaires des trains.（このウェブサイトは電車の時刻表を与える。）",
+          "kaisetsu": "furansugow-kaisetsu-30.html#furansugow0892"
+        },
+        {
+          "n": 3298,
+          "front": "la clarté",
+          "ipa": "klaʁ.te",
+          "back": "明瞭さ、明るさ。例：La clarté de son explication aide les élèves.（彼の説明の明瞭さは生徒を助ける。）",
+          "kaisetsu": "furansugow-kaisetsu-30.html#furansugow0893"
+        },
+        {
+          "n": 3299,
+          "front": "le cliché",
+          "ipa": "kli.ʃe",
+          "back": "決まり文句、常套句、ネガ。例：Évitez les clichés dans votre rédaction.（作文では決まり文句を避けなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-30.html#furansugow0894"
+        },
+        {
+          "n": 3300,
+          "front": "le clin d'œil",
+          "ipa": "klɛ̃ dœj",
+          "back": "ウインク、目配せ。例：Il lui fait un clin d'œil complice.（彼は彼女に意味ありげなウインクをする。）",
+          "kaisetsu": "furansugow-kaisetsu-30.html#furansugow0895"
+        },
+        {
+          "n": 3301,
+          "front": "le coach",
+          "ipa": "kotʃ",
+          "back": "コーチ、指導者。例：Le coach prépare l'équipe au match.（コーチはチームを試合に備えさせる。）",
+          "kaisetsu": "furansugow-kaisetsu-30.html#furansugow0896"
+        },
+        {
+          "n": 3302,
+          "front": "le colonel",
+          "ipa": "kɔ.lɔ.nɛl",
+          "back": "大佐。例：Le colonel inspecte les soldats.（大佐は兵士を点検する。）",
+          "kaisetsu": "furansugow-kaisetsu-30.html#furansugow0897"
+        },
+        {
+          "n": 3303,
+          "front": "le commissaire",
+          "ipa": "kɔ.mi.sɛʁ",
+          "back": "警視、委員、担当官。例：Le commissaire enquête sur l'affaire.（警視は事件を捜査する。）",
+          "kaisetsu": "furansugow-kaisetsu-30.html#furansugow0898"
+        },
+        {
+          "n": 3304,
+          "front": "le contenant",
+          "ipa": "kɔ̃.tə.nɑ̃",
+          "back": "容器、入れ物。例：Le contenant est en verre recyclé.（容器はリサイクルガラス製だ。）",
+          "kaisetsu": "furansugow-kaisetsu-30.html#furansugow0899"
+        },
+        {
+          "n": 3305,
+          "front": "contenter",
+          "ipa": "kɔ̃.tɑ̃.te",
+          "back": "満足させる。例：Ce résultat contente le professeur.（この結果は先生を満足させる。）",
+          "kaisetsu": "furansugow-kaisetsu-30.html#furansugow0900"
+        },
+        {
+          "n": 3306,
+          "front": "la cote",
+          "ipa": "kot",
+          "back": "評価、人気、相場、標高。例：Ce film a la cote auprès des jeunes.（この映画は若者の間で人気がある。）",
+          "kaisetsu": "furansugow-kaisetsu-31.html#furansugow0901"
+        },
+        {
+          "n": 3307,
+          "front": "le coursier",
+          "ipa": "kuʁ.sje",
+          "back": "配達員、使い走り。例：Le coursier livre le colis à vélo.（配達員は自転車で小包を届ける。）",
+          "kaisetsu": "furansugow-kaisetsu-31.html#furansugow0902"
+        },
+        {
+          "n": 3308,
+          "front": "le design",
+          "ipa": "di.zajn",
+          "back": "デザイン、設計。例：Le design de cette chaise est simple.（この椅子のデザインはシンプルだ。）",
+          "kaisetsu": "furansugow-kaisetsu-31.html#furansugow0903"
+        },
+        {
+          "n": 3309,
+          "front": "démolir",
+          "ipa": "de.mɔ.liʁ",
+          "back": "取り壊す、破壊する。例：On démolit l'ancien pont.（古い橋を取り壊す。）",
+          "kaisetsu": "furansugow-kaisetsu-31.html#furansugow0904"
+        },
+        {
+          "n": 3310,
+          "front": "le démon",
+          "ipa": "de.mɔ̃",
+          "back": "悪魔、鬼。例：Le démon du conte effraie les enfants.（物語の悪魔は子どもを怖がらせる。）",
+          "kaisetsu": "furansugow-kaisetsu-31.html#furansugow0905"
+        },
+        {
+          "n": 3311,
+          "front": "l'engin",
+          "ipa": "ɑ̃.ʒɛ̃",
+          "back": "機械、装置、道具。例：L'engin soulève les caisses lourdes.（機械は重い箱を持ち上げる。）",
+          "kaisetsu": "furansugow-kaisetsu-31.html#furansugow0906"
+        },
+        {
+          "n": 3312,
+          "front": "la fac",
+          "ipa": "fak",
+          "back": "大学（口語）。例：Elle étudie à la fac de droit.（彼女は法学部で勉強している。）",
+          "kaisetsu": "furansugow-kaisetsu-31.html#furansugow0907"
+        },
+        {
+          "n": 3313,
+          "front": "le ferry",
+          "ipa": "fe.ʁi",
+          "back": "フェリー。例：Le ferry traverse la Manche en deux heures.（フェリーはドーバー海峡を2時間で渡る。）",
+          "kaisetsu": "furansugow-kaisetsu-31.html#furansugow0908"
+        },
+        {
+          "n": 3314,
+          "front": "le gang",
+          "ipa": "ɡɑ̃ɡ",
+          "back": "ギャング、犯罪集団。例：La police surveille le gang du quartier.（警察は地区の犯罪集団を監視する。）",
+          "kaisetsu": "furansugow-kaisetsu-31.html#furansugow0909"
+        },
+        {
+          "n": 3315,
+          "front": "gay",
+          "ipa": "ɡɛ",
+          "back": "ゲイの、同性愛の。例：Ce couple gay habite près du parc.（このゲイのカップルは公園の近くに住んでいる。）",
+          "kaisetsu": "furansugow-kaisetsu-31.html#furansugow0910"
+        },
+        {
+          "n": 3316,
+          "front": "le gentleman",
+          "ipa": "dʒɛn.tlœ.man",
+          "back": "紳士。例：C'est un gentleman toujours poli.（彼は常に礼儀正しい紳士だ。）",
+          "kaisetsu": "furansugow-kaisetsu-31.html#furansugow0911"
+        },
+        {
+          "n": 3317,
+          "front": "grave",
+          "ipa": "ɡʁav",
+          "back": "重大な、重い、深刻な。例：Une erreur grave peut changer le résultat.（重大な誤りは結果を変えかねない。）",
+          "kaisetsu": "furansugow-kaisetsu-31.html#furansugow0912"
+        },
+        {
+          "n": 3318,
+          "front": "le job",
+          "ipa": "dʒɔb",
+          "back": "仕事、バイト（口語）。例：Il cherche un job pour l'été.（彼は夏のバイトを探している。）",
+          "kaisetsu": "furansugow-kaisetsu-31.html#furansugow0913"
+        },
+        {
+          "n": 3319,
+          "front": "le leader",
+          "ipa": "li.dœʁ",
+          "back": "指導者、リーダー、首位。例：Le leader du parti parle à la télévision.（党首がテレビで話す。）",
+          "kaisetsu": "furansugow-kaisetsu-31.html#furansugow0914"
+        },
+        {
+          "n": 3320,
+          "front": "le mail",
+          "ipa": "mɛl",
+          "back": "メール、電子メール。例：Envoie-moi un mail avec le document.（書類付きでメールを送って。）",
+          "kaisetsu": "furansugow-kaisetsu-31.html#furansugow0915"
+        },
+        {
+          "n": 3321,
+          "front": "le mannequin",
+          "ipa": "man.kɛ̃",
+          "back": "マネキン、モデル。例：Le mannequin porte une robe rouge.（モデルは赤いドレスを着ている。）",
+          "kaisetsu": "furansugow-kaisetsu-31.html#furansugow0916"
+        },
+        {
+          "n": 3322,
+          "front": "marrant",
+          "ipa": "ma.ʁɑ̃",
+          "back": "面白い、笑える（口語）。例：Ce film marrant plaît aux enfants.（この面白い映画は子どもに好まれる。）",
+          "kaisetsu": "furansugow-kaisetsu-31.html#furansugow0917"
+        },
+        {
+          "n": 3323,
+          "front": "le massacre",
+          "ipa": "ma.sakʁ",
+          "back": "虐殺、大殺戮。例：Le massacre a choqué le pays entier.（虐殺は国全体を衝撃に陥れた。）",
+          "kaisetsu": "furansugow-kaisetsu-31.html#furansugow0918"
+        },
+        {
+          "n": 3324,
+          "front": "la mèche",
+          "ipa": "mɛʃ",
+          "back": "房、芯、導火線、ドリルの刃。例：Une mèche de cheveux tombe sur son front.（髪の房が額に落ちる。）",
+          "kaisetsu": "furansugow-kaisetsu-31.html#furansugow0919"
+        },
+        {
+          "n": 3325,
+          "front": "le menteur",
+          "ipa": "mɑ̃.tœʁ",
+          "back": "うそつき。例：Ce menteur invente des histoires.（このうそつきは話を作り上げる。）",
+          "kaisetsu": "furansugow-kaisetsu-31.html#furansugow0920"
+        },
+        {
+          "n": 3326,
+          "front": "la messe",
+          "ipa": "mɛs",
+          "back": "ミサ、礼拝。例：La messe du dimanche commence à dix heures.（日曜日のミサは10時に始まる。）",
+          "kaisetsu": "furansugow-kaisetsu-31.html#furansugow0921"
+        },
+        {
+          "n": 3327,
+          "front": "la miette",
+          "ipa": "mjɛt",
+          "back": "パンくず、かけら、わずかな量。例：Des miettes couvrent la table.（パンくずがテーブルを覆っている。）",
+          "kaisetsu": "furansugow-kaisetsu-31.html#furansugow0922"
+        },
+        {
+          "n": 3328,
+          "front": "millionnaire",
+          "ipa": "mi.ljɔ.nɛʁ",
+          "back": "大金持ちの、百万長者。例：Un homme millionnaire achète le château.（大金持ちの男が城を買う。）",
+          "kaisetsu": "furansugow-kaisetsu-31.html#furansugow0923"
+        },
+        {
+          "n": 3329,
+          "front": "la morale",
+          "ipa": "mɔ.ʁal",
+          "back": "道徳、教訓。例：La morale de cette fable est claire.（この寓話の教訓は明確だ。）",
+          "kaisetsu": "furansugow-kaisetsu-31.html#furansugow0924"
+        },
+        {
+          "n": 3330,
+          "front": "musulman",
+          "ipa": "my.zyl.mɑ̃",
+          "back": "イスラム教の、イスラム教徒。例：La fête musulmane du Ramadan attire les familles.（イスラム教のラマダンの祭りは家族を引きつける。）",
+          "kaisetsu": "furansugow-kaisetsu-31.html#furansugow0925"
+        },
+        {
+          "n": 3331,
+          "front": "le nain",
+          "ipa": "nɛ̃",
+          "back": "小人、矮性の。例：Un nain de jardin décore la pelouse.（庭の小人像が芝生を飾る。）",
+          "kaisetsu": "furansugow-kaisetsu-31.html#furansugow0926"
+        },
+        {
+          "n": 3332,
+          "front": "omnivore",
+          "ipa": "ɔm.ni.vɔʁ",
+          "back": "雑食性の、雑食動物。例：L'ours est un animal omnivore.（クマは雑食動物だ。）",
+          "kaisetsu": "furansugow-kaisetsu-31.html#furansugow0927"
+        },
+        {
+          "n": 3333,
+          "front": "le palace",
+          "ipa": "pa.las",
+          "back": "高級ホテル、宮殿。例：Le palace domine la baie.（高級ホテルが湾を見下ろしている。）",
+          "kaisetsu": "furansugow-kaisetsu-31.html#furansugow0928"
+        },
+        {
+          "n": 3334,
+          "front": "paniquer",
+          "ipa": "pa.ni.ke",
+          "back": "パニックになる、慌てる。例：Ne panique pas devant la question.（質問の前で慌てないで。）",
+          "kaisetsu": "furansugow-kaisetsu-31.html#furansugow0929"
+        },
+        {
+          "n": 3335,
+          "front": "le pape",
+          "ipa": "pap",
+          "back": "教皇、ローマ法王。例：Le pape s'adresse à la foule.（教皇は群衆に話しかける。）",
+          "kaisetsu": "furansugow-kaisetsu-31.html#furansugow0930"
+        },
+        {
+          "n": 3336,
+          "front": "le pari",
+          "ipa": "pa.ʁi",
+          "back": "賭け、賭博。例：Le pari porte sur le résultat du match.（賭けは試合結果にかかっている。）",
+          "kaisetsu": "furansugow-kaisetsu-32.html#furansugow0931"
+        },
+        {
+          "n": 3337,
+          "front": "parier",
+          "ipa": "pa.ʁje",
+          "back": "賭ける。例：Je parie qu'il va pleuvoir demain.（明日雨が降ることに賭ける。）",
+          "kaisetsu": "furansugow-kaisetsu-32.html#furansugow0932"
+        },
+        {
+          "n": 3338,
+          "front": "la particularité",
+          "ipa": "paʁ.ti.ky.la.ʁi.te",
+          "back": "特殊性、特徴。例：La particularité de ce village est son marché.（この村の特徴は市場だ。）",
+          "kaisetsu": "furansugow-kaisetsu-32.html#furansugow0933"
+        },
+        {
+          "n": 3339,
+          "front": "le passe-temps",
+          "ipa": "pas.tɑ̃",
+          "back": "趣味、暇つぶし。例：La lecture est son passe-temps favori.（読書は彼の好きな趣味だ。）",
+          "kaisetsu": "furansugow-kaisetsu-32.html#furansugow0934"
+        },
+        {
+          "n": 3340,
+          "front": "le pasteur",
+          "ipa": "pas.tœʁ",
+          "back": "牧師、羊飼い。例：Le pasteur garde les moutons dans la montagne.（羊飼いは山で羊を守る。）",
+          "kaisetsu": "furansugow-kaisetsu-32.html#furansugow0935"
+        },
+        {
+          "n": 3341,
+          "front": "la patrouille",
+          "ipa": "pa.tʁuj",
+          "back": "巡回、パトロール隊。例：La patrouille passe dans la rue chaque nuit.（パトロール隊は毎夜通りを通る。）",
+          "kaisetsu": "furansugow-kaisetsu-32.html#furansugow0936"
+        },
+        {
+          "n": 3342,
+          "front": "la pédale",
+          "ipa": "pe.dal",
+          "back": "ペダル。例：La pédale du vélo est cassée.（自転車のペダルが壊れている。）",
+          "kaisetsu": "furansugow-kaisetsu-32.html#furansugow0937"
+        },
+        {
+          "n": 3343,
+          "front": "le peignoir",
+          "ipa": "pɛ.ɲwaʁ",
+          "back": "バスローブ、部屋着。例：Elle met un peignoir après la douche.（彼女はシャワーの後バスローブを着る。）",
+          "kaisetsu": "furansugow-kaisetsu-32.html#furansugow0938"
+        },
+        {
+          "n": 3344,
+          "front": "pencher",
+          "ipa": "pɑ̃.ʃe",
+          "back": "傾ける、傾く、身を乗り出す。例：Ne te penche pas par la fenêtre.（窓から身を乗り出さないで。）",
+          "kaisetsu": "furansugow-kaisetsu-32.html#furansugow0939"
+        },
+        {
+          "n": 3345,
+          "front": "pendre",
+          "ipa": "pɑ̃dʁ",
+          "back": "吊るす、ぶら下がる、絞首する。例：Le tableau pend au mur du salon.（絵は居間の壁に掛かっている。）",
+          "kaisetsu": "furansugow-kaisetsu-32.html#furansugow0940"
+        },
+        {
+          "n": 3346,
+          "front": "pessimiste",
+          "ipa": "pɛ.si.mist",
+          "back": "悲観的な、悲観主義者。例：Il est pessimiste sur l'avenir de l'économie.（彼は経済の将来に悲観的だ。）",
+          "kaisetsu": "furansugow-kaisetsu-32.html#furansugow0941"
+        },
+        {
+          "n": 3347,
+          "front": "le pharmacien",
+          "ipa": "faʁ.ma.sjɛ̃",
+          "back": "薬剤師。例：Le pharmacien explique l'usage du médicament.（薬剤師は薬の使い方を説明する。）",
+          "kaisetsu": "furansugow-kaisetsu-32.html#furansugow0942"
+        },
+        {
+          "n": 3348,
+          "front": "le pique-nique",
+          "ipa": "pik.nik",
+          "back": "ピクニック。例：Le pique-nique a lieu près du lac.（ピクニックは湖の近くで行われる。）",
+          "kaisetsu": "furansugow-kaisetsu-32.html#furansugow0943"
+        },
+        {
+          "n": 3349,
+          "front": "piquer",
+          "ipa": "pi.ke",
+          "back": "刺す、盗む、辛い。例：L'abeille pique le jardinier.（蜂が庭師を刺す。）",
+          "kaisetsu": "furansugow-kaisetsu-32.html#furansugow0944"
+        },
+        {
+          "n": 3350,
+          "front": "le planning",
+          "ipa": "pla.niŋ",
+          "back": "予定表、スケジュール。例：Le planning de la semaine est affiché.（週の予定表が掲示されている。）",
+          "kaisetsu": "furansugow-kaisetsu-32.html#furansugow0945"
+        },
+        {
+          "n": 3351,
+          "front": "le plâtre",
+          "ipa": "plɑtʁ",
+          "back": "石膏、ギプス。例：Son bras cassé est dans le plâtre.（折れた腕はギプスの中にある。）",
+          "kaisetsu": "furansugow-kaisetsu-32.html#furansugow0946"
+        },
+        {
+          "n": 3352,
+          "front": "pointer",
+          "ipa": "pwɛ̃.te",
+          "back": "指す、向ける、チェックする。例：Pointez les noms sur la liste.（リストの名前をチェックしなさい。）",
+          "kaisetsu": "furansugow-kaisetsu-32.html#furansugow0947"
+        },
+        {
+          "n": 3353,
+          "front": "le prêtre",
+          "ipa": "pʁɛtʁ",
+          "back": "司祭、神父。例：Le prêtre célèbre la messe du dimanche.（司祭は日曜日のミサを行う。）",
+          "kaisetsu": "furansugow-kaisetsu-32.html#furansugow0948"
+        },
+        {
+          "n": 3354,
+          "front": "raciste",
+          "ipa": "ʁa.sist",
+          "back": "人種差別的な、人種差別主義者。例：Un propos raciste est inacceptable.（人種差別的な発言は許されない。）",
+          "kaisetsu": "furansugow-kaisetsu-32.html#furansugow0949"
+        },
+        {
+          "n": 3355,
+          "front": "ralenti",
+          "ipa": "ʁa.lɑ̃.ti",
+          "back": "遅くなった、スローモーション。例：Le film montre la scène au ralenti.（映画は場面をスローモーションで見せる。）",
+          "kaisetsu": "furansugow-kaisetsu-32.html#furansugow0950"
+        },
+        {
+          "n": 3356,
+          "front": "la recrue",
+          "ipa": "ʁə.kʁy",
+          "back": "新入り、新兵、新規採用者。例：La recrue apprend les règles de l'équipe.（新入りはチームの規則を学ぶ。）",
+          "kaisetsu": "furansugow-kaisetsu-32.html#furansugow0951"
+        },
+        {
+          "n": 3357,
+          "front": "le scanner",
+          "ipa": "ska.nɛʁ",
+          "back": "スキャナー、CTスキャン。例：Le scanner numérise les documents anciens.（スキャナーは古い書類をデジタル化する。）",
+          "kaisetsu": "furansugow-kaisetsu-32.html#furansugow0952"
+        },
+        {
+          "n": 3358,
+          "front": "l'indice",
+          "ipa": "ɛ̃.dis",
+          "back": "手がかり、指標、指数。例：L'indice des prix monte légèrement.（物価指数がわずかに上がる。）",
+          "kaisetsu": "furansugow-kaisetsu-32.html#furansugow0953"
         }
       ]
     },
@@ -214531,6 +224422,3520 @@ window.JUKEN_WORDBOOK_DATA = {
           "ipa": "huìyuán",
           "back": "会員。例：他是会员。（彼は会員だ。）",
           "kaisetsu": "chugokugoz-kaisetsu-12.html#chugokugoz0340"
+        },
+        {
+          "n": 2408,
+          "front": "按",
+          "ipa": "àn",
+          "back": "押す；〜に従って。例：请按这个按钮。（このボタンを押してください。）",
+          "kaisetsu": "chugokugow-kaisetsu-01.html#chugokugow0001"
+        },
+        {
+          "n": 2409,
+          "front": "白酒",
+          "ipa": "báijiǔ",
+          "back": "白酒（蒸留酒）。例：他不喝白酒。（彼は白酒を飲まない。）",
+          "kaisetsu": "chugokugow-kaisetsu-01.html#chugokugow0002"
+        },
+        {
+          "n": 2410,
+          "front": "棒",
+          "ipa": "bàng",
+          "back": "すばらしい；棒。例：你唱得真棒！（歌が本当に上手だね！）",
+          "kaisetsu": "chugokugow-kaisetsu-01.html#chugokugow0003"
+        },
+        {
+          "n": 2411,
+          "front": "倍",
+          "ipa": "bèi",
+          "back": "倍。例：今年的人数是去年的两倍。（今年の人数は去年の2倍だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-01.html#chugokugow0004"
+        },
+        {
+          "n": 2412,
+          "front": "表",
+          "ipa": "biǎo",
+          "back": "腕時計；表・フォーム。例：请看这张表。（この表を見てください。）",
+          "kaisetsu": "chugokugow-kaisetsu-01.html#chugokugow0005"
+        },
+        {
+          "n": 2413,
+          "front": "并",
+          "ipa": "bìng",
+          "back": "そして；決して〜ない。例：他并不知道这件事。（彼はこのことを決して知らない。）",
+          "kaisetsu": "chugokugow-kaisetsu-01.html#chugokugow0006"
+        },
+        {
+          "n": 2414,
+          "front": "不仅",
+          "ipa": "bùjǐn",
+          "back": "〜だけでなく。例：他不仅会说汉语，还会写汉字。（彼は中国語を話せるだけでなく漢字も書ける。）",
+          "kaisetsu": "chugokugow-kaisetsu-01.html#chugokugow0007"
+        },
+        {
+          "n": 2415,
+          "front": "不如",
+          "ipa": "bùrú",
+          "back": "〜に及ばない。例：坐地铁不如骑车方便。（地下鉄は自転車ほど便利ではない。）",
+          "kaisetsu": "chugokugow-kaisetsu-01.html#chugokugow0008"
+        },
+        {
+          "n": 2416,
+          "front": "擦",
+          "ipa": "cā",
+          "back": "拭く。例：请把桌子擦干净。（机をきれいに拭いてください。）",
+          "kaisetsu": "chugokugow-kaisetsu-01.html#chugokugow0009"
+        },
+        {
+          "n": 2417,
+          "front": "猜",
+          "ipa": "cāi",
+          "back": "当てる・推測する。例：你猜猜他多大了？（彼が何歳か当ててみて。）",
+          "kaisetsu": "chugokugow-kaisetsu-01.html#chugokugow0010"
+        },
+        {
+          "n": 2418,
+          "front": "材料",
+          "ipa": "cáiliào",
+          "back": "材料・資料。例：请把材料交给我。（資料を私に渡してください。）",
+          "kaisetsu": "chugokugow-kaisetsu-01.html#chugokugow0011"
+        },
+        {
+          "n": 2419,
+          "front": "参赛",
+          "ipa": "cānsài",
+          "back": "試合・大会に参加する。例：他明天要参赛。（彼は明日大会に出場する。）",
+          "kaisetsu": "chugokugow-kaisetsu-01.html#chugokugow0012"
+        },
+        {
+          "n": 2420,
+          "front": "车位",
+          "ipa": "chēwèi",
+          "back": "駐車スペース。例：这里还有车位吗？（ここにまだ駐車スペースはありますか。）",
+          "kaisetsu": "chugokugow-kaisetsu-01.html#chugokugow0013"
+        },
+        {
+          "n": 2421,
+          "front": "乘",
+          "ipa": "chéng",
+          "back": "乗る。例：我们乘地铁去机场。（私たちは地下鉄で空港へ行く。）",
+          "kaisetsu": "chugokugow-kaisetsu-01.html#chugokugow0014"
+        },
+        {
+          "n": 2422,
+          "front": "迟",
+          "ipa": "chí",
+          "back": "遅い・遅れる。例：他今天来迟了。（彼は今日遅れて来た。）",
+          "kaisetsu": "chugokugow-kaisetsu-01.html#chugokugow0015"
+        },
+        {
+          "n": 2423,
+          "front": "吹",
+          "ipa": "chuī",
+          "back": "吹く。例：风吹得很大。（風が強く吹いている。）",
+          "kaisetsu": "chugokugow-kaisetsu-01.html#chugokugow0016"
+        },
+        {
+          "n": 2424,
+          "front": "此",
+          "ipa": "cǐ",
+          "back": "この・これ。例：此事很重要。（この件はとても重要だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-01.html#chugokugow0017"
+        },
+        {
+          "n": 2425,
+          "front": "粗",
+          "ipa": "cū",
+          "back": "太い；粗い。例：这根绳子很粗。（この縄は太い。）",
+          "kaisetsu": "chugokugow-kaisetsu-01.html#chugokugow0018"
+        },
+        {
+          "n": 2426,
+          "front": "村",
+          "ipa": "cūn",
+          "back": "村。例：我爷爷住在村里。（祖父は村に住んでいる。）",
+          "kaisetsu": "chugokugow-kaisetsu-01.html#chugokugow0019"
+        },
+        {
+          "n": 2427,
+          "front": "存",
+          "ipa": "cún",
+          "back": "預ける・保存する。例：我想把钱存在银行里。（お金を銀行に預けたい。）",
+          "kaisetsu": "chugokugow-kaisetsu-01.html#chugokugow0020"
+        },
+        {
+          "n": 2428,
+          "front": "答",
+          "ipa": "dá",
+          "back": "答える。例：请回答这个问题。（この問題に答えてください。）",
+          "kaisetsu": "chugokugow-kaisetsu-01.html#chugokugow0021"
+        },
+        {
+          "n": 2429,
+          "front": "打针",
+          "ipa": "dǎzhēn",
+          "back": "注射をする・受ける。例：孩子怕打针。（子どもは注射を怖がる。）",
+          "kaisetsu": "chugokugow-kaisetsu-01.html#chugokugow0022"
+        },
+        {
+          "n": 2430,
+          "front": "大巴",
+          "ipa": "dàbā",
+          "back": "大型バス。例：我们坐大巴去旅行。（私たちは大型バスで旅行に行く。）",
+          "kaisetsu": "chugokugow-kaisetsu-01.html#chugokugow0023"
+        },
+        {
+          "n": 2431,
+          "front": "大量",
+          "ipa": "dàliàng",
+          "back": "大量の。例：他读了大量的书。（彼は大量の本を読んだ。）",
+          "kaisetsu": "chugokugow-kaisetsu-01.html#chugokugow0024"
+        },
+        {
+          "n": 2432,
+          "front": "大赛",
+          "ipa": "dàsài",
+          "back": "大きな大会・コンテスト。例：她参加了演讲大赛。（彼女はスピーチ大会に参加した。）",
+          "kaisetsu": "chugokugow-kaisetsu-01.html#chugokugow0025"
+        },
+        {
+          "n": 2433,
+          "front": "大厅",
+          "ipa": "dàtīng",
+          "back": "ホール・ロビー。例：我们在大厅见面吧。（ロビーで会いましょう。）",
+          "kaisetsu": "chugokugow-kaisetsu-01.html#chugokugow0026"
+        },
+        {
+          "n": 2434,
+          "front": "大自然",
+          "ipa": "dàzìrán",
+          "back": "大自然。例：孩子们喜欢大自然。（子どもたちは大自然が好きだ。）",
+          "kaisetsu": "chugokugow-kaisetsu-01.html#chugokugow0027"
+        },
+        {
+          "n": 2435,
+          "front": "待",
+          "ipa": "dāi",
+          "back": "いる・滞在する。例：我今天待在家里。（今日は家にいる。）",
+          "kaisetsu": "chugokugow-kaisetsu-01.html#chugokugow0028"
+        },
+        {
+          "n": 2436,
+          "front": "大夫",
+          "ipa": "dàifu",
+          "back": "医者。例：大夫说要多休息。（医者はよく休むよう言った。）",
+          "kaisetsu": "chugokugow-kaisetsu-01.html#chugokugow0029"
+        },
+        {
+          "n": 2437,
+          "front": "袋子",
+          "ipa": "dàizi",
+          "back": "袋。例：请给我一个袋子。（袋を一つください。）",
+          "kaisetsu": "chugokugow-kaisetsu-01.html#chugokugow0030"
+        },
+        {
+          "n": 2438,
+          "front": "当",
+          "ipa": "dāng",
+          "back": "〜になる・務める。例：他想当老师。（彼は先生になりたい。）",
+          "kaisetsu": "chugokugow-kaisetsu-02.html#chugokugow0031"
+        },
+        {
+          "n": 2439,
+          "front": "刀",
+          "ipa": "dāo",
+          "back": "包丁・ナイフ。例：小心，刀很锋利。（気をつけて、包丁は鋭い。）",
+          "kaisetsu": "chugokugow-kaisetsu-02.html#chugokugow0032"
+        },
+        {
+          "n": 2440,
+          "front": "到来",
+          "ipa": "dàolái",
+          "back": "到来・訪れる。例：春天到来了。（春が訪れた。）",
+          "kaisetsu": "chugokugow-kaisetsu-02.html#chugokugow0033"
+        },
+        {
+          "n": 2441,
+          "front": "倒",
+          "ipa": "dào",
+          "back": "逆さまにする；注ぐ。例：请给我倒一杯水。（水を一杯注いでください。）",
+          "kaisetsu": "chugokugow-kaisetsu-02.html#chugokugow0034"
+        },
+        {
+          "n": 2442,
+          "front": "得意",
+          "ipa": "déyì",
+          "back": "得意げな。例：他得意地笑了。（彼は得意げに笑った。）",
+          "kaisetsu": "chugokugow-kaisetsu-02.html#chugokugow0035"
+        },
+        {
+          "n": 2443,
+          "front": "登机",
+          "ipa": "dēngjī",
+          "back": "搭乗する。例：请提前登机。（早めに搭乗してください。）",
+          "kaisetsu": "chugokugow-kaisetsu-02.html#chugokugow0036"
+        },
+        {
+          "n": 2444,
+          "front": "等到",
+          "ipa": "děngdào",
+          "back": "〜まで待つ・〜したら。例：等到雨停了我们再走。（雨が止んだら出発しよう。）",
+          "kaisetsu": "chugokugow-kaisetsu-02.html#chugokugow0037"
+        },
+        {
+          "n": 2445,
+          "front": "低价",
+          "ipa": "dījià",
+          "back": "低価格。例：这家店卖低价商品。（この店は低価格の商品を売っている。）",
+          "kaisetsu": "chugokugow-kaisetsu-02.html#chugokugow0038"
+        },
+        {
+          "n": 2446,
+          "front": "低温",
+          "ipa": "dīwēn",
+          "back": "低温。例：明天低温只有三度。（明日の最低気温は3度しかない。）",
+          "kaisetsu": "chugokugow-kaisetsu-02.html#chugokugow0039"
+        },
+        {
+          "n": 2447,
+          "front": "底下",
+          "ipa": "dǐxia",
+          "back": "下・下部。例：猫在桌子底下。（猫は机の下にいる。）",
+          "kaisetsu": "chugokugow-kaisetsu-02.html#chugokugow0040"
+        },
+        {
+          "n": 2448,
+          "front": "点名",
+          "ipa": "diǎnmíng",
+          "back": "点呼・出席を取る。例：老师上课前点名。（先生は授業前に点呼を取る。）",
+          "kaisetsu": "chugokugow-kaisetsu-02.html#chugokugow0041"
+        },
+        {
+          "n": 2449,
+          "front": "点头",
+          "ipa": "diǎntóu",
+          "back": "うなずく。例：他点头同意了。（彼はうなずいて同意した。）",
+          "kaisetsu": "chugokugow-kaisetsu-02.html#chugokugow0042"
+        },
+        {
+          "n": 2450,
+          "front": "电视剧",
+          "ipa": "diànshìjù",
+          "back": "テレビドラマ。例：她喜欢看电视剧。（彼女はテレビドラマを見るのが好きだ。）",
+          "kaisetsu": "chugokugow-kaisetsu-02.html#chugokugow0043"
+        },
+        {
+          "n": 2451,
+          "front": "订",
+          "ipa": "dìng",
+          "back": "予約する・注文する。例：我订了明天的机票。（明日の航空券を予約した。）",
+          "kaisetsu": "chugokugow-kaisetsu-02.html#chugokugow0044"
+        },
+        {
+          "n": 2452,
+          "front": "东部",
+          "ipa": "dōngbù",
+          "back": "東部。例：东部地区经常下雨。（東部地域はよく雨が降る。）",
+          "kaisetsu": "chugokugow-kaisetsu-02.html#chugokugow0045"
+        },
+        {
+          "n": 2453,
+          "front": "动作",
+          "ipa": "dòngzuò",
+          "back": "動作・動き。例：他的动作很快。（彼の動きは速い。）",
+          "kaisetsu": "chugokugow-kaisetsu-02.html#chugokugow0046"
+        },
+        {
+          "n": 2454,
+          "front": "度假",
+          "ipa": "dùjià",
+          "back": "休暇を過ごす。例：他们去海边度假。（彼らは海辺へ休暇に行く。）",
+          "kaisetsu": "chugokugow-kaisetsu-02.html#chugokugow0047"
+        },
+        {
+          "n": 2455,
+          "front": "队",
+          "ipa": "duì",
+          "back": "チーム・列。例：他排在队的前面。（彼は列の前に並んでいる。）",
+          "kaisetsu": "chugokugow-kaisetsu-02.html#chugokugow0048"
+        },
+        {
+          "n": 2456,
+          "front": "队员",
+          "ipa": "duìyuán",
+          "back": "チームメンバー。例：队员们一起练习。（メンバーたちは一緒に練習する。）",
+          "kaisetsu": "chugokugow-kaisetsu-02.html#chugokugow0049"
+        },
+        {
+          "n": 2457,
+          "front": "队长",
+          "ipa": "duìzhǎng",
+          "back": "キャプテン・隊長。例：队长带领大家比赛。（キャプテンが皆を率いて試合をする。）",
+          "kaisetsu": "chugokugow-kaisetsu-02.html#chugokugow0050"
+        },
+        {
+          "n": 2458,
+          "front": "对方",
+          "ipa": "duìfāng",
+          "back": "相手・相手方。例：请听对方说完。（相手の話を最後まで聞いてください。）",
+          "kaisetsu": "chugokugow-kaisetsu-02.html#chugokugow0051"
+        },
+        {
+          "n": 2459,
+          "front": "顿",
+          "ipa": "dùn",
+          "back": "食（量詞）。例：我们一起吃了一顿饭。（私たちは一緒に食事をした。）",
+          "kaisetsu": "chugokugow-kaisetsu-02.html#chugokugow0052"
+        },
+        {
+          "n": 2460,
+          "front": "多数",
+          "ipa": "duōshù",
+          "back": "大多数。例：多数人同意这个计划。（大多数の人がこの計画に同意する。）",
+          "kaisetsu": "chugokugow-kaisetsu-02.html#chugokugow0053"
+        },
+        {
+          "n": 2461,
+          "front": "发出",
+          "ipa": "fāchū",
+          "back": "発する・出す。例：他发出了邀请。（彼は招待を出した。）",
+          "kaisetsu": "chugokugow-kaisetsu-02.html#chugokugow0054"
+        },
+        {
+          "n": 2462,
+          "front": "法",
+          "ipa": "fǎ",
+          "back": "法律・方法。例：这种方法很好。（この方法はとても良い。）",
+          "kaisetsu": "chugokugow-kaisetsu-02.html#chugokugow0055"
+        },
+        {
+          "n": 2463,
+          "front": "烦",
+          "ipa": "fán",
+          "back": "うんざりする・面倒だ。例：这件事真烦人。（この件は本当に面倒だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-02.html#chugokugow0056"
+        },
+        {
+          "n": 2464,
+          "front": "方式",
+          "ipa": "fāngshì",
+          "back": "方式・やり方。例：学习方式很重要。（学習のやり方は重要だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-02.html#chugokugow0057"
+        },
+        {
+          "n": 2465,
+          "front": "费",
+          "ipa": "fèi",
+          "back": "費用。例：学费是多少？（学費はいくらですか。）",
+          "kaisetsu": "chugokugow-kaisetsu-02.html#chugokugow0058"
+        },
+        {
+          "n": 2466,
+          "front": "份",
+          "ipa": "fèn",
+          "back": "部・セット（量詞）。例：请给我一份菜单。（メニューを一部ください。）",
+          "kaisetsu": "chugokugow-kaisetsu-02.html#chugokugow0059"
+        },
+        {
+          "n": 2467,
+          "front": "付",
+          "ipa": "fù",
+          "back": "支払う。例：我来付钱吧。（私が払いましょう。）",
+          "kaisetsu": "chugokugow-kaisetsu-02.html#chugokugow0060"
+        },
+        {
+          "n": 2468,
+          "front": "改",
+          "ipa": "gǎi",
+          "back": "直す・変える。例：请改一下时间。（時間を変更してください。）",
+          "kaisetsu": "chugokugow-kaisetsu-03.html#chugokugow0061"
+        },
+        {
+          "n": 2469,
+          "front": "赶",
+          "ipa": "gǎn",
+          "back": "急いで行く・間に合うよう急ぐ。例：我们要赶火车。（私たちは列車に間に合うよう急がなければならない。）",
+          "kaisetsu": "chugokugow-kaisetsu-03.html#chugokugow0062"
+        },
+        {
+          "n": 2470,
+          "front": "感",
+          "ipa": "gǎn",
+          "back": "感じる。例：我感到很开心。（とても嬉しく感じる。）",
+          "kaisetsu": "chugokugow-kaisetsu-03.html#chugokugow0063"
+        },
+        {
+          "n": 2471,
+          "front": "感情",
+          "ipa": "gǎnqíng",
+          "back": "感情・情。例：他们感情很好。（彼らは仲が良い。）",
+          "kaisetsu": "chugokugow-kaisetsu-03.html#chugokugow0064"
+        },
+        {
+          "n": 2472,
+          "front": "感人",
+          "ipa": "gǎnrén",
+          "back": "感動的な。例：这个故事很感人。（この物語は感動的だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-03.html#chugokugow0065"
+        },
+        {
+          "n": 2473,
+          "front": "感受",
+          "ipa": "gǎnshòu",
+          "back": "感じる・感想。例：请说说你的感受。（あなたの感想を話してください。）",
+          "kaisetsu": "chugokugow-kaisetsu-03.html#chugokugow0066"
+        },
+        {
+          "n": 2474,
+          "front": "干活儿",
+          "ipa": "gànhuór",
+          "back": "働く・仕事をする。例：他在工厂干活儿。（彼は工場で働いている。）",
+          "kaisetsu": "chugokugow-kaisetsu-03.html#chugokugow0067"
+        },
+        {
+          "n": 2475,
+          "front": "钢琴",
+          "ipa": "gāngqín",
+          "back": "ピアノ。例：她每天练钢琴。（彼女は毎日ピアノを練習する。）",
+          "kaisetsu": "chugokugow-kaisetsu-03.html#chugokugow0068"
+        },
+        {
+          "n": 2476,
+          "front": "高考",
+          "ipa": "gāokǎo",
+          "back": "大学入試（中国の統一試験）。例：他明年参加高考。（彼は来年大学入試を受ける。）",
+          "kaisetsu": "chugokugow-kaisetsu-03.html#chugokugow0069"
+        },
+        {
+          "n": 2477,
+          "front": "高速",
+          "ipa": "gāosù",
+          "back": "高速・高速道路。例：我们走高速去吧。（高速道路で行こう。）",
+          "kaisetsu": "chugokugow-kaisetsu-03.html#chugokugow0070"
+        },
+        {
+          "n": 2478,
+          "front": "高温",
+          "ipa": "gāowēn",
+          "back": "高温。例：夏天高温天气很多。（夏は高温の日が多い。）",
+          "kaisetsu": "chugokugow-kaisetsu-03.html#chugokugow0071"
+        },
+        {
+          "n": 2479,
+          "front": "歌声",
+          "ipa": "gēshēng",
+          "back": "歌声。例：她的歌声很好听。（彼女の歌声は心地よい。）",
+          "kaisetsu": "chugokugow-kaisetsu-03.html#chugokugow0072"
+        },
+        {
+          "n": 2480,
+          "front": "各地",
+          "ipa": "gèdì",
+          "back": "各地。例：各地都有自己的风俗。（各地にはそれぞれの風習がある。）",
+          "kaisetsu": "chugokugow-kaisetsu-03.html#chugokugow0073"
+        },
+        {
+          "n": 2481,
+          "front": "各个",
+          "ipa": "gègè",
+          "back": "それぞれの・各。例：各个学校都参加了。（各学校が参加した。）",
+          "kaisetsu": "chugokugow-kaisetsu-03.html#chugokugow0074"
+        },
+        {
+          "n": 2482,
+          "front": "各位",
+          "ipa": "gèwèi",
+          "back": "皆様。例：各位旅客请注意。（旅客の皆様、ご注意ください。）",
+          "kaisetsu": "chugokugow-kaisetsu-03.html#chugokugow0075"
+        },
+        {
+          "n": 2483,
+          "front": "各种",
+          "ipa": "gèzhǒng",
+          "back": "各種の・さまざまな。例：店里有各种水果。（店にはさまざまな果物がある。）",
+          "kaisetsu": "chugokugow-kaisetsu-03.html#chugokugow0076"
+        },
+        {
+          "n": 2484,
+          "front": "公里",
+          "ipa": "gōnglǐ",
+          "back": "キロメートル。例：学校离家两公里。（学校は家から2キロ離れている。）",
+          "kaisetsu": "chugokugow-kaisetsu-03.html#chugokugow0077"
+        },
+        {
+          "n": 2485,
+          "front": "功夫",
+          "ipa": "gōngfu",
+          "back": "カンフー；腕前・時間。例：他会中国功夫。（彼は中国カンフーができる。）",
+          "kaisetsu": "chugokugow-kaisetsu-03.html#chugokugow0078"
+        },
+        {
+          "n": 2486,
+          "front": "共",
+          "ipa": "gòng",
+          "back": "合わせて・共に。例：一共十个人。（合わせて10人だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-03.html#chugokugow0079"
+        },
+        {
+          "n": 2487,
+          "front": "管",
+          "ipa": "guǎn",
+          "back": "管理する・世話をする。例：妈妈管得很严。（母は厳しく管理する。）",
+          "kaisetsu": "chugokugow-kaisetsu-03.html#chugokugow0080"
+        },
+        {
+          "n": 2488,
+          "front": "光",
+          "ipa": "guāng",
+          "back": "光；ただ〜だけ。例：光说不做不行。（言うだけでやらないのはだめだ。）",
+          "kaisetsu": "chugokugow-kaisetsu-03.html#chugokugow0081"
+        },
+        {
+          "n": 2489,
+          "front": "逛",
+          "ipa": "guàng",
+          "back": "ぶらぶら見て回る。例：我们去逛街吧。（街をぶらぶらしよう。）",
+          "kaisetsu": "chugokugow-kaisetsu-03.html#chugokugow0082"
+        },
+        {
+          "n": 2490,
+          "front": "国籍",
+          "ipa": "guójí",
+          "back": "国籍。例：你的国籍是什么？（あなたの国籍は何ですか。）",
+          "kaisetsu": "chugokugow-kaisetsu-03.html#chugokugow0083"
+        },
+        {
+          "n": 2491,
+          "front": "寒冷",
+          "ipa": "hánlěng",
+          "back": "寒冷な。例：这里冬天很寒冷。（ここは冬とても寒い。）",
+          "kaisetsu": "chugokugow-kaisetsu-03.html#chugokugow0084"
+        },
+        {
+          "n": 2492,
+          "front": "汗",
+          "ipa": "hàn",
+          "back": "汗。例：他出了一身汗。（彼は全身汗をかいた。）",
+          "kaisetsu": "chugokugow-kaisetsu-03.html#chugokugow0085"
+        },
+        {
+          "n": 2493,
+          "front": "好处",
+          "ipa": "hǎochù",
+          "back": "利点・メリット。例：读书有很多好处。（読書には多くの利点がある。）",
+          "kaisetsu": "chugokugow-kaisetsu-03.html#chugokugow0086"
+        },
+        {
+          "n": 2494,
+          "front": "好好",
+          "ipa": "hǎohǎo",
+          "back": "しっかりと・よく。例：请好好学习。（しっかり勉強してください。）",
+          "kaisetsu": "chugokugow-kaisetsu-03.html#chugokugow0087"
+        },
+        {
+          "n": 2495,
+          "front": "好笑",
+          "ipa": "hǎoxiào",
+          "back": "おかしい・笑える。例：这个笑话很好笑。（この冗談はとてもおかしい。）",
+          "kaisetsu": "chugokugow-kaisetsu-03.html#chugokugow0088"
+        },
+        {
+          "n": 2496,
+          "front": "合格",
+          "ipa": "hégé",
+          "back": "合格・基準に達する。例：他的成绩合格了。（彼の成績は合格基準に達した。）",
+          "kaisetsu": "chugokugow-kaisetsu-03.html#chugokugow0089"
+        },
+        {
+          "n": 2497,
+          "front": "坏处",
+          "ipa": "huàichù",
+          "back": "欠点・デメリット。例：熬夜有很多坏处。（夜更かしには多くのデメリットがある。）",
+          "kaisetsu": "chugokugow-kaisetsu-03.html#chugokugow0090"
+        },
+        {
+          "n": 2498,
+          "front": "活",
+          "ipa": "huó",
+          "back": "生きる・生活する。例：他一个人活得很开心。（彼は一人で楽しく暮らしている。）",
+          "kaisetsu": "chugokugow-kaisetsu-04.html#chugokugow0091"
+        },
+        {
+          "n": 2499,
+          "front": "货",
+          "ipa": "huò",
+          "back": "商品・貨物。例：这批货明天到。（この商品は明日届く。）",
+          "kaisetsu": "chugokugow-kaisetsu-04.html#chugokugow0092"
+        },
+        {
+          "n": 2500,
+          "front": "获奖",
+          "ipa": "huòjiǎng",
+          "back": "受賞する。例：她在比赛中获奖了。（彼女は大会で受賞した。）",
+          "kaisetsu": "chugokugow-kaisetsu-04.html#chugokugow0093"
+        },
+        {
+          "n": 2501,
+          "front": "获取",
+          "ipa": "huòqǔ",
+          "back": "取得する・得る。例：我们从网上获取信息。（私たちはネットから情報を得る。）",
+          "kaisetsu": "chugokugow-kaisetsu-04.html#chugokugow0094"
+        },
+        {
+          "n": 2502,
+          "front": "基本",
+          "ipa": "jīběn",
+          "back": "基本的な；ほぼ。例：基本问题都解决了。（基本的な問題はほぼ解決した。）",
+          "kaisetsu": "chugokugow-kaisetsu-04.html#chugokugow0095"
+        },
+        {
+          "n": 2503,
+          "front": "基本上",
+          "ipa": "jīběnshàng",
+          "back": "ほぼ・基本的に。例：他基本上每天都跑步。（彼はほぼ毎日走る。）",
+          "kaisetsu": "chugokugow-kaisetsu-04.html#chugokugow0096"
+        },
+        {
+          "n": 2504,
+          "front": "基础",
+          "ipa": "jīchǔ",
+          "back": "基礎・土台。例：他的汉语基础很好。（彼の中国語の基礎は良い。）",
+          "kaisetsu": "chugokugow-kaisetsu-04.html#chugokugow0097"
+        },
+        {
+          "n": 2505,
+          "front": "激动",
+          "ipa": "jīdòng",
+          "back": "興奮する・感動する。例：听到这个消息，他很激动。（この知らせを聞いて彼は興奮した。）",
+          "kaisetsu": "chugokugow-kaisetsu-04.html#chugokugow0098"
+        },
+        {
+          "n": 2506,
+          "front": "即使",
+          "ipa": "jíshǐ",
+          "back": "たとえ〜でも。例：即使下雨，我也要去。（たとえ雨でも私は行く。）",
+          "kaisetsu": "chugokugow-kaisetsu-04.html#chugokugow0099"
+        },
+        {
+          "n": 2507,
+          "front": "寄",
+          "ipa": "jì",
+          "back": "郵送する。例：我想寄一个包裹。（小包を一つ送りたい。）",
+          "kaisetsu": "chugokugow-kaisetsu-04.html#chugokugow0100"
+        },
+        {
+          "n": 2508,
+          "front": "加快",
+          "ipa": "jiākuài",
+          "back": "速める。例：请加快速度。（速度を上げてください。）",
+          "kaisetsu": "chugokugow-kaisetsu-04.html#chugokugow0101"
+        },
+        {
+          "n": 2509,
+          "front": "加入",
+          "ipa": "jiārù",
+          "back": "加入する・加わる。例：他加入了足球队。（彼はサッカーチームに加入した。）",
+          "kaisetsu": "chugokugow-kaisetsu-04.html#chugokugow0102"
+        },
+        {
+          "n": 2510,
+          "front": "加上",
+          "ipa": "jiāshàng",
+          "back": "加えて・その上。例：下雨了，加上风很大。（雨が降り、その上風も強い。）",
+          "kaisetsu": "chugokugow-kaisetsu-04.html#chugokugow0103"
+        },
+        {
+          "n": 2511,
+          "front": "加油站",
+          "ipa": "jiāyóuzhàn",
+          "back": "ガソリンスタンド。例：前面有一个加油站。（前方にガソリンスタンドがある。）",
+          "kaisetsu": "chugokugow-kaisetsu-04.html#chugokugow0104"
+        },
+        {
+          "n": 2512,
+          "front": "家具",
+          "ipa": "jiājù",
+          "back": "家具。例：新家需要买家具。（新居には家具を買う必要がある。）",
+          "kaisetsu": "chugokugow-kaisetsu-04.html#chugokugow0105"
+        },
+        {
+          "n": 2513,
+          "front": "家长",
+          "ipa": "jiāzhǎng",
+          "back": "保護者。例：家长会上老师说话了。（保護者会で先生が話した。）",
+          "kaisetsu": "chugokugow-kaisetsu-04.html#chugokugow0106"
+        },
+        {
+          "n": 2514,
+          "front": "假",
+          "ipa": "jiǎ",
+          "back": "偽の・にせ。例：这件商品是假的。（この商品は偽物だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-04.html#chugokugow0107"
+        },
+        {
+          "n": 2515,
+          "front": "价钱",
+          "ipa": "jiàqián",
+          "back": "値段。例：这件衣服价钱不高。（この服は値段が高くない。）",
+          "kaisetsu": "chugokugow-kaisetsu-04.html#chugokugow0108"
+        },
+        {
+          "n": 2516,
+          "front": "减",
+          "ipa": "jiǎn",
+          "back": "減らす・引く。例：价格减了十元。（価格が10元下がった。）",
+          "kaisetsu": "chugokugow-kaisetsu-04.html#chugokugow0109"
+        },
+        {
+          "n": 2517,
+          "front": "减轻",
+          "ipa": "jiǎnqīng",
+          "back": "軽くする・和らげる。例：休息能减轻压力。（休息はストレスを和らげる。）",
+          "kaisetsu": "chugokugow-kaisetsu-04.html#chugokugow0110"
+        },
+        {
+          "n": 2518,
+          "front": "健身房",
+          "ipa": "jiànshēnfáng",
+          "back": "ジム。例：他每周去健身房三次。（彼は毎週3回ジムへ行く。）",
+          "kaisetsu": "chugokugow-kaisetsu-04.html#chugokugow0111"
+        },
+        {
+          "n": 2519,
+          "front": "江",
+          "ipa": "jiāng",
+          "back": "大きな川・江。例：长江是中国最长的江。（長江は中国で最も長い川だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-04.html#chugokugow0112"
+        },
+        {
+          "n": 2520,
+          "front": "将",
+          "ipa": "jiāng",
+          "back": "まさに〜しようとする；〜を。例：他将要出发。（彼はまさに出発しようとしている。）",
+          "kaisetsu": "chugokugow-kaisetsu-04.html#chugokugow0113"
+        },
+        {
+          "n": 2521,
+          "front": "将要",
+          "ipa": "jiāngyào",
+          "back": "まさに〜しようとする。例：会议将要开始。（会議がまもなく始まる。）",
+          "kaisetsu": "chugokugow-kaisetsu-04.html#chugokugow0114"
+        },
+        {
+          "n": 2522,
+          "front": "奖",
+          "ipa": "jiǎng",
+          "back": "賞。例：他得了一等奖。（彼は一等賞を取った。）",
+          "kaisetsu": "chugokugow-kaisetsu-04.html#chugokugow0115"
+        },
+        {
+          "n": 2523,
+          "front": "奖金",
+          "ipa": "jiǎngjīn",
+          "back": "賞金・ボーナス。例：他拿到了奖金。（彼はボーナスを受け取った。）",
+          "kaisetsu": "chugokugow-kaisetsu-04.html#chugokugow0116"
+        },
+        {
+          "n": 2524,
+          "front": "降",
+          "ipa": "jiàng",
+          "back": "下がる・降る。例：气温降了五度。（気温が5度下がった。）",
+          "kaisetsu": "chugokugow-kaisetsu-04.html#chugokugow0117"
+        },
+        {
+          "n": 2525,
+          "front": "降价",
+          "ipa": "jiàngjià",
+          "back": "値下げする。例：这件商品降价了。（この商品は値下げされた。）",
+          "kaisetsu": "chugokugow-kaisetsu-04.html#chugokugow0118"
+        },
+        {
+          "n": 2526,
+          "front": "降落",
+          "ipa": "jiàngluò",
+          "back": "着陸する。例：飞机安全降落了。（飛行機は無事着陸した。）",
+          "kaisetsu": "chugokugow-kaisetsu-04.html#chugokugow0119"
+        },
+        {
+          "n": 2527,
+          "front": "降温",
+          "ipa": "jiàngwēn",
+          "back": "気温が下がる。例：明天会降温。（明日は気温が下がる。）",
+          "kaisetsu": "chugokugow-kaisetsu-04.html#chugokugow0120"
+        },
+        {
+          "n": 2528,
+          "front": "交",
+          "ipa": "jiāo",
+          "back": "渡す・提出する。例：请交作业。（宿題を提出してください。）",
+          "kaisetsu": "chugokugow-kaisetsu-05.html#chugokugow0121"
+        },
+        {
+          "n": 2529,
+          "front": "交警",
+          "ipa": "jiāojǐng",
+          "back": "交通警察。例：交警在路口指挥交通。（交通警察が交差点で交通整理をしている。）",
+          "kaisetsu": "chugokugow-kaisetsu-05.html#chugokugow0122"
+        },
+        {
+          "n": 2530,
+          "front": "骄傲",
+          "ipa": "jiāo'ào",
+          "back": "誇らしい；傲慢な。例：妈妈为他感到骄傲。（母は彼を誇りに思う。）",
+          "kaisetsu": "chugokugow-kaisetsu-05.html#chugokugow0123"
+        },
+        {
+          "n": 2531,
+          "front": "叫作",
+          "ipa": "jiàozuò",
+          "back": "〜と呼ばれる。例：这种花叫作樱花。（この花は桜と呼ばれる。）",
+          "kaisetsu": "chugokugow-kaisetsu-05.html#chugokugow0124"
+        },
+        {
+          "n": 2532,
+          "front": "教练",
+          "ipa": "jiàoliàn",
+          "back": "コーチ。例：教练教我们游泳。（コーチが私たちに水泳を教える。）",
+          "kaisetsu": "chugokugow-kaisetsu-05.html#chugokugow0125"
+        },
+        {
+          "n": 2533,
+          "front": "教学",
+          "ipa": "jiàoxué",
+          "back": "教育・授業。例：教学方法很重要。（教育方法は重要だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-05.html#chugokugow0126"
+        },
+        {
+          "n": 2534,
+          "front": "接着",
+          "ipa": "jiēzhe",
+          "back": "続いて・その次に。例：他吃完饭，接着去散步。（彼は食事の後、続いて散歩に行った。）",
+          "kaisetsu": "chugokugow-kaisetsu-05.html#chugokugow0127"
+        },
+        {
+          "n": 2535,
+          "front": "节假日",
+          "ipa": "jiéjiàrì",
+          "back": "祝日・休日。例：节假日人很多。（祝日は人が多い。）",
+          "kaisetsu": "chugokugow-kaisetsu-05.html#chugokugow0128"
+        },
+        {
+          "n": 2536,
+          "front": "今后",
+          "ipa": "jīnhòu",
+          "back": "今後。例：今后我要更努力。（今後はもっと努力する。）",
+          "kaisetsu": "chugokugow-kaisetsu-05.html#chugokugow0129"
+        },
+        {
+          "n": 2537,
+          "front": "仅",
+          "ipa": "jǐn",
+          "back": "わずかに・ただ。例：仅用十分钟就完成了。（わずか10分で完成した。）",
+          "kaisetsu": "chugokugow-kaisetsu-05.html#chugokugow0130"
+        },
+        {
+          "n": 2538,
+          "front": "仅仅",
+          "ipa": "jǐnjǐn",
+          "back": "ほんの・わずかに。例：他仅仅学了三个月。（彼はほんの3か月学んだだけだ。）",
+          "kaisetsu": "chugokugow-kaisetsu-05.html#chugokugow0131"
+        },
+        {
+          "n": 2539,
+          "front": "进入",
+          "ipa": "jìnrù",
+          "back": "入る・進入する。例：请不要进入这个房间。（この部屋に入らないでください。）",
+          "kaisetsu": "chugokugow-kaisetsu-05.html#chugokugow0132"
+        },
+        {
+          "n": 2540,
+          "front": "进行",
+          "ipa": "jìnxíng",
+          "back": "行う・進める。例：会议正在进行。（会議が進行中だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-05.html#chugokugow0133"
+        },
+        {
+          "n": 2541,
+          "front": "京剧",
+          "ipa": "jīngjù",
+          "back": "京劇。例：爷爷喜欢看京剧。（祖父は京劇を見るのが好きだ。）",
+          "kaisetsu": "chugokugow-kaisetsu-05.html#chugokugow0134"
+        },
+        {
+          "n": 2542,
+          "front": "经历",
+          "ipa": "jīnglì",
+          "back": "経験・経験する。例：这是一次难忘的经历。（これは忘れられない経験だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-05.html#chugokugow0135"
+        },
+        {
+          "n": 2543,
+          "front": "精彩",
+          "ipa": "jīngcǎi",
+          "back": "すばらしい・見事な。例：比赛很精彩。（試合は見事だった。）",
+          "kaisetsu": "chugokugow-kaisetsu-05.html#chugokugow0136"
+        },
+        {
+          "n": 2544,
+          "front": "景区",
+          "ipa": "jǐngqū",
+          "back": "観光エリア。例：景区里不能吸烟。（観光エリア内では喫煙できない。）",
+          "kaisetsu": "chugokugow-kaisetsu-05.html#chugokugow0137"
+        },
+        {
+          "n": 2545,
+          "front": "景色",
+          "ipa": "jǐngsè",
+          "back": "景色。例：山上的景色很美。（山の上の景色は美しい。）",
+          "kaisetsu": "chugokugow-kaisetsu-05.html#chugokugow0138"
+        },
+        {
+          "n": 2546,
+          "front": "竟然",
+          "ipa": "jìngrán",
+          "back": "なんと・意外にも。例：他竟然没来。（彼はなんと来なかった。）",
+          "kaisetsu": "chugokugow-kaisetsu-05.html#chugokugow0139"
+        },
+        {
+          "n": 2547,
+          "front": "就是",
+          "ipa": "jiùshì",
+          "back": "まさに〜だ；たとえ〜でも。例：他就是我们的老师。（彼こそ私たちの先生だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-05.html#chugokugow0140"
+        },
+        {
+          "n": 2548,
+          "front": "举",
+          "ipa": "jǔ",
+          "back": "持ち上げる・挙げる。例：请举起手来。（手を挙げてください。）",
+          "kaisetsu": "chugokugow-kaisetsu-05.html#chugokugow0141"
+        },
+        {
+          "n": 2549,
+          "front": "举例",
+          "ipa": "jǔlì",
+          "back": "例を挙げる。例：请举例说明。（例を挙げて説明してください。）",
+          "kaisetsu": "chugokugow-kaisetsu-05.html#chugokugow0142"
+        },
+        {
+          "n": 2550,
+          "front": "聚",
+          "ipa": "jù",
+          "back": "集まる。例：朋友们聚在一起聊天。（友人たちが集まっておしゃべりする。）",
+          "kaisetsu": "chugokugow-kaisetsu-05.html#chugokugow0143"
+        },
+        {
+          "n": 2551,
+          "front": "聚餐",
+          "ipa": "jùcān",
+          "back": "一緒に食事をする・会食。例：周末我们一起聚餐。（週末私たちは一緒に食事をする。）",
+          "kaisetsu": "chugokugow-kaisetsu-05.html#chugokugow0144"
+        },
+        {
+          "n": 2552,
+          "front": "聚会",
+          "ipa": "jùhuì",
+          "back": "集まり・パーティー。例：明天有一个聚会。（明日集まりがある。）",
+          "kaisetsu": "chugokugow-kaisetsu-05.html#chugokugow0145"
+        },
+        {
+          "n": 2553,
+          "front": "开玩笑",
+          "ipa": "kāi wánxiào",
+          "back": "冗談を言う。例：别开玩笑了。（冗談はやめて。）",
+          "kaisetsu": "chugokugow-kaisetsu-05.html#chugokugow0146"
+        },
+        {
+          "n": 2554,
+          "front": "考生",
+          "ipa": "kǎoshēng",
+          "back": "受験生。例：考生请提前到考场。（受験生は早めに試験会場へ来てください。）",
+          "kaisetsu": "chugokugow-kaisetsu-05.html#chugokugow0147"
+        },
+        {
+          "n": 2555,
+          "front": "烤",
+          "ipa": "kǎo",
+          "back": "焼く・あぶる。例：我想吃烤肉。（焼き肉が食べたい。）",
+          "kaisetsu": "chugokugow-kaisetsu-05.html#chugokugow0148"
+        },
+        {
+          "n": 2556,
+          "front": "科技",
+          "ipa": "kējì",
+          "back": "科学技術。例：科技改变了生活。（科学技術は生活を変えた。）",
+          "kaisetsu": "chugokugow-kaisetsu-05.html#chugokugow0149"
+        },
+        {
+          "n": 2557,
+          "front": "棵",
+          "ipa": "kē",
+          "back": "本（木の量詞）。例：院子里有一棵树。（庭に木が一本ある。）",
+          "kaisetsu": "chugokugow-kaisetsu-05.html#chugokugow0150"
+        },
+        {
+          "n": 2558,
+          "front": "克",
+          "ipa": "kè",
+          "back": "グラム。例：这个苹果重两百克。（このリンゴは200グラムある。）",
+          "kaisetsu": "chugokugow-kaisetsu-06.html#chugokugow0151"
+        },
+        {
+          "n": 2559,
+          "front": "客气",
+          "ipa": "kèqi",
+          "back": "遠慮する・丁寧だ。例：别客气，请坐。（遠慮しないで、座ってください。）",
+          "kaisetsu": "chugokugow-kaisetsu-06.html#chugokugow0152"
+        },
+        {
+          "n": 2560,
+          "front": "课堂",
+          "ipa": "kètáng",
+          "back": "授業・教室（授業の場）。例：课堂上不要说话。（授業中は話してはいけない。）",
+          "kaisetsu": "chugokugow-kaisetsu-06.html#chugokugow0153"
+        },
+        {
+          "n": 2561,
+          "front": "恐怕",
+          "ipa": "kǒngpà",
+          "back": "おそらく・〜かもしれない。例：恐怕要下雨了。（おそらく雨が降るだろう。）",
+          "kaisetsu": "chugokugow-kaisetsu-06.html#chugokugow0154"
+        },
+        {
+          "n": 2562,
+          "front": "快餐",
+          "ipa": "kuàicān",
+          "back": "ファストフード。例：他经常吃快餐。（彼はよくファストフードを食べる。）",
+          "kaisetsu": "chugokugow-kaisetsu-06.html#chugokugow0155"
+        },
+        {
+          "n": 2563,
+          "front": "快速",
+          "ipa": "kuàisù",
+          "back": "速い・迅速な。例：请快速回答。（素早く答えてください。）",
+          "kaisetsu": "chugokugow-kaisetsu-06.html#chugokugow0156"
+        },
+        {
+          "n": 2564,
+          "front": "困",
+          "ipa": "kùn",
+          "back": "眠い。例：我很困，想睡觉。（とても眠くて寝たい。）",
+          "kaisetsu": "chugokugow-kaisetsu-06.html#chugokugow0157"
+        },
+        {
+          "n": 2565,
+          "front": "来得及",
+          "ipa": "láidejí",
+          "back": "間に合う。例：现在出发还来得及。（今出発すればまだ間に合う。）",
+          "kaisetsu": "chugokugow-kaisetsu-06.html#chugokugow0158"
+        },
+        {
+          "n": 2566,
+          "front": "浪漫",
+          "ipa": "làngmàn",
+          "back": "ロマンチックな。例：这部电影很浪漫。（この映画はロマンチックだ。）",
+          "kaisetsu": "chugokugow-kaisetsu-06.html#chugokugow0159"
+        },
+        {
+          "n": 2567,
+          "front": "老家",
+          "ipa": "lǎojiā",
+          "back": "故郷・実家。例：他回老家过年了。（彼は実家に帰って年を越した。）",
+          "kaisetsu": "chugokugow-kaisetsu-06.html#chugokugow0160"
+        },
+        {
+          "n": 2568,
+          "front": "老年",
+          "ipa": "lǎonián",
+          "back": "老年・高齢。例：老年人需要多运动。（高齢者はよく運動する必要がある。）",
+          "kaisetsu": "chugokugow-kaisetsu-06.html#chugokugow0161"
+        },
+        {
+          "n": 2569,
+          "front": "老是",
+          "ipa": "lǎoshì",
+          "back": "いつも・しょっちゅう。例：他老是迟到。（彼はいつも遅刻する。）",
+          "kaisetsu": "chugokugow-kaisetsu-06.html#chugokugow0162"
+        },
+        {
+          "n": 2570,
+          "front": "冷静",
+          "ipa": "lěngjìng",
+          "back": "冷静な。例：请冷静一下。（落ち着いてください。）",
+          "kaisetsu": "chugokugow-kaisetsu-06.html#chugokugow0163"
+        },
+        {
+          "n": 2571,
+          "front": "理发",
+          "ipa": "lǐfà",
+          "back": "散髪する。例：我想去理发。（散髪に行きたい。）",
+          "kaisetsu": "chugokugow-kaisetsu-06.html#chugokugow0164"
+        },
+        {
+          "n": 2572,
+          "front": "力气",
+          "ipa": "lìqi",
+          "back": "力・体力。例：他力气很大。（彼は力が強い。）",
+          "kaisetsu": "chugokugow-kaisetsu-06.html#chugokugow0165"
+        },
+        {
+          "n": 2573,
+          "front": "厉害",
+          "ipa": "lìhai",
+          "back": "すごい・手ごわい。例：他汉语说得很厉害。（彼の中国語はすごい。）",
+          "kaisetsu": "chugokugow-kaisetsu-06.html#chugokugow0166"
+        },
+        {
+          "n": 2574,
+          "front": "俩",
+          "ipa": "liǎ",
+          "back": "二人・二つ（口語）。例：我们俩一起去。（私たち二人で一緒に行く。）",
+          "kaisetsu": "chugokugow-kaisetsu-06.html#chugokugow0167"
+        },
+        {
+          "n": 2575,
+          "front": "连",
+          "ipa": "lián",
+          "back": "〜さえも；つなぐ。例：他连早饭都没吃。（彼は朝ごはんさえ食べなかった。）",
+          "kaisetsu": "chugokugow-kaisetsu-06.html#chugokugow0168"
+        },
+        {
+          "n": 2576,
+          "front": "凉",
+          "ipa": "liáng",
+          "back": "涼しい。例：秋天天气很凉。（秋は涼しい。）",
+          "kaisetsu": "chugokugow-kaisetsu-06.html#chugokugow0169"
+        },
+        {
+          "n": 2577,
+          "front": "量",
+          "ipa": "liáng",
+          "back": "量る・測る。例：请量一下体温。（体温を測ってください。）",
+          "kaisetsu": "chugokugow-kaisetsu-06.html#chugokugow0170"
+        },
+        {
+          "n": 2578,
+          "front": "亮",
+          "ipa": "liàng",
+          "back": "明るい。例：房间里很亮。（部屋の中は明るい。）",
+          "kaisetsu": "chugokugow-kaisetsu-06.html#chugokugow0171"
+        },
+        {
+          "n": 2579,
+          "front": "列",
+          "ipa": "liè",
+          "back": "列；並べる。例：这列火车很长。（この列車は長い。）",
+          "kaisetsu": "chugokugow-kaisetsu-06.html#chugokugow0172"
+        },
+        {
+          "n": 2580,
+          "front": "零花钱",
+          "ipa": "línghuāqián",
+          "back": "お小遣い。例：他把零花钱存起来了。（彼はお小遣いを貯めた。）",
+          "kaisetsu": "chugokugow-kaisetsu-06.html#chugokugow0173"
+        },
+        {
+          "n": 2581,
+          "front": "零钱",
+          "ipa": "língqián",
+          "back": "小銭・おつり。例：我没有零钱。（小銭がありません。）",
+          "kaisetsu": "chugokugow-kaisetsu-06.html#chugokugow0174"
+        },
+        {
+          "n": 2582,
+          "front": "零食",
+          "ipa": "língshí",
+          "back": "おやつ・間食。例：少吃零食对身体好。（おやつを控えるのは体に良い。）",
+          "kaisetsu": "chugokugow-kaisetsu-06.html#chugokugow0175"
+        },
+        {
+          "n": 2583,
+          "front": "零下",
+          "ipa": "língxià",
+          "back": "氷点下。例：今天零下五度。（今日は氷点下5度だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-06.html#chugokugow0176"
+        },
+        {
+          "n": 2584,
+          "front": "另",
+          "ipa": "lìng",
+          "back": "別の・もう一つの。例：请给我另一本书。（別の本をください。）",
+          "kaisetsu": "chugokugow-kaisetsu-06.html#chugokugow0177"
+        },
+        {
+          "n": 2585,
+          "front": "留",
+          "ipa": "liú",
+          "back": "残す・とどめる。例：请留下你的电话。（電話番号を残してください。）",
+          "kaisetsu": "chugokugow-kaisetsu-06.html#chugokugow0178"
+        },
+        {
+          "n": 2586,
+          "front": "留下",
+          "ipa": "liúxia",
+          "back": "残す・残る。例：他留下了深刻的印象。（彼は深い印象を残した。）",
+          "kaisetsu": "chugokugow-kaisetsu-06.html#chugokugow0179"
+        },
+        {
+          "n": 2587,
+          "front": "流",
+          "ipa": "liú",
+          "back": "流れる。例：河水慢慢地流。（川の水がゆっくり流れる。）",
+          "kaisetsu": "chugokugow-kaisetsu-06.html#chugokugow0180"
+        },
+        {
+          "n": 2588,
+          "front": "流利",
+          "ipa": "liúlì",
+          "back": "流暢な。例：他汉语说得很流利。（彼の中国語は流暢だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-07.html#chugokugow0181"
+        },
+        {
+          "n": 2589,
+          "front": "路过",
+          "ipa": "lùguò",
+          "back": "通りかかる。例：我路过学校门口。（学校の門の前を通りかかった。）",
+          "kaisetsu": "chugokugow-kaisetsu-07.html#chugokugow0182"
+        },
+        {
+          "n": 2590,
+          "front": "旅客",
+          "ipa": "lǚkè",
+          "back": "旅客。例：旅客请出示证件。（旅客は証明書を提示してください。）",
+          "kaisetsu": "chugokugow-kaisetsu-07.html#chugokugow0183"
+        },
+        {
+          "n": 2591,
+          "front": "乱",
+          "ipa": "luàn",
+          "back": "乱れている・めちゃくちゃだ。例：房间很乱。（部屋が散らかっている。）",
+          "kaisetsu": "chugokugow-kaisetsu-07.html#chugokugow0184"
+        },
+        {
+          "n": 2592,
+          "front": "落",
+          "ipa": "luò",
+          "back": "落ちる・下がる。例：太阳落山了。（太陽が山に沈んだ。）",
+          "kaisetsu": "chugokugow-kaisetsu-07.html#chugokugow0185"
+        },
+        {
+          "n": 2593,
+          "front": "麻烦",
+          "ipa": "máfan",
+          "back": "面倒な；お手数ですが。例：麻烦你帮我一下。（お手数ですが手伝ってください。）",
+          "kaisetsu": "chugokugow-kaisetsu-07.html#chugokugow0186"
+        },
+        {
+          "n": 2594,
+          "front": "毛衣",
+          "ipa": "máoyī",
+          "back": "セーター。例：她穿了一件毛衣。（彼女はセーターを着ている。）",
+          "kaisetsu": "chugokugow-kaisetsu-07.html#chugokugow0187"
+        },
+        {
+          "n": 2595,
+          "front": "美",
+          "ipa": "měi",
+          "back": "美しい。例：这里的风景很美。（ここの風景は美しい。）",
+          "kaisetsu": "chugokugow-kaisetsu-07.html#chugokugow0188"
+        },
+        {
+          "n": 2596,
+          "front": "美好",
+          "ipa": "měihǎo",
+          "back": "素晴らしい・良い。例：祝你有美好的一天。（素敵な一日を。）",
+          "kaisetsu": "chugokugow-kaisetsu-07.html#chugokugow0189"
+        },
+        {
+          "n": 2597,
+          "front": "美景",
+          "ipa": "měijǐng",
+          "back": "美しい景色。例：我们欣赏了美景。（私たちは美しい景色を楽しんだ。）",
+          "kaisetsu": "chugokugow-kaisetsu-07.html#chugokugow0190"
+        },
+        {
+          "n": 2598,
+          "front": "美食",
+          "ipa": "měishí",
+          "back": "美食・おいしい食べ物。例：这里有很多美食。（ここには美食が多い。）",
+          "kaisetsu": "chugokugow-kaisetsu-07.html#chugokugow0191"
+        },
+        {
+          "n": 2599,
+          "front": "密码",
+          "ipa": "mìmǎ",
+          "back": "パスワード・暗証番号。例：请不要告诉别人密码。（パスワードを他人に教えないでください。）",
+          "kaisetsu": "chugokugow-kaisetsu-07.html#chugokugow0192"
+        },
+        {
+          "n": 2600,
+          "front": "末",
+          "ipa": "mò",
+          "back": "末・終わり。例：月末我们很忙。（月末は忙しい。）",
+          "kaisetsu": "chugokugow-kaisetsu-07.html#chugokugow0193"
+        },
+        {
+          "n": 2601,
+          "front": "母女",
+          "ipa": "mǔnǚ",
+          "back": "母娘。例：母女俩一起旅行。（母娘二人で旅行する。）",
+          "kaisetsu": "chugokugow-kaisetsu-07.html#chugokugow0194"
+        },
+        {
+          "n": 2602,
+          "front": "母子",
+          "ipa": "mǔzǐ",
+          "back": "母子。例：母子平安。（母子ともに無事だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-07.html#chugokugow0195"
+        },
+        {
+          "n": 2603,
+          "front": "目前",
+          "ipa": "mùqián",
+          "back": "現在・目下。例：目前情况很好。（現在の状況は良い。）",
+          "kaisetsu": "chugokugow-kaisetsu-07.html#chugokugow0196"
+        },
+        {
+          "n": 2604,
+          "front": "男士",
+          "ipa": "nánshì",
+          "back": "男性（丁寧）。例：男士洗手间在左边。（男性用トイレは左です。）",
+          "kaisetsu": "chugokugow-kaisetsu-07.html#chugokugow0197"
+        },
+        {
+          "n": 2605,
+          "front": "男性",
+          "ipa": "nánxìng",
+          "back": "男性。例：男性人数比女性多。（男性の人数は女性より多い。）",
+          "kaisetsu": "chugokugow-kaisetsu-07.html#chugokugow0198"
+        },
+        {
+          "n": 2606,
+          "front": "南部",
+          "ipa": "nánbù",
+          "back": "南部。例：南部地区比较暖和。（南部地域は比較的暖かい。）",
+          "kaisetsu": "chugokugow-kaisetsu-07.html#chugokugow0199"
+        },
+        {
+          "n": 2607,
+          "front": "难受",
+          "ipa": "nánshòu",
+          "back": "つらい・気分が悪い。例：我头疼，很难受。（頭が痛くてつらい。）",
+          "kaisetsu": "chugokugow-kaisetsu-07.html#chugokugow0200"
+        },
+        {
+          "n": 2608,
+          "front": "难忘",
+          "ipa": "nánwàng",
+          "back": "忘れられない。例：这是一次难忘的旅行。（これは忘れられない旅行だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-07.html#chugokugow0201"
+        },
+        {
+          "n": 2609,
+          "front": "内",
+          "ipa": "nèi",
+          "back": "内・中。例：三天内完成。（3日以内に完成する。）",
+          "kaisetsu": "chugokugow-kaisetsu-07.html#chugokugow0202"
+        },
+        {
+          "n": 2610,
+          "front": "内心",
+          "ipa": "nèixīn",
+          "back": "内心・心の中。例：他内心很紧张。（彼は内心とても緊張している。）",
+          "kaisetsu": "chugokugow-kaisetsu-07.html#chugokugow0203"
+        },
+        {
+          "n": 2611,
+          "front": "能够",
+          "ipa": "nénggòu",
+          "back": "〜できる。例：他能够独立完成。（彼は一人で完成できる。）",
+          "kaisetsu": "chugokugow-kaisetsu-07.html#chugokugow0204"
+        },
+        {
+          "n": 2612,
+          "front": "年底",
+          "ipa": "niándǐ",
+          "back": "年末。例：年底我们要考试。（年末に試験がある。）",
+          "kaisetsu": "chugokugow-kaisetsu-07.html#chugokugow0205"
+        },
+        {
+          "n": 2613,
+          "front": "弄",
+          "ipa": "nòng",
+          "back": "する・いじる・手に入れる。例：你把书弄哪儿去了？（本をどこへやったの？）",
+          "kaisetsu": "chugokugow-kaisetsu-07.html#chugokugow0206"
+        },
+        {
+          "n": 2614,
+          "front": "女性",
+          "ipa": "nǚxìng",
+          "back": "女性。例：女性司机越来越多。（女性ドライバーが増えている。）",
+          "kaisetsu": "chugokugow-kaisetsu-07.html#chugokugow0207"
+        },
+        {
+          "n": 2615,
+          "front": "偶尔",
+          "ipa": "ǒu'ěr",
+          "back": "たまに。例：我偶尔去看电影。（私はたまに映画を見に行く。）",
+          "kaisetsu": "chugokugow-kaisetsu-07.html#chugokugow0208"
+        },
+        {
+          "n": 2616,
+          "front": "拍",
+          "ipa": "pāi",
+          "back": "叩く；撮る。例：他拍了一张照片。（彼は写真を一枚撮った。）",
+          "kaisetsu": "chugokugow-kaisetsu-07.html#chugokugow0209"
+        },
+        {
+          "n": 2617,
+          "front": "排",
+          "ipa": "pái",
+          "back": "列・列に並ぶ。例：请排成一排。（一列に並んでください。）",
+          "kaisetsu": "chugokugow-kaisetsu-07.html#chugokugow0210"
+        },
+        {
+          "n": 2618,
+          "front": "排队",
+          "ipa": "páiduì",
+          "back": "列に並ぶ。例：大家排队上车。（皆列に並んで乗車する。）",
+          "kaisetsu": "chugokugow-kaisetsu-08.html#chugokugow0211"
+        },
+        {
+          "n": 2619,
+          "front": "牌",
+          "ipa": "pái",
+          "back": "札・看板・ブランド。例：这是什么牌子的手机？（これは何というブランドの携帯ですか。）",
+          "kaisetsu": "chugokugow-kaisetsu-08.html#chugokugow0212"
+        },
+        {
+          "n": 2620,
+          "front": "牌子",
+          "ipa": "páizi",
+          "back": "看板・ブランド。例：这个牌子很有名。（このブランドは有名だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-08.html#chugokugow0213"
+        },
+        {
+          "n": 2621,
+          "front": "陪",
+          "ipa": "péi",
+          "back": "付き添う・一緒にいる。例：我陪你去医院。（病院まで付き添うよ。）",
+          "kaisetsu": "chugokugow-kaisetsu-08.html#chugokugow0214"
+        },
+        {
+          "n": 2622,
+          "front": "皮鞋",
+          "ipa": "píxié",
+          "back": "革靴。例：他穿了一双皮鞋。（彼は革靴を一足履いている。）",
+          "kaisetsu": "chugokugow-kaisetsu-08.html#chugokugow0215"
+        },
+        {
+          "n": 2623,
+          "front": "脾气",
+          "ipa": "píqi",
+          "back": "気性・性格。例：他脾气很好。（彼は気性が穏やかだ。）",
+          "kaisetsu": "chugokugow-kaisetsu-08.html#chugokugow0216"
+        },
+        {
+          "n": 2624,
+          "front": "篇",
+          "ipa": "piān",
+          "back": "編（文章の量詞）。例：请读这篇文章。（この文章を読んでください。）",
+          "kaisetsu": "chugokugow-kaisetsu-08.html#chugokugow0217"
+        },
+        {
+          "n": 2625,
+          "front": "片",
+          "ipa": "piàn",
+          "back": "切れ・枚（量詞）。例：给我一片面包。（パンを一枚ください。）",
+          "kaisetsu": "chugokugow-kaisetsu-08.html#chugokugow0218"
+        },
+        {
+          "n": 2626,
+          "front": "平常",
+          "ipa": "píngcháng",
+          "back": "普段・平常。例：他平常六点起床。（彼は普段6時に起きる。）",
+          "kaisetsu": "chugokugow-kaisetsu-08.html#chugokugow0219"
+        },
+        {
+          "n": 2627,
+          "front": "破",
+          "ipa": "pò",
+          "back": "破れる・壊れる。例：衣服破了。（服が破れた。）",
+          "kaisetsu": "chugokugow-kaisetsu-08.html#chugokugow0220"
+        },
+        {
+          "n": 2628,
+          "front": "普通话",
+          "ipa": "pǔtōnghuà",
+          "back": "普通話（標準中国語）。例：他普通话说得很标准。（彼の普通話は標準的だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-08.html#chugokugow0221"
+        },
+        {
+          "n": 2629,
+          "front": "期",
+          "ipa": "qī",
+          "back": "期・期間。例：这一期杂志很好看。（今号の雑誌は面白い。）",
+          "kaisetsu": "chugokugow-kaisetsu-08.html#chugokugow0222"
+        },
+        {
+          "n": 2630,
+          "front": "期末",
+          "ipa": "qīmò",
+          "back": "期末・学期末。例：期末考试快到了。（期末試験が近づいている。）",
+          "kaisetsu": "chugokugow-kaisetsu-08.html#chugokugow0223"
+        },
+        {
+          "n": 2631,
+          "front": "期中",
+          "ipa": "qīzhōng",
+          "back": "中間（学期の中ほど）。例：期中考试结束了。（中間試験が終わった。）",
+          "kaisetsu": "chugokugow-kaisetsu-08.html#chugokugow0224"
+        },
+        {
+          "n": 2632,
+          "front": "起到",
+          "ipa": "qǐdào",
+          "back": "（役割を）果たす。例：运动起到重要作用。（運動は重要な役割を果たす。）",
+          "kaisetsu": "chugokugow-kaisetsu-08.html#chugokugow0225"
+        },
+        {
+          "n": 2633,
+          "front": "气",
+          "ipa": "qì",
+          "back": "空気・気。例：新鲜空气对身体好。（新鮮な空気は体に良い。）",
+          "kaisetsu": "chugokugow-kaisetsu-08.html#chugokugow0226"
+        },
+        {
+          "n": 2634,
+          "front": "气温",
+          "ipa": "qìwēn",
+          "back": "気温。例：今天的气温是二十度。（今日の気温は20度だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-08.html#chugokugow0227"
+        },
+        {
+          "n": 2635,
+          "front": "千克",
+          "ipa": "qiānkè",
+          "back": "キログラム。例：他重六十千克。（彼の体重は60キロだ。）",
+          "kaisetsu": "chugokugow-kaisetsu-08.html#chugokugow0228"
+        },
+        {
+          "n": 2636,
+          "front": "千万",
+          "ipa": "qiānwàn",
+          "back": "絶対に・くれぐれも。例：千万不要迟到。（絶対に遅刻しないで。）",
+          "kaisetsu": "chugokugow-kaisetsu-08.html#chugokugow0229"
+        },
+        {
+          "n": 2637,
+          "front": "前后",
+          "ipa": "qiánhòu",
+          "back": "前後・頃。例：春节前后人很多。（春節の前後は人が多い。）",
+          "kaisetsu": "chugokugow-kaisetsu-08.html#chugokugow0230"
+        },
+        {
+          "n": 2638,
+          "front": "敲",
+          "ipa": "qiāo",
+          "back": "ノックする・叩く。例：请先敲门。（まずドアをノックしてください。）",
+          "kaisetsu": "chugokugow-kaisetsu-08.html#chugokugow0231"
+        },
+        {
+          "n": 2639,
+          "front": "巧",
+          "ipa": "qiǎo",
+          "back": "ちょうどよい・偶然だ。例：真巧，我们又见面了。（偶然だね、また会ったね。）",
+          "kaisetsu": "chugokugow-kaisetsu-08.html#chugokugow0232"
+        },
+        {
+          "n": 2640,
+          "front": "亲戚",
+          "ipa": "qīnqi",
+          "back": "親戚。例：春节我们去看亲戚。（春節に親戚を訪ねる。）",
+          "kaisetsu": "chugokugow-kaisetsu-08.html#chugokugow0233"
+        },
+        {
+          "n": 2641,
+          "front": "轻",
+          "ipa": "qīng",
+          "back": "軽い。例：这个包很轻。（このかばんは軽い。）",
+          "kaisetsu": "chugokugow-kaisetsu-08.html#chugokugow0234"
+        },
+        {
+          "n": 2642,
+          "front": "轻松",
+          "ipa": "qīngsōng",
+          "back": "気楽な・リラックスした。例：音乐让人轻松。（音楽は人をリラックスさせる。）",
+          "kaisetsu": "chugokugow-kaisetsu-08.html#chugokugow0235"
+        },
+        {
+          "n": 2643,
+          "front": "庆祝",
+          "ipa": "qìngzhù",
+          "back": "祝う。例：我们庆祝他的生日。（私たちは彼の誕生日を祝う。）",
+          "kaisetsu": "chugokugow-kaisetsu-08.html#chugokugow0236"
+        },
+        {
+          "n": 2644,
+          "front": "球队",
+          "ipa": "qiúduì",
+          "back": "球技チーム。例：这支球队很强。（このチームは強い。）",
+          "kaisetsu": "chugokugow-kaisetsu-08.html#chugokugow0237"
+        },
+        {
+          "n": 2645,
+          "front": "球迷",
+          "ipa": "qiúmí",
+          "back": "球技ファン。例：他是足球球迷。（彼はサッカーファンだ。）",
+          "kaisetsu": "chugokugow-kaisetsu-08.html#chugokugow0238"
+        },
+        {
+          "n": 2646,
+          "front": "区",
+          "ipa": "qū",
+          "back": "区・区域。例：我住在市中心区。（私は市中心区に住んでいる。）",
+          "kaisetsu": "chugokugow-kaisetsu-08.html#chugokugow0239"
+        },
+        {
+          "n": 2647,
+          "front": "取",
+          "ipa": "qǔ",
+          "back": "取る・受け取る。例：我去取快递。（宅配便を受け取りに行く。）",
+          "kaisetsu": "chugokugow-kaisetsu-08.html#chugokugow0240"
+        },
+        {
+          "n": 2648,
+          "front": "取得",
+          "ipa": "qǔdé",
+          "back": "取得する・収める。例：他取得了好成绩。（彼は良い成績を収めた。）",
+          "kaisetsu": "chugokugow-kaisetsu-09.html#chugokugow0241"
+        },
+        {
+          "n": 2649,
+          "front": "全",
+          "ipa": "quán",
+          "back": "全て・全部。例：全班同学都来了。（クラス全員が来た。）",
+          "kaisetsu": "chugokugow-kaisetsu-09.html#chugokugow0242"
+        },
+        {
+          "n": 2650,
+          "front": "全都",
+          "ipa": "quándōu",
+          "back": "全て・みな。例：他们全都同意了。（彼らは全員同意した。）",
+          "kaisetsu": "chugokugow-kaisetsu-09.html#chugokugow0243"
+        },
+        {
+          "n": 2651,
+          "front": "全球",
+          "ipa": "quánqiú",
+          "back": "全世界・グローバル。例：全球气候在变化。（地球全体の気候が変化している。）",
+          "kaisetsu": "chugokugow-kaisetsu-09.html#chugokugow0244"
+        },
+        {
+          "n": 2652,
+          "front": "全身",
+          "ipa": "quánshēn",
+          "back": "全身。例：他全身都疼。（彼は全身が痛い。）",
+          "kaisetsu": "chugokugow-kaisetsu-09.html#chugokugow0245"
+        },
+        {
+          "n": 2653,
+          "front": "缺",
+          "ipa": "quē",
+          "back": "欠ける・不足する。例：还缺一个人。（あと一人足りない。）",
+          "kaisetsu": "chugokugow-kaisetsu-09.html#chugokugow0246"
+        },
+        {
+          "n": 2654,
+          "front": "缺点",
+          "ipa": "quēdiǎn",
+          "back": "欠点・短所。例：每个人都有缺点。（誰にでも欠点はある。）",
+          "kaisetsu": "chugokugow-kaisetsu-09.html#chugokugow0247"
+        },
+        {
+          "n": 2655,
+          "front": "却",
+          "ipa": "què",
+          "back": "しかし・なのに。例：他很累，却不休息。（彼は疲れているのに休まない。）",
+          "kaisetsu": "chugokugow-kaisetsu-09.html#chugokugow0248"
+        },
+        {
+          "n": 2656,
+          "front": "热闹",
+          "ipa": "rènao",
+          "back": "にぎやかな。例：市场里很热闹。（市場はにぎやかだ。）",
+          "kaisetsu": "chugokugow-kaisetsu-09.html#chugokugow0249"
+        },
+        {
+          "n": 2657,
+          "front": "人生",
+          "ipa": "rénshēng",
+          "back": "人生。例：人生有很多选择。（人生には多くの選択がある。）",
+          "kaisetsu": "chugokugow-kaisetsu-09.html#chugokugow0250"
+        },
+        {
+          "n": 2658,
+          "front": "人数",
+          "ipa": "rénshù",
+          "back": "人数。例：参加人数是多少？（参加人数は何人ですか。）",
+          "kaisetsu": "chugokugow-kaisetsu-09.html#chugokugow0251"
+        },
+        {
+          "n": 2659,
+          "front": "人员",
+          "ipa": "rényuán",
+          "back": "人員・スタッフ。例：工作人员正在检查。（スタッフが点検している。）",
+          "kaisetsu": "chugokugow-kaisetsu-09.html#chugokugow0252"
+        },
+        {
+          "n": 2660,
+          "front": "任何",
+          "ipa": "rènhé",
+          "back": "いかなる・どんな〜も。例：他没有任何问题。（彼には何の問題もない。）",
+          "kaisetsu": "chugokugow-kaisetsu-09.html#chugokugow0253"
+        },
+        {
+          "n": 2661,
+          "front": "任务",
+          "ipa": "rènwu",
+          "back": "任務・課題。例：今天的任务完成了。（今日の課題は完了した。）",
+          "kaisetsu": "chugokugow-kaisetsu-09.html#chugokugow0254"
+        },
+        {
+          "n": 2662,
+          "front": "仍",
+          "ipa": "réng",
+          "back": "依然として・まだ。例：他仍在学校。（彼はまだ学校にいる。）",
+          "kaisetsu": "chugokugow-kaisetsu-09.html#chugokugow0255"
+        },
+        {
+          "n": 2663,
+          "front": "日记",
+          "ipa": "rìjì",
+          "back": "日記。例：她每天写日记。（彼女は毎日日記を書く。）",
+          "kaisetsu": "chugokugow-kaisetsu-09.html#chugokugow0256"
+        },
+        {
+          "n": 2664,
+          "front": "日期",
+          "ipa": "rìqī",
+          "back": "日付。例：请写上日期。（日付を書いてください。）",
+          "kaisetsu": "chugokugow-kaisetsu-09.html#chugokugow0257"
+        },
+        {
+          "n": 2665,
+          "front": "日子",
+          "ipa": "rìzi",
+          "back": "日・暮らし。例：日子过得很快。（日々は速く過ぎる。）",
+          "kaisetsu": "chugokugow-kaisetsu-09.html#chugokugow0258"
+        },
+        {
+          "n": 2666,
+          "front": "入",
+          "ipa": "rù",
+          "back": "入る。例：请从正门入。（正門から入ってください。）",
+          "kaisetsu": "chugokugow-kaisetsu-09.html#chugokugow0259"
+        },
+        {
+          "n": 2667,
+          "front": "入学",
+          "ipa": "rùxué",
+          "back": "入学する。例：他今年入学。（彼は今年入学する。）",
+          "kaisetsu": "chugokugow-kaisetsu-09.html#chugokugow0260"
+        },
+        {
+          "n": 2668,
+          "front": "入住",
+          "ipa": "rùzhù",
+          "back": "チェックイン・入居する。例：客人下午入住酒店。（客は午後にホテルにチェックインする。）",
+          "kaisetsu": "chugokugow-kaisetsu-09.html#chugokugow0261"
+        },
+        {
+          "n": 2669,
+          "front": "商量",
+          "ipa": "shāngliang",
+          "back": "相談する・話し合う。例：我们商量一下吧。（相談しましょう。）",
+          "kaisetsu": "chugokugow-kaisetsu-09.html#chugokugow0262"
+        },
+        {
+          "n": 2670,
+          "front": "上门",
+          "ipa": "shàngmén",
+          "back": "訪問する・家に来る。例：医生上门服务。（医者が訪問サービスをする。）",
+          "kaisetsu": "chugokugow-kaisetsu-09.html#chugokugow0263"
+        },
+        {
+          "n": 2671,
+          "front": "稍",
+          "ipa": "shāo",
+          "back": "少し・やや。例：请稍等一下。（少しお待ちください。）",
+          "kaisetsu": "chugokugow-kaisetsu-09.html#chugokugow0264"
+        },
+        {
+          "n": 2672,
+          "front": "稍微",
+          "ipa": "shāowēi",
+          "back": "少し。例：今天稍微有点冷。（今日は少し寒い。）",
+          "kaisetsu": "chugokugow-kaisetsu-09.html#chugokugow0265"
+        },
+        {
+          "n": 2673,
+          "front": "少见",
+          "ipa": "shǎojiàn",
+          "back": "まれだ・めったにない。例：这种动物很少见。（この動物はめったに見られない。）",
+          "kaisetsu": "chugokugow-kaisetsu-09.html#chugokugow0266"
+        },
+        {
+          "n": 2674,
+          "front": "少量",
+          "ipa": "shǎoliàng",
+          "back": "少量。例：请加少量盐。（塩を少量加えてください。）",
+          "kaisetsu": "chugokugow-kaisetsu-09.html#chugokugow0267"
+        },
+        {
+          "n": 2675,
+          "front": "少数",
+          "ipa": "shǎoshù",
+          "back": "少数。例：少数人不同意。（少数の人が同意しない。）",
+          "kaisetsu": "chugokugow-kaisetsu-09.html#chugokugow0268"
+        },
+        {
+          "n": 2676,
+          "front": "少年",
+          "ipa": "shàonián",
+          "back": "少年・青少年。例：少年们在操场上跑步。（少年たちがグラウンドを走っている。）",
+          "kaisetsu": "chugokugow-kaisetsu-09.html#chugokugow0269"
+        },
+        {
+          "n": 2677,
+          "front": "摄氏度",
+          "ipa": "shèshìdù",
+          "back": "摂氏度。例：今天三十摄氏度。（今日は摂氏30度だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-09.html#chugokugow0270"
+        },
+        {
+          "n": 2678,
+          "front": "身",
+          "ipa": "shēn",
+          "back": "体・身。例：他一身都是汗。（彼は全身汗だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-10.html#chugokugow0271"
+        },
+        {
+          "n": 2679,
+          "front": "生",
+          "ipa": "shēng",
+          "back": "生まれる・生じる。例：他出生在北京。（彼は北京で生まれた。）",
+          "kaisetsu": "chugokugow-kaisetsu-10.html#chugokugow0272"
+        },
+        {
+          "n": 2680,
+          "front": "生命",
+          "ipa": "shēngmìng",
+          "back": "生命・命。例：生命很宝贵。（命は貴い。）",
+          "kaisetsu": "chugokugow-kaisetsu-10.html#chugokugow0273"
+        },
+        {
+          "n": 2681,
+          "front": "生意",
+          "ipa": "shēngyi",
+          "back": "商売・ビジネス。例：他的生意很好。（彼の商売はうまくいっている。）",
+          "kaisetsu": "chugokugow-kaisetsu-10.html#chugokugow0274"
+        },
+        {
+          "n": 2682,
+          "front": "省",
+          "ipa": "shěng",
+          "back": "節約する；省。例：我们要省电。（電気を節約しなければならない。）",
+          "kaisetsu": "chugokugow-kaisetsu-10.html#chugokugow0275"
+        },
+        {
+          "n": 2683,
+          "front": "剩",
+          "ipa": "shèng",
+          "back": "残る・余る。例：还剩三天。（あと3日残っている。）",
+          "kaisetsu": "chugokugow-kaisetsu-10.html#chugokugow0276"
+        },
+        {
+          "n": 2684,
+          "front": "失去",
+          "ipa": "shīqù",
+          "back": "失う。例：不要失去信心。（自信を失わないで。）",
+          "kaisetsu": "chugokugow-kaisetsu-10.html#chugokugow0277"
+        },
+        {
+          "n": 2685,
+          "front": "师傅",
+          "ipa": "shīfu",
+          "back": "師匠；運転手などへの呼びかけ。例：师傅，请到机场。（運転手さん、空港までお願いします。）",
+          "kaisetsu": "chugokugow-kaisetsu-10.html#chugokugow0278"
+        },
+        {
+          "n": 2686,
+          "front": "师生",
+          "ipa": "shīshēng",
+          "back": "教師と学生。例：师生一起参加活动。（教師と学生が一緒に活動に参加する。）",
+          "kaisetsu": "chugokugow-kaisetsu-10.html#chugokugow0279"
+        },
+        {
+          "n": 2687,
+          "front": "十分",
+          "ipa": "shífēn",
+          "back": "とても・十分に。例：他十分努力。（彼はとても努力している。）",
+          "kaisetsu": "chugokugow-kaisetsu-10.html#chugokugow0280"
+        },
+        {
+          "n": 2688,
+          "front": "时间表",
+          "ipa": "shíjiānbiǎo",
+          "back": "時刻表・スケジュール表。例：请看时间表。（時刻表を見てください。）",
+          "kaisetsu": "chugokugow-kaisetsu-10.html#chugokugow0281"
+        },
+        {
+          "n": 2689,
+          "front": "实在",
+          "ipa": "shízài",
+          "back": "本当に・実に。例：这件事实在太难了。（この件は本当に難しすぎる。）",
+          "kaisetsu": "chugokugow-kaisetsu-10.html#chugokugow0282"
+        },
+        {
+          "n": 2690,
+          "front": "食品",
+          "ipa": "shípǐn",
+          "back": "食品。例：请检查食品日期。（食品の日付を確認してください。）",
+          "kaisetsu": "chugokugow-kaisetsu-10.html#chugokugow0283"
+        },
+        {
+          "n": 2691,
+          "front": "食物",
+          "ipa": "shíwù",
+          "back": "食物・食べ物。例：我们需要新鲜食物。（私たちは新鮮な食べ物が必要だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-10.html#chugokugow0284"
+        },
+        {
+          "n": 2692,
+          "front": "使",
+          "ipa": "shǐ",
+          "back": "〜させる。例：音乐使人快乐。（音楽は人を楽しくさせる。）",
+          "kaisetsu": "chugokugow-kaisetsu-10.html#chugokugow0285"
+        },
+        {
+          "n": 2693,
+          "front": "使馆",
+          "ipa": "shǐguǎn",
+          "back": "大使館。例：使馆在市中心。（大使館は市中心にある。）",
+          "kaisetsu": "chugokugow-kaisetsu-10.html#chugokugow0286"
+        },
+        {
+          "n": 2694,
+          "front": "市区",
+          "ipa": "shìqū",
+          "back": "市街地・市内。例：市区交通很方便。（市内の交通は便利だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-10.html#chugokugow0287"
+        },
+        {
+          "n": 2695,
+          "front": "试题",
+          "ipa": "shìtí",
+          "back": "試験問題。例：试题很难。（試験問題は難しい。）",
+          "kaisetsu": "chugokugow-kaisetsu-10.html#chugokugow0288"
+        },
+        {
+          "n": 2696,
+          "front": "视频",
+          "ipa": "shìpín",
+          "back": "動画・ビデオ。例：他发了一个视频。（彼は動画を一つ送った。）",
+          "kaisetsu": "chugokugow-kaisetsu-10.html#chugokugow0289"
+        },
+        {
+          "n": 2697,
+          "front": "收费",
+          "ipa": "shōufèi",
+          "back": "料金を取る・有料。例：停车场收费吗？（駐車場は有料ですか。）",
+          "kaisetsu": "chugokugow-kaisetsu-10.html#chugokugow0290"
+        },
+        {
+          "n": 2698,
+          "front": "收听",
+          "ipa": "shōutīng",
+          "back": "（ラジオを）聞く。例：他每天收听广播。（彼は毎日ラジオ放送を聞く。）",
+          "kaisetsu": "chugokugow-kaisetsu-10.html#chugokugow0291"
+        },
+        {
+          "n": 2699,
+          "front": "首",
+          "ipa": "shǒu",
+          "back": "首位・〜首（歌の量詞）。例：请唱一首歌。（歌を一曲歌ってください。）",
+          "kaisetsu": "chugokugow-kaisetsu-10.html#chugokugow0292"
+        },
+        {
+          "n": 2700,
+          "front": "受伤",
+          "ipa": "shòushāng",
+          "back": "けがをする。例：他比赛中受伤了。（彼は試合でけがをした。）",
+          "kaisetsu": "chugokugow-kaisetsu-10.html#chugokugow0293"
+        },
+        {
+          "n": 2701,
+          "front": "售票员",
+          "ipa": "shòupiàoyuán",
+          "back": "切符販売員。例：售票员给了我票。（販売員が切符をくれた。）",
+          "kaisetsu": "chugokugow-kaisetsu-10.html#chugokugow0294"
+        },
+        {
+          "n": 2702,
+          "front": "熟悉",
+          "ipa": "shúxi",
+          "back": "よく知っている・慣れている。例：我对这里很熟悉。（私はここをよく知っている。）",
+          "kaisetsu": "chugokugow-kaisetsu-10.html#chugokugow0295"
+        },
+        {
+          "n": 2703,
+          "front": "树林",
+          "ipa": "shùlín",
+          "back": "林・森。例：树林里有很多鸟。（林には鳥が多い。）",
+          "kaisetsu": "chugokugow-kaisetsu-10.html#chugokugow0296"
+        },
+        {
+          "n": 2704,
+          "front": "帅",
+          "ipa": "shuài",
+          "back": "かっこいい。例：他长得很帅。（彼はかっこいい。）",
+          "kaisetsu": "chugokugow-kaisetsu-10.html#chugokugow0297"
+        },
+        {
+          "n": 2705,
+          "front": "顺便",
+          "ipa": "shùnbiàn",
+          "back": "ついでに。例：我顺便买了水果。（ついでに果物を買った。）",
+          "kaisetsu": "chugokugow-kaisetsu-10.html#chugokugow0298"
+        },
+        {
+          "n": 2706,
+          "front": "顺利",
+          "ipa": "shùnlì",
+          "back": "順調な。例：工作很顺利。（仕事は順調だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-10.html#chugokugow0299"
+        },
+        {
+          "n": 2707,
+          "front": "顺序",
+          "ipa": "shùnxù",
+          "back": "順序。例：请按顺序回答。（順番に答えてください。）",
+          "kaisetsu": "chugokugow-kaisetsu-10.html#chugokugow0300"
+        },
+        {
+          "n": 2708,
+          "front": "说法",
+          "ipa": "shuōfǎ",
+          "back": "言い方・見解。例：这种说法不对。（この言い方は正しくない。）",
+          "kaisetsu": "chugokugow-kaisetsu-11.html#chugokugow0301"
+        },
+        {
+          "n": 2709,
+          "front": "说明书",
+          "ipa": "shuōmíngshū",
+          "back": "説明書。例：请先看说明书。（まず説明書を見てください。）",
+          "kaisetsu": "chugokugow-kaisetsu-11.html#chugokugow0302"
+        },
+        {
+          "n": 2710,
+          "front": "硕士",
+          "ipa": "shuòshì",
+          "back": "修士。例：他是硕士研究生。（彼は修士課程の大学院生だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-11.html#chugokugow0303"
+        },
+        {
+          "n": 2711,
+          "front": "死",
+          "ipa": "sǐ",
+          "back": "死ぬ。例：花死了。（花が枯れた。）",
+          "kaisetsu": "chugokugow-kaisetsu-11.html#chugokugow0304"
+        },
+        {
+          "n": 2712,
+          "front": "酸奶",
+          "ipa": "suānnǎi",
+          "back": "ヨーグルト。例：早餐我喝酸奶。（朝食にヨーグルトを飲む。）",
+          "kaisetsu": "chugokugow-kaisetsu-11.html#chugokugow0305"
+        },
+        {
+          "n": 2713,
+          "front": "算",
+          "ipa": "suàn",
+          "back": "計算する・数える。例：请算一下多少钱。（いくらか計算してください。）",
+          "kaisetsu": "chugokugow-kaisetsu-11.html#chugokugow0306"
+        },
+        {
+          "n": 2714,
+          "front": "随便",
+          "ipa": "suíbiàn",
+          "back": "自由に・好きなように。例：请随便坐。（好きな所に座ってください。）",
+          "kaisetsu": "chugokugow-kaisetsu-11.html#chugokugow0307"
+        },
+        {
+          "n": 2715,
+          "front": "所有",
+          "ipa": "suǒyǒu",
+          "back": "全ての。例：所有学生都到了。（全ての学生が着いた。）",
+          "kaisetsu": "chugokugow-kaisetsu-11.html#chugokugow0308"
+        },
+        {
+          "n": 2716,
+          "front": "台",
+          "ipa": "tái",
+          "back": "台（機械の量詞）。例：我买了一台电脑。（パソコンを一台買った。）",
+          "kaisetsu": "chugokugow-kaisetsu-11.html#chugokugow0309"
+        },
+        {
+          "n": 2717,
+          "front": "抬",
+          "ipa": "tái",
+          "back": "持ち上げる。例：请抬起头来。（頭を上げてください。）",
+          "kaisetsu": "chugokugow-kaisetsu-11.html#chugokugow0310"
+        },
+        {
+          "n": 2718,
+          "front": "抬头",
+          "ipa": "táitóu",
+          "back": "頭を上げる。例：他抬头看天。（彼は頭を上げて空を見る。）",
+          "kaisetsu": "chugokugow-kaisetsu-11.html#chugokugow0311"
+        },
+        {
+          "n": 2719,
+          "front": "谈",
+          "ipa": "tán",
+          "back": "話す・語る。例：我们谈谈计划吧。（計画について話しましょう。）",
+          "kaisetsu": "chugokugow-kaisetsu-11.html#chugokugow0312"
+        },
+        {
+          "n": 2720,
+          "front": "弹",
+          "ipa": "tán",
+          "back": "弾く（楽器）。例：她会弹钢琴。（彼女はピアノが弾ける。）",
+          "kaisetsu": "chugokugow-kaisetsu-11.html#chugokugow0313"
+        },
+        {
+          "n": 2721,
+          "front": "躺",
+          "ipa": "tǎng",
+          "back": "横になる。例：他躺在床上休息。（彼はベッドに横になって休む。）",
+          "kaisetsu": "chugokugow-kaisetsu-11.html#chugokugow0314"
+        },
+        {
+          "n": 2722,
+          "front": "趟",
+          "ipa": "tàng",
+          "back": "回・往復（量詞）。例：我去了一趟北京。（北京へ一度行った。）",
+          "kaisetsu": "chugokugow-kaisetsu-11.html#chugokugow0315"
+        },
+        {
+          "n": 2723,
+          "front": "讨厌",
+          "ipa": "tǎoyàn",
+          "back": "嫌いだ・うんざりだ。例：我讨厌下雨天。（雨の日が嫌いだ。）",
+          "kaisetsu": "chugokugow-kaisetsu-11.html#chugokugow0316"
+        },
+        {
+          "n": 2724,
+          "front": "提",
+          "ipa": "tí",
+          "back": "提げる・持ち上げる。例：他提着一个包。（彼はかばんを提げている。）",
+          "kaisetsu": "chugokugow-kaisetsu-11.html#chugokugow0317"
+        },
+        {
+          "n": 2725,
+          "front": "提到",
+          "ipa": "tídào",
+          "back": "言及する。例：他提到了这个问题。（彼はこの問題に言及した。）",
+          "kaisetsu": "chugokugow-kaisetsu-11.html#chugokugow0318"
+        },
+        {
+          "n": 2726,
+          "front": "提供",
+          "ipa": "tígōng",
+          "back": "提供する。例：学校提供午餐。（学校は昼食を提供する。）",
+          "kaisetsu": "chugokugow-kaisetsu-11.html#chugokugow0319"
+        },
+        {
+          "n": 2727,
+          "front": "提前",
+          "ipa": "tíqián",
+          "back": "前倒しする・早めに。例：请提前十分钟到。（10分早めに着いてください。）",
+          "kaisetsu": "chugokugow-kaisetsu-11.html#chugokugow0320"
+        },
+        {
+          "n": 2728,
+          "front": "提醒",
+          "ipa": "tíxǐng",
+          "back": "注意を促す・思い出させる。例：请提醒我带护照。（パスポートを持っていくよう思い出させてください。）",
+          "kaisetsu": "chugokugow-kaisetsu-11.html#chugokugow0321"
+        },
+        {
+          "n": 2729,
+          "front": "体检",
+          "ipa": "tǐjiǎn",
+          "back": "健康診断。例：他每年做体检。（彼は毎年健康診断を受ける。）",
+          "kaisetsu": "chugokugow-kaisetsu-11.html#chugokugow0322"
+        },
+        {
+          "n": 2730,
+          "front": "体温",
+          "ipa": "tǐwēn",
+          "back": "体温。例：他的体温正常。（彼の体温は正常だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-11.html#chugokugow0323"
+        },
+        {
+          "n": 2731,
+          "front": "体重",
+          "ipa": "tǐzhòng",
+          "back": "体重。例：我的体重是六十公斤。（私の体重は60キロだ。）",
+          "kaisetsu": "chugokugow-kaisetsu-11.html#chugokugow0324"
+        },
+        {
+          "n": 2732,
+          "front": "填写",
+          "ipa": "tiánxiě",
+          "back": "記入する。例：请填写表格。（表に記入してください。）",
+          "kaisetsu": "chugokugow-kaisetsu-11.html#chugokugow0325"
+        },
+        {
+          "n": 2733,
+          "front": "停",
+          "ipa": "tíng",
+          "back": "止まる・止める。例：车停在门口。（車は入口に停まっている。）",
+          "kaisetsu": "chugokugow-kaisetsu-11.html#chugokugow0326"
+        },
+        {
+          "n": 2734,
+          "front": "停车",
+          "ipa": "tíngchē",
+          "back": "駐車する。例：这里不能停车。（ここは駐車できない。）",
+          "kaisetsu": "chugokugow-kaisetsu-11.html#chugokugow0327"
+        },
+        {
+          "n": 2735,
+          "front": "通",
+          "ipa": "tōng",
+          "back": "通る・通じる。例：这条路通到学校。（この道は学校まで通じている。）",
+          "kaisetsu": "chugokugow-kaisetsu-11.html#chugokugow0328"
+        },
+        {
+          "n": 2736,
+          "front": "通知",
+          "ipa": "tōngzhī",
+          "back": "通知・知らせる。例：学校发了通知。（学校が通知を出した。）",
+          "kaisetsu": "chugokugow-kaisetsu-11.html#chugokugow0329"
+        },
+        {
+          "n": 2737,
+          "front": "同样",
+          "ipa": "tóngyàng",
+          "back": "同様に・同じ。例：他同样喜欢音乐。（彼も同様に音楽が好きだ。）",
+          "kaisetsu": "chugokugow-kaisetsu-11.html#chugokugow0330"
+        },
+        {
+          "n": 2738,
+          "front": "桶",
+          "ipa": "tǒng",
+          "back": "桶・バケツ。例：一桶水很重。（水一桶は重い。）",
+          "kaisetsu": "chugokugow-kaisetsu-12.html#chugokugow0331"
+        },
+        {
+          "n": 2739,
+          "front": "痛",
+          "ipa": "tòng",
+          "back": "痛い。例：我头痛。（頭が痛い。）",
+          "kaisetsu": "chugokugow-kaisetsu-12.html#chugokugow0332"
+        },
+        {
+          "n": 2740,
+          "front": "图",
+          "ipa": "tú",
+          "back": "図・地図。例：请看这张图。（この図を見てください。）",
+          "kaisetsu": "chugokugow-kaisetsu-12.html#chugokugow0333"
+        },
+        {
+          "n": 2741,
+          "front": "土",
+          "ipa": "tǔ",
+          "back": "土・土地。例：这里的土很肥。（ここの土は肥えている。）",
+          "kaisetsu": "chugokugow-kaisetsu-12.html#chugokugow0334"
+        },
+        {
+          "n": 2742,
+          "front": "推迟",
+          "ipa": "tuīchí",
+          "back": "延期する。例：会议推迟到明天。（会議は明日に延期された。）",
+          "kaisetsu": "chugokugow-kaisetsu-12.html#chugokugow0335"
+        },
+        {
+          "n": 2743,
+          "front": "推出",
+          "ipa": "tuīchū",
+          "back": "打ち出す・発売する。例：公司推出了新产品。（会社は新製品を発売した。）",
+          "kaisetsu": "chugokugow-kaisetsu-12.html#chugokugow0336"
+        },
+        {
+          "n": 2744,
+          "front": "脱",
+          "ipa": "tuō",
+          "back": "脱ぐ。例：请脱鞋。（靴を脱いでください。）",
+          "kaisetsu": "chugokugow-kaisetsu-12.html#chugokugow0337"
+        },
+        {
+          "n": 2745,
+          "front": "袜子",
+          "ipa": "wàzi",
+          "back": "靴下。例：他穿了一双袜子。（彼は靴下を一足履いている。）",
+          "kaisetsu": "chugokugow-kaisetsu-12.html#chugokugow0338"
+        },
+        {
+          "n": 2746,
+          "front": "外出",
+          "ipa": "wàichū",
+          "back": "外出する。例：他外出办事去了。（彼は用事で外出している。）",
+          "kaisetsu": "chugokugow-kaisetsu-12.html#chugokugow0339"
+        },
+        {
+          "n": 2747,
+          "front": "外套",
+          "ipa": "wàitào",
+          "back": "コート・上着。例：今天冷，穿外套吧。（今日は寒いのでコートを着よう。）",
+          "kaisetsu": "chugokugow-kaisetsu-12.html#chugokugow0340"
+        },
+        {
+          "n": 2748,
+          "front": "完全",
+          "ipa": "wánquán",
+          "back": "完全に・全く。例：我完全同意。（私は完全に同意する。）",
+          "kaisetsu": "chugokugow-kaisetsu-12.html#chugokugow0341"
+        },
+        {
+          "n": 2749,
+          "front": "晚安",
+          "ipa": "wǎn'ān",
+          "back": "おやすみ。例：晚安，明天见。（おやすみ、また明日。）",
+          "kaisetsu": "chugokugow-kaisetsu-12.html#chugokugow0342"
+        },
+        {
+          "n": 2750,
+          "front": "晚餐",
+          "ipa": "wǎncān",
+          "back": "夕食。例：晚餐吃什么？（夕食は何を食べますか。）",
+          "kaisetsu": "chugokugow-kaisetsu-12.html#chugokugow0343"
+        },
+        {
+          "n": 2751,
+          "front": "网购",
+          "ipa": "wǎnggòu",
+          "back": "ネットショッピング。例：网购很方便。（ネットショッピングは便利だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-12.html#chugokugow0344"
+        },
+        {
+          "n": 2752,
+          "front": "网页",
+          "ipa": "wǎngyè",
+          "back": "ウェブページ。例：请打开这个网页。（このウェブページを開いてください。）",
+          "kaisetsu": "chugokugow-kaisetsu-12.html#chugokugow0345"
+        },
+        {
+          "n": 2753,
+          "front": "网友",
+          "ipa": "wǎngyǒu",
+          "back": "ネット上の友人。例：他和网友聊天。（彼はネットの友人とおしゃべりする。）",
+          "kaisetsu": "chugokugow-kaisetsu-12.html#chugokugow0346"
+        },
+        {
+          "n": 2754,
+          "front": "网址",
+          "ipa": "wǎngzhǐ",
+          "back": "URL・ウェブサイトアドレス。例：请告诉我网址。（URLを教えてください。）",
+          "kaisetsu": "chugokugow-kaisetsu-12.html#chugokugow0347"
+        },
+        {
+          "n": 2755,
+          "front": "往往",
+          "ipa": "wǎngwǎng",
+          "back": "往々にして・よく。例：他往往很晚睡觉。（彼はよく遅く寝る。）",
+          "kaisetsu": "chugokugow-kaisetsu-12.html#chugokugow0348"
+        },
+        {
+          "n": 2756,
+          "front": "为",
+          "ipa": "wéi",
+          "back": "〜である・〜として。例：他被选为队长。（彼はキャプテンに選ばれた。）",
+          "kaisetsu": "chugokugow-kaisetsu-12.html#chugokugow0349"
+        },
+        {
+          "n": 2757,
+          "front": "卫生",
+          "ipa": "wèishēng",
+          "back": "衛生・清潔。例：请注意卫生。（衛生に注意してください。）",
+          "kaisetsu": "chugokugow-kaisetsu-12.html#chugokugow0350"
+        },
+        {
+          "n": 2758,
+          "front": "味",
+          "ipa": "wèi",
+          "back": "味。例：这道菜没味。（この料理は味がない。）",
+          "kaisetsu": "chugokugow-kaisetsu-12.html#chugokugow0351"
+        },
+        {
+          "n": 2759,
+          "front": "味道",
+          "ipa": "wèidào",
+          "back": "味・匂い。例：这家店的味道很好。（この店の味は良い。）",
+          "kaisetsu": "chugokugow-kaisetsu-12.html#chugokugow0352"
+        },
+        {
+          "n": 2760,
+          "front": "文件",
+          "ipa": "wénjiàn",
+          "back": "文書・ファイル。例：请保存文件。（ファイルを保存してください。）",
+          "kaisetsu": "chugokugow-kaisetsu-12.html#chugokugow0353"
+        },
+        {
+          "n": 2761,
+          "front": "无",
+          "ipa": "wú",
+          "back": "無い・〜なし。例：他无话可说。（彼は言うことがない。）",
+          "kaisetsu": "chugokugow-kaisetsu-12.html#chugokugow0354"
+        },
+        {
+          "n": 2762,
+          "front": "无法",
+          "ipa": "wúfǎ",
+          "back": "〜できない・方法がない。例：我无法回答这个问题。（この問題には答えられない。）",
+          "kaisetsu": "chugokugow-kaisetsu-12.html#chugokugow0355"
+        },
+        {
+          "n": 2763,
+          "front": "无论",
+          "ipa": "wúlùn",
+          "back": "〜にかかわらず。例：无论多忙，他都运动。（どんなに忙しくても彼は運動する。）",
+          "kaisetsu": "chugokugow-kaisetsu-12.html#chugokugow0356"
+        },
+        {
+          "n": 2764,
+          "front": "午餐",
+          "ipa": "wǔcān",
+          "back": "昼食。例：午餐时间到了。（昼食の時間になった。）",
+          "kaisetsu": "chugokugow-kaisetsu-12.html#chugokugow0357"
+        },
+        {
+          "n": 2765,
+          "front": "误会",
+          "ipa": "wùhuì",
+          "back": "誤解する・誤解。例：这是个误会。（これは誤解だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-12.html#chugokugow0358"
+        },
+        {
+          "n": 2766,
+          "front": "西部",
+          "ipa": "xībù",
+          "back": "西部。例：西部地区人很少。（西部地域は人が少ない。）",
+          "kaisetsu": "chugokugow-kaisetsu-12.html#chugokugow0359"
+        },
+        {
+          "n": 2767,
+          "front": "吸",
+          "ipa": "xī",
+          "back": "吸う。例：请深吸一口气。（深く息を吸ってください。）",
+          "kaisetsu": "chugokugow-kaisetsu-12.html#chugokugow0360"
+        },
+        {
+          "n": 2768,
+          "front": "吸引",
+          "ipa": "xīyǐn",
+          "back": "引きつける。例：音乐吸引了很多人。（音楽が多くの人を引きつけた。）",
+          "kaisetsu": "chugokugow-kaisetsu-13.html#chugokugow0361"
+        },
+        {
+          "n": 2769,
+          "front": "细",
+          "ipa": "xì",
+          "back": "細い・細かい。例：这根线很细。（この糸は細い。）",
+          "kaisetsu": "chugokugow-kaisetsu-13.html#chugokugow0362"
+        },
+        {
+          "n": 2770,
+          "front": "鲜",
+          "ipa": "xiān",
+          "back": "新鮮な。例：这条鱼很鲜。（この魚は新鮮だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-13.html#chugokugow0363"
+        },
+        {
+          "n": 2771,
+          "front": "鲜花",
+          "ipa": "xiānhuā",
+          "back": "生花。例：她买了一束鲜花。（彼女は花束を一つ買った。）",
+          "kaisetsu": "chugokugow-kaisetsu-13.html#chugokugow0364"
+        },
+        {
+          "n": 2772,
+          "front": "咸",
+          "ipa": "xián",
+          "back": "塩辛い。例：这道菜太咸了。（この料理は塩辛すぎる。）",
+          "kaisetsu": "chugokugow-kaisetsu-13.html#chugokugow0365"
+        },
+        {
+          "n": 2773,
+          "front": "现有",
+          "ipa": "xiànyǒu",
+          "back": "現有の・既存の。例：现有学生五百人。（現在の学生は500人だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-13.html#chugokugow0366"
+        },
+        {
+          "n": 2774,
+          "front": "线上",
+          "ipa": "xiànshàng",
+          "back": "オンライン。例：我们线上上课。（私たちはオンラインで授業を受ける。）",
+          "kaisetsu": "chugokugow-kaisetsu-13.html#chugokugow0367"
+        },
+        {
+          "n": 2775,
+          "front": "线下",
+          "ipa": "xiànxià",
+          "back": "オフライン・対面。例：线下活动在学校举行。（対面イベントは学校で行われる。）",
+          "kaisetsu": "chugokugow-kaisetsu-13.html#chugokugow0368"
+        },
+        {
+          "n": 2776,
+          "front": "羡慕",
+          "ipa": "xiànmù",
+          "back": "うらやましい。例：我很羡慕你。（あなたがうらやましい。）",
+          "kaisetsu": "chugokugow-kaisetsu-13.html#chugokugow0369"
+        },
+        {
+          "n": 2777,
+          "front": "相比",
+          "ipa": "xiāngbǐ",
+          "back": "比べると。例：相比去年，今年更热。（去年と比べると今年は暑い。）",
+          "kaisetsu": "chugokugow-kaisetsu-13.html#chugokugow0370"
+        },
+        {
+          "n": 2778,
+          "front": "香",
+          "ipa": "xiāng",
+          "back": "香ばしい・よい香り。例：饭菜很香。（料理が香ばしい。）",
+          "kaisetsu": "chugokugow-kaisetsu-13.html#chugokugow0371"
+        },
+        {
+          "n": 2779,
+          "front": "详细",
+          "ipa": "xiángxì",
+          "back": "詳しい。例：请详细说明。（詳しく説明してください。）",
+          "kaisetsu": "chugokugow-kaisetsu-13.html#chugokugow0372"
+        },
+        {
+          "n": 2780,
+          "front": "项",
+          "ipa": "xiàng",
+          "back": "項目（量詞）。例：这项工作很重要。（この仕事は重要だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-13.html#chugokugow0373"
+        },
+        {
+          "n": 2781,
+          "front": "小吃",
+          "ipa": "xiǎochī",
+          "back": "軽食・屋台料理。例：夜市有很多小吃。（夜市には軽食が多い。）",
+          "kaisetsu": "chugokugow-kaisetsu-13.html#chugokugow0374"
+        },
+        {
+          "n": 2782,
+          "front": "小伙子",
+          "ipa": "xiǎohuǒzi",
+          "back": "若い男性・青年。例：那个小伙子很热情。（あの青年は親切だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-13.html#chugokugow0375"
+        },
+        {
+          "n": 2783,
+          "front": "小组",
+          "ipa": "xiǎozǔ",
+          "back": "小グループ・班。例：我们小组有五个人。（私たちの班は5人だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-13.html#chugokugow0376"
+        },
+        {
+          "n": 2784,
+          "front": "笑话",
+          "ipa": "xiàohua",
+          "back": "冗談・笑い話。例：他讲了一个笑话。（彼は冗談を一つ話した。）",
+          "kaisetsu": "chugokugow-kaisetsu-13.html#chugokugow0377"
+        },
+        {
+          "n": 2785,
+          "front": "心",
+          "ipa": "xīn",
+          "back": "心。例：他心很好。（彼は心が優しい。）",
+          "kaisetsu": "chugokugow-kaisetsu-13.html#chugokugow0378"
+        },
+        {
+          "n": 2786,
+          "front": "心情",
+          "ipa": "xīnqíng",
+          "back": "気分・気持ち。例：今天心情很好。（今日は気分が良い。）",
+          "kaisetsu": "chugokugow-kaisetsu-13.html#chugokugow0379"
+        },
+        {
+          "n": 2787,
+          "front": "辛苦",
+          "ipa": "xīnkǔ",
+          "back": "苦労する・お疲れ様。例：你辛苦了。（お疲れ様でした。）",
+          "kaisetsu": "chugokugow-kaisetsu-13.html#chugokugow0380"
+        },
+        {
+          "n": 2788,
+          "front": "兴奋",
+          "ipa": "xīngfèn",
+          "back": "興奮した・わくわくする。例：孩子们很兴奋。（子どもたちは興奮している。）",
+          "kaisetsu": "chugokugow-kaisetsu-13.html#chugokugow0381"
+        },
+        {
+          "n": 2789,
+          "front": "性",
+          "ipa": "xìng",
+          "back": "性質・〜性。例：问题的性质不同。（問題の性質は異なる。）",
+          "kaisetsu": "chugokugow-kaisetsu-13.html#chugokugow0382"
+        },
+        {
+          "n": 2790,
+          "front": "性别",
+          "ipa": "xìngbié",
+          "back": "性別。例：请填写性别。（性別を記入してください。）",
+          "kaisetsu": "chugokugow-kaisetsu-13.html#chugokugow0383"
+        },
+        {
+          "n": 2791,
+          "front": "性格",
+          "ipa": "xìnggé",
+          "back": "性格。例：她的性格很开朗。（彼女の性格は明るい。）",
+          "kaisetsu": "chugokugow-kaisetsu-13.html#chugokugow0384"
+        },
+        {
+          "n": 2792,
+          "front": "兄弟",
+          "ipa": "xiōngdì",
+          "back": "兄弟。例：他们是兄弟。（彼らは兄弟だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-13.html#chugokugow0385"
+        },
+        {
+          "n": 2793,
+          "front": "修",
+          "ipa": "xiū",
+          "back": "修理する・直す。例：我想修手机。（携帯を修理したい。）",
+          "kaisetsu": "chugokugow-kaisetsu-13.html#chugokugow0386"
+        },
+        {
+          "n": 2794,
+          "front": "许多",
+          "ipa": "xǔduō",
+          "back": "多くの。例：许多人参加了活动。（多くの人が活動に参加した。）",
+          "kaisetsu": "chugokugow-kaisetsu-13.html#chugokugow0387"
+        },
+        {
+          "n": 2795,
+          "front": "学院",
+          "ipa": "xuéyuàn",
+          "back": "学院・学部。例：他是文学院的学生。（彼は文学部の学生だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-13.html#chugokugow0388"
+        },
+        {
+          "n": 2796,
+          "front": "压",
+          "ipa": "yā",
+          "back": "押す・圧する。例：压力很大。（ストレスが大きい。）",
+          "kaisetsu": "chugokugow-kaisetsu-13.html#chugokugow0389"
+        },
+        {
+          "n": 2797,
+          "front": "牙膏",
+          "ipa": "yágāo",
+          "back": "歯磨き粉。例：牙膏用完了。（歯磨き粉がなくなった。）",
+          "kaisetsu": "chugokugow-kaisetsu-13.html#chugokugow0390"
+        },
+        {
+          "n": 2798,
+          "front": "亚洲",
+          "ipa": "Yàzhōu",
+          "back": "アジア。例：亚洲有很多国家。（アジアには多くの国がある。）",
+          "kaisetsu": "chugokugow-kaisetsu-14.html#chugokugow0391"
+        },
+        {
+          "n": 2799,
+          "front": "烟",
+          "ipa": "yān",
+          "back": "煙・たばこ。例：这里不能抽烟。（ここでは喫煙できない。）",
+          "kaisetsu": "chugokugow-kaisetsu-14.html#chugokugow0392"
+        },
+        {
+          "n": 2800,
+          "front": "严格",
+          "ipa": "yángé",
+          "back": "厳格な。例：老师要求很严格。（先生の要求は厳しい。）",
+          "kaisetsu": "chugokugow-kaisetsu-14.html#chugokugow0393"
+        },
+        {
+          "n": 2801,
+          "front": "眼前",
+          "ipa": "yǎnqián",
+          "back": "目の前。例：学校就在眼前。（学校はすぐ目の前だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-14.html#chugokugow0394"
+        },
+        {
+          "n": 2802,
+          "front": "演",
+          "ipa": "yǎn",
+          "back": "演じる・上演する。例：他演了一个角色。（彼は一つの役を演じた。）",
+          "kaisetsu": "chugokugow-kaisetsu-14.html#chugokugow0395"
+        },
+        {
+          "n": 2803,
+          "front": "演唱",
+          "ipa": "yǎnchàng",
+          "back": "歌唱する・歌う（舞台で）。例：她演唱了一首歌。（彼女は歌を一曲歌った。）",
+          "kaisetsu": "chugokugow-kaisetsu-14.html#chugokugow0396"
+        },
+        {
+          "n": 2804,
+          "front": "演出",
+          "ipa": "yǎnchū",
+          "back": "公演・演出。例：今晚有演出。（今夜公演がある。）",
+          "kaisetsu": "chugokugow-kaisetsu-14.html#chugokugow0397"
+        },
+        {
+          "n": 2805,
+          "front": "阳光",
+          "ipa": "yángguāng",
+          "back": "日光・陽光。例：阳光很温暖。（日差しが暖かい。）",
+          "kaisetsu": "chugokugow-kaisetsu-14.html#chugokugow0398"
+        },
+        {
+          "n": 2806,
+          "front": "养成",
+          "ipa": "yǎngchéng",
+          "back": "身につける・養う。例：要养成好习惯。（良い習慣を身につけなければならない。）",
+          "kaisetsu": "chugokugow-kaisetsu-14.html#chugokugow0399"
+        },
+        {
+          "n": 2807,
+          "front": "样子",
+          "ipa": "yàngzi",
+          "back": "様子・姿。例：他的样子看起来很累。（彼は疲れている様子だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-14.html#chugokugow0400"
+        },
+        {
+          "n": 2808,
+          "front": "要是",
+          "ipa": "yàoshi",
+          "back": "もし〜なら。例：要是下雨，就不去了。（もし雨なら行かない。）",
+          "kaisetsu": "chugokugow-kaisetsu-14.html#chugokugow0401"
+        },
+        {
+          "n": 2809,
+          "front": "夜",
+          "ipa": "yè",
+          "back": "夜。例：夜里很安静。（夜は静かだ。）",
+          "kaisetsu": "chugokugow-kaisetsu-14.html#chugokugow0402"
+        },
+        {
+          "n": 2810,
+          "front": "一切",
+          "ipa": "yíqiè",
+          "back": "一切・すべて。例：一切都很顺利。（すべて順調だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-14.html#chugokugow0403"
+        },
+        {
+          "n": 2811,
+          "front": "一生",
+          "ipa": "yìshēng",
+          "back": "一生。例：他一生都在教书。（彼は一生教え続けた。）",
+          "kaisetsu": "chugokugow-kaisetsu-14.html#chugokugow0404"
+        },
+        {
+          "n": 2812,
+          "front": "已",
+          "ipa": "yǐ",
+          "back": "すでに。例：他已到达。（彼はすでに到着した。）",
+          "kaisetsu": "chugokugow-kaisetsu-14.html#chugokugow0405"
+        },
+        {
+          "n": 2813,
+          "front": "以内",
+          "ipa": "yǐnèi",
+          "back": "以内。例：请在一周以内完成。（1週間以内に完成してください。）",
+          "kaisetsu": "chugokugow-kaisetsu-14.html#chugokugow0406"
+        },
+        {
+          "n": 2814,
+          "front": "印象",
+          "ipa": "yìnxiàng",
+          "back": "印象。例：我对他印象很好。（彼への印象は良い。）",
+          "kaisetsu": "chugokugow-kaisetsu-14.html#chugokugow0407"
+        },
+        {
+          "n": 2815,
+          "front": "赢得",
+          "ipa": "yíngdé",
+          "back": "勝ち取る。例：他赢得了比赛。（彼は試合に勝った。）",
+          "kaisetsu": "chugokugow-kaisetsu-14.html#chugokugow0408"
+        },
+        {
+          "n": 2816,
+          "front": "应聘",
+          "ipa": "yìngpìn",
+          "back": "求職に応募する。例：他应聘了这份工作。（彼はこの仕事に応募した。）",
+          "kaisetsu": "chugokugow-kaisetsu-14.html#chugokugow0409"
+        },
+        {
+          "n": 2817,
+          "front": "永远",
+          "ipa": "yǒngyuǎn",
+          "back": "永遠に・いつまでも。例：我永远记得你。（あなたをいつまでも覚えている。）",
+          "kaisetsu": "chugokugow-kaisetsu-14.html#chugokugow0410"
+        },
+        {
+          "n": 2818,
+          "front": "用来",
+          "ipa": "yònglái",
+          "back": "〜に使う。例：这个工具用来切菜。（この道具は野菜を切るのに使う。）",
+          "kaisetsu": "chugokugow-kaisetsu-14.html#chugokugow0411"
+        },
+        {
+          "n": 2819,
+          "front": "用于",
+          "ipa": "yòngyú",
+          "back": "〜に用いる。例：这笔钱用于教育。（このお金は教育に用いられる。）",
+          "kaisetsu": "chugokugow-kaisetsu-14.html#chugokugow0412"
+        },
+        {
+          "n": 2820,
+          "front": "优点",
+          "ipa": "yōudiǎn",
+          "back": "長所・利点。例：他有很多优点。（彼には長所が多い。）",
+          "kaisetsu": "chugokugow-kaisetsu-14.html#chugokugow0413"
+        },
+        {
+          "n": 2821,
+          "front": "优秀",
+          "ipa": "yōuxiù",
+          "back": "優秀な。例：她是优秀学生。（彼女は優秀な学生だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-14.html#chugokugow0414"
+        },
+        {
+          "n": 2822,
+          "front": "幽默",
+          "ipa": "yōumò",
+          "back": "ユーモアのある。例：他很幽默。（彼はユーモアがある。）",
+          "kaisetsu": "chugokugow-kaisetsu-14.html#chugokugow0415"
+        },
+        {
+          "n": 2823,
+          "front": "由",
+          "ipa": "yóu",
+          "back": "〜によって・〜から。例：这件事由他负责。（この件は彼が担当する。）",
+          "kaisetsu": "chugokugow-kaisetsu-14.html#chugokugow0416"
+        },
+        {
+          "n": 2824,
+          "front": "油",
+          "ipa": "yóu",
+          "back": "油。例：做菜要少放油。（料理には油を控えめに。）",
+          "kaisetsu": "chugokugow-kaisetsu-14.html#chugokugow0417"
+        },
+        {
+          "n": 2825,
+          "front": "游玩",
+          "ipa": "yóuwán",
+          "back": "遊覧する・遊ぶ。例：我们在公园游玩。（私たちは公園で遊んだ。）",
+          "kaisetsu": "chugokugow-kaisetsu-14.html#chugokugow0418"
+        },
+        {
+          "n": 2826,
+          "front": "友情",
+          "ipa": "yǒuqíng",
+          "back": "友情。例：友情很珍贵。（友情は貴い。）",
+          "kaisetsu": "chugokugow-kaisetsu-14.html#chugokugow0419"
+        },
+        {
+          "n": 2827,
+          "front": "有趣",
+          "ipa": "yǒuqù",
+          "back": "面白い・興味深い。例：这本书很有趣。（この本は面白い。）",
+          "kaisetsu": "chugokugow-kaisetsu-14.html#chugokugow0420"
+        },
+        {
+          "n": 2828,
+          "front": "有效",
+          "ipa": "yǒuxiào",
+          "back": "有効な・効く。例：这种药很有效。（この薬はよく効く。）",
+          "kaisetsu": "chugokugow-kaisetsu-15.html#chugokugow0421"
+        },
+        {
+          "n": 2829,
+          "front": "有着",
+          "ipa": "yǒuzhe",
+          "back": "〜を持っている・〜がある。例：这里有着悠久的历史。（ここには長い歴史がある。）",
+          "kaisetsu": "chugokugow-kaisetsu-15.html#chugokugow0422"
+        },
+        {
+          "n": 2830,
+          "front": "于是",
+          "ipa": "yúshì",
+          "back": "そこで・そのため。例：下雨了，于是我们回家了。（雨が降ったので家に帰った。）",
+          "kaisetsu": "chugokugow-kaisetsu-15.html#chugokugow0423"
+        },
+        {
+          "n": 2831,
+          "front": "愉快",
+          "ipa": "yúkuài",
+          "back": "愉快な・楽しい。例：祝你旅行愉快。（楽しい旅行を。）",
+          "kaisetsu": "chugokugow-kaisetsu-15.html#chugokugow0424"
+        },
+        {
+          "n": 2832,
+          "front": "与",
+          "ipa": "yǔ",
+          "back": "と・および。例：我与他是朋友。（私と彼は友人だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-15.html#chugokugow0425"
+        },
+        {
+          "n": 2833,
+          "front": "原谅",
+          "ipa": "yuánliàng",
+          "back": "許す。例：请原谅我。（私を許してください。）",
+          "kaisetsu": "chugokugow-kaisetsu-15.html#chugokugow0426"
+        },
+        {
+          "n": 2834,
+          "front": "远离",
+          "ipa": "yuǎnlí",
+          "back": "遠ざかる・離れる。例：要远离危险。（危険から離れなければならない。）",
+          "kaisetsu": "chugokugow-kaisetsu-15.html#chugokugow0427"
+        },
+        {
+          "n": 2835,
+          "front": "院长",
+          "ipa": "yuànzhǎng",
+          "back": "院長・学部長。例：院长在会上说话了。（院長が会議で話した。）",
+          "kaisetsu": "chugokugow-kaisetsu-15.html#chugokugow0428"
+        },
+        {
+          "n": 2836,
+          "front": "院子",
+          "ipa": "yuànzi",
+          "back": "庭・中庭。例：院子里种了花。（庭に花が植えられている。）",
+          "kaisetsu": "chugokugow-kaisetsu-15.html#chugokugow0429"
+        },
+        {
+          "n": 2837,
+          "front": "约",
+          "ipa": "yuē",
+          "back": "約束する・予約する。例：我们约好明天见。（明日会う約束をした。）",
+          "kaisetsu": "chugokugow-kaisetsu-15.html#chugokugow0430"
+        },
+        {
+          "n": 2838,
+          "front": "约会",
+          "ipa": "yuēhuì",
+          "back": "約束・デート。例：他今天有约会。（彼は今日約束がある。）",
+          "kaisetsu": "chugokugow-kaisetsu-15.html#chugokugow0431"
+        },
+        {
+          "n": 2839,
+          "front": "月饼",
+          "ipa": "yuèbing",
+          "back": "月餅。例：中秋节吃月饼。（中秋節に月餅を食べる。）",
+          "kaisetsu": "chugokugow-kaisetsu-15.html#chugokugow0432"
+        },
+        {
+          "n": 2840,
+          "front": "杂志",
+          "ipa": "zázhì",
+          "back": "雑誌。例：她买了一本杂志。（彼女は雑誌を一冊買った。）",
+          "kaisetsu": "chugokugow-kaisetsu-15.html#chugokugow0433"
+        },
+        {
+          "n": 2841,
+          "front": "再次",
+          "ipa": "zàicì",
+          "back": "再び・もう一度。例：请再次确认。（もう一度確認してください。）",
+          "kaisetsu": "chugokugow-kaisetsu-15.html#chugokugow0434"
+        },
+        {
+          "n": 2842,
+          "front": "再说",
+          "ipa": "zàishuō",
+          "back": "また後で言う・その上。例：先吃饭，再说别的。（まず食事して、他は後で。）",
+          "kaisetsu": "chugokugow-kaisetsu-15.html#chugokugow0435"
+        },
+        {
+          "n": 2843,
+          "front": "暂时",
+          "ipa": "zànshí",
+          "back": "一時的に・当面。例：他暂时住在这里。（彼は当面ここに住む。）",
+          "kaisetsu": "chugokugow-kaisetsu-15.html#chugokugow0436"
+        },
+        {
+          "n": 2844,
+          "front": "暂停",
+          "ipa": "zàntíng",
+          "back": "一時停止する。例：比赛暂停了。（試合は一時停止した。）",
+          "kaisetsu": "chugokugow-kaisetsu-15.html#chugokugow0437"
+        },
+        {
+          "n": 2845,
+          "front": "早餐",
+          "ipa": "zǎocān",
+          "back": "朝食。例：早餐要吃好。（朝食はしっかり食べるべきだ。）",
+          "kaisetsu": "chugokugow-kaisetsu-15.html#chugokugow0438"
+        },
+        {
+          "n": 2846,
+          "front": "早晨",
+          "ipa": "zǎochen",
+          "back": "朝・早朝。例：早晨空气很好。（朝の空気は良い。）",
+          "kaisetsu": "chugokugow-kaisetsu-15.html#chugokugow0439"
+        },
+        {
+          "n": 2847,
+          "front": "着火",
+          "ipa": "zháohuǒ",
+          "back": "火がつく・出火する。例：厨房着火了。（台所で出火した。）",
+          "kaisetsu": "chugokugow-kaisetsu-15.html#chugokugow0440"
+        },
+        {
+          "n": 2848,
+          "front": "者",
+          "ipa": "zhě",
+          "back": "〜者・〜する人。例：作者是年轻人。（著者は若い人だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-15.html#chugokugow0441"
+        },
+        {
+          "n": 2849,
+          "front": "真正",
+          "ipa": "zhēnzhèng",
+          "back": "本当の・真の。例：他是真正的朋友。（彼は本当の友人だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-15.html#chugokugow0442"
+        },
+        {
+          "n": 2850,
+          "front": "整",
+          "ipa": "zhěng",
+          "back": "まるごと・ちょうど。例：他等了整整一天。（彼は丸一日待った。）",
+          "kaisetsu": "chugokugow-kaisetsu-15.html#chugokugow0443"
+        },
+        {
+          "n": 2851,
+          "front": "整个",
+          "ipa": "zhěnggè",
+          "back": "全体・まるごと。例：整个学校都知道了。（学校全体が知った。）",
+          "kaisetsu": "chugokugow-kaisetsu-15.html#chugokugow0444"
+        },
+        {
+          "n": 2852,
+          "front": "正好",
+          "ipa": "zhènghǎo",
+          "back": "ちょうどよい・ちょうど。例：时间正好。（時間がちょうどよい。）",
+          "kaisetsu": "chugokugow-kaisetsu-15.html#chugokugow0445"
+        },
+        {
+          "n": 2853,
+          "front": "正确",
+          "ipa": "zhèngquè",
+          "back": "正しい。例：答案是正确的。（答えは正しい。）",
+          "kaisetsu": "chugokugow-kaisetsu-15.html#chugokugow0446"
+        },
+        {
+          "n": 2854,
+          "front": "证",
+          "ipa": "zhèng",
+          "back": "証明書・証。例：请出示学生证。（学生証を提示してください。）",
+          "kaisetsu": "chugokugow-kaisetsu-15.html#chugokugow0447"
+        },
+        {
+          "n": 2855,
+          "front": "证件",
+          "ipa": "zhèngjiàn",
+          "back": "身分証明書・書類。例：请带好证件。（証明書を忘れずに持ってください。）",
+          "kaisetsu": "chugokugow-kaisetsu-15.html#chugokugow0448"
+        },
+        {
+          "n": 2856,
+          "front": "之",
+          "ipa": "zhī",
+          "back": "〜の（書き言葉）。例：城市之美让人难忘。（都市の美しさは忘れられない。）",
+          "kaisetsu": "chugokugow-kaisetsu-15.html#chugokugow0449"
+        },
+        {
+          "n": 2857,
+          "front": "之间",
+          "ipa": "zhījiān",
+          "back": "〜の間。例：学校和家之间有公园。（学校と家の間に公園がある。）",
+          "kaisetsu": "chugokugow-kaisetsu-15.html#chugokugow0450"
+        },
+        {
+          "n": 2858,
+          "front": "之中",
+          "ipa": "zhīzhōng",
+          "back": "〜の中。例：他在人群之中。（彼は人混みの中にいる。）",
+          "kaisetsu": "chugokugow-kaisetsu-16.html#chugokugow0451"
+        },
+        {
+          "n": 2859,
+          "front": "支付",
+          "ipa": "zhīfù",
+          "back": "支払う。例：可以用手机支付。（携帯で支払える。）",
+          "kaisetsu": "chugokugow-kaisetsu-16.html#chugokugow0452"
+        },
+        {
+          "n": 2860,
+          "front": "知识",
+          "ipa": "zhīshi",
+          "back": "知識。例：读书增加知识。（読書は知識を増やす。）",
+          "kaisetsu": "chugokugow-kaisetsu-16.html#chugokugow0453"
+        },
+        {
+          "n": 2861,
+          "front": "值",
+          "ipa": "zhí",
+          "back": "値する・価値がある。例：这本书值得一读。（この本は読む価値がある。）",
+          "kaisetsu": "chugokugow-kaisetsu-16.html#chugokugow0454"
+        },
+        {
+          "n": 2862,
+          "front": "只好",
+          "ipa": "zhǐhǎo",
+          "back": "〜するしかない。例：下雨了，只好回家。（雨なので帰るしかない。）",
+          "kaisetsu": "chugokugow-kaisetsu-16.html#chugokugow0455"
+        },
+        {
+          "n": 2863,
+          "front": "纸巾",
+          "ipa": "zhǐjīn",
+          "back": "ティッシュ。例：请给我一张纸巾。（ティッシュを一枚ください。）",
+          "kaisetsu": "chugokugow-kaisetsu-16.html#chugokugow0456"
+        },
+        {
+          "n": 2864,
+          "front": "指",
+          "ipa": "zhǐ",
+          "back": "指；指す。例：他用手指着地图。（彼は指で地図を指している。）",
+          "kaisetsu": "chugokugow-kaisetsu-16.html#chugokugow0457"
+        },
+        {
+          "n": 2865,
+          "front": "中餐",
+          "ipa": "zhōngcān",
+          "back": "中華料理・昼食。例：我想吃中餐。（中華料理が食べたい。）",
+          "kaisetsu": "chugokugow-kaisetsu-16.html#chugokugow0458"
+        },
+        {
+          "n": 2866,
+          "front": "中年",
+          "ipa": "zhōngnián",
+          "back": "中年。例：中年人要注意健康。（中年は健康に注意すべきだ。）",
+          "kaisetsu": "chugokugow-kaisetsu-16.html#chugokugow0459"
+        },
+        {
+          "n": 2867,
+          "front": "种",
+          "ipa": "zhòng",
+          "back": "植える。例：农民在地里种菜。（農民は畑に野菜を植える。）",
+          "kaisetsu": "chugokugow-kaisetsu-16.html#chugokugow0460"
+        },
+        {
+          "n": 2868,
+          "front": "重",
+          "ipa": "zhòng",
+          "back": "重い。例：这个箱子很重。（この箱は重い。）",
+          "kaisetsu": "chugokugow-kaisetsu-16.html#chugokugow0461"
+        },
+        {
+          "n": 2869,
+          "front": "重点",
+          "ipa": "zhòngdiǎn",
+          "back": "重点・要点。例：这是考试的重点。（これは試験の重点だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-16.html#chugokugow0462"
+        },
+        {
+          "n": 2870,
+          "front": "周围",
+          "ipa": "zhōuwéi",
+          "back": "周囲・周り。例：学校周围有很多商店。（学校の周りには店が多い。）",
+          "kaisetsu": "chugokugow-kaisetsu-16.html#chugokugow0463"
+        },
+        {
+          "n": 2871,
+          "front": "主意",
+          "ipa": "zhǔyi",
+          "back": "考え・アイデア。例：这是个好主意。（これは良い考えだ。）",
+          "kaisetsu": "chugokugow-kaisetsu-16.html#chugokugow0464"
+        },
+        {
+          "n": 2872,
+          "front": "祝",
+          "ipa": "zhù",
+          "back": "祈る・祝う。例：祝你生日快乐。（誕生日おめでとう。）",
+          "kaisetsu": "chugokugow-kaisetsu-16.html#chugokugow0465"
+        },
+        {
+          "n": 2873,
+          "front": "祝贺",
+          "ipa": "zhùhè",
+          "back": "祝賀する・お祝いする。例：祝贺你考上了大学。（大学合格おめでとう。）",
+          "kaisetsu": "chugokugow-kaisetsu-16.html#chugokugow0466"
+        },
+        {
+          "n": 2874,
+          "front": "专门",
+          "ipa": "zhuānmén",
+          "back": "専門に・わざわざ。例：他专门来帮我。（彼はわざわざ手伝いに来た。）",
+          "kaisetsu": "chugokugow-kaisetsu-16.html#chugokugow0467"
+        },
+        {
+          "n": 2875,
+          "front": "转",
+          "ipa": "zhuǎn",
+          "back": "曲がる・回す・乗り換える。例：在路口左转。（交差点で左に曲がって。）",
+          "kaisetsu": "chugokugow-kaisetsu-16.html#chugokugow0468"
+        },
+        {
+          "n": 2876,
+          "front": "转发",
+          "ipa": "zhuǎnfā",
+          "back": "転送・シェアする。例：请转发这条消息。（この情報を転送してください。）",
+          "kaisetsu": "chugokugow-kaisetsu-16.html#chugokugow0469"
+        },
+        {
+          "n": 2877,
+          "front": "转机",
+          "ipa": "zhuǎnjī",
+          "back": "乗り継ぎ；転機。例：我们在上海转机。（上海で乗り継ぎます。）",
+          "kaisetsu": "chugokugow-kaisetsu-16.html#chugokugow0470"
+        },
+        {
+          "n": 2878,
+          "front": "赚",
+          "ipa": "zhuàn",
+          "back": "稼ぐ・もうける。例：他赚了很多钱。（彼はたくさん稼いだ。）",
+          "kaisetsu": "chugokugow-kaisetsu-16.html#chugokugow0471"
+        },
+        {
+          "n": 2879,
+          "front": "装",
+          "ipa": "zhuāng",
+          "back": "入れる・詰める；装う。例：把书装进包里。（本をかばんに入れて。）",
+          "kaisetsu": "chugokugow-kaisetsu-16.html#chugokugow0472"
+        },
+        {
+          "n": 2880,
+          "front": "准",
+          "ipa": "zhǔn",
+          "back": "正確な；許す。例：这个表不准。（この時計は正確でない。）",
+          "kaisetsu": "chugokugow-kaisetsu-16.html#chugokugow0473"
+        },
+        {
+          "n": 2881,
+          "front": "准时",
+          "ipa": "zhǔnshí",
+          "back": "時間どおりに。例：请准时到达。（時間どおりに到着してください。）",
+          "kaisetsu": "chugokugow-kaisetsu-16.html#chugokugow0474"
+        },
+        {
+          "n": 2882,
+          "front": "仔细",
+          "ipa": "zǐxì",
+          "back": "注意深い・丁寧な。例：请仔细检查。（注意深く確認してください。）",
+          "kaisetsu": "chugokugow-kaisetsu-16.html#chugokugow0475"
+        },
+        {
+          "n": 2883,
+          "front": "自",
+          "ipa": "zì",
+          "back": "〜から・自ら。例：他来自北京。（彼は北京出身だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-16.html#chugokugow0476"
+        },
+        {
+          "n": 2884,
+          "front": "自习",
+          "ipa": "zìxí",
+          "back": "自習。例：晚上我们上自习。（夜私たちは自習する。）",
+          "kaisetsu": "chugokugow-kaisetsu-16.html#chugokugow0477"
+        },
+        {
+          "n": 2885,
+          "front": "自学",
+          "ipa": "zìxué",
+          "back": "独学する。例：他自学汉语。（彼は中国語を独学している。）",
+          "kaisetsu": "chugokugow-kaisetsu-16.html#chugokugow0478"
+        },
+        {
+          "n": 2886,
+          "front": "组",
+          "ipa": "zǔ",
+          "back": "組・グループ。例：我们一组有四个人。（私たちの組は4人だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-16.html#chugokugow0479"
+        },
+        {
+          "n": 2887,
+          "front": "尊重",
+          "ipa": "zūnzhòng",
+          "back": "尊重する。例：要尊重别人。（他人を尊重しなければならない。）",
+          "kaisetsu": "chugokugow-kaisetsu-16.html#chugokugow0480"
+        },
+        {
+          "n": 2888,
+          "front": "左右",
+          "ipa": "zuǒyòu",
+          "back": "前後・くらい；左右。例：他三十岁左右。（彼は30歳くらいだ。）",
+          "kaisetsu": "chugokugow-kaisetsu-17.html#chugokugow0481"
+        },
+        {
+          "n": 2889,
+          "front": "作品",
+          "ipa": "zuòpǐn",
+          "back": "作品。例：这是他的新作品。（これは彼の新作だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-17.html#chugokugow0482"
+        },
+        {
+          "n": 2890,
+          "front": "作文",
+          "ipa": "zuòwén",
+          "back": "作文。例：请写一篇作文。（作文を一篇書いてください。）",
+          "kaisetsu": "chugokugow-kaisetsu-17.html#chugokugow0483"
+        },
+        {
+          "n": 2891,
+          "front": "座",
+          "ipa": "zuò",
+          "back": "座（建物の量詞）。例：这里有一座桥。（ここに橋が一本ある。）",
+          "kaisetsu": "chugokugow-kaisetsu-17.html#chugokugow0484"
+        },
+        {
+          "n": 2892,
+          "front": "座位",
+          "ipa": "zuòwèi",
+          "back": "座席。例：请找自己的座位。（自分の座席を探してください。）",
+          "kaisetsu": "chugokugow-kaisetsu-17.html#chugokugow0485"
+        },
+        {
+          "n": 2893,
+          "front": "做法",
+          "ipa": "zuòfǎ",
+          "back": "作り方・やり方。例：这道菜的做法很简单。（この料理の作り方は簡単だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-17.html#chugokugow0486"
+        },
+        {
+          "n": 2894,
+          "front": "步",
+          "ipa": "bù",
+          "back": "歩・一歩。例：请向前走一步。（一歩前に進んでください。）",
+          "kaisetsu": "chugokugow-kaisetsu-17.html#chugokugow0487"
+        },
+        {
+          "n": 2895,
+          "front": "部",
+          "ipa": "bù",
+          "back": "部・部門；部（量詞）。例：他看了一部电影。（彼は映画を一本見た。）",
+          "kaisetsu": "chugokugow-kaisetsu-17.html#chugokugow0488"
+        },
+        {
+          "n": 2896,
+          "front": "厂",
+          "ipa": "chǎng",
+          "back": "工場。例：这家厂生产汽车。（この工場は自動車を生産する。）",
+          "kaisetsu": "chugokugow-kaisetsu-17.html#chugokugow0489"
+        },
+        {
+          "n": 2897,
+          "front": "场",
+          "ipa": "chǎng",
+          "back": "場・会場；場面（量詞）。例：他看了一场比赛。（彼は試合を一つ見た。）",
+          "kaisetsu": "chugokugow-kaisetsu-17.html#chugokugow0490"
+        },
+        {
+          "n": 2898,
+          "front": "车速",
+          "ipa": "chēsù",
+          "back": "車速・速度。例：请注意车速。（速度に注意してください。）",
+          "kaisetsu": "chugokugow-kaisetsu-17.html#chugokugow0491"
+        },
+        {
+          "n": 2899,
+          "front": "城",
+          "ipa": "chéng",
+          "back": "都市・城。例：这座城很古老。（この都市は古い。）",
+          "kaisetsu": "chugokugow-kaisetsu-17.html#chugokugow0492"
+        },
+        {
+          "n": 2900,
+          "front": "窗",
+          "ipa": "chuāng",
+          "back": "窓。例：请打开窗。（窓を開けてください。）",
+          "kaisetsu": "chugokugow-kaisetsu-17.html#chugokugow0493"
+        },
+        {
+          "n": 2901,
+          "front": "道",
+          "ipa": "dào",
+          "back": "道；〜本（量詞）。例：请回答这道题。（この問題に答えてください。）",
+          "kaisetsu": "chugokugow-kaisetsu-17.html#chugokugow0494"
+        },
+        {
+          "n": 2902,
+          "front": "等",
+          "ipa": "děng",
+          "back": "待つ；など。例：请等一下。（少し待ってください。）",
+          "kaisetsu": "chugokugow-kaisetsu-17.html#chugokugow0495"
+        },
+        {
+          "n": 2903,
+          "front": "底",
+          "ipa": "dǐ",
+          "back": "底・下部。例：杯子底下有水。（コップの下に水がある。）",
+          "kaisetsu": "chugokugow-kaisetsu-17.html#chugokugow0496"
+        },
+        {
+          "n": 2904,
+          "front": "定",
+          "ipa": "dìng",
+          "back": "決める・定める。例：我们定好时间了。（私たちは時間を決めた。）",
+          "kaisetsu": "chugokugow-kaisetsu-17.html#chugokugow0497"
+        },
+        {
+          "n": 2905,
+          "front": "短信",
+          "ipa": "duǎnxìn",
+          "back": "SMS・ショートメッセージ。例：他发了一条短信。（彼はSMSを一通送った。）",
+          "kaisetsu": "chugokugow-kaisetsu-17.html#chugokugow0498"
+        },
+        {
+          "n": 2906,
+          "front": "幅",
+          "ipa": "fú",
+          "back": "幅；枚（絵の量詞）。例：墙上有一幅画。（壁に絵が一枚ある。）",
+          "kaisetsu": "chugokugow-kaisetsu-17.html#chugokugow0499"
+        },
+        {
+          "n": 2907,
+          "front": "父女",
+          "ipa": "fùnǚ",
+          "back": "父娘。例：父女俩一起散步。（父娘二人で散歩する。）",
+          "kaisetsu": "chugokugow-kaisetsu-17.html#chugokugow0500"
+        },
+        {
+          "n": 2908,
+          "front": "父子",
+          "ipa": "fùzǐ",
+          "back": "父子。例：父子俩感情很好。（父子二人は仲が良い。）",
+          "kaisetsu": "chugokugow-kaisetsu-17.html#chugokugow0501"
+        },
+        {
+          "n": 2909,
+          "front": "高价",
+          "ipa": "gāojià",
+          "back": "高価格。例：这件商品是高价。（この商品は高価格だ。）",
+          "kaisetsu": "chugokugow-kaisetsu-17.html#chugokugow0502"
         }
       ]
     },
@@ -231114,6 +244519,2673 @@ window.JUKEN_WORDBOOK_DATA = {
           "ipa": "hada（ハダ）",
           "back": "する。例：아침마다 운동을 해요.（毎朝運動する。）",
           "kaisetsu": "kankokugoz-kaisetsu-11.html#kankokugoz0309"
+        },
+        {
+          "n": 2369,
+          "front": "가져가다",
+          "ipa": "gajyeogada（カジョガダ）",
+          "back": "持って行く。例：내일 회의에 이 자료를 가져가세요.（明日の会議にこの資料を持って行ってください。）",
+          "kaisetsu": "kankokugow-kaisetsu-01.html#kankokugow0001"
+        },
+        {
+          "n": 2370,
+          "front": "가져오다",
+          "ipa": "gajyeooda（カジョオダ）",
+          "back": "持って来る。例：책상 위에 있는 가방을 가져와 줄래요?（机の上にあるかばんを持って来てくれますか。）",
+          "kaisetsu": "kankokugow-kaisetsu-01.html#kankokugow0002"
+        },
+        {
+          "n": 2371,
+          "front": "갈아입다",
+          "ipa": "garaipda（カライッタ）",
+          "back": "着替える。例：운동이 끝나면 깨끗한 옷으로 갈아입어요.（運動が終わったら清潔な服に着替えます。）",
+          "kaisetsu": "kankokugow-kaisetsu-01.html#kankokugow0003"
+        },
+        {
+          "n": 2372,
+          "front": "감다",
+          "ipa": "gamda（カムダ）",
+          "back": "閉じる；洗う（髪）。例：잠깐 눈을 감고 쉬어 보세요.（少し目を閉じて休んでみてください。）",
+          "kaisetsu": "kankokugow-kaisetsu-01.html#kankokugow0004"
+        },
+        {
+          "n": 2373,
+          "front": "갖다",
+          "ipa": "gatda（カッタ）",
+          "back": "持つ、所有する。例：저는 운전면허를 갖고 있어요.（私は運転免許を持っています。）",
+          "kaisetsu": "kankokugow-kaisetsu-01.html#kankokugow0005"
+        },
+        {
+          "n": 2374,
+          "front": "갚다",
+          "ipa": "gapda（カプタ）",
+          "back": "返す（借りたもの・恩）。例：월급을 받으면 빌린 돈을 갚을게요.（給料をもらったら借りたお金を返します。）",
+          "kaisetsu": "kankokugow-kaisetsu-01.html#kankokugow0006"
+        },
+        {
+          "n": 2375,
+          "front": "건너가다",
+          "ipa": "geonneogada（コンノガダ）",
+          "back": "渡って行く。例：다리를 건너가면 작은 공원이 나와요.（橋を渡って行くと小さな公園があります。）",
+          "kaisetsu": "kankokugow-kaisetsu-01.html#kankokugow0007"
+        },
+        {
+          "n": 2376,
+          "front": "건너다",
+          "ipa": "geonneoda（コンノダ）",
+          "back": "渡る。例：횡단보도에서는 신호를 보고 건너세요.（横断歩道では信号を見て渡ってください。）",
+          "kaisetsu": "kankokugow-kaisetsu-01.html#kankokugow0008"
+        },
+        {
+          "n": 2377,
+          "front": "걸어가다",
+          "ipa": "georeogada（コロガダ）",
+          "back": "歩いて行く。例：역까지는 십 분쯤 걸어가면 돼요.（駅までは10分ほど歩いて行けばいいです。）",
+          "kaisetsu": "kankokugow-kaisetsu-01.html#kankokugow0009"
+        },
+        {
+          "n": 2378,
+          "front": "걸어오다",
+          "ipa": "georeooda（コロオダ）",
+          "back": "歩いて来る。例：친구가 우리 집까지 걸어왔어요.（友達がうちまで歩いて来ました。）",
+          "kaisetsu": "kankokugow-kaisetsu-01.html#kankokugow0010"
+        },
+        {
+          "n": 2379,
+          "front": "고치다",
+          "ipa": "gochida（コチダ）",
+          "back": "直す、修理する；改める。例：자전거 바퀴를 고치는 데 한 시간 걸렸어요.（自転車の車輪を直すのに1時間かかりました。）",
+          "kaisetsu": "kankokugow-kaisetsu-01.html#kankokugow0011"
+        },
+        {
+          "n": 2380,
+          "front": "굽다",
+          "ipa": "gupda（クプタ）",
+          "back": "焼く。例：저녁에는 생선을 구워 먹을 거예요.（夕食には魚を焼いて食べるつもりです。）",
+          "kaisetsu": "kankokugow-kaisetsu-01.html#kankokugow0012"
+        },
+        {
+          "n": 2381,
+          "front": "귀여워하다",
+          "ipa": "gwiyeowohada（クィヨウォハダ）",
+          "back": "かわいがる。例：동생은 길고양이를 무척 귀여워해요.（弟は野良猫をとてもかわいがっています。）",
+          "kaisetsu": "kankokugow-kaisetsu-01.html#kankokugow0013"
+        },
+        {
+          "n": 2382,
+          "front": "그만두다",
+          "ipa": "geumanduda（クマンドゥダ）",
+          "back": "やめる、辞める。例：그는 건강 때문에 야근을 그만두었어요.（彼は健康のため残業をやめました。）",
+          "kaisetsu": "kankokugow-kaisetsu-01.html#kankokugow0014"
+        },
+        {
+          "n": 2383,
+          "front": "그치다",
+          "ipa": "geuchida（クチダ）",
+          "back": "やむ、止む。例：눈이 그치면 산책하러 나갈 거예요.（雪がやんだら散歩に出かけます。）",
+          "kaisetsu": "kankokugow-kaisetsu-01.html#kankokugow0015"
+        },
+        {
+          "n": 2384,
+          "front": "기르다",
+          "ipa": "gireuda（キルダ）",
+          "back": "育てる、飼う；伸ばす。例：베란다에서 토마토를 기르고 있어요.（ベランダでトマトを育てています。）",
+          "kaisetsu": "kankokugow-kaisetsu-01.html#kankokugow0016"
+        },
+        {
+          "n": 2385,
+          "front": "기억나다",
+          "ipa": "gieongnada（キオンナダ）",
+          "back": "思い出す、覚えている。例：그 노래를 들으면 옛날 생각이 기억나요.（その歌を聞くと昔のことが思い出されます。）",
+          "kaisetsu": "kankokugow-kaisetsu-01.html#kankokugow0017"
+        },
+        {
+          "n": 2386,
+          "front": "깎다",
+          "ipa": "kkakda（ッカクタ）",
+          "back": "削る、むく；値切る。例：시장에서 값을 조금 깎아 달라고 했어요.（市場で値段を少し下げてほしいと言いました。）",
+          "kaisetsu": "kankokugow-kaisetsu-01.html#kankokugow0018"
+        },
+        {
+          "n": 2387,
+          "front": "꺼내다",
+          "ipa": "kkeonaeda（ッコネダ）",
+          "back": "取り出す。例：지갑에서 카드를 꺼내 계산했어요.（財布からカードを取り出して支払いました。）",
+          "kaisetsu": "kankokugow-kaisetsu-01.html#kankokugow0019"
+        },
+        {
+          "n": 2388,
+          "front": "꾸다",
+          "ipa": "kkuda（ックダ）",
+          "back": "見る（夢を）；借りる。例：어젯밤에 이상한 꿈을 꿨어요.（昨夜、変な夢を見ました。）",
+          "kaisetsu": "kankokugow-kaisetsu-01.html#kankokugow0020"
+        },
+        {
+          "n": 2389,
+          "front": "끊다",
+          "ipa": "kkeunta（ックンタ）",
+          "back": "切る、断つ、やめる。例：전화를 끊기 전에 약속 시간을 확인했어요.（電話を切る前に約束の時間を確認しました。）",
+          "kaisetsu": "kankokugow-kaisetsu-01.html#kankokugow0021"
+        },
+        {
+          "n": 2390,
+          "front": "끓다",
+          "ipa": "kkeulta（ックルタ）",
+          "back": "沸く、沸騰する。例：물이 끓으면 면을 넣으세요.（お湯が沸いたら麺を入れてください。）",
+          "kaisetsu": "kankokugow-kaisetsu-01.html#kankokugow0022"
+        },
+        {
+          "n": 2391,
+          "front": "끓이다",
+          "ipa": "kkeurida（ックリダ）",
+          "back": "沸かす、煮る。例：아침마다 보리차를 끓여 마셔요.（毎朝、麦茶を沸かして飲みます。）",
+          "kaisetsu": "kankokugow-kaisetsu-01.html#kankokugow0023"
+        },
+        {
+          "n": 2392,
+          "front": "끼다",
+          "ipa": "kkida（ッキダ）",
+          "back": "はめる、差し込む；かかる（霧など）。例：추워서 장갑을 끼고 나갔어요.（寒いので手袋をはめて出かけました。）",
+          "kaisetsu": "kankokugow-kaisetsu-01.html#kankokugow0024"
+        },
+        {
+          "n": 2393,
+          "front": "나타나다",
+          "ipa": "natanada（ナタナダ）",
+          "back": "現れる、表れる。例：화면에 오류 메시지가 나타났어요.（画面にエラーメッセージが現れました。）",
+          "kaisetsu": "kankokugow-kaisetsu-01.html#kankokugow0025"
+        },
+        {
+          "n": 2394,
+          "front": "남기다",
+          "ipa": "namgida（ナムギダ）",
+          "back": "残す。例：회의 내용을 메모로 남겨 두었어요.（会議の内容をメモとして残しておきました。）",
+          "kaisetsu": "kankokugow-kaisetsu-01.html#kankokugow0026"
+        },
+        {
+          "n": 2395,
+          "front": "남다",
+          "ipa": "namda（ナムダ）",
+          "back": "残る、余る。例：표가 두 장밖에 남지 않았어요.（チケットが2枚しか残っていません。）",
+          "kaisetsu": "kankokugow-kaisetsu-01.html#kankokugow0027"
+        },
+        {
+          "n": 2396,
+          "front": "내다",
+          "ipa": "naeda（ネダ）",
+          "back": "出す；出す（問題・宿題）。例：선생님이 내일 숙제를 내 주셨어요.（先生が明日の宿題を出してくださいました。）",
+          "kaisetsu": "kankokugow-kaisetsu-01.html#kankokugow0028"
+        },
+        {
+          "n": 2397,
+          "front": "내려오다",
+          "ipa": "naeryeooda（ネリョオダ）",
+          "back": "下りてくる。例：산에서 내려오는 길에 비를 만났어요.（山から下りてくる途中で雨に遭いました。）",
+          "kaisetsu": "kankokugow-kaisetsu-01.html#kankokugow0029"
+        },
+        {
+          "n": 2398,
+          "front": "넘다",
+          "ipa": "neomda（ノムダ）",
+          "back": "超える、越える。例：참가자가 천 명을 넘었어요.（参加者が千人を超えました。）",
+          "kaisetsu": "kankokugow-kaisetsu-01.html#kankokugow0030"
+        },
+        {
+          "n": 2399,
+          "front": "넘어지다",
+          "ipa": "neomeojida（ノモジダ）",
+          "back": "転ぶ、倒れる。例：빙판길에서 넘어지지 않게 조심하세요.（凍った道で転ばないよう気をつけてください。）",
+          "kaisetsu": "kankokugow-kaisetsu-02.html#kankokugow0031"
+        },
+        {
+          "n": 2400,
+          "front": "누르다",
+          "ipa": "nureuda（ヌルダ）",
+          "back": "押す。例：버튼을 누르면 문이 열려요.（ボタンを押すとドアが開きます。）",
+          "kaisetsu": "kankokugow-kaisetsu-02.html#kankokugow0032"
+        },
+        {
+          "n": 2401,
+          "front": "눕다",
+          "ipa": "nupda（ヌプタ）",
+          "back": "横になる、寝転ぶ。例：피곤하면 잠깐 소파에 누워 쉬세요.（疲れたら少しソファに横になって休んでください。）",
+          "kaisetsu": "kankokugow-kaisetsu-02.html#kankokugow0033"
+        },
+        {
+          "n": 2402,
+          "front": "늘다",
+          "ipa": "neulda（ヌルダ）",
+          "back": "増える、上達する。例：연습을 하면 발음이 조금씩 늘어요.（練習をすると発音が少しずつ上達します。）",
+          "kaisetsu": "kankokugow-kaisetsu-02.html#kankokugow0034"
+        },
+        {
+          "n": 2403,
+          "front": "늙다",
+          "ipa": "neukda（ヌクタ）",
+          "back": "年をとる、老いる。例：우리 강아지도 이제 많이 늙었어요.（うちの犬ももうずいぶん年をとりました。）",
+          "kaisetsu": "kankokugow-kaisetsu-02.html#kankokugow0035"
+        },
+        {
+          "n": 2404,
+          "front": "다치다",
+          "ipa": "dachida（タチダ）",
+          "back": "けがをする、傷める。例：축구하다가 발목을 다쳤어요.（サッカーをしていて足首をけがしました。）",
+          "kaisetsu": "kankokugow-kaisetsu-02.html#kankokugow0036"
+        },
+        {
+          "n": 2405,
+          "front": "다하다",
+          "ipa": "dahada（タハダ）",
+          "back": "尽きる、なくなる。例：배터리가 다해서 전화할 수 없어요.（電池が切れて電話できません。）",
+          "kaisetsu": "kankokugow-kaisetsu-02.html#kankokugow0037"
+        },
+        {
+          "n": 2406,
+          "front": "닦다",
+          "ipa": "dakda（タクタ）",
+          "back": "磨く、拭く、洗う（歯）。例：식사 후에는 이를 닦아야 해요.（食事の後は歯を磨かなければなりません。）",
+          "kaisetsu": "kankokugow-kaisetsu-02.html#kankokugow0038"
+        },
+        {
+          "n": 2407,
+          "front": "달리다",
+          "ipa": "dallida（タッリダ）",
+          "back": "走る。例：아침마다 강변을 달리는 사람이 많아요.（毎朝、川辺を走る人が多いです。）",
+          "kaisetsu": "kankokugow-kaisetsu-02.html#kankokugow0039"
+        },
+        {
+          "n": 2408,
+          "front": "닮다",
+          "ipa": "damda（タムダ）",
+          "back": "似る。例：딸은 웃는 모습이 어머니를 닮았어요.（娘は笑う姿が母親に似ています。）",
+          "kaisetsu": "kankokugow-kaisetsu-02.html#kankokugow0040"
+        },
+        {
+          "n": 2409,
+          "front": "데려가다",
+          "ipa": "deryeogada（テリョガダ）",
+          "back": "連れて行く。例：아이를 치과에 데려가야 해요.（子どもを歯医者に連れて行かなければなりません。）",
+          "kaisetsu": "kankokugow-kaisetsu-02.html#kankokugow0041"
+        },
+        {
+          "n": 2410,
+          "front": "데려오다",
+          "ipa": "deryeooda（テリョオダ）",
+          "back": "連れて来る。例：주말에 친구를 집에 데려올 거예요.（週末に友達を家に連れて来ます。）",
+          "kaisetsu": "kankokugow-kaisetsu-02.html#kankokugow0042"
+        },
+        {
+          "n": 2411,
+          "front": "돌다",
+          "ipa": "dolda（トルダ）",
+          "back": "回る、巡る。例：지구는 태양 주위를 돌아요.（地球は太陽の周りを回っています。）",
+          "kaisetsu": "kankokugow-kaisetsu-02.html#kankokugow0043"
+        },
+        {
+          "n": 2412,
+          "front": "돌려주다",
+          "ipa": "dollyeojuda（トルリョジュダ）",
+          "back": "返す、返してあげる。例：빌린 우산을 내일 돌려줄게요.（借りた傘を明日返します。）",
+          "kaisetsu": "kankokugow-kaisetsu-02.html#kankokugow0044"
+        },
+        {
+          "n": 2413,
+          "front": "돌리다",
+          "ipa": "dollida（トルリダ）",
+          "back": "回す、回転させる。例：손잡이를 왼쪽으로 돌리면 잠겨요.（取っ手を左に回すと鍵がかかります。）",
+          "kaisetsu": "kankokugow-kaisetsu-02.html#kankokugow0045"
+        },
+        {
+          "n": 2414,
+          "front": "두다",
+          "ipa": "duda（トゥダ）",
+          "back": "置く、置いておく。例：열쇠는 현관 서랍에 두었어요.（鍵は玄関の引き出しに置きました。）",
+          "kaisetsu": "kankokugow-kaisetsu-02.html#kankokugow0046"
+        },
+        {
+          "n": 2415,
+          "front": "들르다",
+          "ipa": "deulleuda（トゥルルダ）",
+          "back": "立ち寄る。例：집에 가는 길에 약국에 들를게요.（家に帰る途中で薬局に立ち寄ります。）",
+          "kaisetsu": "kankokugow-kaisetsu-02.html#kankokugow0047"
+        },
+        {
+          "n": 2416,
+          "front": "들리다",
+          "ipa": "deullida（トゥルリダ）",
+          "back": "聞こえる。例：옆방에서 피아노 소리가 들려요.（隣の部屋からピアノの音が聞こえます。）",
+          "kaisetsu": "kankokugow-kaisetsu-02.html#kankokugow0048"
+        },
+        {
+          "n": 2417,
+          "front": "떠나다",
+          "ipa": "tteonada（ットナダ）",
+          "back": "去る、出発する、離れる。例：기차는 정시에 역을 떠났어요.（列車は定時に駅を出発しました。）",
+          "kaisetsu": "kankokugow-kaisetsu-02.html#kankokugow0049"
+        },
+        {
+          "n": 2418,
+          "front": "떠들다",
+          "ipa": "tteodeulda（ットドゥルダ）",
+          "back": "騒ぐ、しゃべりまくる。例：시험 중에는 떠들면 안 돼요.（試験中は騒いではいけません。）",
+          "kaisetsu": "kankokugow-kaisetsu-02.html#kankokugow0050"
+        },
+        {
+          "n": 2419,
+          "front": "뛰어가다",
+          "ipa": "ttwieogada（ットゥィオガダ）",
+          "back": "走って行く。例：늦을 것 같아서 정류장까지 뛰어갔어요.（遅れそうなのでバス停まで走って行きました。）",
+          "kaisetsu": "kankokugow-kaisetsu-02.html#kankokugow0051"
+        },
+        {
+          "n": 2420,
+          "front": "뜨다",
+          "ipa": "tteuda（ットゥダ）",
+          "back": "開ける（目）；昇る；浮く。例：아침에 눈을 뜨자마자 물을 마셨어요.（朝、目を開けるとすぐに水を飲みました。）",
+          "kaisetsu": "kankokugow-kaisetsu-02.html#kankokugow0052"
+        },
+        {
+          "n": 2421,
+          "front": "마르다",
+          "ipa": "mareuda（マルダ）",
+          "back": "渇く、乾く。例：목이 말라서 찬물을 마셨어요.（喉が渇いて冷たい水を飲みました。）",
+          "kaisetsu": "kankokugow-kaisetsu-02.html#kankokugow0053"
+        },
+        {
+          "n": 2422,
+          "front": "마치다",
+          "ipa": "machida（マチダ）",
+          "back": "終える、済ませる。例：보고서를 마치고 퇴근했어요.（報告書を終えて退勤しました。）",
+          "kaisetsu": "kankokugow-kaisetsu-02.html#kankokugow0054"
+        },
+        {
+          "n": 2423,
+          "front": "맞추다",
+          "ipa": "matchuda（マッチュダ）",
+          "back": "合わせる、調整する。例：시계를 방송 시간에 맞췄어요.（時計を放送の時間に合わせました。）",
+          "kaisetsu": "kankokugow-kaisetsu-02.html#kankokugow0055"
+        },
+        {
+          "n": 2424,
+          "front": "매다",
+          "ipa": "maeda（メダ）",
+          "back": "結ぶ、締める。例：출발 전에 안전벨트를 매세요.（出発前にシートベルトを締めてください。）",
+          "kaisetsu": "kankokugow-kaisetsu-02.html#kankokugow0056"
+        },
+        {
+          "n": 2425,
+          "front": "메다",
+          "ipa": "meda（メダ）",
+          "back": "担ぐ、背負う、かける（肩に）。例：무거운 가방을 메고 계단을 올랐어요.（重いかばんを背負って階段を上りました。）",
+          "kaisetsu": "kankokugow-kaisetsu-02.html#kankokugow0057"
+        },
+        {
+          "n": 2426,
+          "front": "모시다",
+          "ipa": "mosida（モシダ）",
+          "back": "お連れする、お仕えする（謙譲）。例：할머니를 병원까지 모셔다 드렸어요.（祖母を病院までお連れしました。）",
+          "kaisetsu": "kankokugow-kaisetsu-02.html#kankokugow0058"
+        },
+        {
+          "n": 2427,
+          "front": "모이다",
+          "ipa": "moida（モイダ）",
+          "back": "集まる。例：토요일 오전에 광장에 모이기로 했어요.（土曜の午前に広場に集まることにしました。）",
+          "kaisetsu": "kankokugow-kaisetsu-02.html#kankokugow0059"
+        },
+        {
+          "n": 2428,
+          "front": "모자라다",
+          "ipa": "mojarada（モジャラダ）",
+          "back": "足りない、不足する。例：시간이 모자라서 마지막 문제를 못 풀었어요.（時間が足りなくて最後の問題を解けませんでした。）",
+          "kaisetsu": "kankokugow-kaisetsu-02.html#kankokugow0060"
+        },
+        {
+          "n": 2429,
+          "front": "물어보다",
+          "ipa": "mureoboda（ムロボダ）",
+          "back": "尋ねる、聞いてみる。例：직원에게 환불 방법을 물어봤어요.（店員に返金の方法を尋ねました。）",
+          "kaisetsu": "kankokugow-kaisetsu-03.html#kankokugow0061"
+        },
+        {
+          "n": 2430,
+          "front": "미끄러지다",
+          "ipa": "mikkeureojida（ミックロジダ）",
+          "back": "滑る、滑って転ぶ。例：젖은 바닥에서 미끄러질 수 있으니 조심하세요.（濡れた床で滑ることがあるので気をつけてください。）",
+          "kaisetsu": "kankokugow-kaisetsu-03.html#kankokugow0062"
+        },
+        {
+          "n": 2431,
+          "front": "믿다",
+          "ipa": "mitda（ミッタ）",
+          "back": "信じる、信頼する。例：저는 그 친구의 말을 믿어요.（私はその友達の言葉を信じています。）",
+          "kaisetsu": "kankokugow-kaisetsu-03.html#kankokugow0063"
+        },
+        {
+          "n": 2432,
+          "front": "바뀌다",
+          "ipa": "bakkwida（パックィダ）",
+          "back": "変わる、替わる。例：회의 날짜가 다음 주로 바뀌었어요.（会議の日付が来週に変わりました。）",
+          "kaisetsu": "kankokugow-kaisetsu-03.html#kankokugow0064"
+        },
+        {
+          "n": 2433,
+          "front": "바라다",
+          "ipa": "barada（パラダ）",
+          "back": "願う、望む。例：모두 건강하게 지내기를 바라요.（みんな健康に過ごすことを願っています。）",
+          "kaisetsu": "kankokugow-kaisetsu-03.html#kankokugow0065"
+        },
+        {
+          "n": 2434,
+          "front": "바라보다",
+          "ipa": "baraboda（パラボダ）",
+          "back": "眺める、見つめる。例：창밖으로 내리는 비를 바라봤어요.（窓の外に降る雨を眺めました。）",
+          "kaisetsu": "kankokugow-kaisetsu-03.html#kankokugow0066"
+        },
+        {
+          "n": 2435,
+          "front": "받아쓰다",
+          "ipa": "badasseuda（パダッスダ）",
+          "back": "書き取る、聞き取って書く。例：선생님이 읽어 주는 문장을 받아썼어요.（先生が読んでくれる文を書き取りました。）",
+          "kaisetsu": "kankokugow-kaisetsu-03.html#kankokugow0067"
+        },
+        {
+          "n": 2436,
+          "front": "벗다",
+          "ipa": "beotda（ポッタ）",
+          "back": "脱ぐ、外す。例：실내에서는 모자를 벗어 주세요.（室内では帽子を脱いでください。）",
+          "kaisetsu": "kankokugow-kaisetsu-03.html#kankokugow0068"
+        },
+        {
+          "n": 2437,
+          "front": "변하다",
+          "ipa": "byeonhada（ピョナダ）",
+          "back": "変わる、変化する。例：계절이 바뀌면 옷차림도 변해요.（季節が変わると服装も変わります。）",
+          "kaisetsu": "kankokugow-kaisetsu-03.html#kankokugow0069"
+        },
+        {
+          "n": 2438,
+          "front": "보이다",
+          "ipa": "boida（ポイダ）",
+          "back": "見える；見せる。例：안개 때문에 앞이 잘 안 보여요.（霧のため前がよく見えません。）",
+          "kaisetsu": "kankokugow-kaisetsu-03.html#kankokugow0070"
+        },
+        {
+          "n": 2439,
+          "front": "볶다",
+          "ipa": "bokda（ポクタ）",
+          "back": "炒める。例：양파를 먼저 볶으면 단맛이 나요.（玉ねぎを先に炒めると甘みが出ます。）",
+          "kaisetsu": "kankokugow-kaisetsu-03.html#kankokugow0071"
+        },
+        {
+          "n": 2440,
+          "front": "뵙다",
+          "ipa": "boepda（プェプタ）",
+          "back": "お目にかかる（謙譲）。例：내일 오후에 선생님을 뵙고 싶습니다.（明日の午後に先生にお目にかかりたいです。）",
+          "kaisetsu": "kankokugow-kaisetsu-03.html#kankokugow0072"
+        },
+        {
+          "n": 2441,
+          "front": "부치다",
+          "ipa": "buchida（プチダ）",
+          "back": "送る、出す（手紙・荷物）。例：고향 부모님께 소포를 부쳤어요.（故郷の両親に小包を送りました。）",
+          "kaisetsu": "kankokugow-kaisetsu-03.html#kankokugow0073"
+        },
+        {
+          "n": 2442,
+          "front": "붙다",
+          "ipa": "butda（プッタ）",
+          "back": "付く、くっつく；受かる。例：옷에 먼지가 붙어서 털었어요.（服にほこりが付いたので払いました。）",
+          "kaisetsu": "kankokugow-kaisetsu-03.html#kankokugow0074"
+        },
+        {
+          "n": 2443,
+          "front": "비다",
+          "ipa": "bida（ピダ）",
+          "back": "空く、空いている。例：창가 자리가 비어 있어서 앉았어요.（窓側の席が空いていたので座りました。）",
+          "kaisetsu": "kankokugow-kaisetsu-03.html#kankokugow0075"
+        },
+        {
+          "n": 2444,
+          "front": "빠지다",
+          "ipa": "ppajida（ッパジダ）",
+          "back": "落ちる、はまる、抜ける。例：휴대폰이 주머니에서 빠져나왔어요.（携帯がポケットから抜け出てきました。）",
+          "kaisetsu": "kankokugow-kaisetsu-03.html#kankokugow0076"
+        },
+        {
+          "n": 2445,
+          "front": "빨다",
+          "ipa": "ppalda（ッパルダ）",
+          "back": "洗う、洗濯する；吸う、しゃぶる。例：주말에 이불을 빨아서 널었어요.（週末に布団を洗って干しました。）",
+          "kaisetsu": "kankokugow-kaisetsu-03.html#kankokugow0077"
+        },
+        {
+          "n": 2446,
+          "front": "뽑다",
+          "ipa": "ppopda（ッポプタ）",
+          "back": "抜く、選ぶ、引き出す。例：추첨으로 당첨자를 뽑았어요.（抽選で当選者を選びました。）",
+          "kaisetsu": "kankokugow-kaisetsu-03.html#kankokugow0078"
+        },
+        {
+          "n": 2447,
+          "front": "선풍기",
+          "ipa": "seonpunggi（ソンプンギ）",
+          "back": "扇風機。例：더운 날에는 선풍기를 틀어 놓고 자요.（暑い日は扇風機をつけて寝ます。）",
+          "kaisetsu": "kankokugow-kaisetsu-03.html#kankokugow0079"
+        },
+        {
+          "n": 2448,
+          "front": "설거지",
+          "ipa": "seolgeoji（ソルゴジ）",
+          "back": "皿洗い、食器洗い。例：식사 후 설거지는 제가 할게요.（食後の皿洗いは私がします。）",
+          "kaisetsu": "kankokugow-kaisetsu-03.html#kankokugow0080"
+        },
+        {
+          "n": 2449,
+          "front": "설날",
+          "ipa": "seollal（ソルラル）",
+          "back": "ソルラル、旧正月。例：설날에는 떡국을 먹는 풍습이 있어요.（旧正月にはトックを食べる習慣があります。）",
+          "kaisetsu": "kankokugow-kaisetsu-03.html#kankokugow0081"
+        },
+        {
+          "n": 2450,
+          "front": "설렁탕",
+          "ipa": "seolleongtang（ソルロンタン）",
+          "back": "ソルロンタン（牛骨スープ）。例：추운 날에는 뜨거운 설렁탕이 생각나요.（寒い日は熱いソルロンタンが恋しくなります。）",
+          "kaisetsu": "kankokugow-kaisetsu-03.html#kankokugow0082"
+        },
+        {
+          "n": 2451,
+          "front": "성격",
+          "ipa": "seonggyeok（ソンギョク）",
+          "back": "性格。例：그녀는 성격이 밝아서 친구가 많아요.（彼女は性格が明るくて友達が多いです。）",
+          "kaisetsu": "kankokugow-kaisetsu-03.html#kankokugow0083"
+        },
+        {
+          "n": 2452,
+          "front": "성함",
+          "ipa": "seongham（ソンハム）",
+          "back": "お名前（尊敬）。例：예약하신 분 성함을 알려 주시겠어요?（予約された方のお名前を教えてくださいますか。）",
+          "kaisetsu": "kankokugow-kaisetsu-03.html#kankokugow0084"
+        },
+        {
+          "n": 2453,
+          "front": "세",
+          "ipa": "se（セ）",
+          "back": "〜歳（依存名詞）。例：할아버지는 올해 여든다섯 세이세요.（祖父は今年85歳でいらっしゃいます。）",
+          "kaisetsu": "kankokugow-kaisetsu-03.html#kankokugow0085"
+        },
+        {
+          "n": 2454,
+          "front": "세계",
+          "ipa": "segye（セゲ）",
+          "back": "世界。例：이 축제는 세계 여러 나라에서 열려요.（この祭りは世界各国で開かれます。）",
+          "kaisetsu": "kankokugow-kaisetsu-03.html#kankokugow0086"
+        },
+        {
+          "n": 2455,
+          "front": "세배",
+          "ipa": "sebae（セベ）",
+          "back": "新年の挨拶（年長者へのお辞儀）。例：설날 아침에 부모님께 세배를 드렸어요.（旧正月の朝、両親に新年の挨拶をしました。）",
+          "kaisetsu": "kankokugow-kaisetsu-03.html#kankokugow0087"
+        },
+        {
+          "n": 2456,
+          "front": "세상",
+          "ipa": "sesang（セサン）",
+          "back": "世の中、世間。例：세상에는 다양한 사람이 살고 있어요.（世の中にはさまざまな人が暮らしています。）",
+          "kaisetsu": "kankokugow-kaisetsu-03.html#kankokugow0088"
+        },
+        {
+          "n": 2457,
+          "front": "세탁",
+          "ipa": "setak（セタク）",
+          "back": "洗濯、クリーニング。例：이 코트는 드라이클리닝 세탁이 필요해요.（このコートはドライクリーニングが必要です。）",
+          "kaisetsu": "kankokugow-kaisetsu-03.html#kankokugow0089"
+        },
+        {
+          "n": 2458,
+          "front": "세탁기",
+          "ipa": "setakgi（セタクキ）",
+          "back": "洗濯機。例：세탁기가 고장 나서 수리를 불렀어요.（洗濯機が故障して修理を呼びました。）",
+          "kaisetsu": "kankokugow-kaisetsu-03.html#kankokugow0090"
+        },
+        {
+          "n": 2459,
+          "front": "세탁소",
+          "ipa": "setakso（セタクソ）",
+          "back": "クリーニング店。例：맡긴 양복을 세탁소에서 찾아왔어요.（預けたスーツをクリーニング店で受け取ってきました。）",
+          "kaisetsu": "kankokugow-kaisetsu-04.html#kankokugow0091"
+        },
+        {
+          "n": 2460,
+          "front": "센터",
+          "ipa": "senteo（セント）",
+          "back": "センター。例：안내 센터에서 지도를 받을 수 있어요.（案内センターで地図を受け取れます。）",
+          "kaisetsu": "kankokugow-kaisetsu-04.html#kankokugow0092"
+        },
+        {
+          "n": 2461,
+          "front": "센티미터",
+          "ipa": "sentimiteo（センティミト）",
+          "back": "センチメートル。例：키가 작년보다 삼 센티미터 컸어요.（背が去年より3センチ伸びました。）",
+          "kaisetsu": "kankokugow-kaisetsu-04.html#kankokugow0093"
+        },
+        {
+          "n": 2462,
+          "front": "소고기",
+          "ipa": "sogogi（ソゴギ）",
+          "back": "牛肉。例：소고기는 오래 익히면 질겨져요.（牛肉は長く火を通すと固くなります。）",
+          "kaisetsu": "kankokugow-kaisetsu-04.html#kankokugow0094"
+        },
+        {
+          "n": 2463,
+          "front": "소리",
+          "ipa": "sori（ソリ）",
+          "back": "音、声。例：밖에서 빗소리가 들려요.（外から雨の音が聞こえます。）",
+          "kaisetsu": "kankokugow-kaisetsu-04.html#kankokugow0095"
+        },
+        {
+          "n": 2464,
+          "front": "소주",
+          "ipa": "soju（ソジュ）",
+          "back": "焼酎（韓国の蒸留酒）。例：회식 자리에서 소주를 한 잔 마셨어요.（会食の席で焼酎を一杯飲みました。）",
+          "kaisetsu": "kankokugow-kaisetsu-04.html#kankokugow0096"
+        },
+        {
+          "n": 2465,
+          "front": "소풍",
+          "ipa": "sopung（ソプン）",
+          "back": "遠足、ピクニック。例：아이들이 공원으로 소풍을 갔어요.（子どもたちが公園へ遠足に行きました。）",
+          "kaisetsu": "kankokugow-kaisetsu-04.html#kankokugow0097"
+        },
+        {
+          "n": 2466,
+          "front": "소화제",
+          "ipa": "sohwaje（ソファジェ）",
+          "back": "消化剤、胃腸薬。例：과식한 뒤에 소화제를 먹었어요.（食べ過ぎた後に胃腸薬を飲みました。）",
+          "kaisetsu": "kankokugow-kaisetsu-04.html#kankokugow0098"
+        },
+        {
+          "n": 2467,
+          "front": "속",
+          "ipa": "sok（ソク）",
+          "back": "中、内側。例：가방 속에 지갑이 들어 있어요.（かばんの中に財布が入っています。）",
+          "kaisetsu": "kankokugow-kaisetsu-04.html#kankokugow0099"
+        },
+        {
+          "n": 2468,
+          "front": "속옷",
+          "ipa": "sogot（ソゴッ）",
+          "back": "下着。例：여행 가방에 속옷을 여분으로 넣었어요.（旅行かばんに下着を予備で入れました。）",
+          "kaisetsu": "kankokugow-kaisetsu-04.html#kankokugow0100"
+        },
+        {
+          "n": 2469,
+          "front": "손바닥",
+          "ipa": "sonbadak（ソンバダク）",
+          "back": "手のひら。例：손바닥에 땀이 나서 미끄러웠어요.（手のひらに汗が出て滑りました。）",
+          "kaisetsu": "kankokugow-kaisetsu-04.html#kankokugow0101"
+        },
+        {
+          "n": 2470,
+          "front": "손수건",
+          "ipa": "sonsugeon（ソンスゴン）",
+          "back": "ハンカチ。例：땀을 닦으려고 손수건을 꺼냈어요.（汗を拭こうとハンカチを取り出しました。）",
+          "kaisetsu": "kankokugow-kaisetsu-04.html#kankokugow0102"
+        },
+        {
+          "n": 2471,
+          "front": "송편",
+          "ipa": "songpyeon（ソンピョン）",
+          "back": "ソンピョン（半月形の餅）。例：추석에는 가족이 모여 송편을 빚어요.（秋夕には家族が集まってソンピョンを作ります。）",
+          "kaisetsu": "kankokugow-kaisetsu-04.html#kankokugow0103"
+        },
+        {
+          "n": 2472,
+          "front": "수고",
+          "ipa": "sugo（スゴ）",
+          "back": "苦労、骨折り。例：오늘 행사 준비하시느라 수고 많으셨어요.（今日の行事の準備でお疲れさまでした。）",
+          "kaisetsu": "kankokugow-kaisetsu-04.html#kankokugow0104"
+        },
+        {
+          "n": 2473,
+          "front": "수영복",
+          "ipa": "suyeongbok（スヨンボク）",
+          "back": "水着。例：바다에 가기 전에 수영복을 챙겼어요.（海に行く前に水着を用意しました。）",
+          "kaisetsu": "kankokugow-kaisetsu-04.html#kankokugow0105"
+        },
+        {
+          "n": 2474,
+          "front": "수저",
+          "ipa": "sujeo（スジョ）",
+          "back": "スプーンと箸（食器一式）。例：식탁에 수저를 가지런히 놓았어요.（食卓にスプーンと箸をきれいに並べました。）",
+          "kaisetsu": "kankokugow-kaisetsu-04.html#kankokugow0106"
+        },
+        {
+          "n": 2475,
+          "front": "순두부찌개",
+          "ipa": "sundubujjigae（スンドゥブチゲ）",
+          "back": "スンドゥブチゲ（柔らかい豆腐の鍋）。例：매운 순두부찌개에 밥을 말아 먹었어요.（辛いスンドゥブチゲにご飯を入れて食べました。）",
+          "kaisetsu": "kankokugow-kaisetsu-04.html#kankokugow0107"
+        },
+        {
+          "n": 2476,
+          "front": "순서",
+          "ipa": "sunseo（スンソ）",
+          "back": "順番、順序。例：순서대로 한 명씩 들어오세요.（順番に一人ずつ入ってください。）",
+          "kaisetsu": "kankokugow-kaisetsu-04.html#kankokugow0108"
+        },
+        {
+          "n": 2477,
+          "front": "술집",
+          "ipa": "suljip（スルチプ）",
+          "back": "飲み屋、居酒屋。例：대학가에는 작은 술집이 많아요.（大学街には小さな飲み屋が多いです。）",
+          "kaisetsu": "kankokugow-kaisetsu-04.html#kankokugow0109"
+        },
+        {
+          "n": 2478,
+          "front": "가꾸다",
+          "ipa": "gakkuda（カックダ）",
+          "back": "育てる、手入れする、整える。例：할머니는 작은 텃밭을 정성껏 가꾸세요.（祖母は小さな家庭菜園を丹精込めて育てています。）",
+          "kaisetsu": "kankokugow-kaisetsu-04.html#kankokugow0110"
+        },
+        {
+          "n": 2479,
+          "front": "가리다",
+          "ipa": "garida（カリダ）",
+          "back": "隠す、覆う；選り好みする。例：햇빛이 강해서 손으로 얼굴을 가렸어요.（日差しが強くて手で顔を覆いました。）",
+          "kaisetsu": "kankokugow-kaisetsu-04.html#kankokugow0111"
+        },
+        {
+          "n": 2480,
+          "front": "갈다",
+          "ipa": "galda（カルダ）",
+          "back": "取り替える；研ぐ、磨く。例：낡은 전구를 새것으로 갈았어요.（古い電球を新しいものに取り替えました。）",
+          "kaisetsu": "kankokugow-kaisetsu-04.html#kankokugow0112"
+        },
+        {
+          "n": 2481,
+          "front": "개다",
+          "ipa": "gaeda（ケダ）",
+          "back": "晴れる。例：오후에는 비가 그치고 하늘이 갤 거예요.（午後には雨がやんで空が晴れるでしょう。）",
+          "kaisetsu": "kankokugow-kaisetsu-04.html#kankokugow0113"
+        },
+        {
+          "n": 2482,
+          "front": "곱하다",
+          "ipa": "gophada（コパダ）",
+          "back": "掛ける（乗算）。例：이 수에 삼을 곱하면 얼마예요?（この数に3を掛けるといくつですか。）",
+          "kaisetsu": "kankokugow-kaisetsu-04.html#kankokugow0114"
+        },
+        {
+          "n": 2483,
+          "front": "굶다",
+          "ipa": "gumda（クムダ）",
+          "back": "食事を抜く、飢える。例：바빠서 점심을 굶었더니 배가 고파요.（忙しくて昼食を抜いたらお腹が空きました。）",
+          "kaisetsu": "kankokugow-kaisetsu-04.html#kankokugow0115"
+        },
+        {
+          "n": 2484,
+          "front": "권하다",
+          "ipa": "gwonhada（クォナダ）",
+          "back": "勧める、薦める。例：의사가 가벼운 산책을 권했어요.（医師が軽い散歩を勧めました。）",
+          "kaisetsu": "kankokugow-kaisetsu-04.html#kankokugow0116"
+        },
+        {
+          "n": 2485,
+          "front": "그러다",
+          "ipa": "geureoda（クロダ）",
+          "back": "そうする、そう言う。例：동생이 울어서 왜 그러는지 물었어요.（弟が泣いていたので、どうしたのか聞きました。）",
+          "kaisetsu": "kankokugow-kaisetsu-04.html#kankokugow0117"
+        },
+        {
+          "n": 2486,
+          "front": "그만하다",
+          "ipa": "geumanhada（クマナダ）",
+          "back": "やめる、切り上げる。例：오늘 회의는 여기까지 하고 그만합시다.（今日の会議はここまでにして切り上げましょう。）",
+          "kaisetsu": "kankokugow-kaisetsu-04.html#kankokugow0118"
+        },
+        {
+          "n": 2487,
+          "front": "긋다",
+          "ipa": "geutda（クッタ）",
+          "back": "引く（線を）。例：중요한 부분에 밑줄을 그어 두세요.（大事な部分に下線を引いておいてください。）",
+          "kaisetsu": "kankokugow-kaisetsu-04.html#kankokugow0119"
+        },
+        {
+          "n": 2488,
+          "front": "기다",
+          "ipa": "gida（キダ）",
+          "back": "這う。例：아기가 거실 바닥을 기어 다녀요.（赤ちゃんがリビングの床を這い回っています。）",
+          "kaisetsu": "kankokugow-kaisetsu-04.html#kankokugow0120"
+        },
+        {
+          "n": 2489,
+          "front": "기대다",
+          "ipa": "gidaeda（キデダ）",
+          "back": "寄りかかる；期待する。例：피곤해서 벽에 기대어 잠깐 쉬었어요.（疲れて壁に寄りかかって少し休みました。）",
+          "kaisetsu": "kankokugow-kaisetsu-05.html#kankokugow0121"
+        },
+        {
+          "n": 2490,
+          "front": "까다",
+          "ipa": "kkada（ッカダ）",
+          "back": "むく、剥く。例：귤 껍질을 까서 동생과 나눠 먹었어요.（みかんの皮をむいて弟と分けて食べました。）",
+          "kaisetsu": "kankokugow-kaisetsu-05.html#kankokugow0122"
+        },
+        {
+          "n": 2491,
+          "front": "깨지다",
+          "ipa": "kkaejida（ッケジダ）",
+          "back": "割れる、壊れる。例：컵이 떨어져서 깨졌어요.（コップが落ちて割れました。）",
+          "kaisetsu": "kankokugow-kaisetsu-05.html#kankokugow0123"
+        },
+        {
+          "n": 2492,
+          "front": "꺼지다",
+          "ipa": "kkeojida（ッコジダ）",
+          "back": "消える（火・電気）。例：갑자기 방의 전등이 꺼졌어요.（急に部屋の電灯が消えました。）",
+          "kaisetsu": "kankokugow-kaisetsu-05.html#kankokugow0124"
+        },
+        {
+          "n": 2493,
+          "front": "꽂다",
+          "ipa": "kkotda（ッコッタ）",
+          "back": "差し込む、挿す。例：꽃병에 장미를 꽂아 두었어요.（花瓶にバラを挿しておきました。）",
+          "kaisetsu": "kankokugow-kaisetsu-05.html#kankokugow0125"
+        },
+        {
+          "n": 2494,
+          "front": "끊기다",
+          "ipa": "kkeunkida（ックンキダ）",
+          "back": "途切れる、断たれる。例：폭설로 마을로 가는 길이 끊겼어요.（大雪で村へ行く道が途絶えました。）",
+          "kaisetsu": "kankokugow-kaisetsu-05.html#kankokugow0126"
+        },
+        {
+          "n": 2495,
+          "front": "끊어지다",
+          "ipa": "kkeuneojida（ックノジダ）",
+          "back": "切れる、途切れる。例：낡은 줄이 힘없이 끊어졌어요.（古いひもが力なく切れました。）",
+          "kaisetsu": "kankokugow-kaisetsu-05.html#kankokugow0127"
+        },
+        {
+          "n": 2496,
+          "front": "나르다",
+          "ipa": "nareuda（ナルダ）",
+          "back": "運ぶ。例：이사 날에 상자를 차까지 날랐어요.（引っ越しの日に箱を車まで運びました。）",
+          "kaisetsu": "kankokugow-kaisetsu-05.html#kankokugow0128"
+        },
+        {
+          "n": 2497,
+          "front": "나빠지다",
+          "ipa": "nappajida（ナッパジダ）",
+          "back": "悪くなる。例：요즘 시력이 나빠져서 안경을 바꿨어요.（最近視力が悪くなって眼鏡を替えました。）",
+          "kaisetsu": "kankokugow-kaisetsu-05.html#kankokugow0129"
+        },
+        {
+          "n": 2498,
+          "front": "나아지다",
+          "ipa": "naajida（ナアジダ）",
+          "back": "良くなる、回復する。例：약을 먹고 감기가 많이 나아졌어요.（薬を飲んで風邪がだいぶ良くなりました。）",
+          "kaisetsu": "kankokugow-kaisetsu-05.html#kankokugow0130"
+        },
+        {
+          "n": 2499,
+          "front": "날아가다",
+          "ipa": "naragada（ナラガダ）",
+          "back": "飛んでいく。例：바람에 모자가 날아가 버렸어요.（風で帽子が飛んでいってしまいました。）",
+          "kaisetsu": "kankokugow-kaisetsu-05.html#kankokugow0131"
+        },
+        {
+          "n": 2500,
+          "front": "낳다",
+          "ipa": "nata（ナタ）",
+          "back": "産む、生む。例：언니가 지난달에 아들을 낳았어요.（姉が先月に息子を産みました。）",
+          "kaisetsu": "kankokugow-kaisetsu-05.html#kankokugow0132"
+        },
+        {
+          "n": 2501,
+          "front": "내려놓다",
+          "ipa": "naeryeonota（ネリョノタ）",
+          "back": "下ろす、置く。例：무거운 가방을 바닥에 내려놓았어요.（重いかばんを床に下ろしました。）",
+          "kaisetsu": "kankokugow-kaisetsu-05.html#kankokugow0133"
+        },
+        {
+          "n": 2502,
+          "front": "내보내다",
+          "ipa": "naebonaeda（ネボネダ）",
+          "back": "出す、外に出す、送り出す。例：환기를 위해 창문을 열고 연기를 내보냈어요.（換気のため窓を開けて煙を外に出しました。）",
+          "kaisetsu": "kankokugow-kaisetsu-05.html#kankokugow0134"
+        },
+        {
+          "n": 2503,
+          "front": "내주다",
+          "ipa": "naejuda（ネジュダ）",
+          "back": "渡す、出してあげる。例：점원이 거스름돈을 내주었어요.（店員がお釣りを渡してくれました。）",
+          "kaisetsu": "kankokugow-kaisetsu-05.html#kankokugow0135"
+        },
+        {
+          "n": 2504,
+          "front": "널다",
+          "ipa": "neolda（ノルダ）",
+          "back": "干す、広げて置く。例：빨래를 베란다에 널어 두었어요.（洗濯物をベランダに干しておきました。）",
+          "kaisetsu": "kankokugow-kaisetsu-05.html#kankokugow0136"
+        },
+        {
+          "n": 2505,
+          "front": "넘어가다",
+          "ipa": "neomeogada（ノモガダ）",
+          "back": "倒れる；移る、渡る。例：강풍에 가로수가 넘어갔어요.（強風で街路樹が倒れました。）",
+          "kaisetsu": "kankokugow-kaisetsu-05.html#kankokugow0137"
+        },
+        {
+          "n": 2506,
+          "front": "넘어서다",
+          "ipa": "neomeoseoda（ノモソダ）",
+          "back": "越える、超える。例：고개를 넘어서면 바다가 보여요.（峠を越えると海が見えます。）",
+          "kaisetsu": "kankokugow-kaisetsu-05.html#kankokugow0138"
+        },
+        {
+          "n": 2507,
+          "front": "녹다",
+          "ipa": "nokda（ノクタ）",
+          "back": "溶ける、解ける。例：햇볕에 눈이 천천히 녹고 있어요.（日差しで雪がゆっくり溶けています。）",
+          "kaisetsu": "kankokugow-kaisetsu-05.html#kankokugow0139"
+        },
+        {
+          "n": 2508,
+          "front": "높아지다",
+          "ipa": "nopajida（ノパジダ）",
+          "back": "高くなる、上がる。例：물가가 높아져서 생활이 어려워졌어요.（物価が上がって生活が苦しくなりました。）",
+          "kaisetsu": "kankokugow-kaisetsu-05.html#kankokugow0140"
+        },
+        {
+          "n": 2509,
+          "front": "놓이다",
+          "ipa": "noida（ノイダ）",
+          "back": "ほっとする、安心する；置かれる。例：합격 소식을 듣고 마음이 놓였어요.（合格の知らせを聞いて安心しました。）",
+          "kaisetsu": "kankokugow-kaisetsu-05.html#kankokugow0141"
+        },
+        {
+          "n": 2510,
+          "front": "늘어나다",
+          "ipa": "neureonada（ヌロナダ）",
+          "back": "増える、伸びる。例：혼자 사는 가구가 계속 늘어나고 있어요.（一人暮らしの世帯が増え続けています。）",
+          "kaisetsu": "kankokugow-kaisetsu-05.html#kankokugow0142"
+        },
+        {
+          "n": 2511,
+          "front": "다지다",
+          "ipa": "dajida（タジダ）",
+          "back": "みじん切りにする；固める（決意）。例：양파를 잘게 다져서 볶았어요.（玉ねぎを細かくみじん切りにして炒めました。）",
+          "kaisetsu": "kankokugow-kaisetsu-05.html#kankokugow0143"
+        },
+        {
+          "n": 2512,
+          "front": "닫히다",
+          "ipa": "dachida（タチダ）",
+          "back": "閉まる、閉じられる。例：바람 때문에 창문이 쾅 닫혔어요.（風のため窓がバタンと閉まりました。）",
+          "kaisetsu": "kankokugow-kaisetsu-05.html#kankokugow0144"
+        },
+        {
+          "n": 2513,
+          "front": "달라지다",
+          "ipa": "dallajida（タッラジダ）",
+          "back": "変わる、異なるようになる。例：회의 장소가 갑자기 달라졌어요.（会議の場所が急に変わりました。）",
+          "kaisetsu": "kankokugow-kaisetsu-05.html#kankokugow0145"
+        },
+        {
+          "n": 2514,
+          "front": "담그다",
+          "ipa": "damgeuda（タムグダ）",
+          "back": "漬ける、浸ける。例：김장을 하려고 배추를 소금물에 담갔어요.（キムチを漬けるため白菜を塩水に浸けました。）",
+          "kaisetsu": "kankokugow-kaisetsu-05.html#kankokugow0146"
+        },
+        {
+          "n": 2515,
+          "front": "담기다",
+          "ipa": "damgida（タムギダ）",
+          "back": "盛られる、入れられる、込められる。例：그릇에 과일이 예쁘게 담겨 있어요.（器に果物がきれいに盛られています。）",
+          "kaisetsu": "kankokugow-kaisetsu-05.html#kankokugow0147"
+        },
+        {
+          "n": 2516,
+          "front": "담다",
+          "ipa": "damda（タムダ）",
+          "back": "入れる、盛る。例：남은 반찬을 통에 담아 냉장고에 넣었어요.（残ったおかずを容器に入れて冷蔵庫に入れました。）",
+          "kaisetsu": "kankokugow-kaisetsu-05.html#kankokugow0148"
+        },
+        {
+          "n": 2517,
+          "front": "닿다",
+          "ipa": "data（タタ）",
+          "back": "届く、触れる、達する。例：선반이 높아서 손이 닿지 않아요.（棚が高くて手が届きません。）",
+          "kaisetsu": "kankokugow-kaisetsu-05.html#kankokugow0149"
+        },
+        {
+          "n": 2518,
+          "front": "대다",
+          "ipa": "daeda（テダ）",
+          "back": "間に合わせる；当てる、付ける。例：택시를 타서 기차 시간에 겨우 댔어요.（タクシーに乗って列車の時間にやっと間に合いました。）",
+          "kaisetsu": "kankokugow-kaisetsu-05.html#kankokugow0150"
+        },
+        {
+          "n": 2519,
+          "front": "대하다",
+          "ipa": "daehada（テハダ）",
+          "back": "対する、向き合う。例：손님을 대할 때는 웃는 얼굴이 중요해요.（お客さんに接するときは笑顔が大事です。）",
+          "kaisetsu": "kankokugow-kaisetsu-06.html#kankokugow0151"
+        },
+        {
+          "n": 2520,
+          "front": "더러워지다",
+          "ipa": "deoreowojida（トロウォジダ）",
+          "back": "汚れる。例：비 오는 날 신발이 쉽게 더러워져요.（雨の日は靴が汚れやすいです。）",
+          "kaisetsu": "kankokugow-kaisetsu-06.html#kankokugow0152"
+        },
+        {
+          "n": 2521,
+          "front": "더하다",
+          "ipa": "deohada（トハダ）",
+          "back": "足す、加える。例：두 숫자를 더하면 합이 나와요.（二つの数を足すと合計が出ます。）",
+          "kaisetsu": "kankokugow-kaisetsu-06.html#kankokugow0153"
+        },
+        {
+          "n": 2522,
+          "front": "덜다",
+          "ipa": "deolda（トルダ）",
+          "back": "取り分ける、減らす。例：밥이 많아서 조금 덜어 먹었어요.（ご飯が多いので少し取り分けて食べました。）",
+          "kaisetsu": "kankokugow-kaisetsu-06.html#kankokugow0154"
+        },
+        {
+          "n": 2523,
+          "front": "덮다",
+          "ipa": "deopda（トップタ）",
+          "back": "覆う、かける、閉じる。例：추워서 두꺼운 이불을 덮고 잤어요.（寒くて厚い布団をかけて寝ました。）",
+          "kaisetsu": "kankokugow-kaisetsu-06.html#kankokugow0155"
+        },
+        {
+          "n": 2524,
+          "front": "데다",
+          "ipa": "deda（テダ）",
+          "back": "やけどする、火傷させる。例：뜨거운 냄비에 손을 데었어요.（熱い鍋で手をやけどしました。）",
+          "kaisetsu": "kankokugow-kaisetsu-06.html#kankokugow0156"
+        },
+        {
+          "n": 2525,
+          "front": "데리다",
+          "ipa": "derida（テリダ）",
+          "back": "連れる。例：동생을 데리고 도서관에 갔어요.（弟を連れて図書館に行きました。）",
+          "kaisetsu": "kankokugow-kaisetsu-06.html#kankokugow0157"
+        },
+        {
+          "n": 2526,
+          "front": "데치다",
+          "ipa": "dechida（テチダ）",
+          "back": "さっとゆでる、湯通しする。例：시금치를 끓는 물에 살짝 데쳤어요.（ほうれん草を熱湯でさっとゆでました。）",
+          "kaisetsu": "kankokugow-kaisetsu-06.html#kankokugow0158"
+        },
+        {
+          "n": 2527,
+          "front": "도망가다",
+          "ipa": "domanggada（トマンガダ）",
+          "back": "逃げる、逃げ去る。例：고양이가 놀라서 밖으로 도망갔어요.（猫が驚いて外へ逃げました。）",
+          "kaisetsu": "kankokugow-kaisetsu-06.html#kankokugow0159"
+        },
+        {
+          "n": 2528,
+          "front": "돌려받다",
+          "ipa": "dollyeobatda（トルリョバッタ）",
+          "back": "返してもらう。例：친구에게 빌려준 책을 돌려받았어요.（友達に貸した本を返してもらいました。）",
+          "kaisetsu": "kankokugow-kaisetsu-06.html#kankokugow0160"
+        },
+        {
+          "n": 2529,
+          "front": "돌아다니다",
+          "ipa": "doradanida（トラタニダ）",
+          "back": "歩き回る、巡る。例：하루 종일 시장을 돌아다녔어요.（一日中、市場を歩き回りました。）",
+          "kaisetsu": "kankokugow-kaisetsu-06.html#kankokugow0161"
+        },
+        {
+          "n": 2530,
+          "front": "되돌아오다",
+          "ipa": "doedoraoda（トゥェトラオダ）",
+          "back": "戻ってくる、引き返してくる。例：주소가 틀려서 편지가 되돌아왔어요.（住所が間違っていて手紙が戻ってきました。）",
+          "kaisetsu": "kankokugow-kaisetsu-06.html#kankokugow0162"
+        },
+        {
+          "n": 2531,
+          "front": "되찾다",
+          "ipa": "doechatda（トゥェチャッタ）",
+          "back": "取り戻す。例：푹 쉬고 나서 건강을 되찾았어요.（ゆっくり休んで健康を取り戻しました。）",
+          "kaisetsu": "kankokugow-kaisetsu-06.html#kankokugow0163"
+        },
+        {
+          "n": 2532,
+          "front": "들려주다",
+          "ipa": "deullyeojuda（トゥルリョジュダ）",
+          "back": "聞かせる、聞かせてあげる。例：엄마가 아이에게 동화를 들려주셨어요.（母が子どもに童話を聞かせてくれました。）",
+          "kaisetsu": "kankokugow-kaisetsu-06.html#kankokugow0164"
+        },
+        {
+          "n": 2533,
+          "front": "들어서다",
+          "ipa": "deureoseoda（トゥロソダ）",
+          "back": "入る、足を踏み入れる。例：집에 들어서자마자 전화가 울렸어요.（家に入るとすぐに電話が鳴りました。）",
+          "kaisetsu": "kankokugow-kaisetsu-06.html#kankokugow0165"
+        },
+        {
+          "n": 2534,
+          "front": "들어주다",
+          "ipa": "deureojuda（トゥロジュダ）",
+          "back": "聞き入れる、かなえてあげる。例：친구가 제 부탁을 들어주었어요.（友達が私の頼みを聞き入れてくれました。）",
+          "kaisetsu": "kankokugow-kaisetsu-06.html#kankokugow0166"
+        },
+        {
+          "n": 2535,
+          "front": "따다",
+          "ipa": "ttada（ッタダ）",
+          "back": "摘む、もぐ、取る。例：농장에서 딸기를 직접 따서 먹었어요.（農場でいちごを直接摘んで食べました。）",
+          "kaisetsu": "kankokugow-kaisetsu-06.html#kankokugow0167"
+        },
+        {
+          "n": 2536,
+          "front": "따라가다",
+          "ipa": "ttaragada（ッタラガダ）",
+          "back": "ついて行く、従う。例：가이드를 따라가면 길을 잃지 않아요.（ガイドについて行けば道に迷いません。）",
+          "kaisetsu": "kankokugow-kaisetsu-06.html#kankokugow0168"
+        },
+        {
+          "n": 2537,
+          "front": "따라오다",
+          "ipa": "ttaraoda（ッタラオダ）",
+          "back": "ついて来る。例：강아지가 집 앞까지 따라왔어요.（子犬が家の前までついて来ました。）",
+          "kaisetsu": "kankokugow-kaisetsu-06.html#kankokugow0169"
+        },
+        {
+          "n": 2538,
+          "front": "떠나가다",
+          "ipa": "tteonagada（ットナガダ）",
+          "back": "去っていく、旅立つ。例：친구가 유학을 떠나가서 섭섭해요.（友達が留学に旅立って寂しいです。）",
+          "kaisetsu": "kankokugow-kaisetsu-06.html#kankokugow0170"
+        },
+        {
+          "n": 2539,
+          "front": "떠오르다",
+          "ipa": "tteooreuda（ットオルダ）",
+          "back": "浮かび上がる、昇る、思い浮かぶ。例：사진을 보니 옛 추억이 떠올랐어요.（写真を見ると昔の思い出が浮かびました。）",
+          "kaisetsu": "kankokugow-kaisetsu-06.html#kankokugow0171"
+        },
+        {
+          "n": 2540,
+          "front": "떨다",
+          "ipa": "tteolda（ットルダ）",
+          "back": "震える、震わせる。例：추워서 몸을 떨면서 걸었어요.（寒くて体を震わせながら歩きました。）",
+          "kaisetsu": "kankokugow-kaisetsu-06.html#kankokugow0172"
+        },
+        {
+          "n": 2541,
+          "front": "떨리다",
+          "ipa": "tteollida（ットルリダ）",
+          "back": "震える、緊張する。例：발표 전에 목소리가 떨렸어요.（発表の前に声が震えました。）",
+          "kaisetsu": "kankokugow-kaisetsu-06.html#kankokugow0173"
+        },
+        {
+          "n": 2542,
+          "front": "떨어뜨리다",
+          "ipa": "tteoreotteurida（ットロットゥリダ）",
+          "back": "落とす。例：휴대폰을 바닥에 떨어뜨려 화면이 깨졌어요.（携帯を床に落として画面が割れました。）",
+          "kaisetsu": "kankokugow-kaisetsu-06.html#kankokugow0174"
+        },
+        {
+          "n": 2543,
+          "front": "뚫다",
+          "ipa": "ttulta（ットゥルタ）",
+          "back": "穴を開ける、貫く。例：벽에 구멍을 뚫어 선반을 달았어요.（壁に穴を開けて棚を取り付けました。）",
+          "kaisetsu": "kankokugow-kaisetsu-06.html#kankokugow0175"
+        },
+        {
+          "n": 2544,
+          "front": "뛰어내리다",
+          "ipa": "ttwieonaerida（ットゥィオネリダ）",
+          "back": "飛び降りる。例：고양이가 책상에서 뛰어내렸어요.（猫が机から飛び降りました。）",
+          "kaisetsu": "kankokugow-kaisetsu-06.html#kankokugow0176"
+        },
+        {
+          "n": 2545,
+          "front": "뛰어넘다",
+          "ipa": "ttwieoneomda（ットゥィオノムダ）",
+          "back": "飛び越える。例：말이 울타리를 가볍게 뛰어넘었어요.（馬が柵を軽々と飛び越えました。）",
+          "kaisetsu": "kankokugow-kaisetsu-06.html#kankokugow0177"
+        },
+        {
+          "n": 2546,
+          "front": "막다",
+          "ipa": "makda（マクタ）",
+          "back": "ふさぐ、止める、防ぐ。例：소리가 커서 귀를 막았어요.（音が大きくて耳をふさぎました。）",
+          "kaisetsu": "kankokugow-kaisetsu-06.html#kankokugow0178"
+        },
+        {
+          "n": 2547,
+          "front": "많아지다",
+          "ipa": "manajida（マナジダ）",
+          "back": "多くなる、増える。例：이 동네에 카페가 많아졌어요.（この町にカフェが多くなりました。）",
+          "kaisetsu": "kankokugow-kaisetsu-06.html#kankokugow0179"
+        },
+        {
+          "n": 2548,
+          "front": "말리다",
+          "ipa": "mallida（マルリダ）",
+          "back": "乾かす；止める、引き止める。例：햇볕에 빨래를 말렸어요.（日差しで洗濯物を乾かしました。）",
+          "kaisetsu": "kankokugow-kaisetsu-06.html#kankokugow0180"
+        },
+        {
+          "n": 2549,
+          "front": "맞이하다",
+          "ipa": "majihada（マジハダ）",
+          "back": "迎える。例：가족과 함께 새해를 맞이했어요.（家族と一緒に新年を迎えました。）",
+          "kaisetsu": "kankokugow-kaisetsu-07.html#kankokugow0181"
+        },
+        {
+          "n": 2550,
+          "front": "맡기다",
+          "ipa": "matgida（マッキダ）",
+          "back": "預ける、任せる。例：고장 난 노트북을 수리점에 맡겼어요.（壊れたノートパソコンを修理店に預けました。）",
+          "kaisetsu": "kankokugow-kaisetsu-07.html#kankokugow0182"
+        },
+        {
+          "n": 2551,
+          "front": "매달다",
+          "ipa": "maedalda（メダルダ）",
+          "back": "吊るす、ぶら下げる。例：현관문에 작은 종을 매달았어요.（玄関のドアに小さな鈴を吊るしました。）",
+          "kaisetsu": "kankokugow-kaisetsu-07.html#kankokugow0183"
+        },
+        {
+          "n": 2552,
+          "front": "무서워하다",
+          "ipa": "museowohada（ムソウォハダ）",
+          "back": "怖がる。例：동생은 천둥소리를 무서워해요.（弟は雷の音を怖がります。）",
+          "kaisetsu": "kankokugow-kaisetsu-07.html#kankokugow0184"
+        },
+        {
+          "n": 2553,
+          "front": "묵다",
+          "ipa": "mukda（ムクタ）",
+          "back": "泊まる、宿泊する。例：여행 중에 바닷가 숙소에서 묵었어요.（旅行中、海辺の宿に泊まりました。）",
+          "kaisetsu": "kankokugow-kaisetsu-07.html#kankokugow0185"
+        },
+        {
+          "n": 2554,
+          "front": "물다",
+          "ipa": "mulda（ムルダ）",
+          "back": "噛む、刺す（虫が）。例：모기가 팔을 물어서 가려워요.（蚊が腕を刺してかゆいです。）",
+          "kaisetsu": "kankokugow-kaisetsu-07.html#kankokugow0186"
+        },
+        {
+          "n": 2555,
+          "front": "사물",
+          "ipa": "samul（サムル）",
+          "back": "物、事物。例：아이들이 주변 사물의 이름을 배워요.（子どもたちが身の回りの物の名前を学びます。）",
+          "kaisetsu": "kankokugow-kaisetsu-07.html#kankokugow0187"
+        },
+        {
+          "n": 2556,
+          "front": "사업가",
+          "ipa": "saeopga（サオプカ）",
+          "back": "事業家、実業家。例：삼촌은 작은 회사를 운영하는 사업가예요.（叔父は小さな会社を経営する事業家です。）",
+          "kaisetsu": "kankokugow-kaisetsu-07.html#kankokugow0188"
+        },
+        {
+          "n": 2557,
+          "front": "사용법",
+          "ipa": "sayongbeop（サヨンボプ）",
+          "back": "使い方、使用法。例：새 세탁기 사용법을 설명서에서 확인했어요.（新しい洗濯機の使い方を説明書で確認しました。）",
+          "kaisetsu": "kankokugow-kaisetsu-07.html#kankokugow0189"
+        },
+        {
+          "n": 2558,
+          "front": "사우나",
+          "ipa": "sauna（サウナ）",
+          "back": "サウナ。例：운동 후에 사우나에서 땀을 뺐어요.（運動の後にサウナで汗を流しました。）",
+          "kaisetsu": "kankokugow-kaisetsu-07.html#kankokugow0190"
+        },
+        {
+          "n": 2559,
+          "front": "사이트",
+          "ipa": "saiteu（サイトゥ）",
+          "back": "サイト。例：이 사이트에서 기차표를 예매했어요.（このサイトで列車の切符を予約しました。）",
+          "kaisetsu": "kankokugow-kaisetsu-07.html#kankokugow0191"
+        },
+        {
+          "n": 2560,
+          "front": "사인",
+          "ipa": "sain（サイン）",
+          "back": "サイン、署名。例：택배를 받고 종이에 사인했어요.（宅配便を受け取って紙にサインしました。）",
+          "kaisetsu": "kankokugow-kaisetsu-07.html#kankokugow0192"
+        },
+        {
+          "n": 2561,
+          "front": "사진관",
+          "ipa": "sajingwan（サジングァン）",
+          "back": "写真館。例：여권 사진을 사진관에서 찍었어요.（パスポートの写真を写真館で撮りました。）",
+          "kaisetsu": "kankokugow-kaisetsu-07.html#kankokugow0193"
+        },
+        {
+          "n": 2562,
+          "front": "사항",
+          "ipa": "sahang（サハン）",
+          "back": "事項、事柄。例：궁금한 사항은 안내 데스크에 물어보세요.（気になる事項は案内デスクにお尋ねください。）",
+          "kaisetsu": "kankokugow-kaisetsu-07.html#kankokugow0194"
+        },
+        {
+          "n": 2563,
+          "front": "사회자",
+          "ipa": "sahoeja（サフェジャ）",
+          "back": "司会者。例：결혼식 사회자는 신랑의 친구가 맡았어요.（結婚式の司会者は新郎の友達が務めました。）",
+          "kaisetsu": "kankokugow-kaisetsu-07.html#kankokugow0195"
+        },
+        {
+          "n": 2564,
+          "front": "삭제",
+          "ipa": "sakhje（サクチェ）",
+          "back": "削除。例：실수로 지운 사진을 삭제 목록에서 찾았어요.（うっかり消した写真を削除リストで見つけました。）",
+          "kaisetsu": "kankokugow-kaisetsu-07.html#kankokugow0196"
+        },
+        {
+          "n": 2565,
+          "front": "산꼭대기",
+          "ipa": "sankkokdaegi（サンコクテギ）",
+          "back": "山頂。例：산꼭대기에서 내려다보니 마을이 작아 보여요.（山頂から見下ろすと村が小さく見えます。）",
+          "kaisetsu": "kankokugow-kaisetsu-07.html#kankokugow0197"
+        },
+        {
+          "n": 2566,
+          "front": "살인",
+          "ipa": "sarin（サリン）",
+          "back": "殺人。例：그 영화는 살인 사건의 범인을 찾는 이야기예요.（その映画は殺人事件の犯人を探す話です。）",
+          "kaisetsu": "kankokugow-kaisetsu-07.html#kankokugow0198"
+        },
+        {
+          "n": 2567,
+          "front": "삶",
+          "ipa": "salm（サルム）",
+          "back": "人生、生、暮らし。例：운동은 삶을 더 건강하게 만들어 줘요.（運動は人生をより健康にしてくれます。）",
+          "kaisetsu": "kankokugow-kaisetsu-07.html#kankokugow0199"
+        },
+        {
+          "n": 2568,
+          "front": "상",
+          "ipa": "sang（サン）",
+          "back": "食卓、お膳；上。例：엄마가 저녁 상을 차려 주셨어요.（母が夕食の食卓を整えてくれました。）",
+          "kaisetsu": "kankokugow-kaisetsu-07.html#kankokugow0200"
+        },
+        {
+          "n": 2569,
+          "front": "상담",
+          "ipa": "sangdam（サンダム）",
+          "back": "相談、カウンセリング。例：진로 문제로 선생님과 상담했어요.（進路のことで先生と相談しました。）",
+          "kaisetsu": "kankokugow-kaisetsu-07.html#kankokugow0201"
+        },
+        {
+          "n": 2570,
+          "front": "상대방",
+          "ipa": "sangdaebang（サンデバン）",
+          "back": "相手。例：대화할 때는 상대방의 말을 끝까지 들어요.（会話するときは相手の話を最後まで聞きます。）",
+          "kaisetsu": "kankokugow-kaisetsu-07.html#kankokugow0202"
+        },
+        {
+          "n": 2571,
+          "front": "상식",
+          "ipa": "sangsik（サンシク）",
+          "back": "常識。例：그건 누구나 아는 상식이에요.（それは誰でも知っている常識です。）",
+          "kaisetsu": "kankokugow-kaisetsu-07.html#kankokugow0203"
+        },
+        {
+          "n": 2572,
+          "front": "상영",
+          "ipa": "sangyeong（サンヨン）",
+          "back": "上映。例：그 영화는 다음 주까지 상영해요.（その映画は来週まで上映します。）",
+          "kaisetsu": "kankokugow-kaisetsu-07.html#kankokugow0204"
+        },
+        {
+          "n": 2573,
+          "front": "상점",
+          "ipa": "sangjeom（サンジョム）",
+          "back": "商店、店。例：이 거리에는 작은 상점이 줄지어 있어요.（この通りには小さな商店が並んでいます。）",
+          "kaisetsu": "kankokugow-kaisetsu-07.html#kankokugow0205"
+        },
+        {
+          "n": 2574,
+          "front": "새엄마",
+          "ipa": "saeeomma（セオンマ）",
+          "back": "継母、新しいお母さん。例：새엄마는 저에게 늘 다정하세요.（新しいお母さんは私にいつも優しいです。）",
+          "kaisetsu": "kankokugow-kaisetsu-07.html#kankokugow0206"
+        },
+        {
+          "n": 2575,
+          "front": "새우",
+          "ipa": "saeu（セウ）",
+          "back": "エビ。例：새우를 넣고 볶음밥을 만들었어요.（エビを入れてチャーハンを作りました。）",
+          "kaisetsu": "kankokugow-kaisetsu-07.html#kankokugow0207"
+        },
+        {
+          "n": 2576,
+          "front": "새집",
+          "ipa": "saejip（セチプ）",
+          "back": "新居、新しい家。例：새집은 회사에서 가까워서 편해요.（新しい家は会社から近くて便利です。）",
+          "kaisetsu": "kankokugow-kaisetsu-07.html#kankokugow0208"
+        },
+        {
+          "n": 2577,
+          "front": "샌들",
+          "ipa": "saendeul（センドゥル）",
+          "back": "サンダル。例：여름이라 샌들을 새로 샀어요.（夏なのでサンダルを新しく買いました。）",
+          "kaisetsu": "kankokugow-kaisetsu-07.html#kankokugow0209"
+        },
+        {
+          "n": 2578,
+          "front": "생년월일",
+          "ipa": "saengnyeonworil（センニョヌォリル）",
+          "back": "生年月日。例：신청서에 생년월일을 정확히 써 주세요.（申込書に生年月日を正確に書いてください。）",
+          "kaisetsu": "kankokugow-kaisetsu-07.html#kankokugow0210"
+        },
+        {
+          "n": 2579,
+          "front": "생머리",
+          "ipa": "saengmeori（センモリ）",
+          "back": "ストレートヘア。例：언니는 긴 생머리가 잘 어울려요.（姉は長いストレートヘアがよく似合います。）",
+          "kaisetsu": "kankokugow-kaisetsu-08.html#kankokugow0211"
+        },
+        {
+          "n": 2580,
+          "front": "생활용품",
+          "ipa": "saenghwaryongpum（センファリョンプム）",
+          "back": "生活用品。例：마트에서 생활용품을 한꺼번에 샀어요.（スーパーで生活用品をまとめて買いました。）",
+          "kaisetsu": "kankokugow-kaisetsu-08.html#kankokugow0212"
+        },
+        {
+          "n": 2581,
+          "front": "샴푸",
+          "ipa": "syampu（シャンプ）",
+          "back": "シャンプー。例：샴푸가 다 떨어져서 새로 샀어요.（シャンプーが切れたので新しく買いました。）",
+          "kaisetsu": "kankokugow-kaisetsu-08.html#kankokugow0213"
+        },
+        {
+          "n": 2582,
+          "front": "서",
+          "ipa": "seo（ソ）",
+          "back": "西。例：해는 동에서 떠서 서로 져요.（太陽は東から昇って西に沈みます。）",
+          "kaisetsu": "kankokugow-kaisetsu-08.html#kankokugow0214"
+        },
+        {
+          "n": 2583,
+          "front": "서명",
+          "ipa": "seomyeong（ソミョン）",
+          "back": "署名。例：계약서 아래쪽에 서명했어요.（契約書の下の方に署名しました。）",
+          "kaisetsu": "kankokugow-kaisetsu-08.html#kankokugow0215"
+        },
+        {
+          "n": 2584,
+          "front": "서부",
+          "ipa": "seobu（ソブ）",
+          "back": "西部。例：미국 서부를 여행한 적이 있어요.（アメリカ西部を旅行したことがあります。）",
+          "kaisetsu": "kankokugow-kaisetsu-08.html#kankokugow0216"
+        },
+        {
+          "n": 2585,
+          "front": "선",
+          "ipa": "seon（ソン）",
+          "back": "線。例：자를 대고 종이에 선을 그었어요.（定規を当てて紙に線を引きました。）",
+          "kaisetsu": "kankokugow-kaisetsu-08.html#kankokugow0217"
+        },
+        {
+          "n": 2586,
+          "front": "선글라스",
+          "ipa": "seongeullaseu（ソングルラス）",
+          "back": "サングラス。例：햇빛이 강해서 선글라스를 썼어요.（日差しが強くてサングラスをかけました。）",
+          "kaisetsu": "kankokugow-kaisetsu-08.html#kankokugow0218"
+        },
+        {
+          "n": 2587,
+          "front": "선약",
+          "ipa": "seonyak（ソニャク）",
+          "back": "先約。例：오늘은 선약이 있어서 참석하기 어려워요.（今日は先約があって参加が難しいです。）",
+          "kaisetsu": "kankokugow-kaisetsu-08.html#kankokugow0219"
+        },
+        {
+          "n": 2588,
+          "front": "설",
+          "ipa": "seol（ソル）",
+          "back": "旧正月（ソル）。例：설에는 고향에 가서 떡국을 먹어요.（旧正月には故郷に帰ってトックを食べます。）",
+          "kaisetsu": "kankokugow-kaisetsu-08.html#kankokugow0220"
+        },
+        {
+          "n": 2589,
+          "front": "설명서",
+          "ipa": "seolmyeongseo（ソルミョンソ）",
+          "back": "説明書。例：설명서를 읽고 책상을 조립했어요.（説明書を読んで机を組み立てました。）",
+          "kaisetsu": "kankokugow-kaisetsu-08.html#kankokugow0221"
+        },
+        {
+          "n": 2590,
+          "front": "설문",
+          "ipa": "seolmun（ソルムン）",
+          "back": "アンケート、設問。例：학생들이 설문에 성실하게 답했어요.（学生たちがアンケートに誠実に答えました。）",
+          "kaisetsu": "kankokugow-kaisetsu-08.html#kankokugow0222"
+        },
+        {
+          "n": 2591,
+          "front": "설사",
+          "ipa": "seolsa（ソルサ）",
+          "back": "下痢。例：상한 음식을 먹고 설사를 했어요.（傷んだ物を食べて下痢をしました。）",
+          "kaisetsu": "kankokugow-kaisetsu-08.html#kankokugow0223"
+        },
+        {
+          "n": 2592,
+          "front": "가라앉다",
+          "ipa": "garaantda（カラアッタ）",
+          "back": "沈む、落ち着く。例：던진 돌이 호수 바닥에 가라앉았어요.（投げた石が湖の底に沈みました。）",
+          "kaisetsu": "kankokugow-kaisetsu-08.html#kankokugow0224"
+        },
+        {
+          "n": 2593,
+          "front": "가로막다",
+          "ipa": "garomakda（カロマクタ）",
+          "back": "遮る、ふさぐ。例：큰 트럭이 좁은 길을 가로막고 있어요.（大きなトラックが狭い道をふさいでいます。）",
+          "kaisetsu": "kankokugow-kaisetsu-08.html#kankokugow0225"
+        },
+        {
+          "n": 2594,
+          "front": "가르다",
+          "ipa": "gareuda（カルダ）",
+          "back": "割る、切り分ける；分ける。例：엄마가 칼로 수박을 반으로 갈랐어요.（母が包丁でスイカを半分に割りました。）",
+          "kaisetsu": "kankokugow-kaisetsu-08.html#kankokugow0226"
+        },
+        {
+          "n": 2595,
+          "front": "가만있다",
+          "ipa": "gamanitda（カマニッタ）",
+          "back": "じっとしている、黙っている。例：아이가 한 시간 동안 가만히 앉아 있었어요.（子どもが1時間じっと座っていました。）",
+          "kaisetsu": "kankokugow-kaisetsu-08.html#kankokugow0227"
+        },
+        {
+          "n": 2596,
+          "front": "가져다주다",
+          "ipa": "gajyeodajuda（カジョダジュダ）",
+          "back": "持ってきてあげる、届ける。例：동생이 물 한 잔을 가져다주었어요.（弟が水を一杯持ってきてくれました。）",
+          "kaisetsu": "kankokugow-kaisetsu-08.html#kankokugow0228"
+        },
+        {
+          "n": 2597,
+          "front": "갇히다",
+          "ipa": "gachida（カチダ）",
+          "back": "閉じ込められる。例：정전 때문에 엘리베이터에 갇혔어요.（停電のためエレベーターに閉じ込められました。）",
+          "kaisetsu": "kankokugow-kaisetsu-08.html#kankokugow0229"
+        },
+        {
+          "n": 2598,
+          "front": "갈라지다",
+          "ipa": "gallajida（カルラジダ）",
+          "back": "割れる、ひびが入る、分かれる。例：오래된 집이라 벽이 갈라졌어요.（古い家なので壁にひびが入りました。）",
+          "kaisetsu": "kankokugow-kaisetsu-08.html#kankokugow0230"
+        },
+        {
+          "n": 2599,
+          "front": "감싸다",
+          "ipa": "gamssada（カムッサダ）",
+          "back": "包む、覆う、かばう。例：그녀는 두 손으로 얼굴을 감쌌어요.（彼女は両手で顔を覆いました。）",
+          "kaisetsu": "kankokugow-kaisetsu-08.html#kankokugow0231"
+        },
+        {
+          "n": 2600,
+          "front": "감추다",
+          "ipa": "gamchuda（カムチュダ）",
+          "back": "隠す。例：고양이가 침대 밑으로 모습을 감췄어요.（猫がベッドの下に姿を隠しました。）",
+          "kaisetsu": "kankokugow-kaisetsu-08.html#kankokugow0232"
+        },
+        {
+          "n": 2601,
+          "front": "갖추다",
+          "ipa": "gatchuda（カッチュダ）",
+          "back": "備える、整える、身につける。例：이 호텔은 운동 시설을 잘 갖추고 있어요.（このホテルは運動施設をよく備えています。）",
+          "kaisetsu": "kankokugow-kaisetsu-08.html#kankokugow0233"
+        },
+        {
+          "n": 2602,
+          "front": "거두다",
+          "ipa": "geoduda（コドゥダ）",
+          "back": "取り込む、収める、回収する。例：비가 와서 급히 빨래를 거두었어요.（雨が降ったので急いで洗濯物を取り込みました。）",
+          "kaisetsu": "kankokugow-kaisetsu-08.html#kankokugow0234"
+        },
+        {
+          "n": 2603,
+          "front": "거들다",
+          "ipa": "geodeulda（コードゥルダ）",
+          "back": "手伝う、加勢する。例：주말마다 엄마의 집안일을 거들어요.（毎週末、母の家事を手伝います。）",
+          "kaisetsu": "kankokugow-kaisetsu-08.html#kankokugow0235"
+        },
+        {
+          "n": 2604,
+          "front": "거치다",
+          "ipa": "geochida（コチダ）",
+          "back": "経由する、経る。例：대전을 거쳐서 부산에 도착했어요.（大田を経由して釜山に到着しました。）",
+          "kaisetsu": "kankokugow-kaisetsu-08.html#kankokugow0236"
+        },
+        {
+          "n": 2605,
+          "front": "건네다",
+          "ipa": "geonneda（コンネダ）",
+          "back": "渡す、手渡す。例：친구에게 빌린 돈을 건넸어요.（友達に借りたお金を渡しました。）",
+          "kaisetsu": "kankokugow-kaisetsu-08.html#kankokugow0237"
+        },
+        {
+          "n": 2606,
+          "front": "건네주다",
+          "ipa": "geonnejuda（コンネジュダ）",
+          "back": "手渡す、渡してあげる。例：점원이 영수증을 건네주었어요.（店員がレシートを手渡してくれました。）",
+          "kaisetsu": "kankokugow-kaisetsu-08.html#kankokugow0238"
+        },
+        {
+          "n": 2607,
+          "front": "건드리다",
+          "ipa": "geondeurida（コンドゥリダ）",
+          "back": "触る、いじる。例：제 물건은 함부로 건드리지 마세요.（私の物にむやみに触らないでください。）",
+          "kaisetsu": "kankokugow-kaisetsu-08.html#kankokugow0239"
+        },
+        {
+          "n": 2608,
+          "front": "건지다",
+          "ipa": "geonjida（コンジダ）",
+          "back": "すくい上げる、引き上げる。例：어부들이 바다에서 그물을 건졌어요.（漁師たちが海から網を引き上げました。）",
+          "kaisetsu": "kankokugow-kaisetsu-08.html#kankokugow0240"
+        },
+        {
+          "n": 2609,
+          "front": "걸치다",
+          "ipa": "geolchida（コルチダ）",
+          "back": "かかる、またがる、羽織る。例：저녁 해가 언덕에 걸쳐 있어요.（夕日が丘にかかっています。）",
+          "kaisetsu": "kankokugow-kaisetsu-09.html#kankokugow0241"
+        },
+        {
+          "n": 2610,
+          "front": "겁나다",
+          "ipa": "geomnada（コムナダ）",
+          "back": "怖い、おじけづく。例：사람들 앞에서 말하기가 겁나요.（人前で話すのが怖いです。）",
+          "kaisetsu": "kankokugow-kaisetsu-09.html#kankokugow0242"
+        },
+        {
+          "n": 2611,
+          "front": "겪다",
+          "ipa": "gyeokda（キョクタ）",
+          "back": "経験する、味わう。例：이사 온 뒤로 많은 어려움을 겪었어요.（引っ越してきてから多くの困難を経験しました。）",
+          "kaisetsu": "kankokugow-kaisetsu-09.html#kankokugow0243"
+        },
+        {
+          "n": 2612,
+          "front": "견디다",
+          "ipa": "gyeondida（キョンディダ）",
+          "back": "耐える、我慢する。例：더위를 견디기가 너무 힘들어요.（暑さに耐えるのがとてもつらいです。）",
+          "kaisetsu": "kankokugow-kaisetsu-09.html#kankokugow0244"
+        },
+        {
+          "n": 2613,
+          "front": "겹치다",
+          "ipa": "gyeopchida（キョプチダ）",
+          "back": "重なる、重複する。例：약속이 두 개나 겹쳐서 곤란해요.（約束が二つも重なって困っています。）",
+          "kaisetsu": "kankokugow-kaisetsu-09.html#kankokugow0245"
+        },
+        {
+          "n": 2614,
+          "front": "고마워하다",
+          "ipa": "gomawohada（コマウォハダ）",
+          "back": "ありがたく思う、感謝する。例：부모님은 제 선물을 무척 고마워하셨어요.（両親は私のプレゼントをとてもありがたく思ってくれました。）",
+          "kaisetsu": "kankokugow-kaisetsu-09.html#kankokugow0246"
+        },
+        {
+          "n": 2615,
+          "front": "골다",
+          "ipa": "golda（コルダ）",
+          "back": "かく（いびきを）。例：아버지는 주무실 때 코를 고세요.（父は寝るときにいびきをかきます。）",
+          "kaisetsu": "kankokugow-kaisetsu-09.html#kankokugow0247"
+        },
+        {
+          "n": 2616,
+          "front": "괴로워하다",
+          "ipa": "goerowohada（クェロウォハダ）",
+          "back": "苦しむ、つらがる。例：그는 허리 통증으로 괴로워했어요.（彼は腰の痛みで苦しみました。）",
+          "kaisetsu": "kankokugow-kaisetsu-09.html#kankokugow0248"
+        },
+        {
+          "n": 2617,
+          "front": "괴롭히다",
+          "ipa": "goerophida（クェロピダ）",
+          "back": "いじめる、苦しめる。例：동생을 괴롭히면 안 돼요.（弟をいじめてはいけません。）",
+          "kaisetsu": "kankokugow-kaisetsu-09.html#kankokugow0249"
+        },
+        {
+          "n": 2618,
+          "front": "구르다",
+          "ipa": "gureuda（クルダ）",
+          "back": "転がる。例：공이 언덕 아래로 굴러갔어요.（ボールが坂の下へ転がっていきました。）",
+          "kaisetsu": "kankokugow-kaisetsu-09.html#kankokugow0250"
+        },
+        {
+          "n": 2619,
+          "front": "구부리다",
+          "ipa": "guburida（クブリダ）",
+          "back": "曲げる、かがめる。例：허리를 구부려서 신발 끈을 맸어요.（腰をかがめて靴ひもを結びました。）",
+          "kaisetsu": "kankokugow-kaisetsu-09.html#kankokugow0251"
+        },
+        {
+          "n": 2620,
+          "front": "굳다",
+          "ipa": "gutda（クッタ）",
+          "back": "固まる、固くなる。例：비가 그친 뒤 땅이 단단하게 굳었어요.（雨がやんだ後、地面が固まりました。）",
+          "kaisetsu": "kankokugow-kaisetsu-09.html#kankokugow0252"
+        },
+        {
+          "n": 2621,
+          "front": "굳어지다",
+          "ipa": "gudeojida（クドジダ）",
+          "back": "固くなる、固まる。例：시멘트가 하루 만에 굳어졌어요.（セメントが一日で固まりました。）",
+          "kaisetsu": "kankokugow-kaisetsu-09.html#kankokugow0253"
+        },
+        {
+          "n": 2622,
+          "front": "굽히다",
+          "ipa": "guphida（クピダ）",
+          "back": "曲げる、かがめる。例：어른께 허리를 굽혀 인사했어요.（目上の人に腰をかがめてあいさつしました。）",
+          "kaisetsu": "kankokugow-kaisetsu-09.html#kankokugow0254"
+        },
+        {
+          "n": 2623,
+          "front": "긁다",
+          "ipa": "geukda（ククタ）",
+          "back": "掻く、引っかく。例：그는 당황해서 머리를 긁었어요.（彼は困って頭を掻きました。）",
+          "kaisetsu": "kankokugow-kaisetsu-09.html#kankokugow0255"
+        },
+        {
+          "n": 2624,
+          "front": "금하다",
+          "ipa": "geumhada（クマダ）",
+          "back": "禁じる、禁止する。例：이곳은 외부인의 출입을 금해요.（ここは部外者の立ち入りを禁じています。）",
+          "kaisetsu": "kankokugow-kaisetsu-09.html#kankokugow0256"
+        },
+        {
+          "n": 2625,
+          "front": "기울다",
+          "ipa": "giulda（キウルダ）",
+          "back": "傾く。例：벽에 걸린 액자가 기울었어요.（壁に掛けた額縁が傾きました。）",
+          "kaisetsu": "kankokugow-kaisetsu-09.html#kankokugow0257"
+        },
+        {
+          "n": 2626,
+          "front": "기울이다",
+          "ipa": "giurida（キウリダ）",
+          "back": "傾ける、注ぐ（注意を）。例：그는 몸을 앞으로 기울여 들었어요.（彼は体を前に傾けて聞きました。）",
+          "kaisetsu": "kankokugow-kaisetsu-09.html#kankokugow0258"
+        },
+        {
+          "n": 2627,
+          "front": "까먹다",
+          "ipa": "kkameokda（ッカモクタ）",
+          "back": "皮をむいて食べる；忘れる（俗）。例：언니와 귤을 까먹으며 이야기했어요.（姉とみかんをむいて食べながら話しました。）",
+          "kaisetsu": "kankokugow-kaisetsu-09.html#kankokugow0259"
+        },
+        {
+          "n": 2628,
+          "front": "깔다",
+          "ipa": "kkalda（ッカルダ）",
+          "back": "敷く。例：잠자기 전에 이불을 깔았어요.（寝る前に布団を敷きました。）",
+          "kaisetsu": "kankokugow-kaisetsu-09.html#kankokugow0260"
+        },
+        {
+          "n": 2629,
+          "front": "깔리다",
+          "ipa": "kkallida（ッカルリダ）",
+          "back": "敷かれる、敷いてある。例：마당에 잔디가 깔려 있어요.（庭に芝生が敷かれています。）",
+          "kaisetsu": "kankokugow-kaisetsu-09.html#kankokugow0261"
+        },
+        {
+          "n": 2630,
+          "front": "깜박하다",
+          "ipa": "kkambakhada（ッカムバカダ）",
+          "back": "点滅する、ちらつく；うっかり忘れる。例：바람이 불자 촛불이 깜박했어요.（風が吹くとろうそくの火がちらつきました。）",
+          "kaisetsu": "kankokugow-kaisetsu-09.html#kankokugow0262"
+        },
+        {
+          "n": 2631,
+          "front": "깨닫다",
+          "ipa": "kkaedatda（ッケダッタ）",
+          "back": "悟る、気づく。例：그때 가족의 소중함을 깨달았어요.（その時、家族の大切さに気づきました。）",
+          "kaisetsu": "kankokugow-kaisetsu-09.html#kankokugow0263"
+        },
+        {
+          "n": 2632,
+          "front": "깨뜨리다",
+          "ipa": "kkaetteurida（ッケットゥリダ）",
+          "back": "割る、壊す。例：아이가 실수로 거울을 깨뜨렸어요.（子どもがうっかり鏡を割りました。）",
+          "kaisetsu": "kankokugow-kaisetsu-09.html#kankokugow0264"
+        },
+        {
+          "n": 2633,
+          "front": "깨물다",
+          "ipa": "kkaemulda（ッケムルダ）",
+          "back": "噛む、かじる。例：사탕을 깨물어 먹지 마세요.（飴を噛んで食べないでください。）",
+          "kaisetsu": "kankokugow-kaisetsu-09.html#kankokugow0265"
+        },
+        {
+          "n": 2634,
+          "front": "깨어나다",
+          "ipa": "kkaeeonada（ッケオナダ）",
+          "back": "目覚める、意識が戻る。例：수술 후 환자가 드디어 깨어났어요.（手術後、患者がついに目を覚ましました。）",
+          "kaisetsu": "kankokugow-kaisetsu-09.html#kankokugow0266"
+        },
+        {
+          "n": 2635,
+          "front": "꺾다",
+          "ipa": "kkeokda（ッコクタ）",
+          "back": "折る、曲げる。例：공원에서 꽃을 꺾으면 안 돼요.（公園で花を折ってはいけません。）",
+          "kaisetsu": "kankokugow-kaisetsu-09.html#kankokugow0267"
+        },
+        {
+          "n": 2636,
+          "front": "껴안다",
+          "ipa": "kkyeoanda（ッキョアンダ）",
+          "back": "抱きしめる。例：엄마가 아이를 꼭 껴안았어요.（母親が子どもをぎゅっと抱きしめました。）",
+          "kaisetsu": "kankokugow-kaisetsu-09.html#kankokugow0268"
+        },
+        {
+          "n": 2637,
+          "front": "꼽다",
+          "ipa": "kkopda（ッコプタ）",
+          "back": "指折り数える、挙げる。例：아이가 방학까지 날짜를 꼽고 있어요.（子どもが休みまでの日を指折り数えています。）",
+          "kaisetsu": "kankokugow-kaisetsu-09.html#kankokugow0269"
+        },
+        {
+          "n": 2638,
+          "front": "꼽히다",
+          "ipa": "kkophida（ッコピダ）",
+          "back": "挙げられる、数えられる。例：그 식당은 서울 최고의 맛집으로 꼽혀요.（その店はソウル最高の名店に挙げられます。）",
+          "kaisetsu": "kankokugow-kaisetsu-09.html#kankokugow0270"
+        },
+        {
+          "n": 2639,
+          "front": "꽂히다",
+          "ipa": "kkothida（ッコチダ）",
+          "back": "挿される、挿してある。例：꽃병에 장미가 꽂혀 있어요.（花瓶にバラが挿してあります。）",
+          "kaisetsu": "kankokugow-kaisetsu-10.html#kankokugow0271"
+        },
+        {
+          "n": 2640,
+          "front": "꾸리다",
+          "ipa": "kkurida（ックリダ）",
+          "back": "荷造りする、まとめる。例：이사 전날 밤에 짐을 꾸렸어요.（引っ越し前日の夜に荷造りしました。）",
+          "kaisetsu": "kankokugow-kaisetsu-10.html#kankokugow0272"
+        },
+        {
+          "n": 2641,
+          "front": "꾸미다",
+          "ipa": "kkumida（ックミダ）",
+          "back": "飾る、着飾る。例：언니는 외출 전에 오래 꾸며요.（姉は出かける前に長い時間おしゃれをします。）",
+          "kaisetsu": "kankokugow-kaisetsu-10.html#kankokugow0273"
+        },
+        {
+          "n": 2642,
+          "front": "꿇다",
+          "ipa": "kkulta（ックルタ）",
+          "back": "ひざまずく。例：그는 무릎을 꿇고 사과했어요.（彼はひざまずいて謝りました。）",
+          "kaisetsu": "kankokugow-kaisetsu-10.html#kankokugow0274"
+        },
+        {
+          "n": 2643,
+          "front": "끄덕이다",
+          "ipa": "kkeudeogida（ックドギダ）",
+          "back": "うなずく。例：학생들이 고개를 끄덕였어요.（学生たちがうなずきました。）",
+          "kaisetsu": "kankokugow-kaisetsu-10.html#kankokugow0275"
+        },
+        {
+          "n": 2644,
+          "front": "끌리다",
+          "ipa": "kkeullida（ックルリダ）",
+          "back": "引きずる、引き寄せられる。例：바지가 길어서 바닥에 끌려요.（ズボンが長くて床に引きずります。）",
+          "kaisetsu": "kankokugow-kaisetsu-10.html#kankokugow0276"
+        },
+        {
+          "n": 2645,
+          "front": "끌어당기다",
+          "ipa": "kkeureodanggida（ックロタンギダ）",
+          "back": "引き寄せる、引っ張る。例：그는 의자를 끌어당겨 앉았어요.（彼は椅子を引き寄せて座りました。）",
+          "kaisetsu": "kankokugow-kaisetsu-10.html#kankokugow0277"
+        },
+        {
+          "n": 2646,
+          "front": "끌어안다",
+          "ipa": "kkeureoanda（ックロアンダ）",
+          "back": "抱きしめる、抱きかかえる。例：아빠가 우는 아기를 끌어안았어요.（父が泣いている赤ちゃんを抱きしめました。）",
+          "kaisetsu": "kankokugow-kaisetsu-10.html#kankokugow0278"
+        },
+        {
+          "n": 2647,
+          "front": "끼어들다",
+          "ipa": "kkieodeulda（ッキオドゥルダ）",
+          "back": "割り込む、入り込む。例：차 한 대가 갑자기 앞에 끼어들었어요.（車が一台、急に前に割り込みました。）",
+          "kaisetsu": "kankokugow-kaisetsu-10.html#kankokugow0279"
+        },
+        {
+          "n": 2648,
+          "front": "끼우다",
+          "ipa": "kkiuda（ッキウダ）",
+          "back": "はめる、差し込む。例：단추를 잘못 끼웠어요.（ボタンをかけ違えました。）",
+          "kaisetsu": "kankokugow-kaisetsu-10.html#kankokugow0280"
+        },
+        {
+          "n": 2649,
+          "front": "끼이다",
+          "ipa": "kkiida（ッキイダ）",
+          "back": "挟まれる、はさまる。例：책 사이에 편지가 끼여 있었어요.（本の間に手紙が挟まっていました。）",
+          "kaisetsu": "kankokugow-kaisetsu-10.html#kankokugow0281"
+        },
+        {
+          "n": 2650,
+          "front": "끼치다",
+          "ipa": "kkichida（ッキチダ）",
+          "back": "かける（心配・迷惑を）；立つ（鳥肌が）。例：부모님께 걱정을 끼쳐 죄송해요.（両親に心配をかけて申し訳ないです。）",
+          "kaisetsu": "kankokugow-kaisetsu-10.html#kankokugow0282"
+        },
+        {
+          "n": 2651,
+          "front": "나뉘다",
+          "ipa": "nanwida（ナヌィダ）",
+          "back": "分かれる、分けられる。例：길이 두 갈래로 나뉘었어요.（道が二つに分かれました。）",
+          "kaisetsu": "kankokugow-kaisetsu-10.html#kankokugow0283"
+        },
+        {
+          "n": 2652,
+          "front": "나무라다",
+          "ipa": "namurada（ナムラダ）",
+          "back": "叱る、とがめる。例：선생님이 지각한 학생을 나무랐어요.（先生が遅刻した学生を叱りました。）",
+          "kaisetsu": "kankokugow-kaisetsu-10.html#kankokugow0284"
+        },
+        {
+          "n": 2653,
+          "front": "나서다",
+          "ipa": "naseoda（ナソダ）",
+          "back": "出る、出かける、乗り出す。例：아침 일찍 집을 나섰어요.（朝早く家を出ました。）",
+          "kaisetsu": "kankokugow-kaisetsu-10.html#kankokugow0285"
+        },
+        {
+          "n": 2654,
+          "front": "나아가다",
+          "ipa": "naagada（ナアガダ）",
+          "back": "進む、前進する。例：배가 천천히 앞으로 나아갔어요.（船がゆっくり前へ進みました。）",
+          "kaisetsu": "kankokugow-kaisetsu-10.html#kankokugow0286"
+        },
+        {
+          "n": 2655,
+          "front": "날리다",
+          "ipa": "nallida（ナルリダ）",
+          "back": "舞う、なびかせる、飛ばす。例：밖에 눈발이 날리기 시작했어요.（外で雪が舞い始めました。）",
+          "kaisetsu": "kankokugow-kaisetsu-10.html#kankokugow0287"
+        },
+        {
+          "n": 2656,
+          "front": "날아다니다",
+          "ipa": "naradanida（ナラタニダ）",
+          "back": "飛び回る。例：꽃 사이로 벌이 날아다녀요.（花の間を蜂が飛び回っています。）",
+          "kaisetsu": "kankokugow-kaisetsu-10.html#kankokugow0288"
+        },
+        {
+          "n": 2657,
+          "front": "날아오다",
+          "ipa": "naraoda（ナラオダ）",
+          "back": "飛んでくる。例：창문으로 작은 새가 날아왔어요.（窓から小鳥が飛んで来ました。）",
+          "kaisetsu": "kankokugow-kaisetsu-10.html#kankokugow0289"
+        },
+        {
+          "n": 2658,
+          "front": "낮추다",
+          "ipa": "natchuda（ナッチュダ）",
+          "back": "下げる、低くする。例：에어컨 온도를 조금 낮췄어요.（エアコンの温度を少し下げました。）",
+          "kaisetsu": "kankokugow-kaisetsu-10.html#kankokugow0290"
+        },
+        {
+          "n": 2659,
+          "front": "내놓다",
+          "ipa": "naenota（ネノタ）",
+          "back": "外に出す、差し出す、発表する。例：화분을 햇빛 드는 밖으로 내놓았어요.（植木鉢を日の当たる外に出しました。）",
+          "kaisetsu": "kankokugow-kaisetsu-10.html#kankokugow0291"
+        },
+        {
+          "n": 2660,
+          "front": "내다보다",
+          "ipa": "naedaboda（ネダボダ）",
+          "back": "外を見る、見やる、見通す。例：창밖을 내다보니 비가 와요.（窓の外を見ると雨が降っています。）",
+          "kaisetsu": "kankokugow-kaisetsu-10.html#kankokugow0292"
+        },
+        {
+          "n": 2661,
+          "front": "내려다보다",
+          "ipa": "naeryeodaboda（ネリョダボダ）",
+          "back": "見下ろす。例：산 위에서 마을을 내려다봤어요.（山の上から村を見下ろしました。）",
+          "kaisetsu": "kankokugow-kaisetsu-10.html#kankokugow0293"
+        },
+        {
+          "n": 2662,
+          "front": "내려앉다",
+          "ipa": "naeryeoantda（ネリョアッタ）",
+          "back": "舞い降りる、沈み込む。例：나비가 꽃 위에 살짝 내려앉았어요.（蝶が花の上にそっと舞い降りました。）",
+          "kaisetsu": "kankokugow-kaisetsu-10.html#kankokugow0294"
+        },
+        {
+          "n": 2663,
+          "front": "내밀다",
+          "ipa": "naemilda（ネミルダ）",
+          "back": "差し出す、突き出す。例：그가 먼저 손을 내밀었어요.（彼が先に手を差し出しました。）",
+          "kaisetsu": "kankokugow-kaisetsu-10.html#kankokugow0295"
+        },
+        {
+          "n": 2664,
+          "front": "내버리다",
+          "ipa": "naebeorida（ネボリダ）",
+          "back": "捨てる、放り出す。例：쓰레기를 아무 데나 내버리면 안 돼요.（ごみをどこにでも捨ててはいけません。）",
+          "kaisetsu": "kankokugow-kaisetsu-10.html#kankokugow0296"
+        },
+        {
+          "n": 2665,
+          "front": "내세우다",
+          "ipa": "naeseuda（ネセウダ）",
+          "back": "前に立たせる、押し出す、掲げる。例：감독은 신인 배우를 무대에 내세웠어요.（監督は新人俳優を舞台に立たせました。）",
+          "kaisetsu": "kankokugow-kaisetsu-10.html#kankokugow0297"
+        },
+        {
+          "n": 2666,
+          "front": "내쫓다",
+          "ipa": "naejjotda（ネッチョッタ）",
+          "back": "追い出す。例：주인이 고양이를 밖으로 내쫓았어요.（主人が猫を外へ追い出しました。）",
+          "kaisetsu": "kankokugow-kaisetsu-10.html#kankokugow0298"
+        },
+        {
+          "n": 2667,
+          "front": "넓어지다",
+          "ipa": "neolbeojida（ノルボジダ）",
+          "back": "広くなる。例：도로 폭이 넓어져서 편해요.（道路の幅が広くなって便利です。）",
+          "kaisetsu": "kankokugow-kaisetsu-10.html#kankokugow0299"
+        },
+        {
+          "n": 2668,
+          "front": "넓히다",
+          "ipa": "neolphida（ノルピダ）",
+          "back": "広げる、広くする。例：시에서 좁은 길을 넓혔어요.（市が狭い道を広げました。）",
+          "kaisetsu": "kankokugow-kaisetsu-10.html#kankokugow0300"
+        },
+        {
+          "n": 2669,
+          "front": "넘겨주다",
+          "ipa": "neomgyeojuda（ノムギョジュダ）",
+          "back": "引き渡す、譲る。例：가게를 아들에게 넘겨주었어요.（店を息子に譲り渡しました。）",
+          "kaisetsu": "kankokugow-kaisetsu-11.html#kankokugow0301"
+        },
+        {
+          "n": 2670,
+          "front": "넘기다",
+          "ipa": "neomgida（ノムギダ）",
+          "back": "越す、めくる、渡す。例：공사가 결국 해를 넘겼어요.（工事は結局、年を越しました。）",
+          "kaisetsu": "kankokugow-kaisetsu-11.html#kankokugow0302"
+        },
+        {
+          "n": 2671,
+          "front": "넘어뜨리다",
+          "ipa": "neomeotteurida（ノモットゥリダ）",
+          "back": "倒す。例：태풍이 큰 나무를 넘어뜨렸어요.（台風が大きな木を倒しました。）",
+          "kaisetsu": "kankokugow-kaisetsu-11.html#kankokugow0303"
+        },
+        {
+          "n": 2672,
+          "front": "넘어오다",
+          "ipa": "neomeooda（ノモオダ）",
+          "back": "こちらに倒れてくる、越えてくる。例：바람에 옆집 나무가 넘어왔어요.（風で隣の家の木がこちらに倒れてきました。）",
+          "kaisetsu": "kankokugow-kaisetsu-11.html#kankokugow0304"
+        },
+        {
+          "n": 2673,
+          "front": "넘치다",
+          "ipa": "neomchida（ノムチダ）",
+          "back": "あふれる、満ちる。例：비가 많이 와서 강물이 넘쳤어요.（雨がたくさん降って川があふれました。）",
+          "kaisetsu": "kankokugow-kaisetsu-11.html#kankokugow0305"
+        },
+        {
+          "n": 2674,
+          "front": "노려보다",
+          "ipa": "noryeoboda（ノリョボダ）",
+          "back": "にらむ、にらみつける。例：그는 화가 나서 나를 노려봤어요.（彼は怒って私をにらみました。）",
+          "kaisetsu": "kankokugow-kaisetsu-11.html#kankokugow0306"
+        },
+        {
+          "n": 2675,
+          "front": "녹이다",
+          "ipa": "nogida（ノギダ）",
+          "back": "溶かす、解凍する。例：냉동 고기를 실온에서 녹였어요.（冷凍肉を室温で解凍しました。）",
+          "kaisetsu": "kankokugow-kaisetsu-11.html#kankokugow0307"
+        },
+        {
+          "n": 2676,
+          "front": "놀리다",
+          "ipa": "nollida（ノルリダ）",
+          "back": "からかう；遊ばせる。例：친구를 놀리면 안 돼요.（友達をからかってはいけません。）",
+          "kaisetsu": "kankokugow-kaisetsu-11.html#kankokugow0308"
+        },
+        {
+          "n": 2677,
+          "front": "놓아두다",
+          "ipa": "noaduda（ノアドゥダ）",
+          "back": "置いておく、放っておく。例：열쇠를 책상 위에 놓아두었어요.（鍵を机の上に置いておきました。）",
+          "kaisetsu": "kankokugow-kaisetsu-11.html#kankokugow0309"
+        },
+        {
+          "n": 2678,
+          "front": "놔두다",
+          "ipa": "nwaduda（ヌァドゥダ）",
+          "back": "置いておく、放っておく。例：가방은 탁자에 놔두고 오세요.（かばんはテーブルに置いてきてください。）",
+          "kaisetsu": "kankokugow-kaisetsu-11.html#kankokugow0310"
+        },
+        {
+          "n": 2679,
+          "front": "알아맞히다",
+          "ipa": "aramachida（アラマチダ）",
+          "back": "言い当てる。例：친구가 제 나이를 정확히 알아맞혔어요.（友達が私の年齢をぴったり言い当てました。）",
+          "kaisetsu": "kankokugow-kaisetsu-11.html#kankokugow0311"
+        },
+        {
+          "n": 2680,
+          "front": "알아주다",
+          "ipa": "arajuda（アラジュダ）",
+          "back": "分かってくれる、認める。例：제 노력을 알아주셔서 고마워요.（私の努力を分かってくださってありがとうございます。）",
+          "kaisetsu": "kankokugow-kaisetsu-11.html#kankokugow0312"
+        },
+        {
+          "n": 2681,
+          "front": "앓다",
+          "ipa": "alta（アルタ）",
+          "back": "患う、病む。例：동생이 독감을 앓아서 학교에 못 갔어요.（弟がインフルエンザを患って学校に行けませんでした。）",
+          "kaisetsu": "kankokugow-kaisetsu-11.html#kankokugow0313"
+        },
+        {
+          "n": 2682,
+          "front": "앞두다",
+          "ipa": "apduda（アプドゥダ）",
+          "back": "控える、前にする。例：결혼을 앞두고 너무 바빠요.（結婚を控えてとても忙しいです。）",
+          "kaisetsu": "kankokugow-kaisetsu-11.html#kankokugow0314"
+        },
+        {
+          "n": 2683,
+          "front": "앞서다",
+          "ipa": "apseoda（アプソダ）",
+          "back": "先立つ、先を行く。例：우리 회사는 기술 면에서 앞서 있어요.（わが社は技術面で先を行っています。）",
+          "kaisetsu": "kankokugow-kaisetsu-11.html#kankokugow0315"
+        },
+        {
+          "n": 2684,
+          "front": "앞세우다",
+          "ipa": "apseuda（アプセウダ）",
+          "back": "先に立たせる、先行させる。例：아이를 앞세우고 산길을 걸었어요.（子どもを先に立たせて山道を歩きました。）",
+          "kaisetsu": "kankokugow-kaisetsu-11.html#kankokugow0316"
+        },
+        {
+          "n": 2685,
+          "front": "앞장서다",
+          "ipa": "apjangseoda（アプチャンソダ）",
+          "back": "先頭に立つ、率先する。例：반장이 앞장서서 교실을 청소했어요.（学級委員長が先頭に立って教室を掃除しました。）",
+          "kaisetsu": "kankokugow-kaisetsu-11.html#kankokugow0317"
+        },
+        {
+          "n": 2686,
+          "front": "애쓰다",
+          "ipa": "aesseuda（エッスダ）",
+          "back": "骨を折る、努力する。例：합격하려고 정말 많이 애썼어요.（合格しようと本当にたくさん努力しました。）",
+          "kaisetsu": "kankokugow-kaisetsu-11.html#kankokugow0318"
+        },
+        {
+          "n": 2687,
+          "front": "어긋나다",
+          "ipa": "eogeunnada（オグンナダ）",
+          "back": "ずれる、外れる、食い違う。例：넘어져서 어깨뼈가 어긋났어요.（転んで肩の骨が外れました。）",
+          "kaisetsu": "kankokugow-kaisetsu-11.html#kankokugow0319"
+        },
+        {
+          "n": 2688,
+          "front": "어려워하다",
+          "ipa": "eoryeowohada（オリョウォハダ）",
+          "back": "気兼ねする、遠慮する、苦手がる。例：신입 사원들이 부장님을 어려워해요.（新入社員たちは部長に気兼ねしています。）",
+          "kaisetsu": "kankokugow-kaisetsu-11.html#kankokugow0320"
+        },
+        {
+          "n": 2689,
+          "front": "어찌하다",
+          "ipa": "eojjihada（オッチハダ）",
+          "back": "どうする。例：너무 늦어서 어찌할 수가 없었어요.（遅すぎてどうすることもできませんでした。）",
+          "kaisetsu": "kankokugow-kaisetsu-11.html#kankokugow0321"
+        },
+        {
+          "n": 2690,
+          "front": "얹다",
+          "ipa": "eonda（オンダ）",
+          "back": "載せる、置く。例：새로 지은 집에 지붕을 얹었어요.（新しく建てた家に屋根を載せました。）",
+          "kaisetsu": "kankokugow-kaisetsu-11.html#kankokugow0322"
+        },
+        {
+          "n": 2691,
+          "front": "얻어먹다",
+          "ipa": "eodeomeokda（オドモクタ）",
+          "back": "おごってもらう、ごちそうになる。例：어제 선배에게 저녁을 얻어먹었어요.（昨日、先輩に夕食をおごってもらいました。）",
+          "kaisetsu": "kankokugow-kaisetsu-11.html#kankokugow0323"
+        },
+        {
+          "n": 2692,
+          "front": "얼리다",
+          "ipa": "eollida（オルリダ）",
+          "back": "凍らせる、冷凍する。例：냉동실에 물을 넣어 얼음을 얼렸어요.（冷凍庫に水を入れて氷を作りました。）",
+          "kaisetsu": "kankokugow-kaisetsu-11.html#kankokugow0324"
+        },
+        {
+          "n": 2693,
+          "front": "엎드리다",
+          "ipa": "eopdeurida（オプトゥリダ）",
+          "back": "うつ伏せになる。例：아이가 바닥에 엎드려 책을 읽어요.（子どもが床にうつ伏せになって本を読んでいます。）",
+          "kaisetsu": "kankokugow-kaisetsu-11.html#kankokugow0325"
+        },
+        {
+          "n": 2694,
+          "front": "엮다",
+          "ipa": "yeokda（ヨクタ）",
+          "back": "編む、組み立てる。例：할머니가 실을 엮어 바구니를 만들었어요.（祖母が糸を編んでかごを作りました。）",
+          "kaisetsu": "kankokugow-kaisetsu-11.html#kankokugow0326"
+        },
+        {
+          "n": 2695,
+          "front": "엿보다",
+          "ipa": "yeotboda（ヨッポダ）",
+          "back": "のぞき見る、うかがう。例：문틈으로 방 안을 몰래 엿봤어요.（ドアのすき間から部屋の中をこっそりのぞきました。）",
+          "kaisetsu": "kankokugow-kaisetsu-11.html#kankokugow0327"
+        },
+        {
+          "n": 2696,
+          "front": "오가다",
+          "ipa": "ogada（オガダ）",
+          "back": "行き来する。例：명절에는 선물이 많이 오가요.（祝日には贈り物がたくさん行き来します。）",
+          "kaisetsu": "kankokugow-kaisetsu-11.html#kankokugow0328"
+        },
+        {
+          "n": 2697,
+          "front": "오르내리다",
+          "ipa": "oreunaerida（オルネリダ）",
+          "back": "上り下りする。例：운동 삼아 계단을 오르내려요.（運動のつもりで階段を上り下りしています。）",
+          "kaisetsu": "kankokugow-kaisetsu-11.html#kankokugow0329"
+        },
+        {
+          "n": 2698,
+          "front": "올라타다",
+          "ipa": "ollatada（オルラタダ）",
+          "back": "乗り込む、よじ登る。例：출발 직전에 기차에 올라탔어요.（出発直前に電車に乗り込みました。）",
+          "kaisetsu": "kankokugow-kaisetsu-11.html#kankokugow0330"
+        },
+        {
+          "n": 2699,
+          "front": "올려다보다",
+          "ipa": "ollyeodaboda（オルリョダボダ）",
+          "back": "見上げる。例：밤하늘을 올려다보니 별이 많았어요.（夜空を見上げると星がたくさんありました。）",
+          "kaisetsu": "kankokugow-kaisetsu-12.html#kankokugow0331"
+        },
+        {
+          "n": 2700,
+          "front": "외치다",
+          "ipa": "oechida（ウェチダ）",
+          "back": "叫ぶ、大声で言う。例：사람들이 도와 달라고 크게 외쳤어요.（人々が助けてと大声で叫びました。）",
+          "kaisetsu": "kankokugow-kaisetsu-12.html#kankokugow0332"
+        },
+        {
+          "n": 2701,
+          "front": "우기다",
+          "ipa": "ugida（ウギダ）",
+          "back": "言い張る、主張して譲らない。例：동생은 자기가 맞다고 계속 우겼어요.（弟は自分が正しいと言い張り続けました。）",
+          "kaisetsu": "kankokugow-kaisetsu-12.html#kankokugow0333"
+        },
+        {
+          "n": 2702,
+          "front": "웃기다",
+          "ipa": "utgida（ウッキダ）",
+          "back": "笑わせる、おかしい。例：그 개그맨은 사람들을 잘 웃겨요.（そのお笑い芸人は人を笑わせるのが上手です。）",
+          "kaisetsu": "kankokugow-kaisetsu-12.html#kankokugow0334"
+        },
+        {
+          "n": 2703,
+          "front": "이룩하다",
+          "ipa": "irukhada（イルカダ）",
+          "back": "成し遂げる、築く。例：한국은 빠른 경제 성장을 이룩했어요.（韓国は急速な経済成長を成し遂げました。）",
+          "kaisetsu": "kankokugow-kaisetsu-12.html#kankokugow0335"
+        },
+        {
+          "n": 2704,
+          "front": "익히다",
+          "ipa": "ikhida（イキダ）",
+          "back": "火を通す；身につける、慣れる。例：돼지고기는 완전히 익혀서 드세요.（豚肉は完全に火を通して召し上がってください。）",
+          "kaisetsu": "kankokugow-kaisetsu-12.html#kankokugow0336"
+        },
+        {
+          "n": 2705,
+          "front": "인정받다",
+          "ipa": "injeongbatda（インジョンバッタ）",
+          "back": "認められる。例：그는 회사에서 실력을 인정받았어요.（彼は会社で実力を認められました。）",
+          "kaisetsu": "kankokugow-kaisetsu-12.html#kankokugow0337"
+        },
+        {
+          "n": 2706,
+          "front": "인하다",
+          "ipa": "inhada（イナダ）",
+          "back": "因る、起因する。例：폭설로 인해 비행기가 취소됐어요.（大雪によって飛行機が欠航になりました。）",
+          "kaisetsu": "kankokugow-kaisetsu-12.html#kankokugow0338"
+        },
+        {
+          "n": 2707,
+          "front": "일으키다",
+          "ipa": "ireukida（イルキダ）",
+          "back": "起こす、引き起こす。例：넘어진 아이를 일으켜 주었어요.（転んだ子どもを起こしてあげました。）",
+          "kaisetsu": "kankokugow-kaisetsu-12.html#kankokugow0339"
+        },
+        {
+          "n": 2708,
+          "front": "읽히다",
+          "ipa": "ilkhida（イルキダ）",
+          "back": "読まれる；読ませる。例：이 책은 쉽게 읽혀서 금방 다 봤어요.（この本はすらすら読めて、すぐに読み終えました。）",
+          "kaisetsu": "kankokugow-kaisetsu-12.html#kankokugow0340"
+        },
+        {
+          "n": 2709,
+          "front": "입히다",
+          "ipa": "iphida（イピダ）",
+          "back": "着せる。例：엄마가 아이에게 새 옷을 입혔어요.（母が子どもに新しい服を着せました。）",
+          "kaisetsu": "kankokugow-kaisetsu-12.html#kankokugow0341"
+        },
+        {
+          "n": 2710,
+          "front": "잇따르다",
+          "ipa": "ittareuda（イッタルダ）",
+          "back": "相次ぐ、続く。例：눈길에 사고가 잇따라 일어났어요.（雪道で事故が相次いで起こりました。）",
+          "kaisetsu": "kankokugow-kaisetsu-12.html#kankokugow0342"
+        },
+        {
+          "n": 2711,
+          "front": "잊히다",
+          "ipa": "ithida（イチダ）",
+          "back": "忘れられる。例：그 일은 시간이 지나도 잊히지 않아요.（そのことは時間が経っても忘れられません。）",
+          "kaisetsu": "kankokugow-kaisetsu-12.html#kankokugow0343"
+        },
+        {
+          "n": 2712,
+          "front": "자라나다",
+          "ipa": "jaranada（チャラナダ）",
+          "back": "成長する、育つ。例：아이들이 건강하게 자라나고 있어요.（子どもたちが元気に育っています。）",
+          "kaisetsu": "kankokugow-kaisetsu-12.html#kankokugow0344"
+        },
+        {
+          "n": 2713,
+          "front": "잘리다",
+          "ipa": "jallida（チャルリダ）",
+          "back": "切られる、解雇される。例：도로 공사로 길가 나무가 잘렸어요.（道路工事で道端の木が切られました。）",
+          "kaisetsu": "kankokugow-kaisetsu-12.html#kankokugow0345"
+        },
+        {
+          "n": 2714,
+          "front": "잘살다",
+          "ipa": "jalsalda（チャルサルダ）",
+          "back": "裕福に暮らす、豊かである。例：열심히 일해서 잘사는 나라를 만들었어요.（一生懸命働いて豊かな国を作りました。）",
+          "kaisetsu": "kankokugow-kaisetsu-12.html#kankokugow0346"
+        },
+        {
+          "n": 2715,
+          "front": "잠기다",
+          "ipa": "jamgida（チャムギダ）",
+          "back": "浸かる、沈む、水没する；鍵がかかる。例：큰비로 마을이 물에 잠겼어요.（大雨で村が水に浸かりました。）",
+          "kaisetsu": "kankokugow-kaisetsu-12.html#kankokugow0347"
+        },
+        {
+          "n": 2716,
+          "front": "잡아당기다",
+          "ipa": "jabadanggida（チャバタンギダ）",
+          "back": "引っ張る。例：문을 밀지 말고 잡아당기세요.（ドアを押さないで引っ張ってください。）",
+          "kaisetsu": "kankokugow-kaisetsu-12.html#kankokugow0348"
+        },
+        {
+          "n": 2717,
+          "front": "재우다",
+          "ipa": "jaeuda（チェウダ）",
+          "back": "寝かせる、寝かしつける。例：아기를 재우고 나서 책을 읽었어요.（赤ちゃんを寝かせてから本を読みました。）",
+          "kaisetsu": "kankokugow-kaisetsu-12.html#kankokugow0349"
+        },
+        {
+          "n": 2718,
+          "front": "저지르다",
+          "ipa": "jeojireuda（チョジルダ）",
+          "back": "犯す、しでかす。例：급하게 하다가 실수를 저질렀어요.（急いでやっていてミスをしてしまいました。）",
+          "kaisetsu": "kankokugow-kaisetsu-12.html#kankokugow0350"
+        },
+        {
+          "n": 2719,
+          "front": "적어지다",
+          "ipa": "jeogeojida（チョゴジダ）",
+          "back": "少なくなる、減る。例：일을 그만둬서 수입이 적어졌어요.（仕事を辞めたので収入が少なくなりました。）",
+          "kaisetsu": "kankokugow-kaisetsu-12.html#kankokugow0351"
+        },
+        {
+          "n": 2720,
+          "front": "접어들다",
+          "ipa": "jeobeodeulda（チョボドゥルダ）",
+          "back": "差し掛かる、入る（時期に）。例：구월에 접어들자 아침저녁이 시원해요.（9月に入ると朝晩が涼しくなりました。）",
+          "kaisetsu": "kankokugow-kaisetsu-12.html#kankokugow0352"
+        },
+        {
+          "n": 2721,
+          "front": "접하다",
+          "ipa": "jeophada（チョパダ）",
+          "back": "接する、触れる、受ける。例：뉴스로 친구의 수상 소식을 접했어요.（ニュースで友達の受賞の知らせに接しました。）",
+          "kaisetsu": "kankokugow-kaisetsu-12.html#kankokugow0353"
+        },
+        {
+          "n": 2722,
+          "front": "조르다",
+          "ipa": "joreuda（チョルダ）",
+          "back": "せがむ、ねだる。例：아이가 장난감을 사 달라고 졸랐어요.（子どもがおもちゃを買ってとねだりました。）",
+          "kaisetsu": "kankokugow-kaisetsu-12.html#kankokugow0354"
+        },
+        {
+          "n": 2723,
+          "front": "좁히다",
+          "ipa": "jophida（チョピダ）",
+          "back": "狭める、絞る。例：공사 때문에 길을 좁혔어요.（工事のため道を狭めました。）",
+          "kaisetsu": "kankokugow-kaisetsu-12.html#kankokugow0355"
+        },
+        {
+          "n": 2724,
+          "front": "찾아뵙다",
+          "ipa": "chajaboepda（チャジャプェプタ）",
+          "back": "お訪ねする、伺う（謙譲）。例：명절에 은사님을 찾아뵈었어요.（お正月に恩師をお訪ねしました。）",
+          "kaisetsu": "kankokugow-kaisetsu-12.html#kankokugow0356"
+        },
+        {
+          "n": 2725,
+          "front": "말씀",
+          "ipa": "malsseum（マルッスム）",
+          "back": "お言葉、お話（尊敬・謙譲）。例：선생님 말씀을 잘 새겨들었어요.（先生のお言葉をよく心に刻んで聞きました。）",
+          "kaisetsu": "kankokugow-kaisetsu-12.html#kankokugow0357"
+        },
+        {
+          "n": 2726,
+          "front": "연세",
+          "ipa": "yeonse（ヨンセ）",
+          "back": "お年、ご年齢（尊敬）。例：할머니 연세가 어떻게 되세요?（おばあ様のお年はおいくつですか。）",
+          "kaisetsu": "kankokugow-kaisetsu-12.html#kankokugow0358"
+        },
+        {
+          "n": 2727,
+          "front": "진지",
+          "ipa": "jinji（チンジ）",
+          "back": "お食事（尊敬）。例：할아버지, 진지 드세요.（おじい様、お食事をどうぞ。）",
+          "kaisetsu": "kankokugow-kaisetsu-12.html#kankokugow0359"
+        },
+        {
+          "n": 2728,
+          "front": "댁",
+          "ipa": "daek（テク）",
+          "back": "お宅、ご家庭（尊敬）；あなた様。例：선생님 댁에 초대받았어요.（先生のお宅に招待されました。）",
+          "kaisetsu": "kankokugow-kaisetsu-12.html#kankokugow0360"
+        },
+        {
+          "n": 2729,
+          "front": "어르신",
+          "ipa": "eoreusin（オルシン）",
+          "back": "年配の方、お年寄り（尊敬）。例：버스에서 어르신께 자리를 양보했어요.（バスで年配の方に席を譲りました。）",
+          "kaisetsu": "kankokugow-kaisetsu-13.html#kankokugow0361"
+        },
+        {
+          "n": 2730,
+          "front": "여쭙다",
+          "ipa": "yeojjupda（ヨッチュプタ）",
+          "back": "伺う、お尋ねする（謙譲）。例：모르는 것을 선생님께 여쭤봤어요.（分からないことを先生にお尋ねしました。）",
+          "kaisetsu": "kankokugow-kaisetsu-13.html#kankokugow0362"
+        },
+        {
+          "n": 2731,
+          "front": "공손하다",
+          "ipa": "gongsonhada（コンソナダ）",
+          "back": "丁寧だ、恭しい。例：그 학생은 어른께 늘 공손해요.（その学生はいつも目上の人に丁寧です。）",
+          "kaisetsu": "kankokugow-kaisetsu-13.html#kankokugow0363"
+        },
+        {
+          "n": 2732,
+          "front": "간절하다",
+          "ipa": "ganjeolhada（カンジョラダ）",
+          "back": "切実だ、切に願う。例：합격하기를 간절하게 기도했어요.（合格するよう切に祈りました。）",
+          "kaisetsu": "kankokugow-kaisetsu-13.html#kankokugow0364"
+        },
+        {
+          "n": 2733,
+          "front": "간편하다",
+          "ipa": "ganpyeonhada（カンピョナダ）",
+          "back": "手軽だ、簡便だ。例：이 앱은 사용이 아주 간편해요.（このアプリは使い方がとても手軽です。）",
+          "kaisetsu": "kankokugow-kaisetsu-13.html#kankokugow0365"
+        },
+        {
+          "n": 2734,
+          "front": "갑작스럽다",
+          "ipa": "gapjakseureopda（カプチャクスロップタ）",
+          "back": "突然だ。例：갑작스러운 소식에 모두 놀랐어요.（突然の知らせにみんな驚きました。）",
+          "kaisetsu": "kankokugow-kaisetsu-13.html#kankokugow0366"
+        },
+        {
+          "n": 2735,
+          "front": "거칠다",
+          "ipa": "geochilda（コチルダ）",
+          "back": "荒い、がさがさだ、粗い。例：겨울에는 손이 거칠어져요.（冬は手ががさがさになります。）",
+          "kaisetsu": "kankokugow-kaisetsu-13.html#kankokugow0367"
+        },
+        {
+          "n": 2736,
+          "front": "걱정스럽다",
+          "ipa": "geokjeongseureopda（コクチョンスロプタ）",
+          "back": "心配だ。例：혼자 사는 아들이 걱정스러워요.（一人暮らしの息子が心配です。）",
+          "kaisetsu": "kankokugow-kaisetsu-13.html#kankokugow0368"
+        },
+        {
+          "n": 2737,
+          "front": "고급스럽다",
+          "ipa": "gogeupseureopda（コグプスロプタ）",
+          "back": "高級感がある。例：새로 산 차가 아주 고급스러워요.（新しく買った車はとても高級感があります。）",
+          "kaisetsu": "kankokugow-kaisetsu-13.html#kankokugow0369"
+        },
+        {
+          "n": 2738,
+          "front": "고통스럽다",
+          "ipa": "gotongseureopda（コトンスロプタ）",
+          "back": "苦しい、つらい。例：환자가 고통스러운 표정을 지었어요.（患者が苦しそうな表情をしました。）",
+          "kaisetsu": "kankokugow-kaisetsu-13.html#kankokugow0370"
+        },
+        {
+          "n": 2739,
+          "front": "까다롭다",
+          "ipa": "kkadaropda（ッカダロプタ）",
+          "back": "気難しい、厳しい、面倒だ。例：입사 조건이 너무 까다로워요.（入社条件がとても厳しいです。）",
+          "kaisetsu": "kankokugow-kaisetsu-13.html#kankokugow0371"
+        },
+        {
+          "n": 2740,
+          "front": "깜깜하다",
+          "ipa": "kkamkkamhada（ッカムッカマダ）",
+          "back": "真っ暗だ。例：불을 끄니 방이 깜깜해요.（電気を消すと部屋が真っ暗です。）",
+          "kaisetsu": "kankokugow-kaisetsu-13.html#kankokugow0372"
+        },
+        {
+          "n": 2741,
+          "front": "꾸준하다",
+          "ipa": "kkujunhada（ックジュナダ）",
+          "back": "地道だ、根気強い、絶え間ない。例：꾸준한 운동이 건강에 좋아요.（地道な運動が健康に良いです。）",
+          "kaisetsu": "kankokugow-kaisetsu-13.html#kankokugow0373"
+        },
+        {
+          "n": 2742,
+          "front": "끊임없다",
+          "ipa": "kkeunimeopda（ックニモプタ）",
+          "back": "絶え間ない。例：이 가게는 손님이 끊임없어요.（この店は客が絶え間ないです。）",
+          "kaisetsu": "kankokugow-kaisetsu-13.html#kankokugow0374"
+        },
+        {
+          "n": 2743,
+          "front": "난처하다",
+          "ipa": "nancheohada（ナンチョハダ）",
+          "back": "困る、困った、気まずい。例：갑작스러운 질문에 입장이 난처했어요.（突然の質問に困った立場になりました。）",
+          "kaisetsu": "kankokugow-kaisetsu-13.html#kankokugow0375"
+        },
+        {
+          "n": 2744,
+          "front": "날카롭다",
+          "ipa": "nalkaropda（ナルカロプタ）",
+          "back": "鋭い。例：칼이 날카로우니까 조심하세요.（包丁が鋭いので気をつけてください。）",
+          "kaisetsu": "kankokugow-kaisetsu-13.html#kankokugow0376"
+        },
+        {
+          "n": 2745,
+          "front": "너그럽다",
+          "ipa": "neogeureopda（ノグロプタ）",
+          "back": "寛大だ、心が広い。例：할머니는 마음이 참 너그러우세요.（祖母はとても心が広いです。）",
+          "kaisetsu": "kankokugow-kaisetsu-13.html#kankokugow0377"
+        },
+        {
+          "n": 2746,
+          "front": "놀랍다",
+          "ipa": "nollapda（ノルラプタ）",
+          "back": "すごい、驚くべき。例：태풍의 위력이 정말 놀라워요.（台風の威力は本当に驚くべきものです。）",
+          "kaisetsu": "kankokugow-kaisetsu-13.html#kankokugow0378"
+        },
+        {
+          "n": 2747,
+          "front": "느긋하다",
+          "ipa": "neugeuthada（ヌグタダ）",
+          "back": "のんびりしている、ゆったりだ。例：휴일이라 느긋하게 아침을 먹었어요.（休日なのでのんびり朝ご飯を食べました。）",
+          "kaisetsu": "kankokugow-kaisetsu-13.html#kankokugow0379"
+        },
+        {
+          "n": 2748,
+          "front": "느끼하다",
+          "ipa": "neukkihada（ヌッキハダ）",
+          "back": "脂っこい、くどい。例：튀김이 너무 느끼해서 다 못 먹었어요.（揚げ物が脂っこすぎて全部食べられませんでした。）",
+          "kaisetsu": "kankokugow-kaisetsu-13.html#kankokugow0380"
+        },
+        {
+          "n": 2749,
+          "front": "다행스럽다",
+          "ipa": "dahaengseureopda（タヘンスロプタ）",
+          "back": "幸いだ、ほっとする。例：큰 사고가 없어서 다행스러워요.（大きな事故がなくて幸いです。）",
+          "kaisetsu": "kankokugow-kaisetsu-13.html#kankokugow0381"
         }
       ]
     },
