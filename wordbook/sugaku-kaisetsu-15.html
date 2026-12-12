@@ -56,6 +56,7 @@
 </div>
 <!-- /pug-adsense-slot-mid-trial -->
 
+
 <section class="word-sec" id="sugaku0426"><h2>部分分数分解：1/(k(k+2)) 型の和</h2><p><strong>カードの裏：</strong>1/(k(k+2))=(1/2){1/k-1/(k+2)} と分けると、2つ飛ばしで打ち消し合う。Σ_{k=1}^n 1/(k(k+2))=(1/2){1+1/2-1/(n+1)-1/(n+2)}。例：n=1 では (1/2)(3/2-1/2-1/3)=1/3 で左辺と一致。</p><p>差の形に直すと途中の項が消えて端だけ残ります。</p><p><strong>注意：</strong>1/(k(k+1)) 型と違い、最初に2項・最後に2項が残る。係数1/2も忘れない。</p></section>
 <section class="word-sec" id="sugaku0427"><h2>階差数列から一般項（Σの上限は n-1）</h2><p><strong>カードの裏：</strong>階差 b_k=a_{k+1}-a_k に対し、n≧2 で a_n=a_1+Σ_{k=1}^{n-1} b_k。例：a_1=2、b_k=2k-1 なら a_n=2+(n-1)²（a_2=3、a_3=6 で階差1,3と一致）。</p><p>初項に「差を n-1 回分」足すと第 n 項に届きます。</p><p><strong>注意：</strong>Σの上限を n にすると1項多く足してしまう。最後に n=1 でも成り立つか確認する。</p></section>
 <section class="word-sec" id="sugaku0428"><h2>漸化式 a_{n+1}=a_n+f(n) 型（階差型）</h2><p><strong>カードの裏：</strong>a_{n+1}-a_n=f(n) と見て階差数列として解く：a_n=a_1+Σ_{k=1}^{n-1} f(k)。例：a_1=1、a_{n+1}=a_n+2n なら a_n=1+n(n-1)=n²-n+1（a_2=3、a_3=7）。</p><p>差が分かっている数列は、差を全部足せば元の項に戻ります。</p><p><strong>注意：</strong>Σの中の文字は k に置き換える。f(n) のまま足さない。</p></section>
@@ -71,6 +72,7 @@
 <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </div>
 <!-- /pug-adsense-slot-mid-trial -->
+
 
 <section class="word-sec" id="sugaku0431"><h2>分数型漸化式と逆数置換</h2><p><strong>カードの裏：</strong>a_{n+1}=a_n/(c·a_n+d) 型は両辺の逆数を取ると一次の漸化式になる。例：a_1=1、a_{n+1}=a_n/(1+a_n) は 1/a_{n+1}=1/a_n+1 より 1/a_n=n、a_n=1/n。</p><p>逆数を取ると分数の分母が和の形にほどけます。</p><p><strong>注意：</strong>a_n≠0 の確認が必要。逆数を取ったあとの初項 1/a_1 を間違えない。</p></section>
 <section class="word-sec" id="sugaku0432"><h2>累乗型漸化式 a_{n+1}=a_n² と指数の累乗</h2><p><strong>カードの裏：</strong>a_{n+1}=a_n² を繰り返すと指数が2倍ずつ増える。例：a_1=2 なら a_2=4、a_3=16、一般に a_n=2^{2^{n-1}}。a_n&gt;0 なら対数を取って b_n=log a_n と置くと b_{n+1}=2b_n の等比型になる。</p><p>2乗の繰り返しは、指数の世界では2倍の繰り返しです。</p><p><strong>注意：</strong>a_n=2^{2n} のような誤りに注意。指数は 1,2,4,8,… と倍々になる。</p></section>
@@ -88,6 +90,7 @@
 </div>
 <!-- /pug-adsense-slot-mid-trial -->
 
+
 <section class="word-sec" id="sugaku0436"><h2>確率漸化式 p_{n+1}=a·p_n+b の解法</h2><p><strong>カードの裏：</strong>特性方程式 α=aα+b の解 α を引くと等比型：p_n-α=a^{n-1}(p_1-α)。例：p_{n+1}=-(1/6)p_n+1/2、p_1=1 では α=3/7、p_n=3/7+(4/7)(-1/6)^{n-1}（p_2=1/3）。n が大きいと p_n は α=3/7 に近づく。</p><p>確率の漸化式も、結局は一次の漸化式として解けます。</p><p><strong>注意：</strong>指数は n-1（p_1 が基準）。答えが0以上1以下になっているか検算する。</p></section>
 <section class="word-sec" id="sugaku0437"><h2>群数列：第何群の何番目か</h2><p><strong>カードの裏：</strong>第n群に n 個入る群数列では、第n群の終わりまでに n(n+1)/2 個ある。例：1|3,5|7,9,11|…（奇数を群分け）の20番目は、5群までで15個、6群までで21個なので第6群の5番目、値は39。</p><p>まず「群の終わりまでの個数」を三角数で押さえます。</p><p><strong>注意：</strong>「全体の何番目か」と「群の中で何番目か」を混同しない。</p></section>
 <section class="word-sec" id="sugaku0438"><h2>群数列：群の和と累計の和</h2><p><strong>カードの裏：</strong>上の奇数の群数列では第n群の和は n³（第2群 3+5=8、第3群 7+9+11=27）。第n群までの総和は {n(n+1)/2}²（n=2 で1+8=9）。群の初項・末項を n で表して等差数列の和の公式を使うのが一般の手順。</p><p>群ごとに区切れば、各群はただの等差数列として扱えます。</p><p><strong>注意：</strong>群の初項は「前の群までの個数」から求める。個数と値のずれに注意。</p></section>
@@ -103,6 +106,7 @@
 <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </div>
 <!-- /pug-adsense-slot-mid-trial -->
+
 
 <section class="word-sec" id="sugaku0441"><h2>数学的帰納法：倍数・割り切れることの証明</h2><p><strong>カードの裏：</strong>n=k+1 の式を「n=k の式の倍数＋定数」に変形する。例：4^n-1 が3の倍数であることは、4^{k+1}-1=4(4^k-1)+3 と書けば、仮定より第1項も第2項も3の倍数。</p><p>1つ先の式を、仮定の式を含む形に作り替えるのがコツです。</p><p><strong>注意：</strong>変形の途中で定数の計算を誤ると全体が崩れる。展開して元に戻るか確認する。</p></section>
 <section class="word-sec" id="sugaku0442"><h2>二項定理の一般項と係数の求め方</h2><p><strong>カードの裏：</strong>(a+b)^n の展開で a^{n-r}b^r の係数は C(n,r)。例：(x+2)^6 の x⁴ の係数は C(6,2)×2²=15×4=60。特定の項だけ欲しいときは全展開せず一般項で r を決める。</p><p>展開の各項は「どちらを何回選ぶか」で決まります。</p><p><strong>注意：</strong>r は b を選ぶ回数。x の指数と r の対応を逆にしない。</p></section>
@@ -129,4 +133,12 @@
 </div>
 <!-- /pug-adsense-slot -->
 </main><footer><p>© 2026 ぱぐお（ぱぐのしっぽ）</p><nav class="footer-nav" aria-label="姉妹サイト">姉妹サイト：<a href="https://pug-o.jp/">ぱぐのしっぽ</a>／<a href="https://baseball.pug-o.jp/">ぱぐスタ</a>／<a href="https://tools.pug-o.jp/">ぱぐおとお勉強</a>／<a href="https://invest.pug-o.jp/">投資のしっぽ</a>／<a href="https://beauty.pug-o.jp/">ぱぐ美</a>／<a href="https://biz.pug-o.jp/">ビジぱぐ</a>／<a href="https://travel.pug-o.jp/">二ぱぐ三日</a>／<a href="https://fukugyo.pug-o.jp/">ぱぐおと副業</a>／<a href="https://basket.pug-o.jp/">ぱぐバス</a>／<a href="https://toreka.pug-o.jp/">ぱぐカ</a></nav></footer>
-<script src="../shared.js"></script></body></html>
+<script src="../shared.js"></script><!-- pug-adsense-slot-sidebar -->
+<aside class="pug-ad-sidebar" aria-label="広告">
+<style>.pug-ad-sidebar{display:none}@media(min-width:1280px){body{padding-right:332px}.pug-ad-sidebar{display:block;position:fixed;top:88px;right:16px;width:300px;z-index:40;text-align:center}}@media(max-height:760px){.pug-ad-sidebar{top:64px}}</style>
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<ins class="adsbygoogle" style="display:inline-block;width:300px;height:600px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1690869381" data-full-width-responsive="false"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</aside>
+<!-- /pug-adsense-slot-sidebar -->
+</body></html>
