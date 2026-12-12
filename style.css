@@ -94,7 +94,8 @@ img{max-width:100%}
 /* 英語ページの固定明背景ボックスはダークでも文字が沈まないよう明示色。
    ページ内<style>より後に効くよう body 前置で詳細度を上げる */
 body .en-steps,body .dlg-box,body .learn-box,body .ep-card,body .fc-card,
-body .w-progress,body .today-card,body .frase-today,body .fc-done{color:#1c2b36}
+body .w-progress,body .today-card,body .frase-today,body .fc-done,
+body table.word-table th,body .qz-choices button{color:#1c2b36}
 body .learn-box a,body .dlg-box a,body .ep-card a,body .today-card a,
 body .frase-today a,body .fc-card a,body .w-progress a{color:#155e86}
 body a.btn-link{color:#ffffff}

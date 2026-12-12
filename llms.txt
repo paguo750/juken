@@ -9,7 +9,7 @@
 - [トップ](https://juken.pug-o.jp/): 大学入学への総合教材の入口（単語カード・相棒育成・入学手引き・大学紹介）
 - [大学入学への手引き](https://juken.pug-o.jp/guide/): 入学方法のパターン（一般選抜・推薦・総合型＋編入などの別ルート）
 - [大学紹介](https://juken.pug-o.jp/university/daigaku/): 大学別の学部・偏差値・特色
-- [大学比較・入試科目検索・志望校リスト](https://juken.pug-o.jp/university/daigaku/hikaku.html): 60大学の偏差値・配点・学費の比較、数学III・情報Iなどの科目検索、志望校リスト
+- [大学比較・入試科目検索・志望校リスト](https://juken.pug-o.jp/university/daigaku/hikaku.html): 88大学の偏差値・配点・学費の比較、数学III・情報Iなどの科目検索、志望校リスト
 - [自作単語帳](https://juken.pug-o.jp/wordbook/): 共通テスト全21科目の受験対策カード30,000枚以上が無料。一問一答の単語帳システムで効率よく勉強できる
 - [実践ドリル](https://juken.pug-o.jp/drill/): 共通テスト全21科目の一問一答○×ドリル。単語カードで覚えてドリルで試す
 - [共テ満点への道](https://juken.pug-o.jp/game/): 勉強の息抜きの相棒育成。勉強を進めるほど相棒の学生も一緒に成長し、共通テスト本番に挑む
