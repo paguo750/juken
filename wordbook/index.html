@@ -419,6 +419,11 @@ body.fs-lock{overflow:hidden;position:fixed;width:100%}
     <div id="dash-weak"></div>
     <p class="small">間違い回数の多い順です。押すとそのカードへ移動します。</p>
   </details>
+  <details id="dash-record-wrap" open>
+    <summary>学習の記録（全教材）と苦手分野・復習予定</summary>
+    <div id="dash-record"></div>
+    <p class="small">記録はこの端末のブラウザ内だけに保存されます。正答率は教材ごとの記録から計算した目安です。問題の間違いや改善提案は<a href="../contact/#report">間違い報告・改善提案</a>からお知らせください（個人情報やあいことばは書かないでください）。</p>
+  </details>
   <details id="dash-fields-wrap">
     <summary>分野別の進捗を見る（現在のセット）</summary>
     <div id="dash-fields"></div>
@@ -445,7 +450,7 @@ body.fs-lock{overflow:hidden;position:fixed;width:100%}
   <ul class="small">
     <li><strong>基礎固め・優先度重視</strong>：Sランク398語＋テーマカード38枚（言い換え・論理展開・グラフ統計・設問指示文）から周回</li>
     <li><strong>標準期</strong>：Aランク711語を追加し、苦手なテーマを解説で集中確認</li>
-    <li><strong>リスニング対策</strong>：発音記号を見ながら音をイメージし、会話・案内表現やテーマカードを優先。聞いて4択で答える練習は<a href="../english/listening/">英語リスニング練習（全24問）</a>へ</li>
+    <li><strong>リスニング対策</strong>：発音記号を見ながら音をイメージし、会話・案内表現やテーマカードを優先。聞いて4択で答える練習は<a href="../english/listening/">英語リスニング練習（全40問）</a>へ</li>
     <li><strong>直前期・失点防止</strong>：補助教材「中学英語・基本動詞・多義語復習編」106語と、解説の注意点・言い換え注意を総復習</li>
   </ul>
   <p class="small">時期や進め方は目安です。学習効果を保証するものではありません。</p>
@@ -701,6 +706,74 @@ function fmtMinutes(sec){
   var m = Math.round(sec / 60);
   return m >= 60 ? Math.floor(m / 60) + "時間" + (m % 60) + "分" : m + "分";
 }
+
+/* 学習成果の蓄積・苦手分野・復習予定（2026-12-12 B7/C9）
+   既存キー（practice/mock/material/listening）を読み取るだけ。保存形式は変更しない。 */
+function lsJSON(key){ try { return JSON.parse(localStorage.getItem(key) || "null"); } catch(e){ return null; } }
+function rateText(correct, total){ return total ? Math.round(correct / total * 100) + "%（" + correct + "/" + total + "問）" : "記録なし"; }
+function renderRecordAll(d){
+  var el = $("dash-record"); if (!el) return;
+  var rows = [];
+  var okAll = 0, ngAll = 0, byField = {};
+  Object.keys(WB.srs || {}).forEach(function(ref){
+    var e = WB.srs[ref]; if (!e) return;
+    var ok = e.ok || 0, ng = e.ng || 0; okAll += ok; ngAll += ng;
+    var info = resolve(ref); if (!info) return;
+    var name = (info.set.subject || info.set.title || "").replace("共通テスト ", "");
+    var f = (typeof fieldOf === "function" && fieldOf(ref)) ? name + "・" + fieldOf(ref) : name;
+    if (!byField[f]) byField[f] = { ok: 0, ng: 0 };
+    byField[f].ok += ok; byField[f].ng += ng;
+  });
+  rows.push("単語カード判定の正答率：" + rateText(okAll, okAll + ngAll)
+    + "／学習した日：" + (d ? d.studyDays : 0) + "日／連続学習：" + effectiveStreak(SH.stats) + "日");
+  [["paguo-juken-practice-v1", "実戦演習"], ["paguo-juken-mock-v1", "模擬問題・総合演習"]].forEach(function(pair){
+    var data = lsJSON(pair[0]), h = data && Array.isArray(data.history) ? data.history : [];
+    var c = 0, tot = 0;
+    h.forEach(function(e){ c += e.correct || 0; tot += e.total || 0; });
+    rows.push(pair[1] + "：" + h.length + "回（直近20回分）／正答率 " + rateText(c, tot));
+  });
+  var mat = lsJSON("paguo-juken-material-v1") || {};
+  var mh = Array.isArray(mat.history) ? mat.history : [];
+  if (mh.length) {
+    var mc = 0, mt = 0;
+    mh.forEach(function(e){ mc += e.score || 0; mt += e.total || 0; });
+    rows.push("科目別教材・資料読解：" + mh.length + "回（直近50回分）／正答率 " + rateText(mc, mt));
+  } else {
+    var done = mat.done || {}, dc = 0, dt = 0, dn = 0;
+    Object.keys(done).forEach(function(id){ dn++; dc += done[id].score || 0; dt += done[id].total || 0; });
+    rows.push("科目別教材・資料読解：完了 " + dn + "本" + (dt ? "／正答率 " + rateText(dc, dt) : "（次回から回数と正答率を記録します）"));
+  }
+  var lis = lsJSON("paguo-juken-listening-v1") || {};
+  var ans = lis.answers || {}, lc = 0, lt = 0;
+  Object.keys(ans).forEach(function(k){
+    if (typeof ans[k].choice === "number") { lt++; if (ans[k].correct) lc++; }
+  });
+  rows.push("英語リスニング：解答 " + lt + "問／正答率 " + rateText(lc, lt));
+  var weak = Object.keys(byField).map(function(f){
+    var v = byField[f], n = v.ok + v.ng;
+    return { f: f, n: n, rate: n ? v.ok / n : 1 };
+  }).filter(function(x){ return x.n >= 5; }).sort(function(a, b){ return a.rate - b.rate; }).slice(0, 5);
+  rows.push(weak.length
+    ? "苦手分野（判定5回以上・正答率の低い順）：" + weak.map(function(x){
+        return escHtml(x.f) + " " + Math.round(x.rate * 100) + "%（" + x.n + "回）"; }).join("／")
+    : "苦手分野：判定が5回以上の分野がまだありません。カードを判定するとここに出ます。");
+  var now = new Date(), today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  var due = { today: 0, d7: 0, d14: 0, d30: 0 };
+  Object.keys(WB.srs || {}).forEach(function(ref){
+    var e = WB.srs[ref]; if (!e || !e.due || !resolve(ref)) return;
+    var p = String(e.due).split("-"); if (p.length !== 3) return;
+    var diff = Math.round((new Date(+p[0], +p[1] - 1, +p[2]) - today) / 86400000);
+    if (diff <= 0) due.today++;
+    if (diff <= 7) due.d7++;
+    if (diff <= 14) due.d14++;
+    if (diff <= 30) due.d30++;
+  });
+  rows.push("復習予定：今日 " + due.today + "枚／7日以内 " + due.d7 + "枚／14日以内 " + due.d14 + "枚／30日以内 " + due.d30 + "枚");
+  el.innerHTML = rows.map(function(r){ return '<p class="small" style="margin:4px 0">' + r + "</p>"; }).join("");
+}
+
+
+
 var subjectTotalsCache = null;
 function renderDashboard(){
   if (!SH.dashboard) return;
@@ -755,6 +828,7 @@ function renderDashboard(){
   }).join("");
   if (typeof renderPhase2Dash === "function") renderPhase2Dash(d);
   if (typeof renderWeakAndFields === "function") renderWeakAndFields();
+  renderRecordAll(d);
 }
 var studyStarted = false;
 setInterval(function(){
