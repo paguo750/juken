@@ -22,3 +22,9 @@
 - [大学編入ガイド](https://juken.pug-o.jp/hennyu/): 編入の条件・単位認定の仕組み
 - [総合型選抜ガイド](https://juken.pug-o.jp/sogogata/): 総合型選抜と他の選抜方式の違い
 - [運営者情報](https://juken.pug-o.jp/about/): サイト概要
+- [共通テスト科目別の直前対策](https://juken.pug-o.jp/guide/kyotsu-kamoku-chokuzen.html): 科目群ごとの確認ポイントと時間配分
+- [浪人生の1年の過ごし方](https://juken.pug-o.jp/guide/roninsei-seikatsu.html): 宅浪・予備校と年間計画
+- [合格後の入学手続き・入学金納入](https://juken.pug-o.jp/guide/nyugaku-tetsuzuki.html): 納付期限と書類
+- [追加合格・繰り上げ合格の仕組み](https://juken.pug-o.jp/guide/kuriage-gokaku.html): 連絡方法と返答期限
+- [進学と一人暮らしの準備](https://juken.pug-o.jp/guide/hitorigurashi-junbi.html): 住まい探しと費用項目
+- [入学前課題と大学生活の始め方](https://juken.pug-o.jp/guide/nyugaku-mae-kadai.html): 入学前教育と履修登録
