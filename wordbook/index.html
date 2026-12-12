@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>⭐︎自作単語帳｜ぱぐおと受験</title>
+<title>共通テスト単語カード・自作単語帳｜無料・登録不要｜ぱぐおと受験</title>
 <meta name="description" content="受験対策の単語カード30,000枚以上が無料・登録不要。一問一答の単語帳システムで、自分に必要なカードだけ集めて効率よく繰り返し勉強できます。勉強を進めるほど相棒の学生も一緒に成長します。">
 <link rel="stylesheet" href="../style.css?v=20261211a">
 <style>
@@ -1678,15 +1678,26 @@ $("kaisetsu-btn").addEventListener("click", function(){
 });
 
 /* 全画面（本物＋疑似フォールバック） */
-var stage = $("stage"), scrollY0 = 0;
+var stage = $("stage"), scrollY0 = 0, fsStartedAt = 0;
+function gaFs(name, extra){
+  var p = { site: location.hostname, host: location.hostname, page_path: location.pathname };
+  if (extra) for (var k in extra) p[k] = extra[k];
+  SH.track(name, p);
+}
 function enterFs(){
+  if (stage.classList.contains("fs")) return;
   scrollY0 = window.scrollY;
+  fsStartedAt = Date.now();
+  gaFs("wordbook_fullscreen");
   stage.classList.add("fs");
   document.body.classList.add("fs-lock");
   document.body.style.top = (-scrollY0) + "px";
   if (stage.requestFullscreen) stage.requestFullscreen().catch(function(){});
 }
 function exitFs(){
+  if (!stage.classList.contains("fs")) return;
+  gaFs("wordbook_fullscreen_exit", { duration_sec: fsStartedAt ? Math.round((Date.now() - fsStartedAt) / 1000) : 0 });
+  fsStartedAt = 0;
   stage.classList.remove("fs");
   document.body.classList.remove("fs-lock");
   document.body.style.top = "";
@@ -1734,5 +1745,6 @@ if (mode === "book" && WB.marks.length > 0) SH.trackOnceSession("wordbook_use",
   { count: WB.marks.length, entry: "resume" }, "paguo-juken-ga-wordbook-use");
 document.getElementById("seek").addEventListener("input",function(){ if(!queue.length)return; pos=Math.min(queue.length-1,Math.max(0,parseInt(this.value,10)-1)); flipped=false; saveResume(); render(); });
 </script>
+<script src="../recirc.js" defer></script>
 </body>
 </html>
