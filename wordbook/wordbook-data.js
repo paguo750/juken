@@ -202334,7 +202334,7 @@ window.JUKEN_WORDBOOK_DATA ={
           "n": 3103,
           "front": "sich legen",
           "ipa": "siç lekən",
-          "back": "横になる。例：Er möchte mich legen.（彼は横になりたいです。）",
+          "back": "横になる。例：Er möchte sich legen.（彼は横になりたいです。）",
           "kaisetsu": "doitsugoa-kaisetsu-11.html#doitsugoa3103"
         },
         {
@@ -205596,7 +205596,7 @@ window.JUKEN_WORDBOOK_DATA ={
           "n": 3569,
           "front": "sich breit machen",
           "ipa": "siç braɪt maxən",
-          "back": "幅を利かせる。例：Er möchte mich breit machen.（彼は幅を利かせたいです。）",
+          "back": "幅を利かせる。例：Er möchte sich breit machen.（彼は幅を利かせたいです。）",
           "kaisetsu": "doitsugoa-kaisetsu-27.html#doitsugoa3569"
         },
         {
