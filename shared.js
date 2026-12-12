@@ -21,6 +21,10 @@
     return {
       v: 1,
       coins: 0,
+      // 連続ログイン特典（2026-12-12 Ikeda決定）: JST暦日で1日1回、5日連続ごとに
+      // 通常ガチャチケット1枚。付与分は pending に貯め、相棒育成ページで受け取る。
+      // 追加フィールドのみ（旧セーブ・旧あいことばは既定0で読める）。
+      loginStreak: 0, loginLastDay: "", loginPendingTickets: 0, loginTotalDays: 0,
       earnDay: todayStr(), earnStudy: 0, earnKaisetsu: 0,
       flipDay: todayStr(), flipKeys: [],       // 裏面+1 を付けたカード（当日分）
       completeDay: todayStr(), completeKeys: [], // 完走+5 を付けた範囲（当日分）
@@ -86,6 +90,47 @@
     var y = d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate();
     S.stats.streak = (S.stats.lastStudyDay === y) ? S.stats.streak + 1 : 1;
     S.stats.lastStudyDay = t;
+  }
+
+  /* ---- 連続ログイン特典（2026-12-12 Ikeda決定）----
+     JST暦日で1日1回だけ数える。昨日も来ていれば+1、1日でも空けば1日目から
+     数え直す（コイン・チケットが減る等の罰はない）。5日目・10日目…に通常
+     ガチャチケット1枚を pending に積み、相棒育成ページで受け取る（二重付与防止:
+     同日再訪・再読み込みでは増えない。受け取り済み分は pending から消える）。
+     数えるのは共通ストアを読むページ（単語帳・相棒育成・ドリル・解説）を開いた日。 */
+  function jstDayStr(now) {
+    var d = new Date((now ? now.getTime() : Date.now()) + 9 * 60 * 60 * 1000);
+    return d.getUTCFullYear() + "-" + ("0" + (d.getUTCMonth() + 1)).slice(-2)
+      + "-" + ("0" + d.getUTCDate()).slice(-2);
+  }
+  function loginNextState(prev, today) {
+    var streak = prev.streak || 0, last = prev.lastDay || "";
+    if (last === today) return { streak: streak, lastDay: last, granted: 0, counted: false };
+    var diff = last ? Math.round((Date.parse(today) - Date.parse(last)) / 86400000) : null;
+    if (diff !== null && diff < 0) // 端末時計が巻き戻っている場合は数えない
+      return { streak: streak, lastDay: last, granted: 0, counted: false };
+    streak = (diff === 1) ? streak + 1 : 1;
+    return { streak: streak, lastDay: today,
+             granted: (streak % 5 === 0) ? 1 : 0, counted: true };
+  }
+  function touchLogin() {
+    var r = loginNextState(
+      { streak: S.loginStreak || 0, lastDay: S.loginLastDay || "" }, jstDayStr());
+    if (!r.counted) return 0;
+    S.loginStreak = r.streak;
+    S.loginLastDay = r.lastDay;
+    S.loginTotalDays = (S.loginTotalDays || 0) + 1;
+    if (r.granted) S.loginPendingTickets = (S.loginPendingTickets || 0) + r.granted;
+    save();
+    return r.granted;
+  }
+  function loginInfo() {
+    var streak = S.loginStreak || 0;
+    return { streak: streak, lastDay: S.loginLastDay || "",
+             pending: S.loginPendingTickets || 0,
+             totalDays: S.loginTotalDays || 0,
+             cycleDay: streak ? ((streak - 1) % 5) + 1 : 0,
+             daysToNext: streak ? (5 - (streak % 5)) : 5 };
   }
 
   /* 学習行動を記録してコインを付ける。kind: flip/learned/complete/kaisetsu
@@ -369,6 +414,15 @@
       if (typeof n !== "number" || n < 10 || n > 2000) return;
       S.stats.goalWeekly = Math.round(n); save();
     },
+    loginInfo: loginInfo,
+    touchLogin: touchLogin,
+    /* 未受け取りのログイン特典チケットを受け取る（相棒育成ページで1回だけ呼ぶ）。
+       受け取った枚数を返し、pending は0になるので再読み込みで二重に増えない。 */
+    claimLoginTickets: function () {
+      var n = S.loginPendingTickets || 0;
+      if (n > 0) { S.loginPendingTickets = 0; save(); }
+      return n;
+    },
     checkRewards: checkRewards,
     popRewards: function () { var r = pendingRewards; pendingRewards = []; return r; },
     badges: badges,
@@ -427,10 +481,13 @@
       var f = fresh();
       for (var k in f) if (typeof snap[k] !== "undefined") f[k] = snap[k];
       f.stats = Object.assign(fresh().stats, snap.stats || {});
-      S = f; existed = true; save(); return true;
+      S = f; existed = true; save();
+      touchLogin(); // 読み込んだ日もログイン1日分として数える（同日分は二重にならない）
+      return true;
     },
     save: save
   };
   rollDay(); save();
+  touchLogin();
   analyticsInit();
 })();

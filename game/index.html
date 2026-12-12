@@ -156,6 +156,14 @@ textarea{width:100%;box-sizing:border-box;border:1px solid #cfdde8;border-radius
   <span id="records" class="small" style="color:#d6ecfa"></span>
 </div>
 
+<section class="panel" id="login-panel">
+  <h2>🎫 連続ログイン特典</h2>
+  <p style="font-weight:800;margin:6px 0"><span id="login-streak">連続1日目</span>　<span id="login-dots" aria-hidden="true" style="letter-spacing:.2em;color:#1d7fb8"></span></p>
+  <p class="small" id="login-next" style="margin:4px 0"></p>
+  <p class="small" style="margin:4px 0">単語帳・相棒育成・ドリル・解説のページを毎日開くと、1日1回だけ連続日数が進みます。5日連続・10日連続…の節目ごとに、学生ガチャの通常チケットを1枚お渡しします。1日空いたら次は1日目から数え直しますが、コインやチケットが減ることはありません。主役は勉強で、これは息抜きの相棒育成への小さなごほうびです。</p>
+  <p class="small" id="login-status" aria-live="polite" style="font-weight:800"></p>
+</section>
+
 <section class="panel" id="earn-panel">
   <h2>コインを貯める（勉強）</h2>
   <p class="small">コインは<a href="../wordbook/">⭐︎自作単語帳</a>の勉強で貯まります。裏面を開く+1（1カード1日1回）／覚えた初回+2／1周完走+5（勉強分は1日上限50）、解説を見る+1（1日上限10）。単語帳と相棒育成でコイン残高と学習統計を共有しています。</p>
@@ -184,14 +192,14 @@ textarea{width:100%;box-sizing:border-box;border:1px solid #cfdde8;border-radius
 
 <section class="panel">
   <h2>ミッション（節目報酬）</h2>
-  <p class="small">ミッションの報酬はコインです。ガチャチケットは特別なもので、自作単語帳へのカード追加の節目（10枚・50枚で通常チケット、100枚でレアチケット。いずれも最初だけ）でのみもらえます。</p>
+  <p class="small">ミッションの報酬はコインです。ガチャチケットは特別なもので、自作単語帳へのカード追加の節目（10枚・50枚で通常チケット、100枚でレアチケット。いずれも最初だけ）と、5日連続ログインごとの特典（通常チケット1枚）でもらえます。</p>
   <div id="missions"></div>
   <p class="small" id="mission-status" aria-live="polite"></p>
 </section>
 
 <section class="panel">
   <h2>学生ガチャ（1回チケット1枚）</h2>
-  <p class="small">受ける学生をガチャで入手します。学生ごとに素質（最初の学力）・得意科目・伸びやすさが違います。レア度は見た目の華やかさで、学力の伸びとは別軸です。レア度5は華やかですが伸びはゆっくりで、低レアでも伸びやすい学生がいます。課金要素はありません。チケットは自作単語帳へのカード追加の節目でのみもらえます。</p>
+  <p class="small">受ける学生をガチャで入手します。学生ごとに素質（最初の学力）・得意科目・伸びやすさが違います。レア度は見た目の華やかさで、学力の伸びとは別軸です。レア度5は華やかですが伸びはゆっくりで、低レアでも伸びやすい学生がいます。課金要素はありません。通常チケットは自作単語帳へのカード追加の節目と、5日連続ログインごとの特典でもらえます。</p>
   <p class="small">確率：レア度1 45%／レア度2 30%／レア度3 15%／レア度4 9%／レア度5 1%。</p>
   <button class="btn" id="gacha-btn">ガチャを引く（チケット1枚）</button>
   <p class="small" style="margin-top:14px"><strong>レアガチャ</strong>：レアガチャチケット1枚で引く、レア度が高い学生が出やすいガチャです。確率：レア度3 85%／レア度4 10%／レア度5 5%（レア度3以上しか出ません）。レアガチャチケットは、自作単語帳にカードを100枚追加したときの節目報酬でのみもらえます（最初だけ）。</p>
@@ -280,7 +288,8 @@ const GACHA_COST = 1; // チケット1枚（コインでは引けない）
 const PITY_MAX = 100;         // 100回でレア度4以上確定
 // コイン仕様・上限は ../shared.js が正本（裏面+1/覚えた+2/完走+5・勉強分1日上限50、解説+1・上限10）
 
-// ミッション報酬はコイン（デイリー配布なし）。ガチャチケットは単語カード追加の節目3枚のみで特別扱い（Ikeda指示 2026-12-07）。すべて1回限り
+// ミッション報酬はコイン。ガチャチケットは単語カード追加の節目（Ikeda指示 2026-12-07）と
+// 5日連続ログイン特典（Ikeda決定 2026-12-12、shared.js が判定しここで受け取る）で特別扱い
 // stat は共有ストアの学習統計キー、または totalMocks/totalFinals/bestScore
 const MISSIONS = [
   // ストリーク
@@ -363,7 +372,7 @@ function bandOf(score){
 function todayStr(){ const d=new Date(); return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate(); }
 function freshState(){
   return {
-    tickets: 0, // チケットは特別扱い：初回ボーナスなし。単語帳追加の節目でのみ入手
+    tickets: 0, // チケットは特別扱い：初回ボーナスなし。単語帳追加の節目と5日連続ログイン特典で入手
     rareTickets: 0, // レアガチャチケット（通常チケットと別枠）
     bonusGiven: false, // 初回コインボーナス100（共有ストアへ1回だけ）
     missionsClaimedDaily: [], missionsClaimed: [], missionDay: todayStr(),
@@ -458,6 +467,31 @@ function renderMissions(){
       + "　" + cur + "/" + m.goal + "　→ " + (m.rareTickets ? "レアガチャチケット" + m.rareTickets + "枚" : m.tickets ? "ガチャチケット" + m.tickets + "枚" : "コイン" + m.coins) + "</p>";
   });
   el.innerHTML = rows.join("");
+}
+
+// ===== 連続ログイン特典の受け取り・表示（2026-12-12）=====
+// 判定は shared.js（JST暦日・5日連続ごとに通常チケット1枚を pending に積む）。
+// ここで受け取ると pending は0になるため、再読み込みで二重に増えない。
+let loginNotice = "";
+function claimLoginTickets(){
+  if (!SH.claimLoginTickets) return;
+  const n = SH.claimLoginTickets();
+  if (n > 0){
+    S.tickets += n;
+    loginNotice = "🎉 5日連続ログイン達成！ 通常ガチャチケットを" + n + "枚受け取りました。下の学生ガチャで使えます。";
+    ga("juken_login_ticket", { count: n, streak: SH.loginInfo ? SH.loginInfo().streak : 0 });
+  }
+}
+function renderLogin(){
+  const el = document.getElementById("login-streak");
+  if (!el || !SH.loginInfo) return;
+  const info = SH.loginInfo();
+  el.textContent = "連続" + Math.max(1, info.streak) + "日目";
+  document.getElementById("login-dots").textContent =
+    "●".repeat(info.cycleDay || 1) + "○".repeat(5 - (info.cycleDay || 1));
+  document.getElementById("login-next").textContent =
+    "次のチケットまであと" + info.daysToNext + "日（" + (info.streak + info.daysToNext) + "日連続で通常チケット1枚）";
+  if (loginNotice) document.getElementById("login-status").textContent = loginNotice;
 }
 
 function flash(msg){ document.getElementById("earn-status").textContent = msg; }
@@ -852,6 +886,7 @@ function renderStudyPanel(){
 
 function render(){
   renderHero();
+  renderLogin();
   document.getElementById("coins").textContent = SH.coins;
   document.getElementById("tickets").textContent = S.tickets;
   document.getElementById("rare-tickets").textContent = S.rareTickets || 0;
@@ -935,6 +970,7 @@ function importCode(){
       S = Object.assign(freshState(), obj);
       delete S.coins; delete S.stats;
     }
+    claimLoginTickets(); // 引き継いだ未受け取り分・当日分をここで受け取る
     save(); render();
     ga("save_done", { method: "import" });
     alert("読み込みました");
@@ -953,6 +989,7 @@ document.getElementById("reserve-final").addEventListener("change", e=>{ S.reser
 document.getElementById("export-btn").addEventListener("click", exportCode);
 document.getElementById("import-btn").addEventListener("click", importCode);
 
+claimLoginTickets();
 checkMissions();
 gaFunnelInit();
 autoMockRun();
