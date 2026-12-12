@@ -389,6 +389,60 @@
     }
   }
 
+  /* ---- 解説クラスタ閲覧計測 kaisetsu-analytics-v1（2026-12-13）----
+     解説頁（/wordbook/*-kaisetsu*.html、一覧ハブ kaisetsu-index は除く）で
+     kaisetsu_view を1回だけ送る。全解説頁がこの shared.js を読むため
+     ここに置く。page_view では読めない流入経路（単語帳→解説か検索直着地か）・
+     科目・用語アンカー着地を正規化して送る。referrer は分類のみで URL は送らない。
+     保存データには触れない。 */
+  function kaisetsuSubject(file) {
+    var prefix = file.split("-kaisetsu")[0];
+    var bases = ["chireki-koumin", "butsuri-kiso", "kagaku-kiso",
+      "seibutsu-kiso", "chigaku-kiso", "butsurikiso", "kagakukiso",
+      "seibutsukiso", "chigakukiso", "rikakiso", "chugokugo", "kankokugo",
+      "doitsugo", "furansugo", "nihonshi", "sekaishi", "sugaku2bc",
+      "sugaku1a", "sugaku1", "butsuri", "seibutsu", "chigaku", "kokugo",
+      "kagaku", "seikei", "chireki", "rinri", "chiri", "eigo", "joho",
+      "rika", "shakai", "sugaku"];
+    var alias = { "chireki-koumin": "chireki", "butsuri-kiso": "rikakiso",
+      "kagaku-kiso": "rikakiso", "seibutsu-kiso": "rikakiso",
+      "chigaku-kiso": "rikakiso", "butsurikiso": "rikakiso",
+      "kagakukiso": "rikakiso", "seibutsukiso": "rikakiso",
+      "chigakukiso": "rikakiso", "rika": "rikakiso" };
+    for (var i = 0; i < bases.length; i++) {
+      if (prefix.indexOf(bases[i]) === 0) return alias[bases[i]] || bases[i];
+    }
+    return "other";
+  }
+  function kaisetsuViewInit() {
+    try {
+      if (window.__paguoKaisetsuView) return;
+      var m = location.pathname.match(/\/wordbook\/([^\/]*-kaisetsu[^\/]*\.html)$/);
+      if (!m) return;
+      window.__paguoKaisetsuView = true;
+      var source = "direct";
+      if (document.referrer) {
+        try {
+          var ref = new URL(document.referrer);
+          if (ref.hostname !== location.hostname) source = "external";
+          else if (ref.pathname === "/wordbook/" ||
+                   ref.pathname === "/wordbook/index.html") source = "wordbook";
+          else if (ref.pathname === "/wordbook/kaisetsu-index.html") source = "kaisetsu_index";
+          else if (/\/wordbook\/[^\/]*-kaisetsu[^\/]*\.html$/.test(ref.pathname)) source = "kaisetsu";
+          else source = "internal";
+        } catch (e) { source = "direct"; }
+      }
+      track("kaisetsu_view", {
+        site: location.hostname,
+        host: location.hostname,
+        page_path: location.pathname,
+        subject: kaisetsuSubject(m[1]),
+        source: source,
+        has_anchor: location.hash && location.hash.length > 1 ? 1 : 0
+      });
+    } catch (e) { /* ignore */ }
+  }
+
   window.JukenShared = {
     existed: existed,
     EARN: EARN, CAP: CAP,
@@ -490,4 +544,5 @@
   rollDay(); save();
   touchLogin();
   analyticsInit();
+  kaisetsuViewInit();
 })();
