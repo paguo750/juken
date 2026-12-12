@@ -8,6 +8,12 @@
 - [まずはここから](https://juken.pug-o.jp/start/): 初回利用者向けの科目別・目標別おすすめ学習ルート
 - [トップ](https://juken.pug-o.jp/): 大学入学への総合教材の入口（単語カード・相棒育成・入学手引き・大学紹介）
 - [大学入学への手引き](https://juken.pug-o.jp/guide/): 入学方法のパターン（一般選抜・推薦・総合型＋編入などの別ルート）
+- [共通テスト直前1か月の勉強計画](https://juken.pug-o.jp/guide/kyotsu-chokuzen-1kagetsu.html): 残り期間の配分と過去問の回し方
+- [自己採点から出願校の決め方](https://juken.pug-o.jp/guide/jiko-saiten-shutsugan.html): リサーチ判定と国公立出願の判断
+- [共通テストの追試験・再試験](https://juken.pug-o.jp/guide/kyotsu-tsuishiken.html): 対象と申請の流れ
+- [出願書類の準備](https://juken.pug-o.jp/guide/shutsugan-shorui.html): 調査書・写真・成績請求票
+- [共通テスト後から私立・二次試験への切り替え](https://juken.pug-o.jp/guide/kyotsu-ato-kirikae.html): 2月の山場への移行
+- [受験期の体調管理](https://juken.pug-o.jp/guide/juken-taicho.html): 睡眠リズムと感染症対策
 - [大学紹介](https://juken.pug-o.jp/university/daigaku/): 大学別の学部・偏差値・特色
 - [大学比較・入試科目検索・志望校リスト](https://juken.pug-o.jp/university/daigaku/hikaku.html): 88大学の偏差値・配点・学費の比較、数学III・情報Iなどの科目検索、志望校リスト
 - [自作単語帳](https://juken.pug-o.jp/wordbook/): 共通テスト全21科目の受験対策カード30,000枚以上が無料。一問一答の単語帳システムで効率よく勉強できる
