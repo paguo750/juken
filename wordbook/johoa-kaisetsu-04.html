@@ -1,0 +1,302 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>共通テスト対策 情報Ⅰ 解説｜ぱぐおと受験</title><meta name="description" content="共通テスト対策 物理の用語解説。初学者向けに具体例と間違えやすい点つき（1〜30：平均の速度と瞬間の速度・等速度運動の位置の式・a-tグラフの面積と速度変化など）。">
+<link rel="stylesheet" href="../style.css?v=20261211a"><meta name="theme-color" content="#155e86">
+<link rel="canonical" href="https://juken.pug-o.jp/wordbook/johoa-kaisetsu-04.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ぱぐおと受験">
+<meta property="og:title" content="共通テスト対策 物理 解説｜ぱぐおと受験"><meta property="og:description" content="共通テスト対策 物理の用語解説。">
+<meta property="og:url" content="https://juken.pug-o.jp/wordbook/johoa-kaisetsu-04.html">
+<meta property="og:image" content="https://juken.pug-o.jp/images/ogp.png?v=20261211d">
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-669BYPTSKL');</script>
+<style>
+.word-sec{scroll-margin-top:76px;border:1px solid #cfdde8;border-radius:14px;padding:16px 18px;margin:14px 0;background:#fff;color:#1c2b36}
+.word-sec h2{margin:0 0 6px;border:none}.word-sec:target{background:#fdf6e3;color:#26231f;border-left:8px solid #d9a441}
+.wb-return-bar{position:sticky;top:0;z-index:60;display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:#1d7fb8;color:#fff;border-radius:0 0 12px 12px;padding:10px 14px;margin:0 0 14px}
+.wb-return-btn{background:#fff;color:#155e86;border:2px solid #fff;border-radius:999px;padding:10px 22px;font-size:1rem;font-weight:700;cursor:pointer}
+.ad-slot{margin:18px auto;text-align:center;max-width:728px}.ad-label{display:block;font-size:.72rem;color:#5a6b78;margin-bottom:4px}
+@media (prefers-color-scheme:dark){.word-sec{background:#1a242e;color:#e8f1f7;border-color:#33475a}.word-sec:target{background:#3a3220;color:#f5eedd}}
+</style><!-- phase4-desc --></head><body>
+<header class="hb hb--juken">
+<div class="hb-row1"><a class="hb-brand" href="../">ぱぐおと受験<small>大学入学への総合教材</small></a><a class="hb-search" href="/university/" aria-label="探す">🔍</a></div>
+<nav class="hb-nav" aria-label="サイト内メニュー"><a class="nav-main" href="/wordbook/">📚 単語カード</a>
+      <a class="nav-main" href="/game/">🌱 相棒育成</a>
+      <a href="/guide/">大学入学手引き</a>
+      <a href="/university/daigaku/">大学紹介</a></nav>
+</header><main>
+<div class="wb-return-bar"><button class="wb-return-btn" onclick="window.close();location.href='../wordbook/'">単語帳に戻る</button><span>解説を見るとコインが貯まります（1日上限あり）</span></div>
+<h1>共通テスト対策 情報Ⅰ 解説（底上げ追加）</h1><p>単語カード（インプット）の解説です。覚えたら<a href="../drill/joho.html">実践ドリル（アウトプット）</a>で試しましょう。</p><section class="word-sec" id="johoa1205"><h2>【トレース】次のDNCLプログラムを実行したとき、表示される値を求めよ（配列の添字は0から始まる）。
+```
+Data = [4, 9, 2, 9, 5]
+Saidai = Data[0]
+i を 1 から 4 まで 1 ずつ増やしながら繰り返す:
+  もし Data[i] &gt; Saidai ならば:
+    Saidai = Data[i]
+Saidai を表示する
+```</h2><p>9。Saidaiは4→9→9→9→9と更新される</p><p>最初の要素を暫定の最大値とし、大きいものが現れたら置き換えます。</p><p><strong>間違えやすい点：</strong>初期値を0にすると、全て負のデータで誤ります。最初の要素で初期化するのが安全です。</p></section><section class="word-sec" id="johoa1206"><h2>【トレース】次のDNCLプログラムを実行したとき、表示される値を求めよ（配列の添字は0から始まる）。
+```
+Data = [15, 3, 22, 7]
+Saidai = Data[0]
+i を 1 から 3 まで 1 ずつ増やしながら繰り返す:
+  もし Data[i] &gt; Saidai ならば:
+    Saidai = Data[i]
+Saidai を表示する
+```</h2><p>22。Saidaiは15→15→22→22と更新される</p><p>最初の要素を暫定の最大値とし、大きいものが現れたら置き換えます。</p><p><strong>間違えやすい点：</strong>初期値を0にすると、全て負のデータで誤ります。最初の要素で初期化するのが安全です。</p></section><section class="word-sec" id="johoa1207"><h2>【トレース】次のDNCLプログラムを実行したとき、表示される値を求めよ（配列の添字は0から始まる）。
+```
+Data = [6, 6, 1, 4]
+Saidai = Data[0]
+i を 1 から 3 まで 1 ずつ増やしながら繰り返す:
+  もし Data[i] &gt; Saidai ならば:
+    Saidai = Data[i]
+Saidai を表示する
+```</h2><p>6。Saidaiは6→6→6→6と更新される</p><p>最初の要素を暫定の最大値とし、大きいものが現れたら置き換えます。</p><p><strong>間違えやすい点：</strong>初期値を0にすると、全て負のデータで誤ります。最初の要素で初期化するのが安全です。</p></section><section class="word-sec" id="johoa1208"><h2>【トレース】次のDNCLプログラムを実行したとき、表示される値を求めよ（配列の添字は0から始まる）。
+```
+Data = [7, 3, 9, 3, 5]
+Ichiban = 0
+i を 1 から 4 まで 1 ずつ増やしながら繰り返す:
+  もし Data[i] &lt; Data[Ichiban] ならば:
+    Ichiban = i
+Ichiban を表示する
+```</h2><p>1。最小値3が最初に現れる位置</p><p>値そのものではなく位置を覚える形です。等しい値では更新しないので、最初の位置が残ります。</p><p><strong>間違えやすい点：</strong>条件が&lt;か&lt;=かで、同値の場合に残る位置が変わります。</p></section><section class="word-sec" id="johoa1209"><h2>【トレース】次のDNCLプログラムを実行したとき、表示される値を求めよ（配列の添字は0から始まる）。
+```
+Data = [12, 8, 20, 8, 15]
+Ichiban = 0
+i を 1 から 4 まで 1 ずつ増やしながら繰り返す:
+  もし Data[i] &lt; Data[Ichiban] ならば:
+    Ichiban = i
+Ichiban を表示する
+```</h2><p>1。最小値8が最初に現れる位置</p><p>値そのものではなく位置を覚える形です。等しい値では更新しないので、最初の位置が残ります。</p><p><strong>間違えやすい点：</strong>条件が&lt;か&lt;=かで、同値の場合に残る位置が変わります。</p></section><section class="word-sec" id="johoa1210"><h2>【トレース】次のDNCLプログラムを実行したとき、表示される値を求めよ（配列の添字は0から始まる）。
+```
+Data = [5, 4, 3, 2, 1]
+Ichiban = 0
+i を 1 から 4 まで 1 ずつ増やしながら繰り返す:
+  もし Data[i] &lt; Data[Ichiban] ならば:
+    Ichiban = i
+Ichiban を表示する
+```</h2><p>4。最小値1が最初に現れる位置</p><p>値そのものではなく位置を覚える形です。等しい値では更新しないので、最初の位置が残ります。</p><p><strong>間違えやすい点：</strong>条件が&lt;か&lt;=かで、同値の場合に残る位置が変わります。</p></section><section class="word-sec" id="johoa1211"><h2>【トレース】次のDNCLプログラムを実行したとき、表示される値を求めよ（配列の添字は0から始まる）。
+```
+Data = [5, 2, 8, 1, 9]
+Mitsuketa = -1
+i を 0 から 4 まで 1 ずつ増やしながら繰り返す:
+  もし Data[i] == 8 ならば:
+    Mitsuketa = i
+Mitsuketa を表示する
+```</h2><p>2。8は添字2にある</p><p>見つからなかった場合の初期値-1が、そのまま答えになる場合があります。</p><p><strong>間違えやすい点：</strong>同じ値が複数あると、最後に見つけた位置で上書きされます。</p></section><section class="word-sec" id="johoa1212"><h2>【トレース】次のDNCLプログラムを実行したとき、表示される値を求めよ（配列の添字は0から始まる）。
+```
+Data = [4, 7, 3, 10, 6]
+Mitsuketa = -1
+i を 0 から 4 まで 1 ずつ増やしながら繰り返す:
+  もし Data[i] == 6 ならば:
+    Mitsuketa = i
+Mitsuketa を表示する
+```</h2><p>4。6は添字4にある</p><p>見つからなかった場合の初期値-1が、そのまま答えになる場合があります。</p><p><strong>間違えやすい点：</strong>同じ値が複数あると、最後に見つけた位置で上書きされます。</p></section><section class="word-sec" id="johoa1213"><h2>【トレース】次のDNCLプログラムを実行したとき、表示される値を求めよ（配列の添字は0から始まる）。
+```
+Data = [9, 1, 4, 7]
+Mitsuketa = -1
+i を 0 から 3 まで 1 ずつ増やしながら繰り返す:
+  もし Data[i] == 5 ならば:
+    Mitsuketa = i
+Mitsuketa を表示する
+```</h2><p>-1。5は含まれないので初期値-1のまま</p><p>見つからなかった場合の初期値-1が、そのまま答えになる場合があります。</p><p><strong>間違えやすい点：</strong>同じ値が複数あると、最後に見つけた位置で上書きされます。</p></section><section class="word-sec" id="johoa1214"><h2>【トレース】次のDNCLプログラムを実行したとき、表示される値を求めよ（配列の添字は0から始まる）。
+```
+Data = [1, 2, 3, 4]
+i を 3 から 0 まで 1 ずつ減らしながら繰り返す:
+  Data[i] を表示する
+```</h2><p>4、3、2、1の順に表示される</p><p>添字を大きい方から小さい方へたどると逆順になります。</p><p><strong>間違えやすい点：</strong>減らす繰り返しでは、開始値と終了値の向きを取り違えないようにします。</p></section><section class="word-sec" id="johoa1215"><h2>【トレース】次のDNCLプログラムを実行したとき、表示される値を求めよ（配列の添字は0から始まる）。
+```
+Data = [7, 5, 9]
+i を 2 から 0 まで 1 ずつ減らしながら繰り返す:
+  Data[i] を表示する
+```</h2><p>9、5、7の順に表示される</p><p>添字を大きい方から小さい方へたどると逆順になります。</p><p><strong>間違えやすい点：</strong>減らす繰り返しでは、開始値と終了値の向きを取り違えないようにします。</p></section><section class="word-sec" id="johoa1216"><h2>【トレース】次のDNCLプログラムを実行したとき、表示される値を求めよ（配列の添字は0から始まる）。
+```
+Data = [10, 20, 30, 40, 50]
+i を 4 から 0 まで 1 ずつ減らしながら繰り返す:
+  Data[i] を表示する
+```</h2><p>50、40、30、20、10の順に表示される</p><p>添字を大きい方から小さい方へたどると逆順になります。</p><p><strong>間違えやすい点：</strong>減らす繰り返しでは、開始値と終了値の向きを取り違えないようにします。</p></section><section class="word-sec" id="johoa1217"><h2>【トレース】次のDNCLプログラムを実行したとき、表示される値を求めよ（配列の添字は0から始まる）。
+```
+Data = [5, 2, 8, 1]
+i を 0 から 2 まで 1 ずつ増やしながら繰り返す:
+  もし Data[i] &gt; Data[i+1] ならば:
+    Temp = Data[i]
+    Data[i] = Data[i+1]
+    Data[i+1] = Temp
+Data を表示する
+```</h2><p>[2, 5, 1, 8]。交換は2回起こり、最大値8が末尾に移動する</p><p>隣同士を比べて大きい方を右へ送る1巡分です。最大値が末尾に確定します。</p><p><strong>間違えやすい点：</strong>1巡で全体が整列するわけではありません。確定するのは末尾だけです。</p></section><section class="word-sec" id="johoa1218"><h2>【トレース】次のDNCLプログラムを実行したとき、表示される値を求めよ（配列の添字は0から始まる）。
+```
+Data = [9, 4, 7, 3, 6]
+i を 0 から 3 まで 1 ずつ増やしながら繰り返す:
+  もし Data[i] &gt; Data[i+1] ならば:
+    Temp = Data[i]
+    Data[i] = Data[i+1]
+    Data[i+1] = Temp
+Data を表示する
+```</h2><p>[4, 7, 3, 6, 9]。交換は4回起こり、最大値9が末尾に移動する</p><p>隣同士を比べて大きい方を右へ送る1巡分です。最大値が末尾に確定します。</p><p><strong>間違えやすい点：</strong>1巡で全体が整列するわけではありません。確定するのは末尾だけです。</p></section><section class="word-sec" id="johoa1219"><h2>【トレース】次のDNCLプログラムを実行したとき、表示される値を求めよ（配列の添字は0から始まる）。
+```
+Data = [3, 3, 1, 2]
+i を 0 から 2 まで 1 ずつ増やしながら繰り返す:
+  もし Data[i] &gt; Data[i+1] ならば:
+    Temp = Data[i]
+    Data[i] = Data[i+1]
+    Data[i+1] = Temp
+Data を表示する
+```</h2><p>[3, 1, 2, 3]。交換は2回起こり、最大値3が末尾に移動する</p><p>隣同士を比べて大きい方を右へ送る1巡分です。最大値が末尾に確定します。</p><p><strong>間違えやすい点：</strong>1巡で全体が整列するわけではありません。確定するのは末尾だけです。</p></section><div class="ad-slot"><span class="ad-label">広告</span><ins class="adsbygoogle" style="display:inline-block;width:300px;height:250px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="2194126794"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div><section class="word-sec" id="johoa1220"><h2>【トレース】次のDNCLプログラムを実行したとき、表示される値を求めよ（配列の添字は0から始まる）。
+```
+Data = [6, 2, 9, 4]
+Ichiban = 0
+i を 1 から 3 まで 1 ずつ増やしながら繰り返す:
+  もし Data[i] &lt; Data[Ichiban] ならば:
+    Ichiban = i
+Temp = Data[0]
+Data[0] = Data[Ichiban]
+Data[Ichiban] = Temp
+Data を表示する
+```</h2><p>[2, 6, 9, 4]。最小値2（添字1）が先頭と交換される</p><p>全体から最小値を探して先頭と交換するのが選択ソートの1回分です。</p><p><strong>間違えやすい点：</strong>交換の相手は先頭の要素です。元の先頭の値は最小値のあった位置へ入ります。</p></section><section class="word-sec" id="johoa1221"><h2>【トレース】次のDNCLプログラムを実行したとき、表示される値を求めよ（配列の添字は0から始まる）。
+```
+Data = [8, 5, 1, 7, 3]
+Ichiban = 0
+i を 1 から 4 まで 1 ずつ増やしながら繰り返す:
+  もし Data[i] &lt; Data[Ichiban] ならば:
+    Ichiban = i
+Temp = Data[0]
+Data[0] = Data[Ichiban]
+Data[Ichiban] = Temp
+Data を表示する
+```</h2><p>[1, 5, 8, 7, 3]。最小値1（添字2）が先頭と交換される</p><p>全体から最小値を探して先頭と交換するのが選択ソートの1回分です。</p><p><strong>間違えやすい点：</strong>交換の相手は先頭の要素です。元の先頭の値は最小値のあった位置へ入ります。</p></section><section class="word-sec" id="johoa1222"><h2>【トレース】次のDNCLプログラムを実行したとき、表示される値を求めよ（配列の添字は0から始まる）。
+```
+Data = [4, 10, 2, 6]
+Ichiban = 0
+i を 1 から 3 まで 1 ずつ増やしながら繰り返す:
+  もし Data[i] &lt; Data[Ichiban] ならば:
+    Ichiban = i
+Temp = Data[0]
+Data[0] = Data[Ichiban]
+Data[Ichiban] = Temp
+Data を表示する
+```</h2><p>[2, 10, 4, 6]。最小値2（添字2）が先頭と交換される</p><p>全体から最小値を探して先頭と交換するのが選択ソートの1回分です。</p><p><strong>間違えやすい点：</strong>交換の相手は先頭の要素です。元の先頭の値は最小値のあった位置へ入ります。</p></section><section class="word-sec" id="johoa1223"><h2>【トレース】次のDNCLプログラムを実行したとき、表示される値を求めよ（配列の添字は0から始まる）。
+```
+Data = [2, 5, 8, 12, 16, 23, 38]
+Hidari = 0
+Migi = 6
+Mitsuketa = -1
+Hidari &lt;= Migi の間、繰り返す:
+  Mannaka = (Hidari + Migi) ÷ 2 の商
+  もし Data[Mannaka] == 16 ならば:
+    Mitsuketa = Mannaka
+    繰り返しを抜ける
+  そうでなく、もし Data[Mannaka] &lt; 16 ならば:
+    Hidari = Mannaka + 1
+  そうでなければ:
+    Migi = Mannaka - 1
+Mitsuketa を表示する
+```</h2><p>4。調べた添字は3→5→4の順</p><p>中央の要素と比べて、探索範囲を半分に絞っていきます。データが整列済みであることが前提です。</p><p><strong>間違えやすい点：</strong>範囲の更新はMannaka+1、Mannaka-1です。Mannakaのままにすると無限ループになります。</p></section><section class="word-sec" id="johoa1224"><h2>【トレース】次のDNCLプログラムを実行したとき、表示される値を求めよ（配列の添字は0から始まる）。
+```
+Data = [1, 3, 6, 10, 15, 21]
+Hidari = 0
+Migi = 5
+Mitsuketa = -1
+Hidari &lt;= Migi の間、繰り返す:
+  Mannaka = (Hidari + Migi) ÷ 2 の商
+  もし Data[Mannaka] == 6 ならば:
+    Mitsuketa = Mannaka
+    繰り返しを抜ける
+  そうでなく、もし Data[Mannaka] &lt; 6 ならば:
+    Hidari = Mannaka + 1
+  そうでなければ:
+    Migi = Mannaka - 1
+Mitsuketa を表示する
+```</h2><p>2。調べた添字は2の順</p><p>中央の要素と比べて、探索範囲を半分に絞っていきます。データが整列済みであることが前提です。</p><p><strong>間違えやすい点：</strong>範囲の更新はMannaka+1、Mannaka-1です。Mannakaのままにすると無限ループになります。</p></section><section class="word-sec" id="johoa1225"><h2>【トレース】次のDNCLプログラムを実行したとき、表示される値を求めよ（配列の添字は0から始まる）。
+```
+Data = [4, 9, 14, 20, 27, 35, 44, 52]
+Hidari = 0
+Migi = 7
+Mitsuketa = -1
+Hidari &lt;= Migi の間、繰り返す:
+  Mannaka = (Hidari + Migi) ÷ 2 の商
+  もし Data[Mannaka] == 27 ならば:
+    Mitsuketa = Mannaka
+    繰り返しを抜ける
+  そうでなく、もし Data[Mannaka] &lt; 27 ならば:
+    Hidari = Mannaka + 1
+  そうでなければ:
+    Migi = Mannaka - 1
+Mitsuketa を表示する
+```</h2><p>4。調べた添字は3→5→4の順</p><p>中央の要素と比べて、探索範囲を半分に絞っていきます。データが整列済みであることが前提です。</p><p><strong>間違えやすい点：</strong>範囲の更新はMannaka+1、Mannaka-1です。Mannakaのままにすると無限ループになります。</p></section><section class="word-sec" id="johoa1226"><h2>【トレース】次のDNCLプログラムを実行したとき、表示される値を求めよ。
+```
+A = 48
+B = 18
+B!= 0 の間、繰り返す:
+  Amari = A % B
+  A = B
+  B = Amari
+A を表示する
+```</h2><p>6。余りの変化は48%18=12、18%12=6、12%6=0</p><p>大きい方を小さい方で割った余りに置き換えていくと、最大公約数が残ります。</p><p><strong>間違えやすい点：</strong>代入の順序が重要です。Aを上書きする前に余りを計算します。</p></section><section class="word-sec" id="johoa1227"><h2>【トレース】次のDNCLプログラムを実行したとき、表示される値を求めよ。
+```
+A = 1071
+B = 462
+B!= 0 の間、繰り返す:
+  Amari = A % B
+  A = B
+  B = Amari
+A を表示する
+```</h2><p>21。余りの変化は1071%462=147、462%147=21、147%21=0</p><p>大きい方を小さい方で割った余りに置き換えていくと、最大公約数が残ります。</p><p><strong>間違えやすい点：</strong>代入の順序が重要です。Aを上書きする前に余りを計算します。</p></section><section class="word-sec" id="johoa1228"><h2>【トレース】次のDNCLプログラムを実行したとき、表示される値を求めよ。
+```
+A = 84
+B = 30
+B!= 0 の間、繰り返す:
+  Amari = A % B
+  A = B
+  B = Amari
+A を表示する
+```</h2><p>6。余りの変化は84%30=24、30%24=6、24%6=0</p><p>大きい方を小さい方で割った余りに置き換えていくと、最大公約数が残ります。</p><p><strong>間違えやすい点：</strong>代入の順序が重要です。Aを上書きする前に余りを計算します。</p></section><section class="word-sec" id="johoa1229"><h2>【トレース】次のDNCLプログラムを実行したとき、表示される値を求めよ。
+```
+Seki = 1
+i を 1 から 5 まで 1 ずつ増やしながら繰り返す:
+  Seki = Seki * i
+Seki を表示する
+```</h2><p>120。Sekiは1→2→6→24→120と変化する</p><p>積の初期値は1です。0で初期化すると全体が0になります。</p><p><strong>間違えやすい点：</strong>合計の初期値0と、積の初期値1を取り違えないようにします。</p></section><section class="word-sec" id="johoa1230"><h2>【トレース】次のDNCLプログラムを実行したとき、表示される値を求めよ。
+```
+Seki = 1
+i を 1 から 6 まで 1 ずつ増やしながら繰り返す:
+  Seki = Seki * i
+Seki を表示する
+```</h2><p>720。Sekiは1→2→6→24→120→720と変化する</p><p>積の初期値は1です。0で初期化すると全体が0になります。</p><p><strong>間違えやすい点：</strong>合計の初期値0と、積の初期値1を取り違えないようにします。</p></section><section class="word-sec" id="johoa1231"><h2>【トレース】次のDNCLプログラムを実行したとき、表示される値を求めよ。
+```
+Seki = 1
+i を 1 から 4 まで 1 ずつ増やしながら繰り返す:
+  Seki = Seki * i
+Seki を表示する
+```</h2><p>24。Sekiは1→2→6→24と変化する</p><p>積の初期値は1です。0で初期化すると全体が0になります。</p><p><strong>間違えやすい点：</strong>合計の初期値0と、積の初期値1を取り違えないようにします。</p></section><section class="word-sec" id="johoa1232"><h2>【トレース】次のDNCLプログラムを実行したとき、表示される値を求めよ。
+```
+A = 1
+B = 1
+i を 3 から 7 まで 1 ずつ増やしながら繰り返す:
+  C = A + B
+  A = B
+  B = C
+B を表示する
+```</h2><p>13。数列は1、1、2、3、5、8、13</p><p>直前の2項の和が次の項になります。代入の順序で古い値を失わないようにします。</p><p><strong>間違えやすい点：</strong>Cを経由せずにAを上書きすると、次の計算が壊れます。</p></section><section class="word-sec" id="johoa1233"><h2>【トレース】次のDNCLプログラムを実行したとき、表示される値を求めよ。
+```
+A = 1
+B = 1
+i を 3 から 8 まで 1 ずつ増やしながら繰り返す:
+  C = A + B
+  A = B
+  B = C
+B を表示する
+```</h2><p>21。数列は1、1、2、3、5、8、13、21</p><p>直前の2項の和が次の項になります。代入の順序で古い値を失わないようにします。</p><p><strong>間違えやすい点：</strong>Cを経由せずにAを上書きすると、次の計算が壊れます。</p></section><section class="word-sec" id="johoa1234"><h2>【トレース】次のDNCLプログラムを実行したとき、表示される値を求めよ。
+```
+A = 1
+B = 1
+i を 3 から 10 まで 1 ずつ増やしながら繰り返す:
+  C = A + B
+  A = B
+  B = C
+B を表示する
+```</h2><p>55。数列は1、1、2、3、5、8、13、21、34、55</p><p>直前の2項の和が次の項になります。代入の順序で古い値を失わないようにします。</p><p><strong>間違えやすい点：</strong>Cを経由せずにAを上書きすると、次の計算が壊れます。</p></section><div class="ad-slot"><span class="ad-label">広告</span><ins class="adsbygoogle" style="display:block" data-ad-format="autorelaxed" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1495735750"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>
+<!-- phase4-internal-links -->
+<p class="phase4-links">この解説のカードを<a href="../wordbook/?set=kyotsu-joho">単語カードで覚える</a>／<a href="../drill/joho.html">実践ドリル（一問一答）で試す</a>／<a href="../wordbook/">⭐︎自作単語帳を開く</a></p>
+</main><footer><p>© 2026 ぱぐお（ぱぐのしっぽ）</p></footer>
+<script src="../shared.js"></script></body></html>
