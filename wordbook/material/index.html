@@ -49,15 +49,17 @@
 <p class="breadcrumb"><a href="../../">トップ</a> ＞ <a href="../">単語カード</a> ＞ 科目別教材</p>
 <div id="list-view">
 <h1>科目別教材</h1>
-<p class="mat-lead">資料・文章・表・コードを読んで四択に答える教材です（全170本）。素材はすべて自作で、答えた直後に解説が出ます。間違えたら、関連カードを自作単語帳に入れて復習に戻れます。</p>
+<p class="mat-lead">資料・文章・表・コードを読んで四択に答える教材です（全194本、うち複合問題24本）。素材はすべて自作で、答えた直後に解説が出ます。各教材は目安時間のカウントダウン付き「時間制限モード」でも解けます。間違えたら、関連カードを自作単語帳に入れて復習に戻れます。</p>
 <div class="chips" id="chips" role="group" aria-label="科目で絞り込む"></div>
 <div class="mat-list" id="mat-list"></div>
 <p class="small">得点はこの演習の結果として表示します。学習の目安として使ってください。</p>
+<p class="small">教材の間違いや改善提案は<a href="../../contact/#report">間違い報告・改善提案</a>からお知らせください（教材名と設問番号を書いていただけると確認が早くなります。お名前・住所などの個人情報や、あいことばは書かないでください）。</p>
 </div>
 <div id="play-view" hidden>
 <button class="btn sub" id="back-btn" type="button">← 教材一覧へ戻る</button>
 <h1 id="play-title"></h1>
 <p class="small" id="play-meta"></p>
+<p><button class="btn sub" id="timer-btn" type="button">⏱ 時間制限モードで解く</button> <span id="timer-disp" aria-live="polite"></span></p>
 <div class="stim" id="stimulus"></div>
 <div id="questions"></div>
 <div class="result" id="result" hidden></div>
@@ -183,6 +185,30 @@ function openMaterial(x){
   var result = document.getElementById("result");
   result.hidden = true; result.textContent = "";
   var answered = 0, score = 0, wrong = [];
+  var startedAt = Date.now(), timed = false, timerId = null, finished = false, answeredSet = {};
+  var timerBtn = document.getElementById("timer-btn"), timerDisp = document.getElementById("timer-disp");
+  timerDisp.textContent = "";
+  timerBtn.disabled = false;
+  timerBtn.textContent = "⏱ 時間制限モードで解く（" + Math.round(x.timeSec / 60) + "分）";
+  timerBtn.onclick = function(){
+    if (timed || finished) return;
+    if (answered > 0) { timerDisp.textContent = "時間制限モードは未回答の状態から始めてください（一覧に戻って開き直すと最初から解けます）。"; return; }
+    timed = true; timerBtn.disabled = true;
+    var remain = x.timeSec;
+    function tick(){
+      timerDisp.textContent = "残り " + Math.floor(remain / 60) + ":" + ("0" + (remain % 60)).slice(-2);
+      if (remain <= 0) {
+        clearInterval(timerId);
+        timerDisp.textContent = "時間切れです。未回答は不正解として結果を表示します。";
+        qwrap.querySelectorAll(".choice:not([disabled])").forEach(function(b){ b.disabled = true; });
+        x.questions.forEach(function(q, qi){ if (!answeredSet[qi] && wrong.indexOf(qi) < 0) wrong.push(qi); });
+        if (!finished) { finished = true; showResult(x, score, wrong, { timed: true, usedSec: x.timeSec }); }
+        return;
+      }
+      remain--;
+    }
+    tick(); timerId = setInterval(tick, 1000);
+  };
   x.questions.forEach(function(q, qi){
     var box = document.createElement("section"); box.className = "qbox";
     var h = document.createElement("h3");
@@ -201,8 +227,12 @@ function openMaterial(x){
         if (ok) { score++; } else { b.classList.add("wrong"); wrong.push(qi); }
         expl.textContent = (ok ? "正解。" : "不正解。正解は「" + q.choices[q.answer] + "」。") + q.kaisetsu;
         expl.classList.add("show");
-        answered++;
-        if (answered === x.questions.length) showResult(x, score, wrong);
+        answered++; answeredSet[qi] = true;
+        if (answered === x.questions.length && !finished) {
+          finished = true;
+          if (timerId) clearInterval(timerId);
+          showResult(x, score, wrong, { timed: timed, usedSec: Math.round((Date.now() - startedAt) / 1000) });
+        }
       });
       btns.push(b); box.appendChild(b);
     });
@@ -210,8 +240,14 @@ function openMaterial(x){
     qwrap.appendChild(box);
   });
 }
-function showResult(x, score, wrong){
-  prog.done[x.id] = { score: score, at: new Date().toISOString().slice(0, 10) };
+function showResult(x, score, wrong, opt){
+  opt = opt || {};
+  prog.done[x.id] = { score: score, total: x.questions.length, at: new Date().toISOString().slice(0, 10),
+    timed: !!opt.timed, usedSec: opt.usedSec || 0 };
+  if (!Array.isArray(prog.history)) prog.history = [];
+  prog.history.unshift({ id: x.id, subjectName: x.subjectName, field: x.field, score: score,
+    total: x.questions.length, timed: !!opt.timed, usedSec: opt.usedSec || 0, at: Date.now() });
+  prog.history = prog.history.slice(0, 50);
   saveProg(prog);
   var result = document.getElementById("result");
   result.hidden = false; result.textContent = "";
