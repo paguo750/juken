@@ -10038,5 +10038,1493 @@ window.JUKEN_MATERIALS = [
     "kaisetsu": "空欄を補った文全体の意味。語順と文脈を確認する。"
    }
   ]
+ },
+ {
+  "id": "fukugo-001",
+  "subject": "fukugo",
+  "subjectName": "複合",
+  "field": "地理×数学",
+  "type": "table",
+  "title": "人口密度の読み取り",
+  "timeSec": 240,
+  "difficulty": 2,
+  "stimulus": {
+   "kind": "table",
+   "text": "3つの町の面積と人口は表のとおりである。人口密度＝人口÷面積で比べる。",
+   "table": {
+    "head": [
+     "町",
+     "面積(km²)",
+     "人口(人)"
+    ],
+    "rows": [
+     [
+      "A",
+      "20",
+      "60000"
+     ],
+     [
+      "B",
+      "50",
+      "100000"
+     ],
+     [
+      "C",
+      "10",
+      "40000"
+     ]
+    ]
+   }
+  },
+  "cardRefs": [
+   {
+    "ref": "kyotsu-chiri:6",
+    "set": "kyotsu-chiri",
+    "label": "地理のカードで復習",
+    "front": "人口ピラミッド"
+   }
+  ],
+  "questions": [
+   {
+    "q": "人口密度が最も高い町はどれか。",
+    "choices": [
+     "A町",
+     "B町",
+     "C町",
+     "すべて同じ"
+    ],
+    "answer": 2,
+    "kaisetsu": "A=3000、B=2000、C=4000人/km²。人口の多さではなく面積で割った値で比べる。"
+   },
+   {
+    "q": "B町の人口密度はどれか。",
+    "choices": [
+     "500人/km²",
+     "1000人/km²",
+     "2000人/km²",
+     "5000人/km²"
+    ],
+    "answer": 2,
+    "kaisetsu": "100000÷50=2000。"
+   },
+   {
+    "q": "A町の人口が1万人増えると人口密度はどうなるか。",
+    "choices": [
+     "500人/km²増える",
+     "1000人/km²増える",
+     "変わらない",
+     "3000人/km²になる"
+    ],
+    "answer": 0,
+    "kaisetsu": "70000÷20=3500で、もとの3000から500増える。"
+   }
+  ]
+ },
+ {
+  "id": "fukugo-002",
+  "subject": "fukugo",
+  "subjectName": "複合",
+  "field": "生物×化学",
+  "type": "table",
+  "title": "酵素のはたらきと温度",
+  "timeSec": 240,
+  "difficulty": 2,
+  "stimulus": {
+   "kind": "table",
+   "text": "同じ量の基質に酵素を加え、温度だけを変えて生成物の量を測った。",
+   "table": {
+    "head": [
+     "温度(℃)",
+     "生成物(mg)"
+    ],
+    "rows": [
+     [
+      "10",
+      "2"
+     ],
+     [
+      "20",
+      "6"
+     ],
+     [
+      "37",
+      "12"
+     ],
+     [
+      "60",
+      "1"
+     ]
+    ]
+   }
+  },
+  "cardRefs": [
+   {
+    "ref": "kyotsu-seibutsu:1",
+    "set": "kyotsu-seibutsu",
+    "label": "生物のカードで復習",
+    "front": "細胞小器官"
+   }
+  ],
+  "questions": [
+   {
+    "q": "酵素が最もよくはたらいた温度はどれか。",
+    "choices": [
+     "10℃",
+     "20℃",
+     "37℃",
+     "60℃"
+    ],
+    "answer": 2,
+    "kaisetsu": "生成物が最大の37℃が最適温度に近い。"
+   },
+   {
+    "q": "60℃で生成物が減った理由として最も適切なものはどれか。",
+    "choices": [
+     "基質が増えた",
+     "酵素が熱で変性した",
+     "温度が低すぎた",
+     "生成物が蒸発した"
+    ],
+    "answer": 1,
+    "kaisetsu": "高温でタンパク質である酵素は変性し、はたらきを失う。"
+   },
+   {
+    "q": "この実験でそろえるべき条件として適切なものはどれか。",
+    "choices": [
+     "基質の量",
+     "生成物の量",
+     "温度",
+     "測定結果"
+    ],
+    "answer": 0,
+    "kaisetsu": "温度以外の条件（基質・酵素の量、時間など）をそろえて比べる。"
+   }
+  ]
+ },
+ {
+  "id": "fukugo-003",
+  "subject": "fukugo",
+  "subjectName": "複合",
+  "field": "歴史×地理",
+  "type": "passage",
+  "title": "港町が栄えた理由",
+  "timeSec": 240,
+  "difficulty": 2,
+  "stimulus": {
+   "kind": "passage",
+   "text": "江戸時代、ある港町は北前船の寄港地として栄えた。船は日本海側の港を巡り、米や海産物を運んだ。冬は季節風が強く、航海は春から秋が中心だった。港の近くには問屋や蔵が並び、内陸へは川舟で荷が運ばれた。"
+  },
+  "cardRefs": [
+   {
+    "ref": "kyotsu-nihonshi:1",
+    "set": "kyotsu-nihonshi",
+    "label": "日本史のカードで復習",
+    "front": "律令制"
+   }
+  ],
+  "questions": [
+   {
+    "q": "この港町が栄えた主な理由はどれか。",
+    "choices": [
+     "幕府の直轄地だった",
+     "船の寄港地で物資が集まった",
+     "外国との貿易港だった",
+     "温泉があった"
+    ],
+    "answer": 1,
+    "kaisetsu": "寄港地に荷と人が集まり、問屋・蔵が発達した。"
+   },
+   {
+    "q": "航海が春から秋中心だった理由はどれか。",
+    "choices": [
+     "冬は荷がなかった",
+     "冬の季節風で航海が危険だった",
+     "港が冬に閉鎖された",
+     "船が冬に修理された"
+    ],
+    "answer": 1,
+    "kaisetsu": "冬の強い季節風と荒波を避けた。"
+   },
+   {
+    "q": "内陸への輸送手段として本文にあるものはどれか。",
+    "choices": [
+     "鉄道",
+     "川舟",
+     "馬車鉄道",
+     "飛行機"
+    ],
+    "answer": 1,
+    "kaisetsu": "港から内陸へは川舟で運ばれた。"
+   }
+  ]
+ },
+ {
+  "id": "fukugo-004",
+  "subject": "fukugo",
+  "subjectName": "複合",
+  "field": "英語×数学",
+  "type": "table",
+  "title": "図書館の利用者数",
+  "timeSec": 240,
+  "difficulty": 2,
+  "stimulus": {
+   "kind": "table",
+   "text": "The table shows the number of visitors to a library. On weekdays, about 120 people visit each day. On Saturdays, the number doubles. The library is closed on Sundays.",
+   "table": {
+    "head": [
+     "曜日",
+     "利用者数"
+    ],
+    "rows": [
+     [
+      "平日(1日)",
+      "約120人"
+     ],
+     [
+      "土曜",
+      "平日の2倍"
+     ],
+     [
+      "日曜",
+      "休館"
+     ]
+    ]
+   }
+  },
+  "cardRefs": [
+   {
+    "ref": "kyotsu-eigo-a:293",
+    "set": "kyotsu-eigo-a",
+    "label": "英語のカードで復習",
+    "front": "library"
+   }
+  ],
+  "questions": [
+   {
+    "q": "土曜日の利用者数はおよそ何人か。",
+    "choices": [
+     "60人",
+     "120人",
+     "240人",
+     "360人"
+    ],
+    "answer": 2,
+    "kaisetsu": "doubles（2倍）なので120×2=240人。"
+   },
+   {
+    "q": "日曜日に図書館はどうなっているか。",
+    "choices": [
+     "利用者が最も多い",
+     "休館している",
+     "午前だけ開く",
+     "平日と同じ"
+    ],
+    "answer": 1,
+    "kaisetsu": "closed on Sundays＝日曜休館。"
+   },
+   {
+    "q": "平日5日間の利用者数はおよそ何人か。",
+    "choices": [
+     "120人",
+     "360人",
+     "600人",
+     "840人"
+    ],
+    "answer": 2,
+    "kaisetsu": "120×5=600人。"
+   }
+  ]
+ },
+ {
+  "id": "fukugo-005",
+  "subject": "fukugo",
+  "subjectName": "複合",
+  "field": "情報×数学",
+  "type": "passage",
+  "title": "合計を求める手順",
+  "timeSec": 240,
+  "difficulty": 2,
+  "stimulus": {
+   "kind": "passage",
+   "text": "次の手順で数列 3, 5, 2, 8 の合計を求める。①合計を0とする ②数を1つ取り、合計に加える ③数が残っていれば②へ戻る ④合計を表示する。"
+  },
+  "cardRefs": [
+   {
+    "ref": "kyotsu-joho:1",
+    "set": "kyotsu-joho",
+    "label": "情報Ⅰのカードで復習",
+    "front": "ビットとバイト"
+   }
+  ],
+  "questions": [
+   {
+    "q": "表示される合計はどれか。",
+    "choices": [
+     "15",
+     "18",
+     "20",
+     "24"
+    ],
+    "answer": 1,
+    "kaisetsu": "3+5+2+8=18。"
+   },
+   {
+    "q": "②の処理は何回行われるか。",
+    "choices": [
+     "1回",
+     "3回",
+     "4回",
+     "8回"
+    ],
+    "answer": 2,
+    "kaisetsu": "数が4つあるので4回繰り返す。"
+   },
+   {
+    "q": "この手順の考え方として正しいものはどれか。",
+    "choices": [
+     "数を並べ替える",
+     "繰り返しで累積する",
+     "最大値を探す",
+     "平均を先に求める"
+    ],
+    "answer": 1,
+    "kaisetsu": "合計へ順に加える累積（繰り返し処理）である。"
+   }
+  ]
+ },
+ {
+  "id": "fukugo-006",
+  "subject": "fukugo",
+  "subjectName": "複合",
+  "field": "公共×数学",
+  "type": "passage",
+  "title": "家計の支出割合",
+  "timeSec": 240,
+  "difficulty": 2,
+  "stimulus": {
+   "kind": "passage",
+   "text": "ある家庭の1か月の支出は、食費6万円、住居費8万円、その他6万円で、合計20万円だった。"
+  },
+  "cardRefs": [
+   {
+    "ref": "kyotsu-rinri:1",
+    "set": "kyotsu-rinri",
+    "label": "公共・倫理のカードで復習",
+    "front": "功利主義"
+   },
+   {
+    "ref": "kyotsu-seikei:1",
+    "set": "kyotsu-seikei",
+    "label": "公共・政治経済のカードで復習",
+    "front": "国民主権"
+   }
+  ],
+  "questions": [
+   {
+    "q": "食費の割合はどれか。",
+    "choices": [
+     "20%",
+     "30%",
+     "40%",
+     "60%"
+    ],
+    "answer": 1,
+    "kaisetsu": "6÷20=0.3＝30%。"
+   },
+   {
+    "q": "住居費の割合はどれか。",
+    "choices": [
+     "20%",
+     "30%",
+     "40%",
+     "80%"
+    ],
+    "answer": 2,
+    "kaisetsu": "8÷20=0.4＝40%。"
+   },
+   {
+    "q": "合計が変わらず食費が2万円減り貯蓄に回すと、貯蓄の割合はどれか。",
+    "choices": [
+     "5%",
+     "10%",
+     "20%",
+     "30%"
+    ],
+    "answer": 1,
+    "kaisetsu": "2÷20=10%。"
+   }
+  ]
+ },
+ {
+  "id": "fukugo-007",
+  "subject": "fukugo",
+  "subjectName": "複合",
+  "field": "物理×数学",
+  "type": "passage",
+  "title": "落下する物体の速さ",
+  "timeSec": 240,
+  "difficulty": 2,
+  "stimulus": {
+   "kind": "passage",
+   "text": "物体が落下するとき、速さはおよそ1秒ごとに9.8m/sずつ増える。空気抵抗は考えない。"
+  },
+  "cardRefs": [
+   {
+    "ref": "kyotsu-butsuri:1",
+    "set": "kyotsu-butsuri",
+    "label": "物理のカードで復習",
+    "front": "運動方程式"
+   }
+  ],
+  "questions": [
+   {
+    "q": "静止から落下して2秒後の速さはおよそどれか。",
+    "choices": [
+     "4.9m/s",
+     "9.8m/s",
+     "19.6m/s",
+     "39.2m/s"
+    ],
+    "answer": 2,
+    "kaisetsu": "9.8×2=19.6m/s。"
+   },
+   {
+    "q": "速さが29.4m/sになるのはおよそ何秒後か。",
+    "choices": [
+     "1秒後",
+     "2秒後",
+     "3秒後",
+     "6秒後"
+    ],
+    "answer": 2,
+    "kaisetsu": "29.4÷9.8=3秒。"
+   },
+   {
+    "q": "この関係をグラフにするとどうなるか。",
+    "choices": [
+     "右下がりの直線",
+     "原点を通る右上がりの直線",
+     "水平な直線",
+     "放物線"
+    ],
+    "answer": 1,
+    "kaisetsu": "速さは時間に比例する。"
+   }
+  ]
+ },
+ {
+  "id": "fukugo-008",
+  "subject": "fukugo",
+  "subjectName": "複合",
+  "field": "化学×数学",
+  "type": "passage",
+  "title": "食塩水の濃度",
+  "timeSec": 240,
+  "difficulty": 2,
+  "stimulus": {
+   "kind": "passage",
+   "text": "水90gに食塩10gを溶かした食塩水がある。質量パーセント濃度＝食塩の質量÷溶液全体の質量×100で求める。"
+  },
+  "cardRefs": [
+   {
+    "ref": "kyotsu-kagaku:1",
+    "set": "kyotsu-kagaku",
+    "label": "化学のカードで復習",
+    "front": "物質量（モル）"
+   }
+  ],
+  "questions": [
+   {
+    "q": "この食塩水の濃度はどれか。",
+    "choices": [
+     "5%",
+     "10%",
+     "11%",
+     "90%"
+    ],
+    "answer": 1,
+    "kaisetsu": "10÷(90+10)×100=10%。分母は溶液全体。"
+   },
+   {
+    "q": "水を100g加えると濃度はどうなるか。",
+    "choices": [
+     "5%になる",
+     "10%のまま",
+     "20%になる",
+     "0%になる"
+    ],
+    "answer": 0,
+    "kaisetsu": "10÷200×100=5%。"
+   },
+   {
+    "q": "濃度を上げる方法として適切なものはどれか。",
+    "choices": [
+     "水を加える",
+     "食塩を加える",
+     "よくかき混ぜる",
+     "冷やす"
+    ],
+    "answer": 1,
+    "kaisetsu": "溶質を増やすと濃度が上がる。"
+   }
+  ]
+ },
+ {
+  "id": "fukugo-009",
+  "subject": "fukugo",
+  "subjectName": "複合",
+  "field": "国語×公共",
+  "type": "passage",
+  "title": "広告文の読み取り",
+  "timeSec": 240,
+  "difficulty": 2,
+  "stimulus": {
+   "kind": "passage",
+   "text": "「この飲料を飲めば、集中力が必ず上がります。多くの受験生が選んでいます。」という広告がある。"
+  },
+  "cardRefs": [
+   {
+    "ref": "kyotsu-kokugo:1",
+    "set": "kyotsu-kokugo",
+    "label": "国語のカードで復習",
+    "front": "抽象"
+   }
+  ],
+  "questions": [
+   {
+    "q": "この広告の主張の問題点として最も適切なものはどれか。",
+    "choices": [
+     "文字が小さい",
+     "効果を断定し根拠が示されていない",
+     "受験生に触れている",
+     "飲料の名前がない"
+    ],
+    "answer": 1,
+    "kaisetsu": "「必ず上がる」という断定に科学的根拠が示されていない。"
+   },
+   {
+    "q": "「多くの受験生が選んでいます」の効果として正しいものはどれか。",
+    "choices": [
+     "人気を印象づけて安心感を与える",
+     "成分を説明する",
+     "価格を下げる",
+     "味を保証する"
+    ],
+    "answer": 0,
+    "kaisetsu": "多数派への同調を利用した訴求である。"
+   },
+   {
+    "q": "消費者が確認すべき情報として適切なものはどれか。",
+    "choices": [
+     "広告の色",
+     "成分と根拠、価格",
+     "他の広告の数",
+     "発売日だけ"
+    ],
+    "answer": 1,
+    "kaisetsu": "成分・根拠・価格など事実を確認する。"
+   }
+  ]
+ },
+ {
+  "id": "fukugo-010",
+  "subject": "fukugo",
+  "subjectName": "複合",
+  "field": "地学×地理",
+  "type": "table",
+  "title": "気候の表の読み取り",
+  "timeSec": 240,
+  "difficulty": 2,
+  "stimulus": {
+   "kind": "table",
+   "text": "2つの都市の月平均気温と降水量は表のとおりである。",
+   "table": {
+    "head": [
+     "都市",
+     "1月気温",
+     "7月気温",
+     "年降水量"
+    ],
+    "rows": [
+     [
+      "X",
+      "-2℃",
+      "24℃",
+      "1200mm"
+     ],
+     [
+      "Y",
+      "16℃",
+      "28℃",
+      "600mm"
+     ]
+    ]
+   }
+  },
+  "cardRefs": [
+   {
+    "ref": "kyotsu-chigaku:1",
+    "set": "kyotsu-chigaku",
+    "label": "地学のカードで復習",
+    "front": "地球の内部構造"
+   }
+  ],
+  "questions": [
+   {
+    "q": "気温の年較差が大きい都市はどれか。",
+    "choices": [
+     "X",
+     "Y",
+     "同じ",
+     "表からは分からない"
+    ],
+    "answer": 0,
+    "kaisetsu": "Xは24-(-2)=26℃、Yは28-16=12℃。"
+   },
+   {
+    "q": "降水量が多い都市はどれか。",
+    "choices": [
+     "X",
+     "Y",
+     "同じ",
+     "分からない"
+    ],
+    "answer": 0,
+    "kaisetsu": "X1200mm、Y600mm。"
+   },
+   {
+    "q": "Yの気候の特徴として適切なものはどれか。",
+    "choices": [
+     "冬が寒く降水が多い",
+     "一年を通して温暖で降水が少ない",
+     "夏が涼しい",
+     "年較差が非常に大きい"
+    ],
+    "answer": 1,
+    "kaisetsu": "冬も16℃と温暖で降水量が少ない。"
+   }
+  ]
+ },
+ {
+  "id": "fukugo-011",
+  "subject": "fukugo",
+  "subjectName": "複合",
+  "field": "世界史×地理",
+  "type": "passage",
+  "title": "香辛料と航路",
+  "timeSec": 240,
+  "difficulty": 2,
+  "stimulus": {
+   "kind": "passage",
+   "text": "中世ヨーロッパでは、東南アジア産の香辛料は陸路と地中海を経て運ばれ高価だった。15世紀末、ポルトガルはアフリカ南端を回る海路でインドに到達し、香辛料を直接運べるようになった。"
+  },
+  "cardRefs": [
+   {
+    "ref": "kyotsu-sekaishi:1",
+    "set": "kyotsu-sekaishi",
+    "label": "世界史のカードで復習",
+    "front": "メソポタミア文明"
+   }
+  ],
+  "questions": [
+   {
+    "q": "香辛料が高価だった理由はどれか。",
+    "choices": [
+     "生産量が多かった",
+     "長い輸送と中継で費用がかかった",
+     "ヨーロッパで栽培できた",
+     "税金がなかった"
+    ],
+    "answer": 1,
+    "kaisetsu": "中継貿易で価格が上がった。"
+   },
+   {
+    "q": "ポルトガルが開いた航路はどれか。",
+    "choices": [
+     "大西洋を西へ進む航路",
+     "アフリカ南端を回る海路",
+     "北極海航路",
+     "地中海航路"
+    ],
+    "answer": 1,
+    "kaisetsu": "喜望峰回りのインド航路である。"
+   },
+   {
+    "q": "海路開拓の影響として適切なものはどれか。",
+    "choices": [
+     "地中海貿易が中心のままだった",
+     "大西洋沿岸の港が発展した",
+     "香辛料の輸入が止まった",
+     "陸路が禁止された"
+    ],
+    "answer": 1,
+    "kaisetsu": "貿易の中心が大西洋側へ移った。"
+   }
+  ]
+ },
+ {
+  "id": "fukugo-012",
+  "subject": "fukugo",
+  "subjectName": "複合",
+  "field": "日本史×公共",
+  "type": "passage",
+  "title": "税のしくみの変化",
+  "timeSec": 240,
+  "difficulty": 2,
+  "stimulus": {
+   "kind": "passage",
+   "text": "律令制では人々は租・庸・調などを納めた。租は稲、調は布などの特産品で納めることが原則だった。のちに荘園が広がり、税の集まり方は変わっていった。"
+  },
+  "cardRefs": [
+   {
+    "ref": "kyotsu-nihonshi:1",
+    "set": "kyotsu-nihonshi",
+    "label": "日本史のカードで復習",
+    "front": "律令制"
+   }
+  ],
+  "questions": [
+   {
+    "q": "租として納めたものはどれか。",
+    "choices": [
+     "布",
+     "稲",
+     "塩",
+     "貨幣だけ"
+    ],
+    "answer": 1,
+    "kaisetsu": "租は田の面積に応じて稲で納めた。"
+   },
+   {
+    "q": "調の特徴として正しいものはどれか。",
+    "choices": [
+     "稲で納める",
+     "地域の特産品などで納める",
+     "労役である",
+     "兵役である"
+    ],
+    "answer": 1,
+    "kaisetsu": "調は布などの特産品が中心。"
+   },
+   {
+    "q": "荘園の拡大がもたらしたこととして適切なものはどれか。",
+    "choices": [
+     "国家の税収基盤が弱まった",
+     "税が完全に消えた",
+     "農民が全員武士になった",
+     "都が移転した"
+    ],
+    "answer": 0,
+    "kaisetsu": "不輸の荘園が増え、公地公民の税制が崩れた。"
+   }
+  ]
+ },
+ {
+  "id": "fukugo-013",
+  "subject": "fukugo",
+  "subjectName": "複合",
+  "field": "英語×地理",
+  "type": "passage",
+  "title": "バス案内と時刻表",
+  "timeSec": 240,
+  "difficulty": 2,
+  "stimulus": {
+   "kind": "passage",
+   "text": "Buses leave the station every 20 minutes from 7:00. The ride to the museum takes 15 minutes. The fare is 200 yen for adults and 100 yen for children."
+  },
+  "cardRefs": [
+   {
+    "ref": "kyotsu-eigo-a:293",
+    "set": "kyotsu-eigo-a",
+    "label": "英語のカードで復習",
+    "front": "library"
+   }
+  ],
+  "questions": [
+   {
+    "q": "7時台のバスは何本出るか。",
+    "choices": [
+     "2本",
+     "3本",
+     "4本",
+     "6本"
+    ],
+    "answer": 1,
+    "kaisetsu": "7:00、7:20、7:40の3本。"
+   },
+   {
+    "q": "7:20のバスに乗ると美術館に着くのは何時ごろか。",
+    "choices": [
+     "7:20",
+     "7:35",
+     "7:40",
+     "8:00"
+    ],
+    "answer": 1,
+    "kaisetsu": "15分かかるので7:35。"
+   },
+   {
+    "q": "大人1人と子ども2人の運賃合計はどれか。",
+    "choices": [
+     "300円",
+     "400円",
+     "500円",
+     "600円"
+    ],
+    "answer": 1,
+    "kaisetsu": "200+100×2=400円。"
+   }
+  ]
+ },
+ {
+  "id": "fukugo-014",
+  "subject": "fukugo",
+  "subjectName": "複合",
+  "field": "生物×地学",
+  "type": "passage",
+  "title": "生態系と物質の循環",
+  "timeSec": 240,
+  "difficulty": 2,
+  "stimulus": {
+   "kind": "passage",
+   "text": "森林では、植物が光合成で有機物を作り、動物がそれを食べ、落ち葉や死骸は菌類・細菌によって分解されて土に戻る。分解で生じた無機物は再び植物に吸収される。"
+  },
+  "cardRefs": [
+   {
+    "ref": "kyotsu-seibutsu:1",
+    "set": "kyotsu-seibutsu",
+    "label": "生物のカードで復習",
+    "front": "細胞小器官"
+   }
+  ],
+  "questions": [
+   {
+    "q": "分解者として本文にあるものはどれか。",
+    "choices": [
+     "植物",
+     "動物",
+     "菌類・細菌",
+     "太陽光"
+    ],
+    "answer": 2,
+    "kaisetsu": "落ち葉や死骸を分解する菌類・細菌。"
+   },
+   {
+    "q": "植物が吸収するものはどれか。",
+    "choices": [
+     "有機物だけ",
+     "分解で生じた無機物",
+     "動物の体",
+     "落ち葉そのもの"
+    ],
+    "answer": 1,
+    "kaisetsu": "無機物が植物に再利用される循環。"
+   },
+   {
+    "q": "光合成の役割として正しいものはどれか。",
+    "choices": [
+     "有機物を作る",
+     "有機物を分解する",
+     "土を作らない",
+     "動物を増やすだけ"
+    ],
+    "answer": 0,
+    "kaisetsu": "生産者である植物が有機物を作る。"
+   }
+  ]
+ },
+ {
+  "id": "fukugo-015",
+  "subject": "fukugo",
+  "subjectName": "複合",
+  "field": "数学×情報",
+  "type": "table",
+  "title": "表から規則を見つける",
+  "timeSec": 240,
+  "difficulty": 2,
+  "stimulus": {
+   "kind": "table",
+   "text": "入力xと出力yの対応は表のとおりである。",
+   "table": {
+    "head": [
+     "x",
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "rows": [
+     [
+      "y",
+      "3",
+      "5",
+      "7",
+      "9"
+     ]
+    ]
+   }
+  },
+  "cardRefs": [
+   {
+    "ref": "kyotsu-sugaku1:1",
+    "set": "kyotsu-sugaku1",
+    "label": "数学Ⅰのカードで復習",
+    "front": "展開公式"
+   }
+  ],
+  "questions": [
+   {
+    "q": "yをxで表す式はどれか。",
+    "choices": [
+     "y=x+2",
+     "y=2x+1",
+     "y=3x",
+     "y=x²+2"
+    ],
+    "answer": 1,
+    "kaisetsu": "x=1で3、増え方が2ずつなのでy=2x+1。"
+   },
+   {
+    "q": "x=10のときyはどれか。",
+    "choices": [
+     "12",
+     "20",
+     "21",
+     "30"
+    ],
+    "answer": 2,
+    "kaisetsu": "2×10+1=21。"
+   },
+   {
+    "q": "y=15になるxはどれか。",
+    "choices": [
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "answer": 2,
+    "kaisetsu": "2x+1=15よりx=7。"
+   }
+  ]
+ },
+ {
+  "id": "fukugo-016",
+  "subject": "fukugo",
+  "subjectName": "複合",
+  "field": "公共×地理",
+  "type": "passage",
+  "title": "防災マップの活用",
+  "timeSec": 240,
+  "difficulty": 2,
+  "stimulus": {
+   "kind": "passage",
+   "text": "ハザードマップには、洪水で浸水が予想される区域や避難場所が示されている。自分の家と学校、避難経路を事前に確認しておくことが大切である。"
+  },
+  "cardRefs": [
+   {
+    "ref": "kyotsu-rinri:1",
+    "set": "kyotsu-rinri",
+    "label": "公共・倫理のカードで復習",
+    "front": "功利主義"
+   },
+   {
+    "ref": "kyotsu-seikei:1",
+    "set": "kyotsu-seikei",
+    "label": "公共・政治経済のカードで復習",
+    "front": "国民主権"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ハザードマップで確認できるものはどれか。",
+    "choices": [
+     "浸水予想区域と避難場所",
+     "地価の推移",
+     "人口の将来予測だけ",
+     "天気予報"
+    ],
+    "answer": 0,
+    "kaisetsu": "災害リスクと避難場所を示す地図である。"
+   },
+   {
+    "q": "事前に確認する理由として適切なものはどれか。",
+    "choices": [
+     "避難時に迷わず行動するため",
+     "地図を暗記するため",
+     "家を売るため",
+     "保険料を下げるためだけ"
+    ],
+    "answer": 0,
+    "kaisetsu": "いざというときの行動を早める。"
+   },
+   {
+    "q": "避難経路を決める際に避けるべき場所はどれか。",
+    "choices": [
+     "高台",
+     "アンダーパスなど水がたまりやすい場所",
+     "広い公園",
+     "避難場所"
+    ],
+    "answer": 1,
+    "kaisetsu": "低い場所は浸水しやすい。"
+   }
+  ]
+ },
+ {
+  "id": "fukugo-017",
+  "subject": "fukugo",
+  "subjectName": "複合",
+  "field": "物理×化学",
+  "type": "passage",
+  "title": "電池のしくみ",
+  "timeSec": 240,
+  "difficulty": 2,
+  "stimulus": {
+   "kind": "passage",
+   "text": "電池では化学反応によって電子が移動し、電流が流れる。使い続けると反応する物質が減り、電圧が下がっていく。充電できる電池は、外部から電気を与えて反応を逆向きに進める。"
+  },
+  "cardRefs": [
+   {
+    "ref": "kyotsu-kagaku:1",
+    "set": "kyotsu-kagaku",
+    "label": "化学のカードで復習",
+    "front": "物質量（モル）"
+   }
+  ],
+  "questions": [
+   {
+    "q": "電池で電流が流れるもとはどれか。",
+    "choices": [
+     "磁石の力",
+     "化学反応による電子の移動",
+     "熱だけ",
+     "光"
+    ],
+    "answer": 1,
+    "kaisetsu": "化学エネルギーを電気エネルギーに変える。"
+   },
+   {
+    "q": "使い続けると電圧が下がる理由はどれか。",
+    "choices": [
+     "物質が増える",
+     "反応する物質が減る",
+     "電子が消える",
+     "導線が短くなる"
+    ],
+    "answer": 1,
+    "kaisetsu": "反応物質の減少による。"
+   },
+   {
+    "q": "充電の説明として正しいものはどれか。",
+    "choices": [
+     "反応を逆向きに進める",
+     "物質を新しく作るだけ",
+     "電圧を0にする",
+     "電子を止める"
+    ],
+    "answer": 0,
+    "kaisetsu": "外部の電気で反応を逆行させる。"
+   }
+  ]
+ },
+ {
+  "id": "fukugo-018",
+  "subject": "fukugo",
+  "subjectName": "複合",
+  "field": "国語×歴史",
+  "type": "passage",
+  "title": "史料の読み取り",
+  "timeSec": 240,
+  "difficulty": 2,
+  "stimulus": {
+   "kind": "passage",
+   "text": "ある記録には「この年、雨が少なく、稲の実りは例年の半分ほどであった。村では蓄えた米を分け合った」とある。"
+  },
+  "cardRefs": [
+   {
+    "ref": "kyotsu-kokugo:1",
+    "set": "kyotsu-kokugo",
+    "label": "国語のカードで復習",
+    "front": "抽象"
+   }
+  ],
+  "questions": [
+   {
+    "q": "この年の状況として正しいものはどれか。",
+    "choices": [
+     "豊作だった",
+     "干ばつで不作だった",
+     "洪水だった",
+     "疫病が流行した"
+    ],
+    "answer": 1,
+    "kaisetsu": "雨が少なく実りが半分＝干ばつによる不作。"
+   },
+   {
+    "q": "村の対応として本文にあるものはどれか。",
+    "choices": [
+     "米を売った",
+     "蓄えた米を分け合った",
+     "村を捨てた",
+     "年貢を増やした"
+    ],
+    "answer": 1,
+    "kaisetsu": "備蓄を分け合ってしのいだ。"
+   },
+   {
+    "q": "史料を読む際の注意として適切なものはどれか。",
+    "choices": [
+     "一つの記録だけで全体を断定しない",
+     "古い記録はすべて正しい",
+     "数字は無視する",
+     "作者を調べない"
+    ],
+    "answer": 0,
+    "kaisetsu": "他の史料と照合して判断する。"
+   }
+  ]
+ },
+ {
+  "id": "fukugo-019",
+  "subject": "fukugo",
+  "subjectName": "複合",
+  "field": "数学×公共",
+  "type": "passage",
+  "title": "比例代表の配分",
+  "timeSec": 240,
+  "difficulty": 2,
+  "stimulus": {
+   "kind": "passage",
+   "text": "定数10の議席を、得票数A党5000票、B党3000票、C党2000票で比例配分する（単純な比例で考える）。"
+  },
+  "cardRefs": [
+   {
+    "ref": "kyotsu-sugaku1a:1",
+    "set": "kyotsu-sugaku1a",
+    "label": "数学Ⅰ・Aのカードで復習",
+    "front": "展開公式"
+   }
+  ],
+  "questions": [
+   {
+    "q": "A党の議席数はどれか。",
+    "choices": [
+     "3",
+     "5",
+     "7",
+     "10"
+    ],
+    "answer": 1,
+    "kaisetsu": "得票割合50%なので10×0.5=5議席。"
+   },
+   {
+    "q": "C党の議席数はどれか。",
+    "choices": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "answer": 1,
+    "kaisetsu": "割合20%で2議席。"
+   },
+   {
+    "q": "比例代表制の特徴として適切なものはどれか。",
+    "choices": [
+     "得票割合に応じて議席が配分される",
+     "1位だけが全議席を得る",
+     "くじで決める",
+     "人口と無関係"
+    ],
+    "answer": 0,
+    "kaisetsu": "少数意見も反映されやすい制度。"
+   }
+  ]
+ },
+ {
+  "id": "fukugo-020",
+  "subject": "fukugo",
+  "subjectName": "複合",
+  "field": "地理×生物",
+  "type": "passage",
+  "title": "植生と気候",
+  "timeSec": 240,
+  "difficulty": 2,
+  "stimulus": {
+   "kind": "passage",
+   "text": "熱帯では一年中高温多湿で常緑広葉樹が茂る。冷帯では針葉樹林が広がり、乾燥帯では草原や砂漠が見られる。植生は気温と降水量に大きく左右される。"
+  },
+  "cardRefs": [
+   {
+    "ref": "kyotsu-chiri:6",
+    "set": "kyotsu-chiri",
+    "label": "地理のカードで復習",
+    "front": "人口ピラミッド"
+   }
+  ],
+  "questions": [
+   {
+    "q": "熱帯の植生として正しいものはどれか。",
+    "choices": [
+     "針葉樹林",
+     "常緑広葉樹林",
+     "砂漠だけ",
+     "草原だけ"
+    ],
+    "answer": 1,
+    "kaisetsu": "高温多湿で常緑広葉樹が発達する。"
+   },
+   {
+    "q": "冷帯に広がる植生はどれか。",
+    "choices": [
+     "常緑広葉樹",
+     "針葉樹林",
+     "熱帯雨林",
+     "サバナ"
+    ],
+    "answer": 1,
+    "kaisetsu": "寒さに強い針葉樹が中心。"
+   },
+   {
+    "q": "植生を決める主な要因として本文にあるものはどれか。",
+    "choices": [
+     "標高だけ",
+     "気温と降水量",
+     "人口",
+     "土の色"
+    ],
+    "answer": 1,
+    "kaisetsu": "気候要素が植生を左右する。"
+   }
+  ]
+ },
+ {
+  "id": "fukugo-021",
+  "subject": "fukugo",
+  "subjectName": "複合",
+  "field": "英語×公共",
+  "type": "passage",
+  "title": "施設の料金案内",
+  "timeSec": 240,
+  "difficulty": 2,
+  "stimulus": {
+   "kind": "passage",
+   "text": "Admission is 500 yen. Students with an ID card pay half price. The hall is free for children under six."
+  },
+  "cardRefs": [
+   {
+    "ref": "kyotsu-eigo-a:293",
+    "set": "kyotsu-eigo-a",
+    "label": "英語のカードで復習",
+    "front": "library"
+   }
+  ],
+  "questions": [
+   {
+    "q": "学生証を持つ学生の料金はどれか。",
+    "choices": [
+     "無料",
+     "250円",
+     "500円",
+     "1000円"
+    ],
+    "answer": 1,
+    "kaisetsu": "half price＝半額で250円。"
+   },
+   {
+    "q": "6歳未満の子どもはどうなるか。",
+    "choices": [
+     "半額",
+     "無料",
+     "500円",
+     "入場できない"
+    ],
+    "answer": 1,
+    "kaisetsu": "free for children under six。"
+   },
+   {
+    "q": "大人2人の料金合計はどれか。",
+    "choices": [
+     "500円",
+     "750円",
+     "1000円",
+     "1500円"
+    ],
+    "answer": 2,
+    "kaisetsu": "500×2=1000円。"
+   }
+  ]
+ },
+ {
+  "id": "fukugo-022",
+  "subject": "fukugo",
+  "subjectName": "複合",
+  "field": "情報×公共",
+  "type": "passage",
+  "title": "個人情報の扱い",
+  "timeSec": 240,
+  "difficulty": 2,
+  "stimulus": {
+   "kind": "passage",
+   "text": "SNSに写真を投稿するとき、位置情報が含まれていると自宅や学校の場所が特定されることがある。公開範囲の設定や、写り込んだものへの注意が必要である。"
+  },
+  "cardRefs": [
+   {
+    "ref": "kyotsu-joho:1",
+    "set": "kyotsu-joho",
+    "label": "情報Ⅰのカードで復習",
+    "front": "ビットとバイト"
+   }
+  ],
+  "questions": [
+   {
+    "q": "位置情報の危険として正しいものはどれか。",
+    "choices": [
+     "写真が重くなる",
+     "場所が特定される",
+     "色が変わる",
+     "投稿できない"
+    ],
+    "answer": 1,
+    "kaisetsu": "自宅・学校の特定につながる。"
+   },
+   {
+    "q": "対策として適切なものはどれか。",
+    "choices": [
+     "公開範囲を確認する",
+     "全員に公開する",
+     "位置情報を必ず付ける",
+     "友人の写真を無断で載せる"
+    ],
+    "answer": 0,
+    "kaisetsu": "公開範囲と写り込みを確認する。"
+   },
+   {
+    "q": "他人の写真を投稿する際に必要なものはどれか。",
+    "choices": [
+     "本人の許可",
+     "高画質化",
+     "位置情報",
+     "宣伝文"
+    ],
+    "answer": 0,
+    "kaisetsu": "肖像やプライバシーへの配慮として許可が要る。"
+   }
+  ]
+ },
+ {
+  "id": "fukugo-023",
+  "subject": "fukugo",
+  "subjectName": "複合",
+  "field": "化学×地学",
+  "type": "passage",
+  "title": "海水と塩分",
+  "timeSec": 240,
+  "difficulty": 2,
+  "stimulus": {
+   "kind": "passage",
+   "text": "海水1kgにはおよそ35gの塩分が溶けている。河川水が流れ込む河口付近では塩分濃度が低くなり、蒸発の多い海域では高くなる傾向がある。"
+  },
+  "cardRefs": [
+   {
+    "ref": "kyotsu-chigaku:1",
+    "set": "kyotsu-chigaku",
+    "label": "地学のカードで復習",
+    "front": "地球の内部構造"
+   }
+  ],
+  "questions": [
+   {
+    "q": "海水の塩分濃度はおよそどれか。",
+    "choices": [
+     "0.35%",
+     "3.5%",
+     "35%",
+     "65%"
+    ],
+    "answer": 1,
+    "kaisetsu": "35÷1000×100=3.5%。"
+   },
+   {
+    "q": "河口付近で濃度が低い理由はどれか。",
+    "choices": [
+     "蒸発が多い",
+     "淡水が流れ込む",
+     "塩が沈む",
+     "温度が低い"
+    ],
+    "answer": 1,
+    "kaisetsu": "河川の淡水で薄まる。"
+   },
+   {
+    "q": "蒸発の多い海域では濃度はどうなるか。",
+    "choices": [
+     "低くなる",
+     "高くなる",
+     "0になる",
+     "変わらない"
+    ],
+    "answer": 1,
+    "kaisetsu": "水だけが減り塩分が濃くなる。"
+   }
+  ]
+ },
+ {
+  "id": "fukugo-024",
+  "subject": "fukugo",
+  "subjectName": "複合",
+  "field": "総合",
+  "type": "passage",
+  "title": "相関と因果の区別",
+  "timeSec": 240,
+  "difficulty": 2,
+  "stimulus": {
+   "kind": "passage",
+   "text": "ある調査で「アイスクリームの売上」と「水難事故の件数」に正の相関が見られた。どちらも夏に増えるためである。相関があることと、一方が他方の原因であることは同じではない。"
+  },
+  "cardRefs": [
+   {
+    "ref": "kyotsu-joho:1",
+    "set": "kyotsu-joho",
+    "label": "情報Ⅰのカードで復習",
+    "front": "ビットとバイト"
+   }
+  ],
+  "questions": [
+   {
+    "q": "相関が見られた主な理由はどれか。",
+    "choices": [
+     "アイスが事故を起こす",
+     "どちらも夏に増える共通の要因がある",
+     "調査が間違っている",
+     "偶然だけ"
+    ],
+    "answer": 1,
+    "kaisetsu": "気温・季節という共通要因（交絡）による。"
+   },
+   {
+    "q": "この事例から言えることはどれか。",
+    "choices": [
+     "相関があれば因果がある",
+     "相関と因果は区別する必要がある",
+     "統計は使えない",
+     "夏は危険ではない"
+    ],
+    "answer": 1,
+    "kaisetsu": "相関≠因果が要点。"
+   },
+   {
+    "q": "因果を確かめる方法として適切なものはどれか。",
+    "choices": [
+     "条件をそろえて比較する",
+     "グラフの色を変える",
+     "件数を増やすだけ",
+     "結論を先に決める"
+    ],
+    "answer": 0,
+    "kaisetsu": "他の要因を統制して比べる。"
+   }
+  ]
  }
 ];
