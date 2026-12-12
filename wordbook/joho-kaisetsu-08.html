@@ -56,6 +56,7 @@
 </div>
 <!-- /pug-adsense-slot-mid-trial -->
 
+
 <section class="word-sec" id="joho0216"><h2>変数の値の交換</h2><p><strong>カードの裏：</strong>一時変数を使って2つの変数の値を入れ替える。例：temp＝a、a＝b、b＝temp。</p><p>aとbを直接上書きすると、元の値が失われます。そこで一時変数tempにaを退避し、aへbを入れ、最後にbへtempを入れます。ソートで要素を入れ替える処理の基本でもあります。</p><p><strong>例：</strong>2つのコップの中身を、空のコップを使って入れ替えるイメージです。</p><p><strong>注意：</strong>代入は等式ではなく、右辺の値を左辺へ入れる操作であることを意識しましょう。</p><p>関連用語</p><ul><li><a href="joho-kaisetsu-02.html#joho0040">代入</a></li><li><a href="joho-kaisetsu-02.html#joho0048">ソート（整列）</a></li><li><a href="joho-kaisetsu-02.html#joho0039">変数</a></li></ul></section>
 <section class="word-sec" id="joho0217"><h2>比較演算子と条件式</h2><p><strong>カードの裏：</strong>等しい、等しくない、大きい、小さいなどを判定し、真か偽を返す。例：x≧60で合格を判定する。</p><p>比較演算子は2つの値を比べ、条件が成り立てば真、成り立たなければ偽を返します。境界値を含むかどうかで結果が変わるため、「以上」「より大きい」「以下」「未満」の区別が重要です。</p><p><strong>例：</strong>60点以上を合格とする場合、60点ちょうどは真になります。</p><p><strong>注意：</strong>代入を表す記号と、等しいかを判定する記号の混同に注意しましょう。</p><p>関連用語</p><ul><li><a href="joho-kaisetsu-02.html#joho0041">条件分岐</a></li><li><a href="joho-kaisetsu-08.html#joho0218">論理演算子による複合条件</a></li><li><a href="joho-kaisetsu-03.html#joho0087">真理値表</a></li></ul></section>
 <section class="word-sec" id="joho0218"><h2>論理演算子による複合条件</h2><p><strong>カードの裏：</strong>ANDは両方、ORはどちらか、NOTは否定で条件を組み合わせる。例：60点以上かつ欠席なし。</p><p>複合条件では、ANDは両方の条件が真のときだけ真、ORは少なくとも一方が真なら真、NOTは真偽を反転します。括弧を使うと優先順位が明確になります。範囲を表す「60以上かつ80未満」のような条件でよく使われます。</p><p><strong>例：</strong>「雨が降っている OR 風が強い」なら行事を中止します。</p><p><strong>注意：</strong>日常語の「または」と違い、両方真の場合もORは真になります。</p><p>関連用語</p><ul><li><a href="joho-kaisetsu-03.html#joho0086">論理演算（AND・OR・NOT）</a></li><li><a href="joho-kaisetsu-08.html#joho0217">比較演算子と条件式</a></li><li><a href="joho-kaisetsu-03.html#joho0087">真理値表</a></li></ul></section>
@@ -71,6 +72,7 @@
 <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </div>
 <!-- /pug-adsense-slot-mid-trial -->
+
 
 <section class="word-sec" id="joho0221"><h2>二重ループ</h2><p><strong>カードの裏：</strong>繰り返しの中に繰り返しを入れる構造。例：表の全ての行と列を処理する。</p><p>二重ループは、外側の繰り返し1回ごとに内側が一通り実行されます。2次元配列の全要素の処理や、組み合わせの列挙に使います。実行回数は外側と内側の回数の積になるため、データが増えると処理量が急に増えます。</p><p><strong>例：</strong>九九の表は、行と列の二重ループで作れます。</p><p><strong>注意：</strong>内側のカウンタが外側のたびに初期化されることを確認しましょう。</p><p>関連用語</p><ul><li><a href="joho-kaisetsu-08.html#joho0223">2次元配列</a></li><li><a href="joho-kaisetsu-02.html#joho0042">繰り返し（ループ）</a></li><li><a href="joho-kaisetsu-08.html#joho0231">計算量の増え方の比較</a></li></ul></section>
 <section class="word-sec" id="joho0222"><h2>配列の添字と要素数</h2><p><strong>カードの裏：</strong>添字は要素の位置、要素数は入っている個数。例：要素数5で添字0〜4。</p><p>配列の各要素は添字（インデックス）で指定します。添字が0から始まる表記では、要素数がnの配列の添字は0からn−1までです。範囲外の添字を指定するとエラーや誤動作の原因になります。</p><p><strong>例：</strong>先頭の要素は添字0、最後の要素は添字n−1です。</p><p><strong>注意：</strong>要素数と最後の添字は1ずれるため、繰り返しの範囲に注意しましょう。</p><p>関連用語</p><ul><li><a href="joho-kaisetsu-02.html#joho0043">配列（リスト）</a></li><li><a href="joho-kaisetsu-08.html#joho0212">共通テスト用プログラム表記（疑似言語）</a></li><li><a href="joho-kaisetsu-08.html#joho0223">2次元配列</a></li></ul></section>
@@ -88,6 +90,7 @@
 </div>
 <!-- /pug-adsense-slot-mid-trial -->
 
+
 <section class="word-sec" id="joho0226"><h2>線形探索の比較回数</h2><p><strong>カードの裏：</strong>先頭から順に探し、最悪でn回、平均は約（n＋1）÷2回。例：100件では最悪100回、平均50.5回。</p><p>線形探索は、目的の値が見つかるまで先頭から順に比較します。見つかる位置が等しく起こると仮定すれば、平均比較回数は（n＋1）÷2回です。データが整列していなくても使える代わりに、件数が多いと時間がかかります。</p><p><strong>例：</strong>名簿を先頭から1人ずつ確認して名前を探します。</p><p><strong>注意：</strong>見つからない場合は、最後まで比較するためn回かかります。</p><p>関連用語</p><ul><li><a href="joho-kaisetsu-02.html#joho0047">線形探索</a></li><li><a href="joho-kaisetsu-08.html#joho0227">二分探索の最大比較回数</a></li><li><a href="joho-kaisetsu-04.html#joho0098">計算量（オーダー）</a></li></ul></section>
 <section class="word-sec" id="joho0227"><h2>二分探索の最大比較回数</h2><p><strong>カードの裏：</strong>範囲を半分ずつ絞るため、1000件でも最大10回程度。例：2の10乗＝1024。</p><p>二分探索は、整列済みデータの中央と比較し、探す範囲を半分に絞ります。1000件では2の10乗＝1024が1000以上になるため、最大で10回程度の比較で見つけられます。件数が2倍になっても比較回数は1回程度しか増えません。</p><p><strong>例：</strong>辞書を真ん中から開いて、目的の語の前後を絞っていきます。</p><p><strong>注意：</strong>データが整列されていないと二分探索は使えず、事前の整列コストも考える必要があります。</p><p>関連用語</p><ul><li><a href="joho-kaisetsu-02.html#joho0046">二分探索</a></li><li><a href="joho-kaisetsu-08.html#joho0226">線形探索の比較回数</a></li><li><a href="joho-kaisetsu-08.html#joho0231">計算量の増え方の比較</a></li></ul></section>
 <section class="word-sec" id="joho0228"><h2>選択ソートの手順</h2><p><strong>カードの裏：</strong>未整列部分から最小値を選び、先頭と交換していく。例：全体の最小値を1番目へ置く。</p><p>選択ソートは、未整列の範囲から最小値を探してその範囲の先頭と交換し、整列済みの範囲を1つずつ広げます。比較回数はデータ数nに対してn（n−1）÷2回で、交換回数は比較的少なめです。</p><p><strong>例：</strong>5個のデータでは、比較回数は5×4÷2＝10回です。</p><p><strong>注意：</strong>最小値を探す走査と、交換の回数を混同しないようにしましょう。</p><p>関連用語</p><ul><li><a href="joho-kaisetsu-02.html#joho0048">ソート（整列）</a></li><li><a href="joho-kaisetsu-04.html#joho0099">バブルソートと選択ソート</a></li><li><a href="joho-kaisetsu-08.html#joho0215">最大値・最小値を求める手順</a></li></ul></section>
@@ -103,6 +106,7 @@
 <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </div>
 <!-- /pug-adsense-slot-mid-trial -->
+
 
 <section class="word-sec" id="joho0231"><h2>計算量の増え方の比較</h2><p><strong>カードの裏：</strong>log nは緩やか、nは比例、nの2乗は急激に増える。例：n＝1000で約10、1000、100万。</p><p>計算量は、データ数nが増えたとき処理回数がどう増えるかを示します。二分探索のlog nは非常に緩やか、線形探索のnは比例、単純なソートのnの2乗は急激です。定数倍の違いを除いた増え方で、方式の向き不向きを判断します。</p><p><strong>例：</strong>件数が10倍になると、nの2乗の処理は100倍になります。</p><p><strong>注意：</strong>小さいデータでは、定数倍の小さい単純な方法が速い場合もあります。</p><p>関連用語</p><ul><li><a href="joho-kaisetsu-04.html#joho0098">計算量（オーダー）</a></li><li><a href="joho-kaisetsu-08.html#joho0227">二分探索の最大比較回数</a></li><li><a href="joho-kaisetsu-08.html#joho0226">線形探索の比較回数</a></li></ul></section>
 <section class="word-sec" id="joho0232"><h2>再帰呼び出しの追跡</h2><p><strong>カードの裏：</strong>関数が自分を呼び、終了条件で戻りながら結果を組み立てる。例：4の階乗は4×3×2×1＝24。</p><p>再帰では、問題を小さくして同じ関数を呼び、終了条件に達したら戻りながら計算します。階乗では4!＝4×3!、3!＝3×2!と展開し、1!で止まって24が得られます。呼び出しの途中経過はスタックに積まれます。</p><p><strong>例：</strong>フォルダの中のフォルダを順にたどる処理にも使えます。</p><p><strong>注意：</strong>終了条件がない、または近づかない再帰は終わらなくなります。</p><p>関連用語</p><ul><li><a href="joho-kaisetsu-04.html#joho0097">再帰処理</a></li><li><a href="joho-kaisetsu-02.html#joho0044">関数</a></li><li><a href="joho-kaisetsu-04.html#joho0100">スタックとキュー</a></li></ul></section>
@@ -129,4 +133,12 @@
 </div>
 <!-- /pug-adsense-slot -->
 </main><footer><p>© 2026 ぱぐお（ぱぐのしっぽ）</p><nav class="footer-nav" aria-label="姉妹サイト">姉妹サイト：<a href="https://pug-o.jp/">ぱぐのしっぽ</a>／<a href="https://baseball.pug-o.jp/">ぱぐスタ</a>／<a href="https://tools.pug-o.jp/">ぱぐおとお勉強</a>／<a href="https://invest.pug-o.jp/">投資のしっぽ</a>／<a href="https://beauty.pug-o.jp/">ぱぐ美</a>／<a href="https://biz.pug-o.jp/">ビジぱぐ</a>／<a href="https://travel.pug-o.jp/">二ぱぐ三日</a>／<a href="https://fukugyo.pug-o.jp/">ぱぐおと副業</a>／<a href="https://basket.pug-o.jp/">ぱぐバス</a>／<a href="https://toreka.pug-o.jp/">ぱぐカ</a></nav></footer>
-<script src="../shared.js"></script></body></html>
+<script src="../shared.js"></script><!-- pug-adsense-slot-sidebar -->
+<aside class="pug-ad-sidebar" aria-label="広告">
+<style>.pug-ad-sidebar{display:none}@media(min-width:1280px){body{padding-right:332px}.pug-ad-sidebar{display:block;position:fixed;top:88px;right:16px;width:300px;z-index:40;text-align:center}}@media(max-height:760px){.pug-ad-sidebar{top:64px}}</style>
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<ins class="adsbygoogle" style="display:inline-block;width:300px;height:600px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1690869381" data-full-width-responsive="false"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</aside>
+<!-- /pug-adsense-slot-sidebar -->
+</body></html>

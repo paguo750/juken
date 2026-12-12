@@ -56,6 +56,7 @@
 </div>
 <!-- /pug-adsense-slot-mid-trial -->
 
+
 <section class="word-sec" id="joho0156"><h2>UTF-8と文字のバイト数</h2><p><strong>カードの裏：</strong>UTF-8は文字により1〜4バイトで表す可変長方式。例：半角英数字は1バイト、多くの日本語は3バイト。</p><p>UTF-8はUnicodeの文字を1〜4バイトで符号化します。ASCIIの範囲は1バイトで互換性があり、多くの日本語文字は3バイト、絵文字などは4バイトになることがあります。文字数とバイト数が一致しない点が重要です。</p><p><strong>例：</strong>「A」は1バイト、「あ」はUTF-8で3バイトです。</p><p><strong>注意：</strong>1文字＝1バイトとは限らず、文字コードによってもバイト数は変わります。</p><p>関連用語</p><ul><li><a href="joho-kaisetsu-01.html#joho0011">文字コード</a></li><li><a href="joho-kaisetsu-01.html#joho0001">ビットとバイト</a></li><li><a href="joho-kaisetsu-06.html#joho0151">情報量の単位換算</a></li></ul></section>
 <section class="word-sec" id="joho0157"><h2>色深度と階調数</h2><p><strong>カードの裏：</strong>色深度は1画素の色を表すビット数で、階調数は2の累乗になる。例：RGB各8ビットで約1677万色。</p><p>グレースケール8ビットでは256階調を表せます。カラーでは赤・緑・青それぞれ8ビットを使うと合計24ビットとなり、2の24乗＝16,777,216色を表せます。色深度が大きいほど滑らかな表現ができますが、データ量も増えます。</p><p><strong>例：</strong>各色4ビットなら合計12ビットで4096色です。</p><p><strong>注意：</strong>「24ビットカラー」は1色が24ビットではなく、RGB合計であることが多い点に注意しましょう。</p><p>関連用語</p><ul><li><a href="joho-kaisetsu-03.html#joho0078">RGBとCMYK</a></li><li><a href="joho-kaisetsu-06.html#joho0158">画像データ量の計算</a></li><li><a href="joho-kaisetsu-06.html#joho0152">nビットで表せる組み合わせの数</a></li></ul></section>
 <section class="word-sec" id="joho0158"><h2>画像データ量の計算</h2><p><strong>カードの裏：</strong>横画素数×縦画素数×1画素のビット数÷8でバイト数を求める。例：800×600、24ビットで144万バイト。</p><p>圧縮前の画像データ量は、画素の総数に1画素あたりのビット数を掛けて求めます。800×600＝480,000画素に24ビットを掛けると11,520,000ビットで、8で割ると1,440,000バイトです。実際のファイルは圧縮により小さくなることがあります。</p><p><strong>例：</strong>1000×1000画素、24ビットでは300万バイトになります。</p><p><strong>注意：</strong>ビットからバイトへの換算で8で割ることを忘れないようにしましょう。</p><p>関連用語</p><ul><li><a href="joho-kaisetsu-01.html#joho0008">解像度</a></li><li><a href="joho-kaisetsu-06.html#joho0157">色深度と階調数</a></li><li><a href="joho-kaisetsu-01.html#joho0010">圧縮</a></li></ul></section>
@@ -71,6 +72,7 @@
 <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </div>
 <!-- /pug-adsense-slot-mid-trial -->
+
 
 <section class="word-sec" id="joho0161"><h2>可逆圧縮と非可逆圧縮</h2><p><strong>カードの裏：</strong>可逆圧縮は元に完全に戻せ、非可逆圧縮は一部情報を捨てて小さくする。例：ZIPは可逆、JPEGやMP3は非可逆。</p><p>可逆圧縮は文字データやプログラムなど、1ビットも変えられない用途に使います。非可逆圧縮は画像・音声・動画で、人に気づかれにくい情報を削って高い圧縮率を得ますが、元には戻せません。</p><p><strong>例：</strong>文書の圧縮に非可逆方式を使うと、文字が欠けて読めなくなるおそれがあります。</p><p><strong>注意：</strong>圧縮率の高さだけでなく、復元後に何が失われるかで方式を選びましょう。</p><p>関連用語</p><ul><li><a href="joho-kaisetsu-01.html#joho0010">圧縮</a></li><li><a href="joho-kaisetsu-06.html#joho0163">ランレングス符号化</a></li><li><a href="joho-kaisetsu-06.html#joho0164">ハフマン符号化</a></li></ul></section>
 <section class="word-sec" id="joho0162"><h2>圧縮率の計算</h2><p><strong>カードの裏：</strong>圧縮率＝圧縮後の量÷圧縮前の量。例：10MBが2MBになれば20％。</p><p>ここでは圧縮率を、圧縮後のデータ量が元の何割かで表します。10MBから2MBになれば2÷10＝0.2で20％です。削減できた割合は80％であり、定義によって呼び方が異なる場合があるため、問題文の定義を確認します。</p><p><strong>例：</strong>100MBが25MBになれば圧縮率は25％、削減率は75％です。</p><p><strong>注意：</strong>「20％に圧縮」と「20％圧縮（80％に）」は意味が違うため、言葉を読み分けましょう。</p><p>関連用語</p><ul><li><a href="joho-kaisetsu-01.html#joho0010">圧縮</a></li><li><a href="joho-kaisetsu-06.html#joho0161">可逆圧縮と非可逆圧縮</a></li><li><a href="joho-kaisetsu-06.html#joho0151">情報量の単位換算</a></li></ul></section>
@@ -88,6 +90,7 @@
 </div>
 <!-- /pug-adsense-slot-mid-trial -->
 
+
 <section class="word-sec" id="joho0166"><h2>量子化誤差</h2><p><strong>カードの裏：</strong>連続した値を有限の段階に丸めることで生じる誤差。例：音の大きさを256段階で表すときのずれ。</p><p>アナログ信号をデジタル化するとき、標本化した値を決められた段階の値に置き換えます。この丸めによる本来の値との差が量子化誤差です。量子化ビット数を増やして段階を細かくすると誤差は小さくなりますが、データ量は増えます。</p><p><strong>例：</strong>身長を1cm刻みで記録すると、実際の値と最大で0.5cmほどずれます。</p><p><strong>注意：</strong>標本化の間隔による問題と、値の丸めによる誤差を区別しましょう。</p><p>関連用語</p><ul><li><a href="joho-kaisetsu-01.html#joho0009">標本化・量子化・符号化</a></li><li><a href="joho-kaisetsu-03.html#joho0076">アナログとデジタル</a></li><li><a href="joho-kaisetsu-06.html#joho0159">音声データ量の計算</a></li></ul></section>
 <section class="word-sec" id="joho0167"><h2>標本化定理</h2><p><strong>カードの裏：</strong>元の信号の最高周波数の2倍より高い周波数で標本化すれば再現できる。例：20kHzの音には40kHz超が必要。</p><p>標本化が粗すぎると、高い周波数の成分が低い周波数のように誤って現れます。これを防ぐため、最高周波数の2倍より高い標本化周波数が必要です。CDの44.1kHzは、人が聞こえる約20kHzまでの音を記録するための設定です。</p><p><strong>例：</strong>10kHzまでの信号なら、20kHzより高い頻度で測ります。</p><p><strong>注意：</strong>「2倍ちょうど」ではなく「2倍より高い」と表現される点に注意しましょう。</p><p>関連用語</p><ul><li><a href="joho-kaisetsu-03.html#joho0077">サンプリング周波数</a></li><li><a href="joho-kaisetsu-01.html#joho0009">標本化・量子化・符号化</a></li><li><a href="joho-kaisetsu-06.html#joho0166">量子化誤差</a></li></ul></section>
 <section class="word-sec" id="joho0168"><h2>データの尺度（名義・順序・間隔・比例）</h2><p><strong>カードの裏：</strong>名義は分類、順序は順位、間隔は差、比例は差と比に意味がある尺度。例：血液型、順位、温度、身長。</p><p>名義尺度は性別や血液型のような分類、順序尺度は満足度の順位など順序に意味があるもの、間隔尺度は摂氏温度のように差に意味があるもの、比例尺度は身長や重さのように0が「無いこと」を表し比も意味を持つものです。尺度により使える統計量が変わります。</p><p><strong>例：</strong>順位の平均より中央値が適する場合があり、血液型の平均は意味を持ちません。</p><p><strong>注意：</strong>数字で表されていても、平均や比を計算してよいとは限りません。</p><p>関連用語</p><ul><li><a href="joho-kaisetsu-01.html#joho0027">平均値・中央値・最頻値</a></li><li><a href="joho-kaisetsu-02.html#joho0035">データの可視化</a></li><li><a href="joho-kaisetsu-06.html#joho0174">クロス集計表</a></li></ul></section>
@@ -103,6 +106,7 @@
 <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </div>
 <!-- /pug-adsense-slot-mid-trial -->
+
 
 <section class="word-sec" id="joho0171"><h2>四分位数と四分位範囲</h2><p><strong>カードの裏：</strong>データを小さい順に分け、第3四分位数−第1四分位数が四分位範囲。例：2,4,6,8,10,12,14では12−4＝8。</p><p>中央値を境に下半分・上半分の中央値をそれぞれ第1・第3四分位数とする方法では、例のデータで第1四分位数は4、第3四分位数は12、四分位範囲は8です。外れ値の影響を受けにくい散らばりの指標として使われます。</p><p><strong>例：</strong>極端に高い値が1つあっても、四分位範囲は大きく変わりにくいです。</p><p><strong>注意：</strong>四分位数の求め方には複数の方法があるため、問題文やソフトの定義を確認しましょう。</p><p>関連用語</p><ul><li><a href="joho-kaisetsu-06.html#joho0170">箱ひげ図の読み取り</a></li><li><a href="joho-kaisetsu-01.html#joho0027">平均値・中央値・最頻値</a></li><li><a href="joho-kaisetsu-02.html#joho0033">外れ値</a></li></ul></section>
 <section class="word-sec" id="joho0172"><h2>標準偏差の計算</h2><p><strong>カードの裏：</strong>分散の平方根で、平均からの散らばりの大きさを表す。例：2,4,4,4,5,5,7,9の標準偏差は2。</p><p>標準偏差は、各値と平均の差を2乗して平均した分散の平方根です。例のデータは平均5、分散4なので標準偏差は2です。単位は元のデータと同じになり、値が大きいほど平均の周りに広く散らばっています。</p><p><strong>例：</strong>平均が同じ2クラスでも、標準偏差が大きいクラスは得点の幅が広いです。</p><p><strong>注意：</strong>分散は単位が2乗になるため、散らばりを元の単位で語るときは標準偏差を使います。</p><p>関連用語</p><ul><li><a href="joho-kaisetsu-01.html#joho0028">分散と標準偏差</a></li><li><a href="joho-kaisetsu-04.html#joho0112">標準化と偏差値</a></li><li><a href="joho-kaisetsu-01.html#joho0027">平均値・中央値・最頻値</a></li></ul></section>
@@ -129,4 +133,12 @@
 </div>
 <!-- /pug-adsense-slot -->
 </main><footer><p>© 2026 ぱぐお（ぱぐのしっぽ）</p><nav class="footer-nav" aria-label="姉妹サイト">姉妹サイト：<a href="https://pug-o.jp/">ぱぐのしっぽ</a>／<a href="https://baseball.pug-o.jp/">ぱぐスタ</a>／<a href="https://tools.pug-o.jp/">ぱぐおとお勉強</a>／<a href="https://invest.pug-o.jp/">投資のしっぽ</a>／<a href="https://beauty.pug-o.jp/">ぱぐ美</a>／<a href="https://biz.pug-o.jp/">ビジぱぐ</a>／<a href="https://travel.pug-o.jp/">二ぱぐ三日</a>／<a href="https://fukugyo.pug-o.jp/">ぱぐおと副業</a>／<a href="https://basket.pug-o.jp/">ぱぐバス</a>／<a href="https://toreka.pug-o.jp/">ぱぐカ</a></nav></footer>
-<script src="../shared.js"></script></body></html>
+<script src="../shared.js"></script><!-- pug-adsense-slot-sidebar -->
+<aside class="pug-ad-sidebar" aria-label="広告">
+<style>.pug-ad-sidebar{display:none}@media(min-width:1280px){body{padding-right:332px}.pug-ad-sidebar{display:block;position:fixed;top:88px;right:16px;width:300px;z-index:40;text-align:center}}@media(max-height:760px){.pug-ad-sidebar{top:64px}}</style>
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<ins class="adsbygoogle" style="display:inline-block;width:300px;height:600px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1690869381" data-full-width-responsive="false"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</aside>
+<!-- /pug-adsense-slot-sidebar -->
+</body></html>

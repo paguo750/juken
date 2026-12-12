@@ -48,8 +48,9 @@
 </div>
 <!-- /pug-adsense-slot-mid-trial -->
 
-<section class="word-sec" id="johox0096"><h2>再帰の基底条件</h2><p>【情報Ⅰ】再帰を止める条件。例：階乗では0のとき1を返す。</p><p>「再帰の基底条件」は再帰を止める条件。</p></section>
-<section class="word-sec" id="johox0097"><h2>再帰の深さ</h2><p>【情報Ⅰ】呼び出しが重なる段数。例：深すぎるとスタックが溢れる。</p><p>「再帰の深さ」は呼び出しが重なる段数。</p></section>
+
+<section class="word-sec" id="johox0096"><h2>再帰の基底条件</h2><p>【情報Ⅰ】再帰を止める条件。例：階乗では0のとき1を返す。</p><p>「再帰の基底条件」は再帰を止める条件。</p><!-- kaisetsu-thick-20261212 --><p>再帰呼び出しがこれ以上進まない最小ケースを定め、そこで直接値を返す。階乗なら0や1、探索なら空のデータが典型例で、ここへ到達するように引数を小さくしていく設計が要る。欠けると無限に呼び続ける。</p><p><strong>間違えやすい点：</strong>繰り返しの終了条件と似るが、再帰では戻り値を与えて呼び出しを巻き戻す。</p><!-- /kaisetsu-thick-20261212 --></section>
+<section class="word-sec" id="johox0097"><h2>再帰の深さ</h2><p>【情報Ⅰ】呼び出しが重なる段数。例：深すぎるとスタックが溢れる。</p><p>「再帰の深さ」は呼び出しが重なる段数。</p><!-- kaisetsu-thick-20261212 --><p>深さは入力の大きさで決まり、線形再帰では要素数に比例して増える。各呼び出しはスタックに引数と戻り先を積むため、深すぎるとスタックオーバーフローになる。反復への書き換えで回避できる場合も多い。</p><p><strong>間違えやすい点：</strong>再帰の回数の総数とは違い、同時に積み重なっている最大の段数を指す。</p><!-- /kaisetsu-thick-20261212 --></section>
 <section class="word-sec" id="johox0098"><h2>スタックオーバーフロー</h2><p>【情報Ⅰ】呼び出しの積み重なりが限界を超える状態。例：無限再帰で起こる。</p><p>「スタックオーバーフロー」は呼び出しの積み重なりが限界を超える状態。</p></section>
 <section class="word-sec" id="johox0099"><h2>キューのFIFO</h2><p>【情報Ⅰ】先に入れたものを先に出す方式。例：待ち行列のモデルである。</p><p>「キューのFIFO」は先に入れたものを先に出す方式。</p></section>
 <section class="word-sec" id="johox0100"><h2>スタックのLIFO</h2><p>【情報Ⅰ】後に入れたものを先に出す方式。例：戻る操作の履歴に使われる。</p><p>「スタックのLIFO」は後に入れたものを先に出す方式。</p></section>
@@ -63,6 +64,7 @@
 <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </div>
 <!-- /pug-adsense-slot-mid-trial -->
+
 
 <section class="word-sec" id="johox0101"><h2>連結リスト</h2><p>【情報Ⅰ】要素が次の要素への参照を持つ構造。例：挿入や削除がしやすい。</p><p>「連結リスト」は要素が次の要素への参照を持つ構造。</p></section>
 <section class="word-sec" id="johox0102"><h2>二分木</h2><p>【情報Ⅰ】各節点が最大2つの子を持つ木。例：探索に使われる。</p><p>「二分木」は各節点が最大2つの子を持つ木。</p></section>
@@ -79,6 +81,7 @@
 <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </div>
 <!-- /pug-adsense-slot-mid-trial -->
+
 <section class="word-sec" id="johox0106"><h2>最短経路問題</h2><p>【情報Ⅰ】最も短い道のりを求める問題。例：カーナビで使われる。</p><p>「最短経路問題」は最も短い道のりを求める問題。</p></section>
 <section class="word-sec" id="johox0107"><h2>ダイクストラ法</h2><p>【情報Ⅰ】重み付きグラフの最短路を求める算法。例：負の重みには使えない。</p><p>「ダイクストラ法」は重み付きグラフの最短路を求める算法。グラフでは、軸が表す量と、傾き・面積・切片のどれを読むのかを先に決めます。</p><p><strong>間違えやすい点：</strong>「ダイクストラ法」は重み付きグラフの最短路を求める算法。傾きと面積、軸の量を取り違えやすいので、軸の名前を必ず確認してください。</p></section>
 <section class="word-sec" id="johox0108"><h2>幅優先探索</h2><p>【情報Ⅰ】近い頂点から順に調べる探索。例：最短の辺数を求められる。</p><p>「幅優先探索」は近い頂点から順に調べる探索。</p></section>
@@ -94,6 +97,7 @@
 <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </div>
 <!-- /pug-adsense-slot-mid-trial -->
+
 
 <section class="word-sec" id="johox0111"><h2>連想配列</h2><p>【情報Ⅰ】キーで値を引くデータ構造。例：辞書型とも呼ばれる。</p><p>「連想配列」はキーで値を引くデータ構造。プログラムでは、入力・処理・出力の流れを1行ずつ追うと理解が定着します。</p></section>
 <section class="word-sec" id="johox0112"><h2>文字列のインデックス</h2><p>【情報Ⅰ】文字の位置を示す番号。例：0から始まる言語が多い。</p><p>「文字列のインデックス」は文字の位置を示す番号。</p></section>
@@ -116,4 +120,12 @@
 </div>
 <!-- /pug-adsense-slot -->
 </main><footer><p>© 2026 ぱぐお（ぱぐのしっぽ）</p><nav class="footer-nav" aria-label="姉妹サイト">姉妹サイト：<a href="https://pug-o.jp/">ぱぐのしっぽ</a>／<a href="https://baseball.pug-o.jp/">ぱぐスタ</a>／<a href="https://tools.pug-o.jp/">ぱぐおとお勉強</a>／<a href="https://invest.pug-o.jp/">投資のしっぽ</a>／<a href="https://beauty.pug-o.jp/">ぱぐ美</a>／<a href="https://biz.pug-o.jp/">ビジぱぐ</a>／<a href="https://travel.pug-o.jp/">二ぱぐ三日</a>／<a href="https://fukugyo.pug-o.jp/">ぱぐおと副業</a>／<a href="https://basket.pug-o.jp/">ぱぐバス</a>／<a href="https://toreka.pug-o.jp/">ぱぐカ</a></nav></footer>
-<script src="../shared.js"></script></body></html>
+<script src="../shared.js"></script><!-- pug-adsense-slot-sidebar -->
+<aside class="pug-ad-sidebar" aria-label="広告">
+<style>.pug-ad-sidebar{display:none}@media(min-width:1280px){body{padding-right:332px}.pug-ad-sidebar{display:block;position:fixed;top:88px;right:16px;width:300px;z-index:40;text-align:center}}@media(max-height:760px){.pug-ad-sidebar{top:64px}}</style>
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<ins class="adsbygoogle" style="display:inline-block;width:300px;height:600px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1690869381" data-full-width-responsive="false"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</aside>
+<!-- /pug-adsense-slot-sidebar -->
+</body></html>
