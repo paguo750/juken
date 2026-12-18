@@ -1549,6 +1549,45 @@ function buildQueue(){
 function curRef(){ return queue[pos] || null; }
 
 function escHtml(t){ return String(t==null?"":t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+
+/* 表を問い文形式にする（2026-12-19 Ikeda指示）。表示側のみ組み立て、
+   カードデータ・保存データ（paguo-juken-wordbook-v1）・カードIDには触れない。
+   英単語など語彙セットは今のまま。 */
+function questionText(setId, card){
+  var f = String(card.front || '').trim();
+  if (!f) return f;
+  if (/^(kyotsu-eigo|eigo-|kyotsu-(doitsugo|furansugo|chugokugo|kankokugo))/.test(setId)) return f;
+  if (f.indexOf('\n') >= 0 || f.indexOf('```') >= 0) return f;
+  if (/(求めよ|計算せよ|答えよ|示せ|証明せよ|述べよ|挙げよ|判定せよ|暗号化せよ|解け|せよ)/.test(f)) return f;
+  if (/[？?]$/.test(f)) return f;
+  if (/^【(判断|演習|複合|トレース|計算|文章題|型判定)/.test(f)) return f;
+  if (/の(読み・意味|読みと意味|読み|意味)$/.test(f)) return f + 'は？';
+  if (f.indexOf('計算例') >= 0 || f.indexOf('検算') >= 0) return f + 'は？';
+  if (/(の計算|計算：|計算（)/.test(f)) {
+    if (/[0-9０-９]/.test(f)) return f + '。答えは？';
+    return /の計算$/.test(f) ? f.replace(/の計算$/, 'の計算方法は？') : f + 'は？';
+  }
+  if (/(公式|定義|法則|定理|原則|原理|分類|種類|区分|分け方|区別|判別|見分け方|違い|比較|対応|関係|特徴|性質|仕組み|理由|方法|手順|役割|働き|条件|例|順序|流れ|変化|影響|内容|要点|注意点|着眼点|使いどころ|場面|見方|読み方|作り方|求め方|決め方|選び方|考え方)$/.test(f)) return f + 'は？';
+  if (f.indexOf('公式') >= 0) return f + 'は？';
+  if (/とは$/.test(f)) return f + '？';
+  if (f.length > 28) return f;
+  if (/(sugaku|butsuri|kagaku|seibutsu|chigaku|rika|joho)/.test(setId)) {
+    if (/(方程式|定理|法則|公式|の式)$/.test(f)) return f + 'は？';
+    if (f.length <= 14 && !/[のと・：｜（]/.test(f)) {
+      var b = String(card.back || '').replace(/^【[^】]*】/, '');
+      if (/^[^\s。]{1,30}=/.test(b) || b.slice(0, 60).indexOf('公式は') >= 0) return f + 'の公式は？';
+      return f + 'の定義は？';
+    }
+    return f + 'は？';
+  }
+  if (setId.indexOf('kokugo') >= 0) {
+    if (/(文学者|作家|詩人|歌人|俳人|小説家|評論家|思想家|和歌集|物語|随筆|日記|詩集|小説|戯曲|論文|著書|作品|神話|歴史書|歌集)/.test(String(card.back || '').slice(0, 50))
+        || /(集|記|物語|日記|随筆)$/.test(f)) return f + 'とは？';
+    return f + 'の意味は？';
+  }
+  if (/[のと・：｜（]/.test(f)) return f + 'は？';
+  return f + 'とは？';
+}
 function sideHtml(card, frontSide){
   if (frontSide) return escHtml(card.front) + (card.ipa ? '<br><span style="font-size:1.05rem;color:#155e86">' + escHtml(card.ipa) + '</span>' : '');
   return escHtml(card.back);
@@ -1613,8 +1652,11 @@ function render(){
   star.textContent = marked ? "★ 入っています（外す）" : "☆ 単語帳に入れる";
   var setLabel = item.set.title + (fieldOf(ref) ? "｜" + escHtml(fieldOf(ref)) : "");
   if (!flipped) {
+    var _rev = document.getElementById('reverse-chk').checked;
+    var _q = _rev ? escHtml(item.card.back) + '<br><span style="font-size:1.05rem;color:#155e86">この説明にあたる言葉は？</span>'
+                  : escHtml(questionText(item.set.id, item.card)) + (item.card.ipa ? '<br><span style="font-size:1.05rem;color:#155e86">' + escHtml(item.card.ipa) + '</span>' : '');
     cardEl.innerHTML = '<p class="setname">' + setLabel + '</p>'
-      + '<p class="front">' + sideHtml(item.card, !document.getElementById('reverse-chk').checked) + '</p>'
+      + '<p class="front">' + _q + '</p>'
       + '<p class="hint">カードを押すと答えが出ます。もう一度押すと表に戻ります（何度でも行き来できます）</p>';
     $("flip-btn").textContent = "答えを見る";
   } else {
