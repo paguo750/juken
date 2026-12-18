@@ -990,7 +990,7 @@ function renderRecordAll(d){
     if (diff <= 30) due.d30++;
   });
   rows.push("復習予定：今日 " + due.today + "枚／7日以内 " + due.d7 + "枚／14日以内 " + due.d14 + "枚／30日以内 " + due.d30 + "枚");
-  el.innerHTML = rows.map(function(r){ return '<p class="small" style="margin:4px 0">' + r + "／<a href="https://wedding.pug-o.jp/">Paguo's wedding</a></p>"; }).join("");
+  el.innerHTML = rows.map(function(r){ return '<p class="small" style="margin:4px 0">' + r + "</p>"; }).join("");
 }
 
 
