@@ -460,7 +460,7 @@ function renderMissions(){
     const mark = done ? "✅" : "⬜";
     const tag = m.kind === "daily" ? "（毎日）" : "";
     return '<p class="small" style="margin:4px 0">' + mark + " " + m.label + tag
-      + "　" + cur + "/" + m.goal + "　→ " + (m.rareTickets ? "レアガチャチケット" + m.rareTickets + "枚" : m.tickets ? "ガチャチケット" + m.tickets + "枚" : "コイン" + m.coins) + "／<a href="https://wedding.pug-o.jp/">Paguo's wedding</a></p>";
+      + "　" + cur + "/" + m.goal + "　→ " + (m.rareTickets ? "レアガチャチケット" + m.rareTickets + "枚" : m.tickets ? "ガチャチケット" + m.tickets + "枚" : "コイン" + m.coins) + "</p>";
   });
   el.innerHTML = rows.join("");
 }
