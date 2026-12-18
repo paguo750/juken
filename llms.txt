@@ -17,6 +17,7 @@
 - [大学紹介](https://juken.pug-o.jp/university/daigaku/): 大学別の学部・偏差値・特色
 - [大学比較・入試科目検索・志望校リスト](https://juken.pug-o.jp/university/daigaku/hikaku.html): 88大学の偏差値・配点・学費の比較、数学III・情報Iなどの科目検索、志望校リスト
 - [自作単語帳](https://juken.pug-o.jp/wordbook/): 共通テスト全21科目の受験対策カード30,000枚以上が無料。一問一答の単語帳システムで効率よく勉強できる
+- [日本史読み物](https://juken.pug-o.jp/nihonshi/): 列島の誕生から現在までを時代別の物語で読む通史シリーズ。受験対策の年号・用語整理付き
 - [実践ドリル](https://juken.pug-o.jp/drill/): 共通テスト全21科目の一問一答○×ドリル。単語カードで覚えてドリルで試す
 - [共テ満点への道](https://juken.pug-o.jp/game/): 勉強の息抜きの相棒育成。勉強を進めるほど相棒の学生も一緒に成長し、共通テスト本番に挑む
 - [大学編入ガイド](https://juken.pug-o.jp/hennyu/): 編入の条件・単位認定の仕組み
