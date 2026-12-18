@@ -1564,7 +1564,8 @@ function questionText(setId, card){
   if (/の(読み・意味|読みと意味|読み|意味)$/.test(f)) return f + 'は？';
   if (f.indexOf('計算例') >= 0 || f.indexOf('検算') >= 0) return f + 'は？';
   if (/(の計算|計算：|計算（)/.test(f)) {
-    if (/[0-9０-９]/.test(f)) return f + '。答えは？';
+    if (/[0-9０-９][^。]*(kg|m\/s|N|J|W|Hz|mol|℃|°|%|円|人|個|倍|m|秒|分|時間|km|cm|mm|L|g)/.test(f) && f.indexOf('：') >= 0) return f + '。答えは？';
+    if (/計算：[^。]*[0-9０-９]/.test(f)) return f + '。答えは？';
     return /の計算$/.test(f) ? f.replace(/の計算$/, 'の計算方法は？') : f + 'は？';
   }
   if (/(公式|定義|法則|定理|原則|原理|分類|種類|区分|分け方|区別|判別|見分け方|違い|比較|対応|関係|特徴|性質|仕組み|理由|方法|手順|役割|働き|条件|例|順序|流れ|変化|影響|内容|要点|注意点|着眼点|使いどころ|場面|見方|読み方|作り方|求め方|決め方|選び方|考え方)$/.test(f)) return f + 'は？';
@@ -1573,6 +1574,7 @@ function questionText(setId, card){
   if (f.length > 28) return f;
   if (/(sugaku|butsuri|kagaku|seibutsu|chigaku|rika|joho)/.test(setId)) {
     if (/(方程式|定理|法則|公式|の式)$/.test(f)) return f + 'は？';
+    if (/(による|を用いた|で表す|を求める|を使う)$/.test(f)) return f + 'は？';
     if (f.length <= 14 && !/[のと・：｜（]/.test(f)) {
       var b = String(card.back || '').replace(/^【[^】]*】/, '');
       if (/^[^\s。]{1,30}=/.test(b) || b.slice(0, 60).indexOf('公式は') >= 0) return f + 'の公式は？';
