@@ -52,8 +52,21 @@
       var parsed = JSON.parse(raw);
       var f = fresh();
       for (var k in f) if (typeof parsed[k] !== "undefined") f[k] = parsed[k];
-      f.stats = Object.assign(fresh().stats, parsed.stats || {});
+      f.stats = Object.assign(fresh().stats, (parsed.stats && typeof parsed.stats === "object" && !Array.isArray(parsed.stats)) ? parsed.stats : {});
       S = f;
+      /* 防御（2026-12-18夜）：数値フィールドの形崩れ（文字列等）で
+         コイン表示や加算が壊れる経路を塞ぐ。保存キー・形式は不変。 */
+      ["coins","loginStreak","loginPendingTickets","loginTotalDays","earnStudy","earnKaisetsu"].forEach(function(k){
+        if (typeof S[k] !== "number" || !isFinite(S[k])) S[k] = 0;
+      });
+      ["flipKeys","completeKeys"].forEach(function(k){ if (!Array.isArray(S[k])) S[k] = []; });
+      Object.keys(S.stats).forEach(function(k){
+        if (k === "daily" || k === "rewardsClaimed") {
+          if (!S.stats[k] || typeof S.stats[k] !== "object" || Array.isArray(S.stats[k])) S.stats[k] = {};
+        } else if (k !== "lastStudyDay" && typeof S.stats[k] !== "number") {
+          S.stats[k] = fresh().stats[k];
+        }
+      });
     }
   } catch (e) { /* ignore */ }
 
