@@ -327,7 +327,7 @@ function qzChoices(w, field) {
 }
 function qzStart(pool) {
   pool = pool || poolWords();
-  if (!pool.length) { $('qz-main').innerHTML = '<p>対象の単語がありません。苦手リストが空のときは、まずカードやクイズで「まだ」を付けてみてください。／<a href="https://wedding.pug-o.jp/">Paguo's wedding</a></p>'; $('qz-result').innerHTML = ''; return; }
+  if (!pool.length) { $('qz-main').innerHTML = '<p>対象の単語がありません。苦手リストが空のときは、まずカードやクイズで「まだ」を付けてみてください。</p>'; $('qz-result').innerHTML = ''; return; }
   qz = { queue: shuffle(pool), total: pool.length, first: {}, wrong: [], cur: null, answered: true, type: 'mean' };
   $('qz-result').innerHTML = '';
   $('qz-main').innerHTML = '';
