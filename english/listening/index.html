@@ -277,7 +277,7 @@ function reveal(idx) {
   var rec = state.answers[idx] || {};
   var box = document.getElementById('ls-reveal-' + idx);
   var ok = rec.choice === q.answer;
-  var html = '<p class="ls-fb ' + (ok ? 'ok' : 'ng') + '">' + (ok ? '○ 正解です' : '× 不正解です（正解は ' + 'ABCD'[q.answer] + '）') + '／<a href="https://wedding.pug-o.jp/">Paguo's wedding</a></p>';
+  var html = '<p class="ls-fb ' + (ok ? 'ok' : 'ng') + '">' + (ok ? '○ 正解です' : '× 不正解です（正解は ' + 'ABCD'[q.answer] + '）') + '</p>';
   html += '<div class="ls-script">';
   q.lines.forEach(function (line) {
     html += '<p style="margin:0 0 8px">' +
