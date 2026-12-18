@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>科目別ハブ｜国語・数学・英語・理科・社会・情報の勉強入口｜ぱぐおと受験</title>
+<meta name="description" content="共通テストの教科別ハブ一覧。国語・数学・英語・理科・社会・情報の各ハブに単語カードを大きく案内し、ドリル・解説・読み物など科目のコンテンツを集めました。理科・社会は科目別サブハブ付き。">
+<link rel="stylesheet" href="/style.css?v=20261219b">
+<style>
+.subj-hero{padding:30px 0 4px}
+.subj-eyebrow{font-size:11px;font-weight:900;letter-spacing:.28em;color:#1d7fb8;text-transform:uppercase;margin:0 0 12px}
+.subj-hero h1{margin:0;font-size:clamp(32px,8vw,52px);line-height:1.2;font-weight:900;color:#17313f}
+.subj-hero h1 .hl{color:#1d7fb8}
+.subj-lead{margin:16px 0 0;font-size:15.5px;color:#41586a;max-width:40em;line-height:1.8}
+.subj-stage{display:flex;align-items:center;justify-content:flex-end;gap:10px;margin:14px 0 0}
+.subj-stage .whisper{margin:0;font-size:12.5px;font-weight:800;color:#155e86}
+.subj-stage img{display:block;width:80px;height:auto;flex:none}
+.subj-bigcard{display:block;background:#155e86;color:#ffffff;border-radius:26px;padding:30px 26px 26px;margin:26px 0 0;text-decoration:none;box-shadow:0 14px 30px rgba(21,94,134,.30)}
+.subj-bigcard .bc-label{font-size:12px;font-weight:900;letter-spacing:.22em;color:#bfe3f5}
+.subj-bigcard .bc-title{display:block;margin:8px 0 6px;font-size:clamp(26px,7vw,38px);font-weight:900;line-height:1.3;color:#ffffff}
+.subj-bigcard .bc-desc{display:block;font-size:14px;color:#e3f1f8;line-height:1.7}
+.subj-bigcard .bc-go{display:inline-block;margin-top:18px;background:#ffffff;color:#155e86;border-radius:999px;padding:13px 28px;font-weight:900;font-size:16px}
+.subj-setlist{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 0}
+.subj-setlist a{border:1.5px solid #1d7fb8;color:#155e86;background:#ffffff;border-radius:999px;padding:10px 18px;font-weight:900;font-size:14px;text-decoration:none}
+.subj-cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.subj-card{display:flex;flex-direction:column;background:#ffffff;color:#17313f;border:1px solid #d7e6ee;border-radius:22px;padding:22px 20px 18px;min-height:150px;text-decoration:none}
+.subj-card .no{font-size:12px;font-weight:900;letter-spacing:.18em;color:#1d7fb8}
+.subj-card h3{margin:10px 0 6px;font-size:21px;font-weight:900;color:#17313f;line-height:1.35}
+.subj-card p{margin:0;font-size:13px;color:#5b7280;line-height:1.7}
+.subj-card .go{margin-top:auto;padding-top:14px;font-weight:900;color:#155e86;font-size:14px}
+.subj-list{margin:0;padding-left:20px;line-height:2}
+.subj-fold{border:1px solid #cfdde8;border-radius:14px;padding:12px 16px;margin:14px 0 0;background:#ffffff;color:#1c2b36}
+.subj-fold summary{font-weight:900;color:#155e86;cursor:pointer}
+.subj-fold ul{margin:10px 0 4px;padding-left:20px;line-height:1.9}
+.subj-faq dt{font-weight:900;color:#17313f;margin-top:18px}
+.subj-faq dd{margin:6px 0 0;color:#41586a;line-height:1.8}
+@media (max-width:560px){.subj-cards{grid-template-columns:1fr}.subj-bigcard{padding:24px 20px 22px}}
+@media (prefers-color-scheme:dark){
+.subj-hero h1{color:#eaf4fa}.subj-hero h1 .hl{color:#5db6e6}.subj-eyebrow{color:#5db6e6}
+.subj-lead{color:#a8c2d2}.subj-stage .whisper{color:#bfe3f5}
+.subj-setlist a{background:transparent;color:#8fd0f2;border-color:#3d7ea6}
+.subj-card{background:#152b3a;border-color:#27485e;color:#eaf4fa}.subj-card h3{color:#eaf4fa}
+.subj-card p{color:#a8c2d2}.subj-card .go{color:#8fd0f2}.subj-card .no{color:#5db6e6}
+.subj-fold{background:#1a242e;border-color:#33506a;color:#e8f1f7}.subj-fold summary{color:#8fd0f5}
+.subj-faq dt{color:#eaf4fa}.subj-faq dd{color:#a8c2d2}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://juken.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "科目別ハブ", "item": "https://juken.pug-o.jp/subjects/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "科目別ハブとは何ですか？", "acceptedAnswer": {"@type": "Answer", "text": "教科ごとに、単語カード・ドリル・解説などのコンテンツを集めた入口ページです。理科と社会は、物理・日本史などの科目別サブハブもあります。"}}, {"@type": "Question", "name": "どこから勉強を始めればいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "受験する教科のハブを開き、大きく置いた単語カードから始めるのがおすすめです。"}}]}</script>
+<meta name="theme-color" content="#155e86">
+<link rel="canonical" href="https://juken.pug-o.jp/subjects/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ぱぐおと受験">
+<meta property="og:title" content="科目別ハブ｜国語・数学・英語・理科・社会・情報の勉強入口｜ぱぐおと受験">
+<meta property="og:description" content="共通テストの教科別ハブ一覧。国語・数学・英語・理科・社会・情報の各ハブに単語カードを大きく案内し、ドリル・解説・読み物など科目のコンテンツを集めました。理科・社会は科目別サブハブ付き。">
+<meta property="og:url" content="https://juken.pug-o.jp/subjects/">
+<meta property="og:image" content="https://juken.pug-o.jp/images/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ぱぐおと受験">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://juken.pug-o.jp/images/ogp.png">
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com">
+<link rel="preconnect" href="https://googleads.g.doubleclick.net">
+<link rel="preconnect" href="https://tpc.googlesyndication.com">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7738139416541721" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-669BYPTSKL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-669BYPTSKL');
+</script>
+</head>
+<body>
+<header class="hb hb--juken">
+<div class="hb-bar"><a class="hb-brand" href="/">ぱぐおと受験<small>大学入学への総合教材</small></a><nav class="hb-pillars" aria-label="主要メニュー"><a href="/wordbook/"><span class="hb-p-full">単語カード</span><span class="hb-p-short">単語</span></a><a href="/game/"><span class="hb-p-full">相棒育成</span><span class="hb-p-short">相棒</span></a><a href="/guide/"><span class="hb-p-full">大学入学手引き</span><span class="hb-p-short">手引き</span></a><a href="/university/daigaku/"><span class="hb-p-full">大学紹介</span><span class="hb-p-short">大学紹介</span></a></nav><details class="hb-details"><summary class="hb-burger" aria-label="メニュー"><span></span><span></span><span></span></summary><div class="hb-panel"><nav aria-label="全メニュー"><p class="hb-panel-h">コーナー</p><div class="hb-panel-grid"><a href="/university/">🔍 大学を探す</a><a href="/">トップ</a><a href="/wordbook/">単語カード</a><a href="/subjects/">科目別ハブ</a><a href="/game/">相棒育成</a><a href="/guide/">大学入学手引き</a><a href="/university/daigaku/">大学紹介</a><a href="/drill/">実践ドリル</a><a href="/hennyu/">編入ガイド</a><a href="/sogogata/">総合型選抜</a></div><p class="hb-panel-h">姉妹サイト</p><div class="hb-panel-grid"><a href="https://pug-o.jp/">ぱぐのしっぽ</a><a href="https://baseball.pug-o.jp/">ぱぐスタ（野球）</a><a href="https://tools.pug-o.jp/">ぱぐおとお勉強（資格）</a><a href="https://invest.pug-o.jp/">投資のしっぽ</a><a href="https://beauty.pug-o.jp/">お風呂でぱぐ美（美容）</a><a href="https://biz.pug-o.jp/">ビジぱぐ（仕事）</a><a href="https://travel.pug-o.jp/">二ぱぐ三日（旅行）</a><a href="https://fukugyo.pug-o.jp/">ぱぐおと副業</a><a href="https://basket.pug-o.jp/">ぱぐバス（バスケ）</a><a href="https://toreka.pug-o.jp/">ぱぐカ（トレカ）</a><a href="https://ai.pug-o.jp/">AIぱぐお</a><a href="https://toeic.pug-o.jp/">ぱぐおTOEIC</a><a href="https://wedding.pug-o.jp/">Paguo's wedding（結婚式）</a></div><a class="hb-panel-line" href="https://lin.ee/oo0LmqKr">公式LINEで新作のお知らせ</a><div class="hb-panel-sub"><a href="/about/">このサイトについて</a><a href="/privacy/">プライバシーポリシー</a><a href="/contact/">お問い合わせ</a></div></nav></div></details></div>
+</header>
+<main>
+<div class="wrap">
+<p class="breadcrumb"><a href="/">トップ</a> ＞ 科目別ハブ</p>
+<div class="subj-hero">
+  <p class="subj-eyebrow">Subject Hubs</p>
+  <h1>科目から、<span class="hl">勉強</span>に入る。</h1>
+  <p class="subj-lead"><strong>要点：</strong>国語・数学・英語・理科・社会・情報の教科ごとにハブを作りました。各ハブでは単語カードを大きく案内し、ドリル・解説・読み物などその科目のコンテンツを集めています。理科と社会は、物理・日本史などの科目別サブハブもあります。</p>
+  <div class="subj-stage">
+    <p class="whisper">余裕だし。今日もやるし。</p>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="/images/paguo-line-dark.png">
+      <img src="/images/paguo-line.png" alt="寝そべるぱぐおの線画" width="625" height="303">
+    </picture>
+  </div>
+</div>
+<section class="top3-sec">
+  <div class="top3-sec-head"><span class="top3-sec-no">01</span><h2>教科別ハブ</h2><span class="en">Subjects</span></div>
+  <nav class="subj-cards"><a class="subj-card" href="/subjects/kokugo/"><span class="no">JAPANESE</span><h3>国語</h3><p>国語の単語カードはこちら。ドリル・解説など国語のコンテンツも集めています。</p><span class="go">国語ハブへ →</span></a><a class="subj-card" href="/subjects/sugaku/"><span class="no">MATHEMATICS</span><h3>数学</h3><p>数学の単語カードはこちら。ドリル・解説など数学のコンテンツも集めています。</p><span class="go">数学ハブへ →</span></a><a class="subj-card" href="/subjects/eigo/"><span class="no">ENGLISH</span><h3>英語</h3><p>英語の単語カードはこちら。ドリル・解説など英語のコンテンツも集めています。</p><span class="go">英語ハブへ →</span></a><a class="subj-card" href="/subjects/rika/"><span class="no">SCIENCE</span><h3>理科</h3><p>理科の単語カードはこちら。ドリル・解説など理科のコンテンツも集めています。</p><span class="go">理科ハブへ →</span></a><a class="subj-card" href="/subjects/shakai/"><span class="no">SOCIAL STUDIES</span><h3>社会</h3><p>社会の単語カードはこちら。ドリル・解説など社会のコンテンツも集めています。</p><span class="go">社会ハブへ →</span></a><a class="subj-card" href="/subjects/joho/"><span class="no">INFORMATION</span><h3>情報</h3><p>情報の単語カードはこちら。ドリル・解説など情報のコンテンツも集めています。</p><span class="go">情報ハブへ →</span></a></nav>
+</section>
+<!-- pug-adsense-slot-subject-hub -->
+<div class="pug-ad-slot" style="margin:18px auto 4px;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
+<div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
+<style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
+<div class="pug-ad-mob" style="height:100px;max-height:100px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:300px;max-width:100%;height:100px;max-height:100px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="5544013168" data-full-width-responsive="false"></ins></div>
+<div class="pug-ad-pc" style="height:90px;max-height:90px;overflow:hidden;line-height:0"><ins class="adsbygoogle" style="display:inline-block;width:728px;max-width:100%;height:90px;max-height:90px;overflow:hidden" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1297646393" data-full-width-responsive="false"></ins></div>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot-subject-hub -->
+<section class="top3-sec">
+  <div class="top3-sec-head"><span class="top3-sec-no">02</span><h2>よくある質問</h2><span class="en">FAQ</span></div>
+  <dl class='subj-faq'><dt>Q. 科目別ハブとは何ですか？</dt><dd>教科ごとに、単語カード・ドリル・解説などのコンテンツを集めた入口ページです。理科と社会は、物理・日本史などの科目別サブハブもあります。</dd><dt>Q. どこから勉強を始めればいいですか？</dt><dd>受験する教科のハブを開き、大きく置いた単語カードから始めるのがおすすめです。</dd></dl>
+</section>
+<!-- pug-adsense-slot -->
+<div class="pug-ad-slot" style="margin:36px auto 8px;max-width:100%;text-align:center;clear:both">
+<div style="font-size:11px;letter-spacing:.12em;opacity:.55;margin-bottom:6px">広告</div>
+<ins class="adsbygoogle" style="display:block;min-height:90px" data-ad-client="ca-pub-7738139416541721" data-ad-slot="1102436788" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<!-- /pug-adsense-slot -->
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p>ぱぐおと受験｜大学入学への総合教材</p>
+    <p>© 2026 ぱぐお（ぱぐのしっぽ）</p>
+  <nav class="footer-nav" aria-label="フッターメニュー"><a href="/about/">ぱぐおと受験について</a><a href="/privacy/">プライバシーポリシー</a><a href="/contact/">お問い合わせ</a></nav></div>
+<nav class="footer-nav" aria-label="姉妹サイト">姉妹サイト：<a href="https://pug-o.jp/">ぱぐのしっぽ</a>／<a href="https://baseball.pug-o.jp/">ぱぐスタ</a>／<a href="https://tools.pug-o.jp/">ぱぐおとお勉強</a>／<a href="https://invest.pug-o.jp/">投資のしっぽ</a>／<a href="https://beauty.pug-o.jp/">ぱぐ美</a>／<a href="https://biz.pug-o.jp/">ビジぱぐ</a>／<a href="https://travel.pug-o.jp/">二ぱぐ三日</a>／<a href="https://fukugyo.pug-o.jp/">ぱぐおと副業</a>／<a href="https://basket.pug-o.jp/">ぱぐバス</a>／<a href="https://toreka.pug-o.jp/">ぱぐカ</a>／<a href="https://ai.pug-o.jp/">AIぱぐお</a>／<a href="https://toeic.pug-o.jp/">ぱぐおTOEIC</a>／<a href="https://wedding.pug-o.jp/">Paguo's wedding</a></nav></footer>
+<script src="/recirc.js" defer></script>
+</body>
+</html>
