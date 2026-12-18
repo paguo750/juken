@@ -172,35 +172,63 @@ select{font-size:1rem;padding:8px;border-radius:10px;border:1px solid #cfdde8;ba
     <p>© 2026 ぱぐお（ぱぐのしっぽ）</p>
   <nav class="footer-nav" aria-label="フッターメニュー"><a href="/about/">ぱぐおと受験について</a><a href="/privacy/">プライバシーポリシー</a><a href="/contact/">お問い合わせ</a></nav></div>
 <nav class="footer-nav" aria-label="姉妹サイト">姉妹サイト：<a href="https://pug-o.jp/">ぱぐのしっぽ</a>／<a href="https://baseball.pug-o.jp/">ぱぐスタ</a>／<a href="https://tools.pug-o.jp/">ぱぐおとお勉強</a>／<a href="https://invest.pug-o.jp/">投資のしっぽ</a>／<a href="https://beauty.pug-o.jp/">ぱぐ美</a>／<a href="https://biz.pug-o.jp/">ビジぱぐ</a>／<a href="https://travel.pug-o.jp/">二ぱぐ三日</a>／<a href="https://fukugyo.pug-o.jp/">ぱぐおと副業</a>／<a href="https://basket.pug-o.jp/">ぱぐバス</a>／<a href="https://toreka.pug-o.jp/">ぱぐカ</a>／<a href="https://ai.pug-o.jp/">AIぱぐお</a>／<a href="https://toeic.pug-o.jp/">ぱぐおTOEIC</a>／<a href="https://wedding.pug-o.jp/">Paguo's wedding</a></nav></footer>
-<script src="../../shared.js"></script>
+<script src="../../shared.js?v=20261218b"></script>
 <script src="../wordbook-data.js?v=20261212f"></script>
-<script src="../books.js?v=20261212a"></script>
+<script src="../books.js?v=20261218b"></script>
 <script>
 "use strict";
 /* 単語帳に追加するハブ（2026-12-12）
    1) 受験科目を選ぶ → 2) 入れる単語帳を選ぶ → 3) 追加方法を選ぶ。
    保存は paguo-juken-wordbook-v1（books.js の移行を通す）。 */
 var KEY = "paguo-juken-wordbook-v1";
-var SH = window.JukenShared, BK = window.JukenBooks, DATA = window.JUKEN_WORDBOOK_DATA;
 function $(id){ return document.getElementById(id); }
+/* 防御（2026-12-18夜）：外部JSの読み込み失敗や保存データの形崩れで
+   初期化が例外死し、無表示・無反応になる経路を塞ぐ（本体と同水準）。
+   保存キー・形式は変えない（読めない部分だけ既定値に戻す）。 */
+var SH = window.JukenShared || { setMarks:function(){}, track:function(){}, trackOnceSession:function(){} };
+var BK = window.JukenBooks, DATA = window.JUKEN_WORDBOOK_DATA;
+if (!BK || !DATA || !Array.isArray(DATA.sets) || !DATA.sets.length) {
+  var failHtml = '<p style="padding:24px;text-align:center">カードの読み込みに失敗しました。<br>'
+    + '通信の良い場所で、下のボタンを押して再読み込みしてください。<br>'
+    + '保存データは消えていません。</p>'
+    + '<p style="text-align:center"><button type="button" class="btn" onclick="location.reload()">再読み込みする</button></p>';
+  ["subject-list","book-list","manual-tree","season-bands","ability-preview"].forEach(function(id){
+    var el = $(id); if (el) el.innerHTML = failHtml;
+  });
+  var ss = $("subject-summary");
+  if (ss) ss.textContent = "カードデータを読み込めませんでした。再読み込みしてください。";
+  throw new Error("wordbook add data not loaded");
+}
 function esc(t){ return String(t==null?"":t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
-var WB = { v:1, marks:[], known:[], rewarded:[], bookmark:{pos:0}, order:[], status:{}, srs:{}, subjectStats:{} };
-try { var raw = localStorage.getItem(KEY); if (raw) WB = Object.assign(WB, JSON.parse(raw)); } catch(e) {}
-BK.migrate(WB);
-if (!WB.status || typeof WB.status !== "object") WB.status = {};
-if (!WB.srs || typeof WB.srs !== "object") WB.srs = {};
-if (!WB.subjectStats || typeof WB.subjectStats !== "object") WB.subjectStats = {};
-if (!Array.isArray(WB.known)) WB.known = [];
+function freshWB(){ return { v:1, marks:[], known:[], rewarded:[], bookmark:{pos:0}, order:[], status:{}, srs:{}, subjectStats:{} }; }
+function sanitizeWB(wb){
+  if (!wb || typeof wb !== "object" || Array.isArray(wb)) return freshWB();
+  var out = Object.assign(freshWB(), wb);
+  ["marks","known","rewarded","order"].forEach(function(k){
+    out[k] = Array.isArray(out[k]) ? out[k].filter(function(r){ return typeof r === "string"; }) : [];
+  });
+  ["status","srs","subjectStats"].forEach(function(k){
+    if (!out[k] || typeof out[k] !== "object" || Array.isArray(out[k])) out[k] = {};
+  });
+  if (!out.bookmark || typeof out.bookmark !== "object" || Array.isArray(out.bookmark)) out.bookmark = { pos:0 };
+  if (typeof out.bookmark.ref !== "string") delete out.bookmark.ref;
+  return out;
+}
+var WB = freshWB();
+try { var raw = localStorage.getItem(KEY); if (raw) WB = sanitizeWB(JSON.parse(raw)); } catch(e) { WB = freshWB(); }
+try { BK.migrate(WB); } catch(e) { WB = sanitizeWB(WB); WB.books = [{ id:"main", name:"メイン", marks:WB.marks.slice() }]; WB.activeBookId = "main"; if (!Array.isArray(WB.examSubjects)) WB.examSubjects = []; }
+WB = sanitizeWB(WB);
 function saveWB(){
-  BK.syncFromMarks(WB);
+  try { BK.syncFromMarks(WB); } catch(e) {}
   try { localStorage.setItem(KEY, JSON.stringify(WB)); } catch(e) {}
-  if (SH && SH.setMarks) SH.setMarks(BK.totalUnique(WB));
+  try { if (SH && SH.setMarks) SH.setMarks(BK.totalUnique(WB)); } catch(e) {}
 }
 saveWB();
 
 var setById = {};
 DATA.sets.forEach(function(s){ setById[s.id] = s; });
 function resolve(ref){
+  if (typeof ref !== "string") return null;
   var i = ref.lastIndexOf(":"); if (i < 0) return null;
   var set = setById[ref.slice(0,i)], n = parseInt(ref.slice(i+1),10);
   if (!set) return null;
@@ -214,7 +242,7 @@ function cardStatus(ref){
 function todayStr(){ var d=new Date(); return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate(); }
 function parseDay(str){ var p=String(str||"").split("-"); return p.length===3 ? new Date(+p[0],+p[1]-1,+p[2]) : null; }
 function isDue(ref){
-  var e = WB.srs[ref]; if (!e || !e.due) return false;
+  var e = WB.srs[ref]; if (!e || typeof e !== "object" || !e.due) return false;
   var due = parseDay(e.due), t = parseDay(todayStr());
   return !!(due && t && due <= t);
 }
@@ -595,7 +623,7 @@ function abilityPicks(){
       if (name.indexOf(subj.name.split("・")[0]) >= 0) stats = WB.subjectStats[name];
     });
     var bonus = 0;
-    if (stats && stats.judged >= 10) bonus = Math.round((1 - stats.correct / stats.judged) * 20);
+    if (stats && typeof stats.judged === "number" && stats.judged >= 10 && typeof stats.correct === "number") bonus = Math.round((1 - stats.correct / stats.judged) * 20);
     subjectRefs(subj).forEach(function(ref){
       var st = cardStatus(ref);
       if (st === "mastered" || inTarget(ref)) return;
