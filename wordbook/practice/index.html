@@ -264,9 +264,9 @@ gtag('config', 'G-669BYPTSKL');
 <nav class="footer-nav" aria-label="フッターメニュー"><a href="/about/">ぱぐおと受験について</a><a href="/privacy/">プライバシーポリシー</a><a href="/contact/">お問い合わせ</a></nav></div>
 <nav class="footer-nav" aria-label="姉妹サイト">姉妹サイト：<a href="https://pug-o.jp/">ぱぐのしっぽ</a>／<a href="https://baseball.pug-o.jp/">ぱぐスタ</a>／<a href="https://tools.pug-o.jp/">ぱぐおとお勉強</a>／<a href="https://invest.pug-o.jp/">投資のしっぽ</a>／<a href="https://beauty.pug-o.jp/">ぱぐ美</a>／<a href="https://biz.pug-o.jp/">ビジぱぐ</a>／<a href="https://travel.pug-o.jp/">二ぱぐ三日</a>／<a href="https://fukugyo.pug-o.jp/">ぱぐおと副業</a>／<a href="https://basket.pug-o.jp/">ぱぐバス</a>／<a href="https://toreka.pug-o.jp/">ぱぐカ</a>／<a href="https://ai.pug-o.jp/">AIぱぐお</a>／<a href="https://toeic.pug-o.jp/">ぱぐおTOEIC</a>／<a href="https://wedding.pug-o.jp/">Paguo's wedding</a></nav></footer>
 
-<script src="../../shared.js"></script>
+<script src="../../shared.js?v=20261218b"></script>
 <script src="../wordbook-data.js?v=20261212f"></script>
-<script src="../books.js"></script>
+<script src="../books.js?v=20261218b"></script>
 <script>
 "use strict";
 /* 実戦演習（四択・穴埋め・制限時間）＋模擬問題・総合演習
@@ -701,6 +701,12 @@ if (typeof window!== "undefined") window.JukenPracticeLogic = PracticeLogic;
 
 (function(){
 var DATA = window.JUKEN_WORDBOOK_DATA || { sets: []};
+if (!DATA.sets || !DATA.sets.length) {
+  /* 防御（2026-12-18夜）：データ読み込み失敗を無表示・無反応にしない */
+  var sm = document.getElementById("setup-msg");
+  if (sm) sm.innerHTML = 'カードの読み込みに失敗しました。通信の良い場所で再読み込みしてください。保存データは消えていません。 <button type="button" onclick="location.reload()">再読み込みする</button>';
+  ["start-btn","mock-start-btn"].forEach(function(id){ var b=document.getElementById(id); if (b) b.disabled = true; });
+}
 var WB_KEY = "paguo-juken-wordbook-v1"; /* 読み取りのみ */
 var PR_KEY = "paguo-juken-practice-v1"; /* 実戦演習の結果保存（直近20回） */
 var MOCK_KEY = "paguo-juken-mock-v1"; /* 模擬問題・総合演習の結果保存（直近20回） */
