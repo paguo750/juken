@@ -269,11 +269,23 @@ textarea{width:100%;box-sizing:border-box;border:1px solid #cfdde8;border-radius
   <nav class="footer-nav" aria-label="フッターメニュー"><a href="/about/">ぱぐおと受験について</a><a href="/privacy/">プライバシーポリシー</a><a href="/contact/">お問い合わせ</a></nav></div>
 <nav class="footer-nav" aria-label="姉妹サイト">姉妹サイト：<a href="https://pug-o.jp/">ぱぐのしっぽ</a>／<a href="https://baseball.pug-o.jp/">ぱぐスタ</a>／<a href="https://tools.pug-o.jp/">ぱぐおとお勉強</a>／<a href="https://invest.pug-o.jp/">投資のしっぽ</a>／<a href="https://beauty.pug-o.jp/">ぱぐ美</a>／<a href="https://biz.pug-o.jp/">ビジぱぐ</a>／<a href="https://travel.pug-o.jp/">二ぱぐ三日</a>／<a href="https://fukugyo.pug-o.jp/">ぱぐおと副業</a>／<a href="https://basket.pug-o.jp/">ぱぐバス</a>／<a href="https://toreka.pug-o.jp/">ぱぐカ</a>／<a href="https://ai.pug-o.jp/">AIぱぐお</a>／<a href="https://toeic.pug-o.jp/">ぱぐおTOEIC</a>／<a href="https://wedding.pug-o.jp/">Paguo's wedding</a></nav></footer>
 
-<script src="../shared.js"></script>
-<script src="students.js"></script>
+<script src="../shared.js?v=20261218b"></script>
+<script src="students.js?v=20261218b"></script>
 <script>
 "use strict";
-var SH = window.JukenShared;
+/* 防御（2026-12-18夜）：shared.js / students.js の読み込み失敗で
+   初期化が例外死し、無表示・無反応になる経路を塞ぐ。保存形式は変えない。 */
+var SH = window.JukenShared || {
+  coins: 0, stats: {}, existed: true,
+  addCoins: function(n){ this.coins += n; }, spend: function(n){ this.coins -= n; },
+  seedFromLegacy: function(){}, claimLoginTickets: function(){ return 0; },
+  loginInfo: function(){ return { streak:0, pending:0, cycleDay:0, daysToNext:5 }; },
+  today: function(){ return { earnStudy:0, capStudy:50, earnKaisetsu:0, capKaisetsu:10 }; },
+  partnerSummary: function(){ return { exp:{level:1,title:"",exp:0,next:0,pct:0}, week:{cards:0,goal:140,pct:0,achieved:false},
+    badges:[], streak:0, studyDays:0, totalCards:0, cardsTotal:0, learnedTotal:0, completeTotal:0,
+    todayCards:0, goalCards:20 }; }, checkRewards: function(){ return []; },
+  popRewards: function(){ return []; }, snapshot: function(){ return null; }, restore: function(){}
+};
 // ===== 定数（バランス検証: hidden_files/juken/balance_sim.py） =====
 const SAVE_KEY = "jukenSlotGameV1";
 const C = 0.03;               // 模試1回の学力成長係数: mu += C * 伸び倍率 * (1-mu)^2 * (0.45+0.55*mu)
@@ -342,7 +354,13 @@ const SUBJECTS = {
 const SUBJ_KEYS = ["国語","社会","数学","理科","英語","情報"];
 
 // 学生ロスター30人（レア度1〜5 各6人）とイラストは students.js が正本
-const STUDENTS = window.JukenStudents.list;
+const STUDENTS = (window.JukenStudents && Array.isArray(window.JukenStudents.list)) ? window.JukenStudents.list : [];
+if (!STUDENTS.length) {
+  var ge = document.getElementById("missions");
+  if (ge) ge.innerHTML = '<p style="padding:24px;text-align:center">読み込みに失敗しました。<br>通信の良い場所で再読み込みしてください。保存データは消えていません。</p>'
+    + '<p style="text-align:center"><button type="button" onclick="location.reload()">再読み込みする</button></p>';
+  throw new Error("students data not loaded");
+}
 const RARITY_P = [[5,0.01],[4,0.09],[3,0.15],[2,0.30],[1,0.45]]; // Ikeda確定 2026-12-07: レア度1=45%／2=30%／3=15%／4=9%／5=1%
 const RARE_RARITY_P = [[5,0.05],[4,0.10],[3,0.85]]; // レアガチャ（Ikeda確定 2026-12-07）: レア度3以上のみ。3=85%／4=10%／5=5%
 
@@ -830,7 +848,7 @@ function renderStudyPanel(){
   if (!SH.partnerSummary) return;
   var granted = SH.checkRewards ? SH.checkRewards() : [];
   if (granted.length && SH.popRewards) SH.popRewards();
-  var s = SH.partnerSummary();
+  var s = SH.partnerSummary(); if (!s || !s.exp || !s.week) return;
   var wb = {};
   try { wb = JSON.parse(localStorage.getItem("paguo-juken-wordbook-v1") || "{}") || {}; } catch(e) {}
   var now = new Date(), today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
