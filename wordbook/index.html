@@ -353,7 +353,7 @@ body.fs-lock{overflow:hidden;position:fixed;width:100%}
   <div class="cardbox">
     <button class="starbtn" id="star-btn" aria-pressed="false">☆ 単語帳に入れる</button>
     <button class="arrowbtn prev" id="prev-btn" aria-label="前のカードへ">‹</button>
-    <div class="flashcard" id="flashcard" role="button" tabindex="0" aria-label="カード。タップで表裏が切り替わります"></div>
+    <div class="flashcard" id="flashcard" role="button" tabindex="0" aria-label="カード。タップで表裏が切り替わります"><p style="padding:24px;text-align:center">カードを読み込んでいます…<br>表示されないときは、少し待ってから再読み込みしてください。</p></div>
     <button class="arrowbtn next" id="next-btn" aria-label="次のカードへ">›</button>
   </div>
   <div class="cmdarea">
@@ -539,7 +539,7 @@ body.fs-lock{overflow:hidden;position:fixed;width:100%}
   <nav class="footer-nav" aria-label="フッターメニュー"><a href="/about/">ぱぐおと受験について</a><a href="/privacy/">プライバシーポリシー</a><a href="/contact/">お問い合わせ</a></nav></div>
 <nav class="footer-nav" aria-label="姉妹サイト">姉妹サイト：<a href="https://pug-o.jp/">ぱぐのしっぽ</a>／<a href="https://baseball.pug-o.jp/">ぱぐスタ</a>／<a href="https://tools.pug-o.jp/">ぱぐおとお勉強</a>／<a href="https://invest.pug-o.jp/">投資のしっぽ</a>／<a href="https://beauty.pug-o.jp/">ぱぐ美</a>／<a href="https://biz.pug-o.jp/">ビジぱぐ</a>／<a href="https://travel.pug-o.jp/">二ぱぐ三日</a>／<a href="https://fukugyo.pug-o.jp/">ぱぐおと副業</a>／<a href="https://basket.pug-o.jp/">ぱぐバス</a>／<a href="https://toreka.pug-o.jp/">ぱぐカ</a>／<a href="https://ai.pug-o.jp/">AIぱぐお</a>／<a href="https://toeic.pug-o.jp/">ぱぐおTOEIC</a>／<a href="https://wedding.pug-o.jp/">Paguo's wedding</a></nav></footer>
 
-<script src="../shared.js"></script>
+<script src="../shared.js?v=20261218b"></script>
 <script src="wordbook-data.js?v=20261212f"></script>
 <script src="books.js?v=20261212b"></script>
 <script src="fields.js?v=20261212a"></script>
@@ -725,22 +725,93 @@ body.fs-lock{overflow:hidden;position:fixed;width:100%}
    セーブ paguo-juken-wordbook-v1（参照のみ）／カードメモ juken_card_memos（追加のみ）／あいことば JWB2-（旧JWB1-も読める）
    コイン・学習統計は ../shared.js（paguo-juken-shared-v1）で相棒育成と共有 */
 var KEY = "paguo-juken-wordbook-v1";
-var SH = window.JukenShared;
-var DATA = window.JUKEN_WORDBOOK_DATA;
 function $(id){ return document.getElementById(id); }
+/* 防御（2026-12-18夜 再修理）：外部JS（shared/books/データ）の読み込み失敗や
+   保存データの形の崩れで初期化が例外死し、全ボタン無反応・カード無表示に
+   なる経路を塞ぐ。保存キー・形式は変えない（読めない部分だけ既定値に戻す）。 */
+var SH = window.JukenShared || {
+  coins: 0, stats: { streak:0, lastStudyDay:null, learned:0, kaisetsu:0, goalCards:20, goalWeekly:140 },
+  today: function(){ return { flipsToday:0 }; },
+  earn: function(){ return 0; }, addStudySeconds: function(){},
+  setGoal: function(){}, setWeeklyGoal: function(){}, setMarks: function(){},
+  popRewards: function(){ return []; }, track: function(){},
+  trackAnswer: function(){}, trackOnceSession: function(){},
+  snapshot: function(){ return null; }, restore: function(){}
+};
+var BK = window.JukenBooks || {
+  migrate: function(wb){
+    if (!Array.isArray(wb.marks)) wb.marks = [];
+    if (!Array.isArray(wb.books) || !wb.books.length)
+      wb.books = [{ id:"main", name:"メイン", marks:wb.marks.slice() }];
+    wb.activeBookId = wb.books[0].id; wb.marks = wb.books[0].marks.slice();
+    if (!Array.isArray(wb.examSubjects)) wb.examSubjects = [];
+    return wb;
+  },
+  syncFromMarks: function(wb){
+    if (!Array.isArray(wb.books) || !wb.books.length) return this.migrate(wb);
+    var a = this.activeBook(wb); a.marks = wb.marks.slice(); return wb;
+  },
+  activeBook: function(wb){
+    var f = null;
+    (wb.books || []).forEach(function(b){ if (b.id === wb.activeBookId) f = b; });
+    return f || (wb.books || [])[0] || { id:"main", name:"メイン", marks:[] };
+  },
+  setActive: function(wb, id){
+    var f = null;
+    (wb.books || []).forEach(function(b){ if (b.id === id) f = b; });
+    if (f) { wb.activeBookId = f.id; wb.marks = f.marks.slice(); }
+    return f;
+  },
+  totalUnique: function(wb){
+    var seen = {}, n = 0;
+    (wb.books || []).forEach(function(b){ (b.marks || []).forEach(function(r){
+      if (!seen[r]) { seen[r] = 1; n++; } }); });
+    return n;
+  }
+};
+var DATA = window.JUKEN_WORDBOOK_DATA;
+if (!DATA || !Array.isArray(DATA.sets) || !DATA.sets.length) {
+  /* カードデータが読めなかった場合：無表示・無反応にせず、再読み込み導線を出す */
+  var fc = $("flashcard");
+  if (fc) fc.innerHTML = '<p style="padding:24px;text-align:center">カードの読み込みに失敗しました。<br>通信の良い場所で、下のボタンを押して再読み込みしてください。</p>';
+  var cm = $("count"); if (cm) cm.textContent = "読み込み失敗";
+  var sm = $("wb-status-msg");
+  if (sm) sm.textContent = "カードデータを読み込めませんでした。再読み込みしてください。保存データは消えていません。";
+  ["star-btn","flip-btn","prev-btn","next-btn","mada-btn","oboeta-btn","fs-cta"].forEach(function(id){
+    var b = $(id);
+    if (b) b.addEventListener("click", function(){ location.reload(); });
+  });
+  throw new Error("wordbook data not loaded");
+}
 function freshWB(){ return { v:1, marks:[], known:[], rewarded:[], bookmark:{pos:0}, order:[], status:{}, srs:{}, subjectStats:{} }; }
+function sanitizeWB(wb){
+  if (!wb || typeof wb !== "object" || Array.isArray(wb)) return freshWB();
+  var out = Object.assign(freshWB(), wb);
+  ["marks","known","rewarded","order"].forEach(function(k){
+    out[k] = Array.isArray(out[k]) ? out[k].filter(function(r){ return typeof r === "string"; }) : [];
+  });
+  ["status","srs","subjectStats"].forEach(function(k){
+    if (!out[k] || typeof out[k] !== "object" || Array.isArray(out[k])) out[k] = {};
+  });
+  if (!out.bookmark || typeof out.bookmark !== "object" || Array.isArray(out.bookmark)) out.bookmark = { pos:0 };
+  if (typeof out.bookmark.ref !== "string") delete out.bookmark.ref;
+  if (typeof out.bookmark.set !== "string") delete out.bookmark.set;
+  if (out.bookmark.mode !== "book") out.bookmark.mode = "all";
+  return out;
+}
 var WB = freshWB();
 try {
   var raw = localStorage.getItem(KEY);
-  if (raw) WB = Object.assign(freshWB(), JSON.parse(raw));
-} catch(e) {}
-var BK = window.JukenBooks;
-BK.migrate(WB); /* 旧形式（marksのみ）は「メイン」単語帳へ移行。marksは使用中の単語帳の鏡 */
+  if (raw) WB = sanitizeWB(JSON.parse(raw));
+} catch(e) { WB = freshWB(); }
+try { BK.migrate(WB); } catch(e) { WB = sanitizeWB(WB); WB.books = [{ id:"main", name:"メイン", marks:WB.marks.slice() }]; WB.activeBookId = "main"; }
+WB = sanitizeWB(WB); /* migrate後も形を保証する（marksは使用中の単語帳の鏡） */
 function saveWB(){ BK.syncFromMarks(WB); try { localStorage.setItem(KEY, JSON.stringify(WB)); } catch(e) {} SH.setMarks(BK.totalUnique(WB)); }
 
 var setById = {};
 DATA.sets.forEach(function(s){ setById[s.id] = s; });
 function resolve(ref){
+  if (typeof ref !== "string") return null;
   var i = ref.lastIndexOf(":");
   if (i < 0) return null;
   var set = setById[ref.slice(0,i)], n = parseInt(ref.slice(i+1),10);
