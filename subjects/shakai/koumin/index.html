@@ -34,6 +34,11 @@
 .subj-fold ul{margin:10px 0 4px;padding-left:20px;line-height:1.9}
 .subj-faq dt{font-weight:900;color:#17313f;margin-top:18px}
 .subj-faq dd{margin:6px 0 0;color:#41586a;line-height:1.8}
+.subj-add{margin:16px 0 0}
+.subj-add-btn{display:inline-block;background:#ffffff;color:#155e86;border:2px solid #155e86;border-radius:999px;padding:13px 26px;font-weight:900;font-size:15px;cursor:pointer}
+.subj-add-btn:hover{background:#e3f1f8}
+.subj-add-msg{margin:10px 0 0;font-size:14px;color:#155e86;line-height:1.7}
+.subj-add-msg a{font-weight:900;color:#155e86}
 @media (max-width:560px){.subj-cards{grid-template-columns:1fr}.subj-bigcard{padding:24px 20px 22px}}
 @media (prefers-color-scheme:dark){
 .subj-hero h1{color:#eaf4fa}.subj-hero h1 .hl{color:#5db6e6}.subj-eyebrow{color:#5db6e6}
@@ -43,6 +48,9 @@
 .subj-card p{color:#a8c2d2}.subj-card .go{color:#8fd0f2}.subj-card .no{color:#5db6e6}
 .subj-fold{background:#1a242e;border-color:#33506a;color:#e8f1f7}.subj-fold summary{color:#8fd0f5}
 .subj-faq dt{color:#eaf4fa}.subj-faq dd{color:#a8c2d2}
+.subj-add-btn{background:transparent;color:#8fd0f2;border-color:#3d7ea6}
+.subj-add-btn:hover{background:#152b3a}
+.subj-add-msg{color:#bfe3f5}.subj-add-msg a{color:#8fd0f2}
 }
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://juken.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "科目別ハブ", "item": "https://juken.pug-o.jp/subjects/"}, {"@type": "ListItem", "position": 3, "name": "社会", "item": "https://juken.pug-o.jp/subjects/shakai/"}, {"@type": "ListItem", "position": 4, "name": "公民", "item": "https://juken.pug-o.jp/subjects/shakai/koumin/"}]}</script>
@@ -96,15 +104,14 @@
 
 <section class="top3-sec">
   <div class="top3-sec-head"><span class="top3-sec-no">01</span><h2>公民の単語カード</h2><span class="en">Word Cards</span></div>
-  <p class="top3-sec-lead">公民の勉強の中心は単語カードです。大きく置いたので、迷ったらここから。</p><a class="subj-bigcard" href="/wordbook/?set=kyotsu-seikei">
+  <p class="top3-sec-lead">公民の勉強の中心は単語カードです。大きく置いたので、迷ったらここから。科目のカードをまとめて自分の単語帳に加えることもできます。</p><a class="subj-bigcard" href="/wordbook/?set=kyotsu-seikei">
   <span class="bc-label">まずはここから｜単語カード</span>
   <span class="bc-title">公民の単語カードはこちら</span>
   <span class="bc-desc">公共・政治経済を一問一答で。必要なカードに★を付けて、自分の単語帳に集められます。無料・登録不要。</span>
   <span class="bc-go">単語カードを始める →</span>
 </a>
-<nav class="subj-setlist" aria-label="公民の単語カードセット"><a href="/wordbook/?set=kyotsu-seikei">公共・政治経済</a><a href="/wordbook/?set=kyotsu-rinri">公共・倫理</a><a href="/wordbook/?set=kyotsu-chireki-koumin">地理総合・歴史総合・公共</a></nav>
-</section>
-<!-- pug-adsense-slot-subject-hub -->
+<nav class="subj-setlist" aria-label="公民の単語カードセット"><a href="/wordbook/?set=kyotsu-seikei">公共・政治経済</a><a href="/wordbook/?set=kyotsu-rinri">公共・倫理</a><a href="/wordbook/?set=kyotsu-chireki-koumin">地理総合・歴史総合・公共</a></nav><div class="subj-add"><button type="button" class="subj-add-btn" data-add-spec="{&quot;label&quot;: &quot;この科目のカードを単語帳に加える&quot;, &quot;confirmLabel&quot;: &quot;公民&quot;, &quot;wordbookUrl&quot;: &quot;/wordbook/?set=kyotsu-seikei&quot;, &quot;sets&quot;: [{&quot;id&quot;: &quot;kyotsu-seikei&quot;, &quot;total&quot;: 1541}, {&quot;id&quot;: &quot;kyotsu-rinri&quot;, &quot;total&quot;: 1356}]}">この科目のカードを単語帳に加える</button><p class="subj-add-msg" role="status"></p></div>
+</section><!-- pug-adsense-slot-subject-hub -->
 <div class="pug-ad-slot" style="margin:18px auto 4px;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
 <div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
 <style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
@@ -113,22 +120,20 @@
 <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </div>
-<!-- /pug-adsense-slot-subject-hub -->
-
-<section class="top3-sec">
-  <div class="top3-sec-head"><span class="top3-sec-no">02</span><h2>公民のコンテンツ</h2><span class="en">Contents</span></div>
+<!-- /pug-adsense-slot-subject-hub --><section class="top3-sec">
+  <div class="top3-sec-head"><span class="top3-sec-no">02</span><h2>公民の単元別ハブ</h2><span class="en">Units</span></div>
+  <p class="top3-sec-lead">公民を単元ごとに切り分けました。苦手な単元だけを絞って回せます。各単元ハブから、その単元のカードだけを単語帳に加えることもできます。</p><ul class="subj-list"><li><a href="/subjects/shakai/koumin/seiji-kenpo/">政治・憲法（単元ハブ）</a></li><li><a href="/subjects/shakai/koumin/keizai-zaisei/">経済・財政・金融（単元ハブ）</a></li><li><a href="/subjects/shakai/koumin/toyo-shiso/">東洋思想・日本の思想（単元ハブ）</a></li></ul><details class="subj-fold"><summary>もっと見る（残り2件）</summary><ul><li><a href="/subjects/shakai/koumin/seiyo-shiso/">西洋思想（単元ハブ）</a></li><li><a href="/subjects/shakai/koumin/gendai-rinri/">現代の倫理的課題（単元ハブ）</a></li></ul></details>
+</section><section class="top3-sec">
+  <div class="top3-sec-head"><span class="top3-sec-no">03</span><h2>公民のコンテンツ</h2><span class="en">Contents</span></div>
   <p class="top3-sec-lead">ドリルや読み物など、公民に紐づくコンテンツをここに集めました。</p><h3>実践ドリル（一問一答）</h3><ul class="subj-list"><li><a href="/drill/seikei.html">公共・政治経済 実践ドリル</a></li><li><a href="/drill/rinri.html">公共・倫理 実践ドリル</a></li><li><a href="/drill/chireki-koumin.html">地理総合・歴史総合・公共 実践ドリル</a></li></ul>
-</section>
-<section class="top3-sec">
-  <div class="top3-sec-head"><span class="top3-sec-no">03</span><h2>公民の解説ページ</h2><span class="en">Explanations</span></div>
+</section><section class="top3-sec">
+  <div class="top3-sec-head"><span class="top3-sec-no">04</span><h2>公民の解説ページ</h2><span class="en">Explanations</span></div>
   <p class="top3-sec-lead">単語カードの用語を深掘りする解説ページです（全104ページ）。</p><ul class="subj-list"><li><a href="/wordbook/chireki-koumin-kaisetsu-add20261212-01.html">共通テスト 地理・歴史・公共 解説（追加1〜25）：地理総合・地図の種類と用途の判別</a></li><li><a href="/wordbook/chireki-koumin-kaisetsu-add20261212-02.html">共通テスト 地理・歴史・公共 解説（追加26〜41）：歴史総合・女性の権利拡大の歩み・歴史総合・史料の読み取り手順</a></li><li><a href="/wordbook/chirekia-kaisetsu-01.html">共通テスト対策 地理総合・歴史総合・公共 解説（底上げ追加・第1頁）：地理総合：地図の種類と使い分け</a></li></ul><details class="subj-fold"><summary>もっと見る（残り101件）</summary><ul><li><a href="/wordbook/chirekia-kaisetsu-02.html">共通テスト対策 地理総合・歴史総合・公共 解説（底上げ追加・第2頁）：歴史総合：第一次世界大戦と大衆化</a></li><li><a href="/wordbook/chirekia-kaisetsu-03.html">共通テスト対策 地理総合・歴史総合・公共 解説（底上げ追加・第3頁）：公共：国際社会と平和</a></li><li><a href="/wordbook/chirekia-kaisetsu-04.html">共通テスト対策 地理総合・歴史総合・公共 解説（底上げ追加・第4頁）：歴史総合：第二次世界大戦と戦後処理</a></li><li><a href="/wordbook/chirekia-kaisetsu-05.html">共通テスト対策 地理総合・歴史総合・公共 解説（底上げ追加・第5頁）：地理総合：世界の気候と農業</a></li><li><a href="/wordbook/chirekia-kaisetsu-06.html">共通テスト対策 地理総合・歴史総合・公共 解説（底上げ追加・第6頁）：公共：消費者市民社会・公共：地域防災と共助</a></li><li><a href="/wordbook/rinri-kaisetsu-01.html">共通テスト対策 公共・倫理 解説（1〜30）：公共の扉における「公共」とは・倫理とは何か</a></li><li><a href="/wordbook/rinri-kaisetsu-02.html">共通テスト対策 公共・倫理 解説（31〜60）：知徳合一・プラトンのイデア論</a></li><li><a href="/wordbook/rinri-kaisetsu-03.html">共通テスト対策 公共・倫理 解説（61〜90）：ロックの自然権思想・ホッブズの社会契約説</a></li><li><a href="/wordbook/rinri-kaisetsu-04.html">共通テスト対策 公共・倫理 解説（91〜120）：レヴィナスの他者論・アーレントの公共性論</a></li><li><a href="/wordbook/rinri-kaisetsu-05.html">共通テスト対策 公共・倫理 解説（121〜150）：ジャイナ教と不殺生（アヒンサー）・朱子学の理気説</a></li><li><a href="/wordbook/rinri-kaisetsu-06.html">共通テスト対策 公共・倫理 解説（151〜180）：安楽死と尊厳死・脳死と臓器移植</a></li><li><a href="/wordbook/rinri-kaisetsu-07.html">共通テスト対策 公共・倫理 解説（181〜190）：研究倫理と捏造防止・ビジネス倫理と企業の責任</a></li><li><a href="/wordbook/rinri-kaisetsu-add20261212-01.html">共通テスト 公共・倫理 解説（追加1〜25）：思想家比較・ソクラテスとプロタゴラス</a></li><li><a href="/wordbook/rinri-kaisetsu-add20261212-02.html">共通テスト 公共・倫理 解説（追加26〜40）：論理・必要条件と十分条件・原典資料のキーワード判別手順</a></li><li><a href="/wordbook/rinria-kaisetsu-01.html">共通テスト対策 公共・倫理 解説（底上げ追加・第1頁）：認知心理学：記憶の三段階モデル</a></li><li><a href="/wordbook/rinria-kaisetsu-02.html">共通テスト対策 公共・倫理 解説（底上げ追加・第2頁）：原典判別：親鸞の他力本願・原典判別：道元の只管打坐</a></li><li><a href="/wordbook/rinria-kaisetsu-03.html">共通テスト対策 公共・倫理 解説（底上げ追加・第3頁）：倫理学：正義と平等・倫理学：幸福の考え方</a></li><li><a href="/wordbook/rinria-kaisetsu-04.html">共通テスト対策 公共・倫理 解説（底上げ追加・第4頁）：判別手順：倫理的ジレンマの分析</a></li><li><a href="/wordbook/rinrix-kaisetsu-01.html">共通テスト対策 公共・倫理（追加） 解説（1〜30）：タレスの水（万物の根源）・タレスの水（万物の根源）の見分け方</a></li><li><a href="/wordbook/rinrix-kaisetsu-02.html">共通テスト対策 公共・倫理（追加） 解説（31〜60）：プラトンの想起説・プラトンの想起説の見分け方</a></li><li><a href="/wordbook/rinrix-kaisetsu-03.html">共通テスト対策 公共・倫理（追加） 解説（61〜90）：セネカの生の短さについて</a></li><li><a href="/wordbook/rinrix-kaisetsu-04.html">共通テスト対策 公共・倫理（追加） 解説（91〜120）：イスラームの五柱・イスラームの五柱の見分け方</a></li><li><a href="/wordbook/rinrix-kaisetsu-05.html">共通テスト対策 公共・倫理（追加） 解説（121〜150）：栄西の禅と戒律・栄西の禅と戒律の見分け方</a></li><li><a href="/wordbook/rinrix-kaisetsu-06.html">共通テスト対策 公共・倫理（追加） 解説（151〜180）：十七条憲法の和を以て貴しとなす</a></li><li><a href="/wordbook/rinrix-kaisetsu-07.html">共通テスト対策 公共・倫理（追加） 解説（181〜210）：福沢諭吉の脱亜論をめぐる評価</a></li><li><a href="/wordbook/rinrix-kaisetsu-08.html">共通テスト対策 公共・倫理（追加） 解説（211〜240）：カルヴァンの職業召命観</a></li><li><a href="/wordbook/rinrix-kaisetsu-09.html">共通テスト対策 公共・倫理（追加） 解説（241〜270）：ルソーの一般意志と全体意志</a></li><li><a href="/wordbook/rinrix-kaisetsu-10.html">共通テスト対策 公共・倫理（追加） 解説（271〜300）：マルクスの下部構造と上部構造</a></li><li><a href="/wordbook/rinrix-kaisetsu-11.html">共通テスト対策 公共・倫理（追加） 解説（301〜330）：ハイデガーの世人（ダス・マン）</a></li><li><a href="/wordbook/rinrix-kaisetsu-12.html">共通テスト対策 公共・倫理（追加） 解説（331〜360）：ギリガンのケアの倫理の声</a></li><li><a href="/wordbook/rinrix-kaisetsu-13.html">共通テスト対策 公共・倫理（追加） 解説（361〜390）：レーガンの動物の権利・レーガンの動物の権利の見分け方</a></li><li><a href="/wordbook/rinrix-kaisetsu-14.html">共通テスト対策 公共・倫理（追加） 解説（391〜420）：核抑止の倫理・核抑止の倫理の見分け方</a></li><li><a href="/wordbook/rinrix-kaisetsu-15.html">共通テスト対策 公共・倫理（追加） 解説（421〜450）：ジェンダー・アイデンティティ</a></li><li><a href="/wordbook/rinrix-kaisetsu-16.html">共通テスト対策 公共・倫理（追加） 解説（451〜480）：研究不正と再現性・研究不正と再現性の見分け方</a></li><li><a href="/wordbook/rinrix-kaisetsu-17.html">共通テスト対策 公共・倫理（追加） 解説（481〜510）：幸福のパラドックス・幸福のパラドックスの見分け方</a></li><li><a href="/wordbook/rinrix-kaisetsu-18.html">共通テスト対策 公共・倫理（追加） 解説（511〜540）：キング牧師の夢と正義・キング牧師の夢と正義の見分け方</a></li><li><a href="/wordbook/rinrix-kaisetsu-19.html">共通テスト対策 公共・倫理（追加） 解説（541〜570）：リビングウィル・リビングウィルの見分け方</a></li><li><a href="/wordbook/rinrix-kaisetsu-20.html">共通テスト対策 公共・倫理（追加） 解説（571〜600）：森林保全と先住民・森林保全と先住民の見分け方</a></li><li><a href="/wordbook/rinrix-kaisetsu-21.html">共通テスト対策 公共・倫理（追加） 解説（601〜604）：対話における傾聴の倫理</a></li><li><a href="/wordbook/rinriy-kaisetsu-01.html">共通テスト対策 公共・倫理 解説（増強1〜30）：マーシャの同一性地位・ピアジェの認知発達段階</a></li><li><a href="/wordbook/rinriy-kaisetsu-02.html">共通テスト対策 公共・倫理 解説（増強31〜60）：荘子の万物斉同と逍遥遊・墨子の兼愛と非攻</a></li><li><a href="/wordbook/rinriy-kaisetsu-03.html">共通テスト対策 公共・倫理 解説（増強61〜90）：マルクスの疎外論と史的唯物論・キルケゴールの実存と単独者</a></li><li><a href="/wordbook/rinriy-kaisetsu-04.html">共通テスト対策 公共・倫理 解説（増強91〜120）：葬送文化と死生観の多様性・祭りと地域共同体の絆</a></li><li><a href="/wordbook/rinriy-kaisetsu-05.html">共通テスト対策 公共・倫理 解説（増強121〜150）：セネカとローマのストア派・新プラトン主義とプロティノス</a></li><li><a href="/wordbook/rinriy-kaisetsu-06.html">共通テスト対策 公共・倫理 解説（増強151〜180）：リカードの比較生産費説・オーウェンの協同組合と労働改革</a></li><li><a href="/wordbook/rinriy-kaisetsu-07.html">共通テスト対策 公共・倫理 解説（増強181〜210）：教育倫理と体罰・指導の境界・司法倫理と冤罪・再審</a></li><li><a href="/wordbook/rinriy-kaisetsu-08.html">共通テスト対策 公共・倫理 解説（増強211〜240）：クセノファネスの神観念批判・エンペドクレスの四元素説</a></li><li><a href="/wordbook/rinriy-kaisetsu-09.html">共通テスト対策 公共・倫理 解説（増強241〜267）：グラムシのヘゲモニー論・ルカーチの物象化論</a></li><li><a href="/wordbook/rinriz-kaisetsu-01.html">共通テスト対策 公共・倫理 解説（照合追加1〜30）：自我同一性の拡散とモラトリアム・防衛機制の合理化・投影・置換</a></li><li><a href="/wordbook/rinriz-kaisetsu-02.html">共通テスト対策 公共・倫理 解説（照合追加31〜60）：柳田国男の民俗学と常民の生活</a></li><li><a href="/wordbook/rinriz-kaisetsu-03.html">共通テスト対策 公共・倫理 解説（照合追加61〜84）：アイデンティティと他者からの承認</a></li><li><a href="/wordbook/seikei-kaisetsu-01.html">共通テスト対策 公共・政治経済 解説（1〜30）：大日本帝国憲法と天皇主権・日本国憲法の三大原理</a></li><li><a href="/wordbook/seikei-kaisetsu-02.html">共通テスト対策 公共・政治経済 解説（31〜60）：自己決定権の範囲・外国人の人権保障</a></li><li><a href="/wordbook/seikei-kaisetsu-03.html">共通テスト対策 公共・政治経済 解説（61〜90）：直接請求権の手続き・住民投票と地方自治</a></li><li><a href="/wordbook/seikei-kaisetsu-04.html">共通テスト対策 公共・政治経済 解説（91〜120）：人権の国際的保障・地球環境問題と国際条約</a></li><li><a href="/wordbook/seikei-kaisetsu-05.html">共通テスト対策 公共・政治経済 解説（121〜150）：新自由主義と規制緩和政策・物価指数と消費者物価指数</a></li><li><a href="/wordbook/seikei-kaisetsu-06.html">共通テスト対策 公共・政治経済 解説（151〜180）：FTAとEPAの違い・IMFと世界銀行の役割</a></li><li><a href="/wordbook/seikei-kaisetsu-07.html">共通テスト対策 公共・政治経済 解説（181〜210）：製造物責任法（PL法）・消費者主権と企業の責任</a></li><li><a href="/wordbook/seikei-kaisetsu-08.html">共通テスト対策 公共・政治経済 解説（211〜214）：行政手続き法と行政指導・オンブズマン制度</a></li><li><a href="/wordbook/seikei-kaisetsu-add20261212-01.html">共通テスト 公共・政治経済 解説（追加1〜25）：計算・需要の価格弾力性と売上高・計算・信用乗数</a></li><li><a href="/wordbook/seikei-kaisetsu-add20261212-02.html">共通テスト 公共・政治経済 解説（追加26〜40）：租税の原則と直間比率・国債発行と財政法の原則</a></li><li><a href="/wordbook/seikeia-kaisetsu-01.html">共通テスト対策 公共・政治経済 解説（底上げ追加・第1頁）：憲法第5条と摂政・計算手順：需要曲線と均衡価格</a></li><li><a href="/wordbook/seikeia-kaisetsu-02.html">共通テスト対策 公共・政治経済 解説（底上げ追加・第2頁）：経済：市場経済の仕組み・経済：財政政策と金融政策</a></li><li><a href="/wordbook/seikeia-kaisetsu-03.html">共通テスト対策 公共・政治経済 解説（底上げ追加・第3頁）：政治：裁判所の仕組みと役割・政治：三権分立の意義</a></li><li><a href="/wordbook/seikeia-kaisetsu-04.html">共通テスト対策 公共・政治経済 解説（底上げ追加・第4頁）：政治経済：エネルギー政策の課題</a></li><li><a href="/wordbook/seikeix-kaisetsu-01.html">共通テスト対策 公共・政治経済（追加） 解説（1〜30）：憲法前文の国民主権と平和的生存権</a></li><li><a href="/wordbook/seikeix-kaisetsu-02.html">共通テスト対策 公共・政治経済（追加） 解説（31〜60）：憲法第14条第2項と貴族制度の禁止</a></li><li><a href="/wordbook/seikeix-kaisetsu-03.html">共通テスト対策 公共・政治経済（追加） 解説（61〜90）：憲法第28条と労働基本権</a></li><li><a href="/wordbook/seikeix-kaisetsu-04.html">共通テスト対策 公共・政治経済（追加） 解説（91〜120）：憲法第43条と全国民の代表</a></li><li><a href="/wordbook/seikeix-kaisetsu-05.html">共通テスト対策 公共・政治経済（追加） 解説（121〜150）：憲法第59条と法律案の議決</a></li><li><a href="/wordbook/seikeix-kaisetsu-06.html">共通テスト対策 公共・政治経済（追加） 解説（151〜180）：憲法第74条と法律・政令への署名</a></li><li><a href="/wordbook/seikeix-kaisetsu-07.html">共通テスト対策 公共・政治経済（追加） 解説（181〜210）：憲法第89条と公金の支出制限</a></li><li><a href="/wordbook/seikeix-kaisetsu-08.html">共通テスト対策 公共・政治経済（追加） 解説（211〜240）：森林法共有林分割制限違憲判決</a></li><li><a href="/wordbook/seikeix-kaisetsu-09.html">共通テスト対策 公共・政治経済（追加） 解説（241〜270）：定住外国人の地方参政権</a></li><li><a href="/wordbook/seikeix-kaisetsu-10.html">共通テスト対策 公共・政治経済（追加） 解説（271〜300）：直接請求の署名要件・直接請求の署名要件の見分け方</a></li><li><a href="/wordbook/seikeix-kaisetsu-11.html">共通テスト対策 公共・政治経済（追加） 解説（301〜330）：官僚制と政治主導・官僚制と政治主導の見分け方</a></li><li><a href="/wordbook/seikeix-kaisetsu-12.html">共通テスト対策 公共・政治経済（追加） 解説（331〜360）：国際人権規約と自由権・社会権</a></li><li><a href="/wordbook/seikeix-kaisetsu-13.html">共通テスト対策 公共・政治経済（追加） 解説（361〜390）：持続可能な開発目標の17目標</a></li><li><a href="/wordbook/seikeix-kaisetsu-14.html">共通テスト対策 公共・政治経済（追加） 解説（391〜420）：需要曲線の右下がり・需要曲線の右下がりの見分け方</a></li><li><a href="/wordbook/seikeix-kaisetsu-15.html">共通テスト対策 公共・政治経済（追加） 解説（421〜450）：ピグー税と排出量取引の比較</a></li><li><a href="/wordbook/seikeix-kaisetsu-16.html">共通テスト対策 公共・政治経済（追加） 解説（451〜480）：景気動向指数と景気循環</a></li><li><a href="/wordbook/seikeix-kaisetsu-17.html">共通テスト対策 公共・政治経済（追加） 解説（481〜510）：流動性選好と貨幣需要</a></li><li><a href="/wordbook/seikeix-kaisetsu-18.html">共通テスト対策 公共・政治経済（追加） 解説（511〜540）：相続税と資産格差・相続税と資産格差の見分け方</a></li><li><a href="/wordbook/seikeix-kaisetsu-19.html">共通テスト対策 公共・政治経済（追加） 解説（541〜570）：国民年金と厚生年金の二階建て</a></li><li><a href="/wordbook/seikeix-kaisetsu-20.html">共通テスト対策 公共・政治経済（追加） 解説（571〜600）：男女雇用機会均等法と間接差別</a></li><li><a href="/wordbook/seikeix-kaisetsu-21.html">共通テスト対策 公共・政治経済（追加） 解説（601〜630）：中小企業基本法と支援政策</a></li><li><a href="/wordbook/seikeix-kaisetsu-22.html">共通テスト対策 公共・政治経済（追加） 解説（631〜660）：奨学金制度と返還負担</a></li><li><a href="/wordbook/seikeix-kaisetsu-23.html">共通テスト対策 公共・政治経済（追加） 解説（661〜690）：貿易の自由化と農業保護</a></li><li><a href="/wordbook/seikeix-kaisetsu-24.html">共通テスト対策 公共・政治経済（追加） 解説（691〜704）：選挙制度の比較の視点</a></li><li><a href="/wordbook/seikeiy-kaisetsu-01.html">共通テスト対策 公共・政治経済 解説（増強1〜30）：憲法前文の国民主権と平和主義</a></li><li><a href="/wordbook/seikeiy-kaisetsu-02.html">共通テスト対策 公共・政治経済 解説（増強31〜60）：内閣の連帯責任と閣議決定・行政権と各省庁の組織</a></li><li><a href="/wordbook/seikeiy-kaisetsu-03.html">共通テスト対策 公共・政治経済 解説（増強61〜90）：公共財の非排除性と非競合性・比較優位と国際分業</a></li><li><a href="/wordbook/seikeiy-kaisetsu-04.html">共通テスト対策 公共・政治経済 解説（増強91〜120）：地方創生と人口減少対策・エネルギー政策と脱炭素</a></li><li><a href="/wordbook/seikeiy-kaisetsu-05.html">共通テスト対策 公共・政治経済 解説（増強121〜150）：会計検査院と決算検査・人事院と公務員制度</a></li><li><a href="/wordbook/seikeiy-kaisetsu-06.html">共通テスト対策 公共・政治経済 解説（増強151〜180）：消費税の仕組みとインボイス制度・法人税と企業の投資判断</a></li><li><a href="/wordbook/seikeiy-kaisetsu-07.html">共通テスト対策 公共・政治経済 解説（増強181〜210）：国際統計の比較と為替換算・人口統計と年齢構成の変化</a></li><li><a href="/wordbook/seikeiy-kaisetsu-08.html">共通テスト対策 公共・政治経済 解説（増強211〜240）：IMFと国際金融の安定・世界銀行と開発金融</a></li><li><a href="/wordbook/seikeiy-kaisetsu-09.html">共通テスト対策 公共・政治経済 解説（増強241〜255）：ひとり親家庭への支援・障害福祉サービスと地域移行</a></li><li><a href="/wordbook/seikeiz-kaisetsu-01.html">共通テスト対策 公共・政治経済 解説（照合追加1〜30）：憲法13条の個人の尊重と幸福追求権</a></li><li><a href="/wordbook/seikeiz-kaisetsu-02.html">共通テスト対策 公共・政治経済 解説（照合追加31〜60）：為替レートの変動と輸出入への影響</a></li><li><a href="/wordbook/seikeiz-kaisetsu-03.html">共通テスト対策 公共・政治経済 解説（照合追加61〜83）：マネタリズムと貨幣数量説・インフレ期待</a></li></ul></details>
-</section>
-<section class="top3-sec">
-  <div class="top3-sec-head"><span class="top3-sec-no">04</span><h2>よくある質問</h2><span class="en">FAQ</span></div>
+</section><section class="top3-sec">
+  <div class="top3-sec-head"><span class="top3-sec-no">05</span><h2>よくある質問</h2><span class="en">FAQ</span></div>
   <dl class="subj-faq"><dt>Q. 政治経済と倫理はどちらを選べばいいですか？</dt><dd>志望校の指定と得意分野で決まります。両方の単語カードを試してから決めるのも一つの方法です。</dd></dl>
-</section>
-<section class="top3-sec">
-  <div class="top3-sec-head"><span class="top3-sec-no">05</span><h2>ほかの教科</h2><span class="en">Other Subjects</span></div>
+</section><section class="top3-sec">
+  <div class="top3-sec-head"><span class="top3-sec-no">06</span><h2>ほかの教科</h2><span class="en">Other Subjects</span></div>
   <nav class="subj-setlist"><a href="/subjects/kokugo/">国語</a><a href="/subjects/sugaku/">数学</a><a href="/subjects/eigo/">英語</a><a href="/subjects/rika/">理科</a><a href="/subjects/shakai/">社会</a><a href="/subjects/joho/">情報</a><a href="/subjects/">科目別ハブ一覧</a></nav>
 </section>
 <!-- pug-adsense-slot -->
@@ -140,6 +145,102 @@
 <!-- /pug-adsense-slot -->
 </div>
 </main>
+
+<script src="/wordbook/books.js" defer></script>
+<script src="/wordbook/fields.js" defer></script>
+<script>
+(function(){
+"use strict";
+var KEY = "paguo-juken-wordbook-v1";
+function refsFor(spec){
+  var refs = [];
+  if (spec.fields) {
+    var F = window.JUKEN_WORDBOOK_FIELDS;
+    var ent = F && F.sets && F.sets[spec.set];
+    if (!ent) return refs;
+    var pos = 0;
+    (ent.runs || []).forEach(function(run){
+      var fname = ent.fields[run[0]];
+      for (var i = 0; i < run[1]; i++) {
+        pos++;
+        if (spec.fields.indexOf(fname) >= 0) refs.push(spec.set + ":" + pos);
+      }
+    });
+  } else {
+    (spec.sets || []).forEach(function(s){
+      for (var n = 1; n <= s.total; n++) refs.push(s.id + ":" + n);
+    });
+  }
+  return refs;
+}
+function loadWb(){
+  var raw = null;
+  try { raw = localStorage.getItem(KEY); } catch(e) { return {error: "保存データにアクセスできませんでした。ブラウザの設定を確認してください。"}; }
+  if (!raw) return {wb: {marks: []}};
+  try {
+    var wb = JSON.parse(raw);
+    if (!wb || typeof wb !== "object" || Array.isArray(wb)) return {error: "保存データの形式が読めないため、追加を中止しました（データは変更していません）。"};
+    return {wb: wb};
+  } catch(e) {
+    return {error: "保存データが読めないため、追加を中止しました（データは変更していません）。"};
+  }
+}
+function setup(btn){
+  var spec;
+  try { spec = JSON.parse(btn.getAttribute("data-add-spec")); } catch(e) { return; }
+  var msg = btn.parentNode.querySelector(".subj-add-msg");
+  var refs = refsFor(spec);
+  // 追加済み表示（読み取りのみ）
+  var loaded = loadWb();
+  if (!loaded.error && window.JukenBooks && refs.length) {
+    var wb0 = window.JukenBooks.migrate(JSON.parse(JSON.stringify(loaded.wb)));
+    var active0 = window.JukenBooks.activeBook(wb0);
+    var have = {};
+    (active0 ? active0.marks : []).forEach(function(r){ have[r] = true; });
+    var already = refs.filter(function(r){ return have[r]; }).length;
+    if (already === refs.length) {
+      btn.textContent = spec.label + "（追加済み）";
+    } else if (already > 0) {
+      msg.textContent = "使用中の単語帳「" + (active0 ? active0.name : "メイン") + "」に " + already + " / " + refs.length + " 枚入っています。";
+    }
+  }
+  btn.addEventListener("click", function(){
+    if (!window.JukenBooks) { msg.textContent = "単語帳の部品を読み込めませんでした。ページを再読み込みしてください。"; return; }
+    var refs2 = refsFor(spec);
+    if (!refs2.length) { msg.textContent = "追加できるカードが見つかりませんでした。"; return; }
+    var loaded2 = loadWb();
+    if (loaded2.error) { msg.textContent = loaded2.error; return; }
+    var wb = window.JukenBooks.migrate(loaded2.wb);
+    var active = window.JukenBooks.activeBook(wb);
+    var bookName = active ? active.name : "メイン";
+    if (!window.confirm(spec.confirmLabel + "のカード " + refs2.length + " 枚を、使用中の単語帳「" + bookName + "」に加えますか？（すでに入っているカードは重複しません）")) return;
+    var added = window.JukenBooks.addRefs(wb, wb.activeBookId, refs2);
+    try {
+      localStorage.setItem(KEY, JSON.stringify(wb));
+    } catch(e) {
+      msg.textContent = "保存に失敗しました（容量不足の可能性があります）。データは変更されていません。";
+      return;
+    }
+    btn.textContent = spec.label + "（追加済み）";
+    msg.innerHTML = "";
+    var span = document.createElement("span");
+    span.textContent = added > 0
+      ? "「" + bookName + "」に " + added + " 枚加えました（重複 " + (refs2.length - added) + " 枚はそのままです）。"
+      : "すでに全て「" + bookName + "」に入っていました。";
+    var a = document.createElement("a");
+    a.href = spec.wordbookUrl;
+    a.textContent = "単語帳で開く →";
+    msg.appendChild(span);
+    msg.appendChild(document.createTextNode(" "));
+    msg.appendChild(a);
+  });
+}
+document.addEventListener("DOMContentLoaded", function(){
+  document.querySelectorAll("[data-add-spec]").forEach(setup);
+});
+})();
+</script>
+
 <footer class="site-footer">
   <div class="footer-inner">
     <p>ぱぐおと大学受験｜大学入学への総合教材</p>
