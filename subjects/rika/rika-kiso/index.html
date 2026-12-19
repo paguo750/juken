@@ -34,6 +34,11 @@
 .subj-fold ul{margin:10px 0 4px;padding-left:20px;line-height:1.9}
 .subj-faq dt{font-weight:900;color:#17313f;margin-top:18px}
 .subj-faq dd{margin:6px 0 0;color:#41586a;line-height:1.8}
+.subj-add{margin:16px 0 0}
+.subj-add-btn{display:inline-block;background:#ffffff;color:#155e86;border:2px solid #155e86;border-radius:999px;padding:13px 26px;font-weight:900;font-size:15px;cursor:pointer}
+.subj-add-btn:hover{background:#e3f1f8}
+.subj-add-msg{margin:10px 0 0;font-size:14px;color:#155e86;line-height:1.7}
+.subj-add-msg a{font-weight:900;color:#155e86}
 @media (max-width:560px){.subj-cards{grid-template-columns:1fr}.subj-bigcard{padding:24px 20px 22px}}
 @media (prefers-color-scheme:dark){
 .subj-hero h1{color:#eaf4fa}.subj-hero h1 .hl{color:#5db6e6}.subj-eyebrow{color:#5db6e6}
@@ -43,6 +48,9 @@
 .subj-card p{color:#a8c2d2}.subj-card .go{color:#8fd0f2}.subj-card .no{color:#5db6e6}
 .subj-fold{background:#1a242e;border-color:#33506a;color:#e8f1f7}.subj-fold summary{color:#8fd0f5}
 .subj-faq dt{color:#eaf4fa}.subj-faq dd{color:#a8c2d2}
+.subj-add-btn{background:transparent;color:#8fd0f2;border-color:#3d7ea6}
+.subj-add-btn:hover{background:#152b3a}
+.subj-add-msg{color:#bfe3f5}.subj-add-msg a{color:#8fd0f2}
 }
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://juken.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "科目別ハブ", "item": "https://juken.pug-o.jp/subjects/"}, {"@type": "ListItem", "position": 3, "name": "理科", "item": "https://juken.pug-o.jp/subjects/rika/"}, {"@type": "ListItem", "position": 4, "name": "理科基礎", "item": "https://juken.pug-o.jp/subjects/rika/rika-kiso/"}]}</script>
@@ -96,15 +104,14 @@
 
 <section class="top3-sec">
   <div class="top3-sec-head"><span class="top3-sec-no">01</span><h2>理科基礎の単語カード</h2><span class="en">Word Cards</span></div>
-  <p class="top3-sec-lead">理科基礎の勉強の中心は単語カードです。大きく置いたので、迷ったらここから。</p><a class="subj-bigcard" href="/wordbook/?set=kyotsu-rika-kiso">
+  <p class="top3-sec-lead">理科基礎の勉強の中心は単語カードです。大きく置いたので、迷ったらここから。科目のカードをまとめて自分の単語帳に加えることもできます。</p><a class="subj-bigcard" href="/wordbook/?set=kyotsu-rika-kiso">
   <span class="bc-label">まずはここから｜単語カード</span>
   <span class="bc-title">理科基礎の単語カードはこちら</span>
   <span class="bc-desc">理科基礎（まとめ）を一問一答で。必要なカードに★を付けて、自分の単語帳に集められます。無料・登録不要。</span>
   <span class="bc-go">単語カードを始める →</span>
 </a>
-<nav class="subj-setlist" aria-label="理科基礎の単語カードセット"><a href="/wordbook/?set=kyotsu-rika-kiso">理科基礎（まとめ）</a><a href="/wordbook/?set=kyotsu-butsuri-kiso">物理基礎</a><a href="/wordbook/?set=kyotsu-kagaku-kiso">化学基礎</a><a href="/wordbook/?set=kyotsu-seibutsu-kiso">生物基礎</a><a href="/wordbook/?set=kyotsu-chigaku-kiso">地学基礎</a></nav>
-</section>
-<!-- pug-adsense-slot-subject-hub -->
+<nav class="subj-setlist" aria-label="理科基礎の単語カードセット"><a href="/wordbook/?set=kyotsu-rika-kiso">理科基礎（まとめ）</a><a href="/wordbook/?set=kyotsu-butsuri-kiso">物理基礎</a><a href="/wordbook/?set=kyotsu-kagaku-kiso">化学基礎</a><a href="/wordbook/?set=kyotsu-seibutsu-kiso">生物基礎</a><a href="/wordbook/?set=kyotsu-chigaku-kiso">地学基礎</a></nav><div class="subj-add"><button type="button" class="subj-add-btn" data-add-spec="{&quot;label&quot;: &quot;この科目のカードを単語帳に加える&quot;, &quot;confirmLabel&quot;: &quot;理科基礎&quot;, &quot;wordbookUrl&quot;: &quot;/wordbook/?set=kyotsu-rika-kiso&quot;, &quot;sets&quot;: [{&quot;id&quot;: &quot;kyotsu-rika-kiso&quot;, &quot;total&quot;: 995}]}">この科目のカードを単語帳に加える</button><p class="subj-add-msg" role="status"></p></div>
+</section><!-- pug-adsense-slot-subject-hub -->
 <div class="pug-ad-slot" style="margin:18px auto 4px;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
 <div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
 <style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
@@ -113,21 +120,16 @@
 <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </div>
-<!-- /pug-adsense-slot-subject-hub -->
-
-<section class="top3-sec">
+<!-- /pug-adsense-slot-subject-hub --><section class="top3-sec">
   <div class="top3-sec-head"><span class="top3-sec-no">02</span><h2>理科基礎のコンテンツ</h2><span class="en">Contents</span></div>
   <p class="top3-sec-lead">ドリルや読み物など、理科基礎に紐づくコンテンツをここに集めました。</p><h3>実践ドリル（一問一答）</h3><ul class="subj-list"><li><a href="/drill/rika-kiso.html">理科基礎 実践ドリル</a></li></ul>
-</section>
-<section class="top3-sec">
+</section><section class="top3-sec">
   <div class="top3-sec-head"><span class="top3-sec-no">03</span><h2>理科基礎の解説ページ</h2><span class="en">Explanations</span></div>
   <p class="top3-sec-lead">単語カードの用語を深掘りする解説ページです（全30ページ）。</p><ul class="subj-list"><li><a href="/wordbook/butsurikisoa-kaisetsu-01.html">共通テスト対策 物理基礎 解説（底上げ追加・第1頁）：平均の速さと瞬間の速さの違い・x-tグラフの傾きと面積の意味</a></li><li><a href="/wordbook/butsurikisoa-kaisetsu-02.html">共通テスト対策 物理基礎 解説（底上げ追加・第2頁）：熱量の式Q=mcΔTの各文字の意味・比熱と熱容量の違い</a></li><li><a href="/wordbook/butsurikisoa-kaisetsu-03.html">共通テスト対策 物理基礎 解説（底上げ追加・第3頁）：電磁誘導と誘導起電力の向き（レンツの法則…</a></li></ul><details class="subj-fold"><summary>もっと見る（残り27件）</summary><ul><li><a href="/wordbook/butsurikisoa-kaisetsu-04.html">共通テスト対策 物理基礎 解説（底上げ追加・第4頁）：共振（共鳴）が起こる条件・力のモーメントとてこのつり合い</a></li><li><a href="/wordbook/butsurikisoa-kaisetsu-05.html">共通テスト対策 物理基礎 解説（底上げ追加・第5頁）：浮力と物体の浮き沈みの条件・大気圧と水銀柱・水柱の高さ</a></li><li><a href="/wordbook/chigakukisoa-kaisetsu-01.html">共通テスト対策 地学基礎 解説（底上げ追加・第1頁）：地球の形と大きさ（赤道半径と極半径）</a></li><li><a href="/wordbook/chigakukisoa-kaisetsu-02.html">共通テスト対策 地学基礎 解説（底上げ追加・第2頁）：台風の構造と進路（基礎）・大気大循環と偏西風・貿易風</a></li><li><a href="/wordbook/chigakukisoa-kaisetsu-03.html">共通テスト対策 地学基礎 解説（底上げ追加・第3頁）：海岸地形と海面変動・カルスト地形と石灰岩の溶解</a></li><li><a href="/wordbook/chigakukisoa-kaisetsu-04.html">共通テスト対策 地学基礎 解説（底上げ追加・第4頁）：地震の揺れと地盤の関係・火山灰と土壌・災害</a></li><li><a href="/wordbook/chigakukisoa-kaisetsu-05.html">共通テスト対策 地学基礎 解説（底上げ追加・第5頁）：恒星のスペクトルと元素組成・銀河の種類（渦巻・楕円・不規則）</a></li><li><a href="/wordbook/kagakukisoa-kaisetsu-01.html">共通テスト対策 化学基礎 解説（底上げ追加・第1頁）：電子配置の書き方（K殻・L殻・M殻）</a></li><li><a href="/wordbook/kagakukisoa-kaisetsu-02.html">共通テスト対策 化学基礎 解説（底上げ追加・第2頁）：強酸・強塩基と弱酸・弱塩基の見分け</a></li><li><a href="/wordbook/kagakukisoa-kaisetsu-03.html">共通テスト対策 化学基礎 解説（底上げ追加・第3頁）：コロイド溶液の性質（チンダル現象・透析）</a></li><li><a href="/wordbook/kagakukisoa-kaisetsu-04.html">共通テスト対策 化学基礎 解説（底上げ追加・第4頁）：安全な実験操作（加熱・薬品の扱い）</a></li><li><a href="/wordbook/kagakukisoa-kaisetsu-05.html">共通テスト対策 化学基礎 解説（底上げ追加・第5頁）：化学工業と安全・環境への配慮・実験データの表とグラフの作り方</a></li><li><a href="/wordbook/rikakisoy-kaisetsu-01.html">共通テスト対策 理科基礎 解説（増強1〜30）：自転車の速度計が示す速さと移動距離の関係</a></li><li><a href="/wordbook/rikakisoy-kaisetsu-02.html">共通テスト対策 理科基礎 解説（増強31〜60）：細胞の基本構造と核・細胞質・細胞膜</a></li><li><a href="/wordbook/rikakisoy-kaisetsu-03.html">共通テスト対策 理科基礎 解説（増強61〜90）：移動距離の計算：時速15kmで20分進ん…</a></li><li><a href="/wordbook/rikakisoy-kaisetsu-04.html">共通テスト対策 理科基礎 解説（増強91〜120）：質量パーセント濃度の計算：溶質10gを溶…</a></li><li><a href="/wordbook/rikakisoy-kaisetsu-05.html">共通テスト対策 理科基礎 解説（増強121〜150）：顕微鏡の実長の計算（基礎）：倍率100倍…</a></li><li><a href="/wordbook/rikakisoy-kaisetsu-06.html">共通テスト対策 理科基礎 解説（増強151〜160）：公転周期の計算（基礎）：軌道長半径1天文…</a></li><li><a href="/wordbook/rikakisoz-kaisetsu-01.html">共通テスト対策 理科基礎 解説（照合追加1〜30）：スマートフォンの加速度センサーで台車の運…</a></li><li><a href="/wordbook/rikakisoz-kaisetsu-02.html">共通テスト対策 理科基礎 解説（照合追加31〜60）：津波堆積物から過去の津波を推定する方法（…</a></li><li><a href="/wordbook/rikakisoz-kaisetsu-03.html">共通テスト対策 理科基礎 解説（照合追加61〜90）：物質量の計算（基礎・肥料成分）：質量36…</a></li><li><a href="/wordbook/rikakisoz-kaisetsu-04.html">共通テスト対策 理科基礎 解説（照合追加91〜115）：生態系のエネルギー効率の計算（基礎）：摂…</a></li><li><a href="/wordbook/seibutsukisoa-kaisetsu-01.html">共通テスト対策 生物基礎 解説（底上げ追加・第1頁）：細胞小器官の働きの対応（核・ミトコンドリ…</a></li><li><a href="/wordbook/seibutsukisoa-kaisetsu-02.html">共通テスト対策 生物基礎 解説（底上げ追加・第2頁）：体温調節の仕組み（基礎）・肝臓の働き（代謝・解毒・胆汁）</a></li><li><a href="/wordbook/seibutsukisoa-kaisetsu-03.html">共通テスト対策 生物基礎 解説（底上げ追加・第3頁）：光合成実験で気泡の数を数える方法の限界・呼吸商と基質の推定</a></li><li><a href="/wordbook/seibutsukisoa-kaisetsu-04.html">共通テスト対策 生物基礎 解説（底上げ追加・第4頁）：気候変動が生物に与える影響</a></li><li><a href="/wordbook/seibutsukisoa-kaisetsu-05.html">共通テスト対策 生物基礎 解説（底上げ追加・第5頁）：分化と遺伝子発現のパターン・ホルモンとフィードバック調節の例</a></li></ul></details>
-</section>
-<section class="top3-sec">
+</section><section class="top3-sec">
   <div class="top3-sec-head"><span class="top3-sec-no">04</span><h2>よくある質問</h2><span class="en">FAQ</span></div>
   <dl class="subj-faq"><dt>Q. 理科基礎はどの2科目を選べばいいですか？</dt><dd>志望校の指定と得意分野で決まります。各基礎科目の単語カードを試してから決めるのも一つの方法です。</dd></dl>
-</section>
-<section class="top3-sec">
+</section><section class="top3-sec">
   <div class="top3-sec-head"><span class="top3-sec-no">05</span><h2>ほかの教科</h2><span class="en">Other Subjects</span></div>
   <nav class="subj-setlist"><a href="/subjects/kokugo/">国語</a><a href="/subjects/sugaku/">数学</a><a href="/subjects/eigo/">英語</a><a href="/subjects/rika/">理科</a><a href="/subjects/shakai/">社会</a><a href="/subjects/joho/">情報</a><a href="/subjects/">科目別ハブ一覧</a></nav>
 </section>
@@ -140,6 +142,102 @@
 <!-- /pug-adsense-slot -->
 </div>
 </main>
+
+<script src="/wordbook/books.js" defer></script>
+<script src="/wordbook/fields.js" defer></script>
+<script>
+(function(){
+"use strict";
+var KEY = "paguo-juken-wordbook-v1";
+function refsFor(spec){
+  var refs = [];
+  if (spec.fields) {
+    var F = window.JUKEN_WORDBOOK_FIELDS;
+    var ent = F && F.sets && F.sets[spec.set];
+    if (!ent) return refs;
+    var pos = 0;
+    (ent.runs || []).forEach(function(run){
+      var fname = ent.fields[run[0]];
+      for (var i = 0; i < run[1]; i++) {
+        pos++;
+        if (spec.fields.indexOf(fname) >= 0) refs.push(spec.set + ":" + pos);
+      }
+    });
+  } else {
+    (spec.sets || []).forEach(function(s){
+      for (var n = 1; n <= s.total; n++) refs.push(s.id + ":" + n);
+    });
+  }
+  return refs;
+}
+function loadWb(){
+  var raw = null;
+  try { raw = localStorage.getItem(KEY); } catch(e) { return {error: "保存データにアクセスできませんでした。ブラウザの設定を確認してください。"}; }
+  if (!raw) return {wb: {marks: []}};
+  try {
+    var wb = JSON.parse(raw);
+    if (!wb || typeof wb !== "object" || Array.isArray(wb)) return {error: "保存データの形式が読めないため、追加を中止しました（データは変更していません）。"};
+    return {wb: wb};
+  } catch(e) {
+    return {error: "保存データが読めないため、追加を中止しました（データは変更していません）。"};
+  }
+}
+function setup(btn){
+  var spec;
+  try { spec = JSON.parse(btn.getAttribute("data-add-spec")); } catch(e) { return; }
+  var msg = btn.parentNode.querySelector(".subj-add-msg");
+  var refs = refsFor(spec);
+  // 追加済み表示（読み取りのみ）
+  var loaded = loadWb();
+  if (!loaded.error && window.JukenBooks && refs.length) {
+    var wb0 = window.JukenBooks.migrate(JSON.parse(JSON.stringify(loaded.wb)));
+    var active0 = window.JukenBooks.activeBook(wb0);
+    var have = {};
+    (active0 ? active0.marks : []).forEach(function(r){ have[r] = true; });
+    var already = refs.filter(function(r){ return have[r]; }).length;
+    if (already === refs.length) {
+      btn.textContent = spec.label + "（追加済み）";
+    } else if (already > 0) {
+      msg.textContent = "使用中の単語帳「" + (active0 ? active0.name : "メイン") + "」に " + already + " / " + refs.length + " 枚入っています。";
+    }
+  }
+  btn.addEventListener("click", function(){
+    if (!window.JukenBooks) { msg.textContent = "単語帳の部品を読み込めませんでした。ページを再読み込みしてください。"; return; }
+    var refs2 = refsFor(spec);
+    if (!refs2.length) { msg.textContent = "追加できるカードが見つかりませんでした。"; return; }
+    var loaded2 = loadWb();
+    if (loaded2.error) { msg.textContent = loaded2.error; return; }
+    var wb = window.JukenBooks.migrate(loaded2.wb);
+    var active = window.JukenBooks.activeBook(wb);
+    var bookName = active ? active.name : "メイン";
+    if (!window.confirm(spec.confirmLabel + "のカード " + refs2.length + " 枚を、使用中の単語帳「" + bookName + "」に加えますか？（すでに入っているカードは重複しません）")) return;
+    var added = window.JukenBooks.addRefs(wb, wb.activeBookId, refs2);
+    try {
+      localStorage.setItem(KEY, JSON.stringify(wb));
+    } catch(e) {
+      msg.textContent = "保存に失敗しました（容量不足の可能性があります）。データは変更されていません。";
+      return;
+    }
+    btn.textContent = spec.label + "（追加済み）";
+    msg.innerHTML = "";
+    var span = document.createElement("span");
+    span.textContent = added > 0
+      ? "「" + bookName + "」に " + added + " 枚加えました（重複 " + (refs2.length - added) + " 枚はそのままです）。"
+      : "すでに全て「" + bookName + "」に入っていました。";
+    var a = document.createElement("a");
+    a.href = spec.wordbookUrl;
+    a.textContent = "単語帳で開く →";
+    msg.appendChild(span);
+    msg.appendChild(document.createTextNode(" "));
+    msg.appendChild(a);
+  });
+}
+document.addEventListener("DOMContentLoaded", function(){
+  document.querySelectorAll("[data-add-spec]").forEach(setup);
+});
+})();
+</script>
+
 <footer class="site-footer">
   <div class="footer-inner">
     <p>ぱぐおと大学受験｜大学入学への総合教材</p>
