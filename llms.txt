@@ -30,3 +30,4 @@
 - [進学と一人暮らしの準備](https://juken.pug-o.jp/guide/hitorigurashi-junbi.html): 住まい探しと費用項目
 - [入学前課題と大学生活の始め方](https://juken.pug-o.jp/guide/nyugaku-mae-kadai.html): 入学前教育と履修登録
 - [科目別ハブ](https://juken.pug-o.jp/subjects/): 国語・数学・英語・理科・社会・情報の教科別入口。各ハブに単語カードを大きく案内し、ドリル・解説・読み物を集約。理科・社会は科目別サブハブ付き
+- 単元別ハブ: 各科目ハブの下に単元ごとの入口（例: https://juken.pug-o.jp/subjects/rika/kagaku/yuuki/ 有機化学、https://juken.pug-o.jp/subjects/sugaku/suretsu/ 数列）。単元・科目のカードを自分の単語帳へまとめて追加できる
