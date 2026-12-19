@@ -34,6 +34,11 @@
 .subj-fold ul{margin:10px 0 4px;padding-left:20px;line-height:1.9}
 .subj-faq dt{font-weight:900;color:#17313f;margin-top:18px}
 .subj-faq dd{margin:6px 0 0;color:#41586a;line-height:1.8}
+.subj-add{margin:16px 0 0}
+.subj-add-btn{display:inline-block;background:#ffffff;color:#155e86;border:2px solid #155e86;border-radius:999px;padding:13px 26px;font-weight:900;font-size:15px;cursor:pointer}
+.subj-add-btn:hover{background:#e3f1f8}
+.subj-add-msg{margin:10px 0 0;font-size:14px;color:#155e86;line-height:1.7}
+.subj-add-msg a{font-weight:900;color:#155e86}
 @media (max-width:560px){.subj-cards{grid-template-columns:1fr}.subj-bigcard{padding:24px 20px 22px}}
 @media (prefers-color-scheme:dark){
 .subj-hero h1{color:#eaf4fa}.subj-hero h1 .hl{color:#5db6e6}.subj-eyebrow{color:#5db6e6}
@@ -43,6 +48,9 @@
 .subj-card p{color:#a8c2d2}.subj-card .go{color:#8fd0f2}.subj-card .no{color:#5db6e6}
 .subj-fold{background:#1a242e;border-color:#33506a;color:#e8f1f7}.subj-fold summary{color:#8fd0f5}
 .subj-faq dt{color:#eaf4fa}.subj-faq dd{color:#a8c2d2}
+.subj-add-btn{background:transparent;color:#8fd0f2;border-color:#3d7ea6}
+.subj-add-btn:hover{background:#152b3a}
+.subj-add-msg{color:#bfe3f5}.subj-add-msg a{color:#8fd0f2}
 }
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://juken.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "科目別ハブ", "item": "https://juken.pug-o.jp/subjects/"}, {"@type": "ListItem", "position": 3, "name": "理科", "item": "https://juken.pug-o.jp/subjects/rika/"}]}</script>
@@ -96,15 +104,14 @@
 
 <section class="top3-sec">
   <div class="top3-sec-head"><span class="top3-sec-no">01</span><h2>理科の単語カード</h2><span class="en">Word Cards</span></div>
-  <p class="top3-sec-lead">理科の勉強の中心は単語カードです。大きく置いたので、迷ったらここから。</p><a class="subj-bigcard" href="/wordbook/?set=kyotsu-rika">
+  <p class="top3-sec-lead">理科の勉強の中心は単語カードです。大きく置いたので、迷ったらここから。科目のカードをまとめて自分の単語帳に加えることもできます。</p><a class="subj-bigcard" href="/wordbook/?set=kyotsu-rika">
   <span class="bc-label">まずはここから｜単語カード</span>
   <span class="bc-title">理科の単語カードはこちら</span>
   <span class="bc-desc">理科（まとめ）を一問一答で。必要なカードに★を付けて、自分の単語帳に集められます。無料・登録不要。</span>
   <span class="bc-go">単語カードを始める →</span>
 </a>
-<nav class="subj-setlist" aria-label="理科の単語カードセット"><a href="/wordbook/?set=kyotsu-rika">理科（まとめ）</a><a href="/wordbook/?set=kyotsu-rika-kiso">理科基礎（まとめ）</a></nav>
-</section>
-<!-- pug-adsense-slot-subject-hub -->
+<nav class="subj-setlist" aria-label="理科の単語カードセット"><a href="/wordbook/?set=kyotsu-rika">理科（まとめ）</a><a href="/wordbook/?set=kyotsu-rika-kiso">理科基礎（まとめ）</a></nav><div class="subj-add"><button type="button" class="subj-add-btn" data-add-spec="{&quot;label&quot;: &quot;この科目のカードを単語帳に加える&quot;, &quot;confirmLabel&quot;: &quot;理科&quot;, &quot;wordbookUrl&quot;: &quot;/wordbook/?set=kyotsu-rika&quot;, &quot;sets&quot;: [{&quot;id&quot;: &quot;kyotsu-rika&quot;, &quot;total&quot;: 660}]}">この科目のカードを単語帳に加える</button><p class="subj-add-msg" role="status"></p></div>
+</section><!-- pug-adsense-slot-subject-hub -->
 <div class="pug-ad-slot" style="margin:18px auto 4px;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
 <div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
 <style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
@@ -113,24 +120,19 @@
 <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </div>
-<!-- /pug-adsense-slot-subject-hub -->
-<section class="top3-sec">
+<!-- /pug-adsense-slot-subject-hub --><section class="top3-sec">
   <div class="top3-sec-head"><span class="top3-sec-no">02</span><h2>理科の科目別ハブ</h2><span class="en">Subjects</span></div>
   <p class="top3-sec-lead">理科は科目を選んで受験します。受験する科目のハブから入ってください。</p><nav class="subj-cards"><a class="subj-card" href="/subjects/rika/butsuri/"><span class="no">PHYSICS</span><h3>物理</h3><p>物理の単語カード・ドリル・解説を集めたハブです。</p><span class="go">物理ハブへ →</span></a><a class="subj-card" href="/subjects/rika/kagaku/"><span class="no">CHEMISTRY</span><h3>化学</h3><p>化学の単語カード・ドリル・解説を集めたハブです。</p><span class="go">化学ハブへ →</span></a><a class="subj-card" href="/subjects/rika/seibutsu/"><span class="no">BIOLOGY</span><h3>生物</h3><p>生物の単語カード・ドリル・解説を集めたハブです。</p><span class="go">生物ハブへ →</span></a><a class="subj-card" href="/subjects/rika/chigaku/"><span class="no">EARTH SCIENCE</span><h3>地学</h3><p>地学の単語カード・ドリル・解説を集めたハブです。</p><span class="go">地学ハブへ →</span></a><a class="subj-card" href="/subjects/rika/rika-kiso/"><span class="no">BASIC SCIENCE</span><h3>理科基礎</h3><p>理科基礎の単語カード・ドリル・解説を集めたハブです。</p><span class="go">理科基礎ハブへ →</span></a></nav>
-</section>
-<section class="top3-sec">
+</section><section class="top3-sec">
   <div class="top3-sec-head"><span class="top3-sec-no">03</span><h2>理科のコンテンツ</h2><span class="en">Contents</span></div>
   <p class="top3-sec-lead">ドリルや読み物など、理科に紐づくコンテンツをここに集めました。</p><h3>実践ドリル（一問一答）</h3><ul class="subj-list"><li><a href="/drill/rika.html">共通テスト理科 実践ドリル</a></li><li><a href="/drill/rika-kiso.html">理科基礎 実践ドリル</a></li></ul>
-</section>
-<section class="top3-sec">
+</section><section class="top3-sec">
   <div class="top3-sec-head"><span class="top3-sec-no">04</span><h2>理科の解説ページ</h2><span class="en">Explanations</span></div>
   <p class="top3-sec-lead">単語カードの用語を深掘りする解説ページです（全22ページ）。</p><ul class="subj-list"><li><a href="/wordbook/rika-kaisetsu-01.html">共通テスト理科 解説（1〜30）：運動方程式・等加速度直線運動</a></li><li><a href="/wordbook/rika-kaisetsu-02.html">共通テスト理科 解説（31〜60）：細胞小器官・DNAの構造</a></li><li><a href="/wordbook/rika-kaisetsu-03.html">共通テスト理科 解説（61〜90）：作用・反作用の法則・摩擦力</a></li></ul><details class="subj-fold"><summary>もっと見る（残り19件）</summary><ul><li><a href="/wordbook/rika-kaisetsu-04.html">共通テスト理科 解説（91〜120）：細胞膜と物質輸送・酵素の性質</a></li><li><a href="/wordbook/rika-kaisetsu-05.html">共通テスト理科 解説（121〜150）：v-tグラフと変位・斜方投射</a></li><li><a href="/wordbook/rika-kaisetsu-06.html">共通テスト理科 解説（151〜180）：アボガドロ定数・原子量・分子量・式量</a></li><li><a href="/wordbook/rika-kaisetsu-07.html">共通テスト理科 解説（181〜210）：原核細胞と真核細胞・浸透と原形質分離</a></li><li><a href="/wordbook/rika-kaisetsu-08.html">共通テスト理科 解説（211〜240）：地球の自転と公転・重力異常とアイソスタシー</a></li><li><a href="/wordbook/rika-kaisetsu-09.html">共通テスト理科 解説（241〜270）：速度・加速度の定義と単位・変位と道のり</a></li><li><a href="/wordbook/rika-kaisetsu-10.html">共通テスト理科 解説（271〜300）：波の反射と屈折（ホイヘンスの原理）・波の回折</a></li><li><a href="/wordbook/rika-kaisetsu-11.html">共通テスト理科 解説（301〜330）：純物質と混合物・単体・化合物・元素</a></li><li><a href="/wordbook/rika-kaisetsu-12.html">共通テスト理科 解説（331〜360）：反応速度式と速度定数・濃度・表面積と反応速度</a></li><li><a href="/wordbook/rika-kaisetsu-13.html">共通テスト理科 解説（361〜390）：細胞の大きさと顕微鏡・細胞内共生説</a></li><li><a href="/wordbook/rika-kaisetsu-14.html">共通テスト理科 解説（391〜420）：中立進化・遺伝的浮動とボトルネック効果</a></li><li><a href="/wordbook/rika-kaisetsu-15.html">共通テスト理科 解説（421〜450）：地球の形と大きさ（回転楕円体）・地球の質量と平均密度</a></li><li><a href="/wordbook/rika-kaisetsu-16.html">共通テスト理科 解説（451〜480）：南方振動とラニーニャ現象・大潮と小潮</a></li><li><a href="/wordbook/rika-kaisetsu-17.html">共通テスト理科 解説（481〜510）：ベクトルとスカラーの区別・x-tグラフの傾きと面積</a></li><li><a href="/wordbook/rika-kaisetsu-18.html">共通テスト理科 解説（511〜540）：電気量保存と電荷の単位・電場の向きと電気力線</a></li><li><a href="/wordbook/rika-kaisetsu-19.html">共通テスト理科 解説（541〜570）：平衡定数Kと反応の向きの判定・温度変化と平衡の移動（発熱・吸熱）</a></li><li><a href="/wordbook/rika-kaisetsu-20.html">共通テスト理科 解説（571〜600）：酵素の基質特異性と活性部位・競争的阻害と非競争的阻害</a></li><li><a href="/wordbook/rika-kaisetsu-21.html">共通テスト理科 解説（601〜630）：耳の平衡感覚（前庭と半規管）・光屈性とオーキシンの移動</a></li><li><a href="/wordbook/rika-kaisetsu-22.html">共通テスト理科 解説（631〜660）：大気圧と高度の関係・対流圏の気温減率</a></li></ul></details>
-</section>
-<section class="top3-sec">
+</section><section class="top3-sec">
   <div class="top3-sec-head"><span class="top3-sec-no">05</span><h2>よくある質問</h2><span class="en">FAQ</span></div>
   <dl class="subj-faq"><dt>Q. 理科基礎と専門科目はどちらを選べばいいですか？</dt><dd>志望校の指定科目で決まります。まず志望校の募集要項で必要な科目を確認し、その科目のハブから勉強を始めてください。</dd></dl>
-</section>
-<section class="top3-sec">
+</section><section class="top3-sec">
   <div class="top3-sec-head"><span class="top3-sec-no">06</span><h2>ほかの教科</h2><span class="en">Other Subjects</span></div>
   <nav class="subj-setlist"><a href="/subjects/kokugo/">国語</a><a href="/subjects/sugaku/">数学</a><a href="/subjects/eigo/">英語</a><a href="/subjects/shakai/">社会</a><a href="/subjects/joho/">情報</a><a href="/subjects/">科目別ハブ一覧</a></nav>
 </section>
@@ -143,6 +145,102 @@
 <!-- /pug-adsense-slot -->
 </div>
 </main>
+
+<script src="/wordbook/books.js" defer></script>
+<script src="/wordbook/fields.js" defer></script>
+<script>
+(function(){
+"use strict";
+var KEY = "paguo-juken-wordbook-v1";
+function refsFor(spec){
+  var refs = [];
+  if (spec.fields) {
+    var F = window.JUKEN_WORDBOOK_FIELDS;
+    var ent = F && F.sets && F.sets[spec.set];
+    if (!ent) return refs;
+    var pos = 0;
+    (ent.runs || []).forEach(function(run){
+      var fname = ent.fields[run[0]];
+      for (var i = 0; i < run[1]; i++) {
+        pos++;
+        if (spec.fields.indexOf(fname) >= 0) refs.push(spec.set + ":" + pos);
+      }
+    });
+  } else {
+    (spec.sets || []).forEach(function(s){
+      for (var n = 1; n <= s.total; n++) refs.push(s.id + ":" + n);
+    });
+  }
+  return refs;
+}
+function loadWb(){
+  var raw = null;
+  try { raw = localStorage.getItem(KEY); } catch(e) { return {error: "保存データにアクセスできませんでした。ブラウザの設定を確認してください。"}; }
+  if (!raw) return {wb: {marks: []}};
+  try {
+    var wb = JSON.parse(raw);
+    if (!wb || typeof wb !== "object" || Array.isArray(wb)) return {error: "保存データの形式が読めないため、追加を中止しました（データは変更していません）。"};
+    return {wb: wb};
+  } catch(e) {
+    return {error: "保存データが読めないため、追加を中止しました（データは変更していません）。"};
+  }
+}
+function setup(btn){
+  var spec;
+  try { spec = JSON.parse(btn.getAttribute("data-add-spec")); } catch(e) { return; }
+  var msg = btn.parentNode.querySelector(".subj-add-msg");
+  var refs = refsFor(spec);
+  // 追加済み表示（読み取りのみ）
+  var loaded = loadWb();
+  if (!loaded.error && window.JukenBooks && refs.length) {
+    var wb0 = window.JukenBooks.migrate(JSON.parse(JSON.stringify(loaded.wb)));
+    var active0 = window.JukenBooks.activeBook(wb0);
+    var have = {};
+    (active0 ? active0.marks : []).forEach(function(r){ have[r] = true; });
+    var already = refs.filter(function(r){ return have[r]; }).length;
+    if (already === refs.length) {
+      btn.textContent = spec.label + "（追加済み）";
+    } else if (already > 0) {
+      msg.textContent = "使用中の単語帳「" + (active0 ? active0.name : "メイン") + "」に " + already + " / " + refs.length + " 枚入っています。";
+    }
+  }
+  btn.addEventListener("click", function(){
+    if (!window.JukenBooks) { msg.textContent = "単語帳の部品を読み込めませんでした。ページを再読み込みしてください。"; return; }
+    var refs2 = refsFor(spec);
+    if (!refs2.length) { msg.textContent = "追加できるカードが見つかりませんでした。"; return; }
+    var loaded2 = loadWb();
+    if (loaded2.error) { msg.textContent = loaded2.error; return; }
+    var wb = window.JukenBooks.migrate(loaded2.wb);
+    var active = window.JukenBooks.activeBook(wb);
+    var bookName = active ? active.name : "メイン";
+    if (!window.confirm(spec.confirmLabel + "のカード " + refs2.length + " 枚を、使用中の単語帳「" + bookName + "」に加えますか？（すでに入っているカードは重複しません）")) return;
+    var added = window.JukenBooks.addRefs(wb, wb.activeBookId, refs2);
+    try {
+      localStorage.setItem(KEY, JSON.stringify(wb));
+    } catch(e) {
+      msg.textContent = "保存に失敗しました（容量不足の可能性があります）。データは変更されていません。";
+      return;
+    }
+    btn.textContent = spec.label + "（追加済み）";
+    msg.innerHTML = "";
+    var span = document.createElement("span");
+    span.textContent = added > 0
+      ? "「" + bookName + "」に " + added + " 枚加えました（重複 " + (refs2.length - added) + " 枚はそのままです）。"
+      : "すでに全て「" + bookName + "」に入っていました。";
+    var a = document.createElement("a");
+    a.href = spec.wordbookUrl;
+    a.textContent = "単語帳で開く →";
+    msg.appendChild(span);
+    msg.appendChild(document.createTextNode(" "));
+    msg.appendChild(a);
+  });
+}
+document.addEventListener("DOMContentLoaded", function(){
+  document.querySelectorAll("[data-add-spec]").forEach(setup);
+});
+})();
+</script>
+
 <footer class="site-footer">
   <div class="footer-inner">
     <p>ぱぐおと大学受験｜大学入学への総合教材</p>
