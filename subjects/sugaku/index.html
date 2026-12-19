@@ -34,6 +34,11 @@
 .subj-fold ul{margin:10px 0 4px;padding-left:20px;line-height:1.9}
 .subj-faq dt{font-weight:900;color:#17313f;margin-top:18px}
 .subj-faq dd{margin:6px 0 0;color:#41586a;line-height:1.8}
+.subj-add{margin:16px 0 0}
+.subj-add-btn{display:inline-block;background:#ffffff;color:#155e86;border:2px solid #155e86;border-radius:999px;padding:13px 26px;font-weight:900;font-size:15px;cursor:pointer}
+.subj-add-btn:hover{background:#e3f1f8}
+.subj-add-msg{margin:10px 0 0;font-size:14px;color:#155e86;line-height:1.7}
+.subj-add-msg a{font-weight:900;color:#155e86}
 @media (max-width:560px){.subj-cards{grid-template-columns:1fr}.subj-bigcard{padding:24px 20px 22px}}
 @media (prefers-color-scheme:dark){
 .subj-hero h1{color:#eaf4fa}.subj-hero h1 .hl{color:#5db6e6}.subj-eyebrow{color:#5db6e6}
@@ -43,6 +48,9 @@
 .subj-card p{color:#a8c2d2}.subj-card .go{color:#8fd0f2}.subj-card .no{color:#5db6e6}
 .subj-fold{background:#1a242e;border-color:#33506a;color:#e8f1f7}.subj-fold summary{color:#8fd0f5}
 .subj-faq dt{color:#eaf4fa}.subj-faq dd{color:#a8c2d2}
+.subj-add-btn{background:transparent;color:#8fd0f2;border-color:#3d7ea6}
+.subj-add-btn:hover{background:#152b3a}
+.subj-add-msg{color:#bfe3f5}.subj-add-msg a{color:#8fd0f2}
 }
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://juken.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "科目別ハブ", "item": "https://juken.pug-o.jp/subjects/"}, {"@type": "ListItem", "position": 3, "name": "数学", "item": "https://juken.pug-o.jp/subjects/sugaku/"}]}</script>
@@ -96,15 +104,14 @@
 
 <section class="top3-sec">
   <div class="top3-sec-head"><span class="top3-sec-no">01</span><h2>数学の単語カード</h2><span class="en">Word Cards</span></div>
-  <p class="top3-sec-lead">数学の勉強の中心は単語カードです。大きく置いたので、迷ったらここから。</p><a class="subj-bigcard" href="/wordbook/?set=kyotsu-sugaku1a">
+  <p class="top3-sec-lead">数学の勉強の中心は単語カードです。大きく置いたので、迷ったらここから。科目のカードをまとめて自分の単語帳に加えることもできます。</p><a class="subj-bigcard" href="/wordbook/?set=kyotsu-sugaku1a">
   <span class="bc-label">まずはここから｜単語カード</span>
   <span class="bc-title">数学の単語カードはこちら</span>
   <span class="bc-desc">数学Ⅰ・数学Aを一問一答で。必要なカードに★を付けて、自分の単語帳に集められます。無料・登録不要。</span>
   <span class="bc-go">単語カードを始める →</span>
 </a>
-<nav class="subj-setlist" aria-label="数学の単語カードセット"><a href="/wordbook/?set=kyotsu-sugaku1a">数学Ⅰ・数学A</a><a href="/wordbook/?set=kyotsu-sugaku2bc">数学Ⅱ・数学B・数学C</a><a href="/wordbook/?set=kyotsu-sugaku1">数学Ⅰ</a><a href="/wordbook/?set=kyotsu-sugaku">数学（まとめ）</a></nav>
-</section>
-<!-- pug-adsense-slot-subject-hub -->
+<nav class="subj-setlist" aria-label="数学の単語カードセット"><a href="/wordbook/?set=kyotsu-sugaku1a">数学Ⅰ・数学A</a><a href="/wordbook/?set=kyotsu-sugaku2bc">数学Ⅱ・数学B・数学C</a><a href="/wordbook/?set=kyotsu-sugaku1">数学Ⅰ</a><a href="/wordbook/?set=kyotsu-sugaku">数学（まとめ）</a></nav><div class="subj-add"><button type="button" class="subj-add-btn" data-add-spec="{&quot;label&quot;: &quot;この科目のカードを単語帳に加える&quot;, &quot;confirmLabel&quot;: &quot;数学&quot;, &quot;wordbookUrl&quot;: &quot;/wordbook/?set=kyotsu-sugaku1a&quot;, &quot;sets&quot;: [{&quot;id&quot;: &quot;kyotsu-sugaku1a&quot;, &quot;total&quot;: 1423}, {&quot;id&quot;: &quot;kyotsu-sugaku2bc&quot;, &quot;total&quot;: 1674}]}">この科目のカードを単語帳に加える</button><p class="subj-add-msg" role="status"></p></div>
+</section><!-- pug-adsense-slot-subject-hub -->
 <div class="pug-ad-slot" style="margin:18px auto 4px;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
 <div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
 <style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
@@ -113,22 +120,20 @@
 <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </div>
-<!-- /pug-adsense-slot-subject-hub -->
-
-<section class="top3-sec">
-  <div class="top3-sec-head"><span class="top3-sec-no">02</span><h2>数学のコンテンツ</h2><span class="en">Contents</span></div>
+<!-- /pug-adsense-slot-subject-hub --><section class="top3-sec">
+  <div class="top3-sec-head"><span class="top3-sec-no">02</span><h2>数学の単元別ハブ</h2><span class="en">Units</span></div>
+  <p class="top3-sec-lead">数学を単元ごとに切り分けました。苦手な単元だけを絞って回せます。各単元ハブから、その単元のカードだけを単語帳に加えることもできます。</p><ul class="subj-list"><li><a href="/subjects/sugaku/baai-kakuritsu/">場合の数と確率（単元ハブ）</a></li><li><a href="/subjects/sugaku/zukei-seishitsu/">図形の性質（単元ハブ）</a></li><li><a href="/subjects/sugaku/ningen-katsudo/">数学と人間の活動（単元ハブ）</a></li></ul><details class="subj-fold"><summary>もっと見る（残り4件）</summary><ul><li><a href="/subjects/sugaku/suretsu/">数列（単元ハブ）</a></li><li><a href="/subjects/sugaku/vector/">ベクトル（単元ハブ）</a></li><li><a href="/subjects/sugaku/tokei-suiso/">統計的な推測（単元ハブ）</a></li><li><a href="/subjects/sugaku/kyokusen-fukuso/">平面上の曲線と複素数平面（単元ハブ）</a></li></ul></details>
+</section><section class="top3-sec">
+  <div class="top3-sec-head"><span class="top3-sec-no">03</span><h2>数学のコンテンツ</h2><span class="en">Contents</span></div>
   <p class="top3-sec-lead">ドリルや読み物など、数学に紐づくコンテンツをここに集めました。</p><nav class="subj-cards"><a class="subj-card" href="/guide/kyotsu-kamoku-chokuzen.html"><span class="no">CONTENTS</span><h3>科目別 直前対策</h3><p>直前期の確認ポイントと時間配分</p><span class="go">開く →</span></a></nav><h3>実践ドリル（一問一答）</h3><ul class="subj-list"><li><a href="/drill/sugaku1a.html">数学Ⅰ・数学A 実践ドリル</a></li><li><a href="/drill/sugaku2bc.html">数学Ⅱ・数学B・数学C 実践ドリル</a></li><li><a href="/drill/sugaku1.html">数学Ⅰ 実践ドリル</a></li></ul><details class="subj-fold"><summary>もっと見る（残り1件）</summary><ul><li><a href="/drill/sugaku.html">数学 実践ドリル</a></li></ul></details>
-</section>
-<section class="top3-sec">
-  <div class="top3-sec-head"><span class="top3-sec-no">03</span><h2>数学の解説ページ</h2><span class="en">Explanations</span></div>
+</section><section class="top3-sec">
+  <div class="top3-sec-head"><span class="top3-sec-no">04</span><h2>数学の解説ページ</h2><span class="en">Explanations</span></div>
   <p class="top3-sec-lead">単語カードの用語を深掘りする解説ページです（全112ページ）。</p><ul class="subj-list"><li><a href="/wordbook/sugaku-kaisetsu-01.html">共通テスト数学 解説（1〜30）：展開公式・因数分解</a></li><li><a href="/wordbook/sugaku-kaisetsu-02.html">共通テスト数学 解説（31〜60）：方べきの定理・チェバの定理・メネラウスの定理</a></li><li><a href="/wordbook/sugaku-kaisetsu-03.html">共通テスト数学 解説（61〜90）：必要条件と十分条件・対偶</a></li></ul><details class="subj-fold"><summary>もっと見る（残り109件）</summary><ul><li><a href="/wordbook/sugaku-kaisetsu-04.html">共通テスト数学 解説（91〜120）：3次関数のグラフと極値・方程式の実数解の個数</a></li><li><a href="/wordbook/sugaku-kaisetsu-05.html">共通テスト数学 解説（121〜150）：3次式の展開公式・3次式の因数分解公式</a></li><li><a href="/wordbook/sugaku-kaisetsu-06.html">共通テスト数学 解説（151〜180）：最大公約数と最小公倍数・整数の割り算と余りの分類</a></li><li><a href="/wordbook/sugaku-kaisetsu-07.html">共通テスト数学 解説（181〜210）：指数方程式・不等式・対数方程式・不等式</a></li><li><a href="/wordbook/sugaku-kaisetsu-08.html">共通テスト数学 解説（211〜240）：漸化式と階差型・数学的帰納法の手順</a></li><li><a href="/wordbook/sugaku-kaisetsu-09.html">共通テスト数学 解説（241〜270）：たすき掛けによる因数分解・置換による因数分解</a></li><li><a href="/wordbook/sugaku-kaisetsu-10.html">共通テスト数学 解説（271〜300）：度数分布表から平均を求める・相対度数と累積相対度数</a></li><li><a href="/wordbook/sugaku-kaisetsu-11.html">共通テスト数学 解説（301〜330）：互いに素の判定と使い方・約数の和の公式</a></li><li><a href="/wordbook/sugaku-kaisetsu-12.html">共通テスト数学 解説（331〜360）：2点を通る直線の方程式・傾きと1点から直線を決める</a></li><li><a href="/wordbook/sugaku-kaisetsu-13.html">共通テスト数学 解説（361〜390）：和積の公式（sinの和・差）・和積の公式（cosの和・差）</a></li><li><a href="/wordbook/sugaku-kaisetsu-14.html">共通テスト数学 解説（391〜420）：常用対数と最高位の数・小数第何位に初めて0でない数が現れるか</a></li><li><a href="/wordbook/sugaku-kaisetsu-15.html">共通テスト数学 解説（421〜450）：等差中項（3項の関係）・等比中項（3項の関係と符号）</a></li><li><a href="/wordbook/sugaku-kaisetsu-16.html">共通テスト数学 解説（451〜480）：空間の平面の方程式（法線ベクトル）・空間の直線と平面の交点</a></li><li><a href="/wordbook/sugaku1-kaisetsu-01.html">共通テスト対策 数学Ⅰ 解説（1〜30）：√の大小比較（二乗して比べる）・整数部分と小数部分の取り出し方</a></li><li><a href="/wordbook/sugaku1-kaisetsu-02.html">共通テスト対策 数学Ⅰ 解説（31〜60）：二次不等式の解をグラフから読む・二次不等式の解がすべての実数になる条件</a></li><li><a href="/wordbook/sugaku1-kaisetsu-03.html">共通テスト対策 数学Ⅰ 解説（61〜90）：平均値と外れ値の影響・偶数個のデータの中央値</a></li><li><a href="/wordbook/sugaku1-kaisetsu-add20261212-01.html">共通テスト 数学Ⅰ 解説（追加1〜25）：【判断】文字係数の二次方程式 ax²+b…</a></li><li><a href="/wordbook/sugaku1-kaisetsu-add20261212-02.html">共通テスト 数学Ⅰ 解説（追加26〜36）：【判断】割合の増減を立式するときの基準の…</a></li><li><a href="/wordbook/sugaku1a-kaisetsu-01.html">共通テスト対策 数学Ⅰ・数学A 解説（1〜30）：特定の人が端に来る順列・特定の2人が両端に来る順列</a></li><li><a href="/wordbook/sugaku1a-kaisetsu-02.html">共通テスト対策 数学Ⅰ・数学A 解説（31〜60）：ひし形の対角線と1辺の長さ・台形の中点連結線分の長さ</a></li><li><a href="/wordbook/sugaku1a-kaisetsu-add20261212-01.html">共通テスト 数学Ⅰ・A 解説（追加1〜25）：【判断】順列と組合せの見分けは「入れ替え…</a></li><li><a href="/wordbook/sugaku1a-kaisetsu-add20261212-02.html">共通テスト 数学Ⅰ・A 解説（追加26〜40）：【計算】∠A=50°のとき内心Iについて…</a></li><li><a href="/wordbook/sugaku1aa-kaisetsu-01.html">共通テスト対策 数学Ⅰ・A 解説（底上げ追加・第1頁）：【判断】「aを実数とする。ax²+2x+…</a></li><li><a href="/wordbook/sugaku1aa-kaisetsu-02.html">共通テスト対策 数学Ⅰ・A 解説（底上げ追加・第2頁）：【判断】「二次不等式の解がすべての実数」</a></li><li><a href="/wordbook/sugaku1aa-kaisetsu-03.html">共通テスト対策 数学Ⅰ・A 解説（底上げ追加・第3頁）：【判断・データ】「平均と中央値が大きく離…</a></li><li><a href="/wordbook/sugaku1aa-kaisetsu-04.html">共通テスト対策 数学Ⅰ・A 解説（底上げ追加・第4頁）：【判断・図形】「三角形の重心の性質を使う…</a></li><li><a href="/wordbook/sugaku1aa-kaisetsu-05.html">共通テスト対策 数学Ⅰ・A 解説（底上げ追加・第5頁）：【判断・確率】「条件付き確率の表：病気の…</a></li><li><a href="/wordbook/sugaku1x-kaisetsu-01.html">共通テスト対策 数学Ⅰ（追加） 解説（1〜30）：(a+b)²と(a-b)²の符号の公式と…</a></li><li><a href="/wordbook/sugaku1x-kaisetsu-02.html">共通テスト対策 数学Ⅰ（追加） 解説（31〜60）：√aの定義と二乗の計算例と検算</a></li><li><a href="/wordbook/sugaku1x-kaisetsu-03.html">共通テスト対策 数学Ⅰ（追加） 解説（61〜90）：連立不等式の共通範囲の公式と使いどころ</a></li><li><a href="/wordbook/sugaku1x-kaisetsu-04.html">共通テスト対策 数学Ⅰ（追加） 解説（91〜120）：命題p⇒qの真偽の計算例と検算</a></li><li><a href="/wordbook/sugaku1x-kaisetsu-05.html">共通テスト対策 数学Ⅰ（追加） 解説（121〜150）：定義域付き最大最小の型の公式と使いどころ</a></li><li><a href="/wordbook/sugaku1x-kaisetsu-06.html">共通テスト対策 数学Ⅰ（追加） 解説（151〜180）：二次不等式の解の読み方の計算例と検算</a></li><li><a href="/wordbook/sugaku1x-kaisetsu-07.html">共通テスト対策 数学Ⅰ（追加） 解説（181〜210）：余角の変換の公式と使いどころ</a></li><li><a href="/wordbook/sugaku1x-kaisetsu-08.html">共通テスト対策 数学Ⅰ（追加） 解説（211〜240）：ヘロンの公式の使いどころの計算例と検算</a></li><li><a href="/wordbook/sugaku1x-kaisetsu-09.html">共通テスト対策 数学Ⅰ（追加） 解説（241〜268）：標準偏差の意味の公式と使いどころ</a></li><li><a href="/wordbook/sugaku1y-kaisetsu-01.html">共通テスト対策 数学Ⅰ 解説（増強1〜30）：(x+3)(x+5)を展開せよ（和と積の…</a></li><li><a href="/wordbook/sugaku1y-kaisetsu-02.html">共通テスト対策 数学Ⅰ 解説（増強31〜60）：x²-5x+0=0を解け（因数分解型）</a></li><li><a href="/wordbook/sugaku1y-kaisetsu-03.html">共通テスト対策 数学Ⅰ 解説（増強61〜90）：√180をa√bの形に簡単にせよ・√147をa√bの形に簡単にせよ</a></li><li><a href="/wordbook/sugaku1y-kaisetsu-04.html">共通テスト対策 数学Ⅰ 解説（増強91〜120）：整数nについて「nは25の倍数」⇒「nは…</a></li><li><a href="/wordbook/sugaku1y-kaisetsu-05.html">共通テスト対策 数学Ⅰ 解説（増強121〜150）：2辺が3,4でその間の角が60°の三角形…</a></li><li><a href="/wordbook/sugaku1y-kaisetsu-06.html">共通テスト対策 数学Ⅰ 解説（増強151〜180）：sin90°とcos90°の値を求めよ（…</a></li><li><a href="/wordbook/sugaku1y-kaisetsu-07.html">共通テスト対策 数学Ⅰ 解説（増強181〜208）：変量xの平均が3、分散が2のとき、y=4…</a></li><li><a href="/wordbook/sugaku1z-kaisetsu-01.html">共通テスト対策 数学Ⅰ 解説（照合追加1〜30）：【複合・文章題】ボールの高さがh=-5t…</a></li><li><a href="/wordbook/sugaku1z-kaisetsu-02.html">共通テスト対策 数学Ⅰ 解説（照合追加31〜60）：【複合・文章題】x²+2x+4がすべての…</a></li><li><a href="/wordbook/sugaku1z-kaisetsu-03.html">共通テスト対策 数学Ⅰ 解説（照合追加61〜90）：【複合・文章題】鋭角θでtanθ=3/4…</a></li><li><a href="/wordbook/sugaku1z-kaisetsu-04.html">共通テスト対策 数学Ⅰ 解説（照合追加91〜120）：【複合・文章題】平均80・標準偏差15の…</a></li><li><a href="/wordbook/sugaku2bc-kaisetsu-01.html">共通テスト対策 数学Ⅱ・数学B・数学C 解説（1〜30）：x³−8型の因数分解・二項定理で特定の項の係数を求める</a></li><li><a href="/wordbook/sugaku2bc-kaisetsu-02.html">共通テスト対策 数学Ⅱ・数学B・数学C 解説（31〜60）：2倍角の公式でsin2θを求める</a></li><li><a href="/wordbook/sugaku2bc-kaisetsu-03.html">共通テスト対策 数学Ⅱ・数学B・数学C 解説（61〜90）：等差数列の一般項の求め方・等差数列の和の公式の使い方</a></li><li><a href="/wordbook/sugaku2bc-kaisetsu-04.html">共通テスト対策 数学Ⅱ・数学B・数学C 解説（91〜120）：正規分布の標準化の計算・正規分布の対称性の使い方</a></li><li><a href="/wordbook/sugaku2bc-kaisetsu-05.html">共通テスト対策 数学Ⅱ・数学B・数学C 解説（121〜150）：球面の方程式の読み方</a></li><li><a href="/wordbook/sugaku2bc-kaisetsu-add20261212-01.html">共通テスト 数学Ⅱ・B・C 解説（追加1〜25）：【判断】三角関数の合成後に最大・最小で注…</a></li><li><a href="/wordbook/sugaku2bc-kaisetsu-add20261212-02.html">共通テスト 数学Ⅱ・B・C 解説（追加26〜44）：【判断】和Sₙから一般項を求めるときn=…</a></li><li><a href="/wordbook/sugaku2bca-kaisetsu-01.html">共通テスト対策 数学Ⅱ・B・C 解説（底上げ追加・第1頁）：【判断・型判定】「sinθ+√3cosθ…</a></li><li><a href="/wordbook/sugaku2bca-kaisetsu-02.html">共通テスト対策 数学Ⅱ・B・C 解説（底上げ追加・第2頁）：【判断・型判定】「絶対値を含む積分∫|x…</a></li><li><a href="/wordbook/sugaku2bca-kaisetsu-03.html">共通テスト対策 数学Ⅱ・B・C 解説（底上げ追加・第3頁）：【型判定・数列】「漸化式a_{n+1}=…</a></li><li><a href="/wordbook/sugaku2bca-kaisetsu-04.html">共通テスト対策 数学Ⅱ・B・C 解説（底上げ追加・第4頁）：【型判定・ベクトル】「成分表示でのなす角…</a></li><li><a href="/wordbook/sugaku2bca-kaisetsu-05.html">共通テスト対策 数学Ⅱ・B・C 解説（底上げ追加・第5頁）：【型判定・ベクトル】「三角形ABCで辺B…</a></li><li><a href="/wordbook/sugaku2bca-kaisetsu-06.html">共通テスト対策 数学Ⅱ・B・C 解説（底上げ追加・第6頁）：【演習・微積分】「f(x)=x²-4x+…</a></li><li><a href="/wordbook/sugaku2bca-kaisetsu-07.html">共通テスト対策 数学Ⅱ・B・C 解説（底上げ追加・第7頁）：【演習・三角関数】「cos2θ=1/2（…</a></li><li><a href="/wordbook/sugaku2bcx-kaisetsu-01.html">共通テスト対策 数学Ⅱ・数学B・数学C（追加） 解説（1〜30）：3次式の展開公式の公式と使いどころ</a></li><li><a href="/wordbook/sugaku2bcx-kaisetsu-02.html">共通テスト対策 数学Ⅱ・数学B・数学C（追加） 解説（31〜60）：相加相乗平均の不等式の計算例と検算</a></li><li><a href="/wordbook/sugaku2bcx-kaisetsu-03.html">共通テスト対策 数学Ⅱ・数学B・数学C（追加） 解説（61〜90）：1の3乗根ωの性質の公式と使いどころ</a></li><li><a href="/wordbook/sugaku2bcx-kaisetsu-04.html">共通テスト対策 数学Ⅱ・数学B・数学C（追加） 解説（91〜120）：円と直線の位置関係の計算例と検算</a></li><li><a href="/wordbook/sugaku2bcx-kaisetsu-05.html">共通テスト対策 数学Ⅱ・数学B・数学C（追加） 解説（121〜150）：加法定理（sin・cos）の公式と使いど…</a></li><li><a href="/wordbook/sugaku2bcx-kaisetsu-06.html">共通テスト対策 数学Ⅱ・数学B・数学C（追加） 解説（151〜180）：和積・積和の公式の計算例と検算</a></li><li><a href="/wordbook/sugaku2bcx-kaisetsu-07.html">共通テスト対策 数学Ⅱ・数学B・数学C（追加） 解説（181〜210）：常用対数と桁数の公式と使いどころ</a></li><li><a href="/wordbook/sugaku2bcx-kaisetsu-08.html">共通テスト対策 数学Ⅱ・数学B・数学C（追加） 解説（211〜240）：閉区間の最大最小（微分）の計算例と検算</a></li><li><a href="/wordbook/sugaku2bcx-kaisetsu-09.html">共通テスト対策 数学Ⅱ・数学B・数学C（追加） 解説（241〜270）：等比数列の一般項と和の公式と使いどころ</a></li><li><a href="/wordbook/sugaku2bcx-kaisetsu-10.html">共通テスト対策 数学Ⅱ・数学B・数学C（追加） 解説（271〜300）：分数型漸化式の逆数置換の計算例と検算</a></li><li><a href="/wordbook/sugaku2bcx-kaisetsu-11.html">共通テスト対策 数学Ⅱ・数学B・数学C（追加） 解説（301〜330）：分散の公式V(X)の公式と使いどころ</a></li><li><a href="/wordbook/sugaku2bcx-kaisetsu-12.html">共通テスト対策 数学Ⅱ・数学B・数学C（追加） 解説（331〜360）：標本平均の分布の計算例と検算</a></li><li><a href="/wordbook/sugaku2bcx-kaisetsu-13.html">共通テスト対策 数学Ⅱ・数学B・数学C（追加） 解説（361〜390）：直線のベクトル方程式の公式と使いどころ</a></li><li><a href="/wordbook/sugaku2bcx-kaisetsu-14.html">共通テスト対策 数学Ⅱ・数学B・数学C（追加） 解説（391〜420）：ベクトルの分解と1次独立の計算例と検算</a></li><li><a href="/wordbook/sugaku2bcx-kaisetsu-15.html">共通テスト対策 数学Ⅱ・数学B・数学C（追加） 解説（421〜440）：双曲線の定義と漸近線の公式と使いどころ</a></li><li><a href="/wordbook/sugaku2bcy-kaisetsu-01.html">共通テスト対策 数学Ⅱ・数学B・数学C 解説（増強1〜30）：複素数3+4iの絶対値と共役複素数を求め…</a></li><li><a href="/wordbook/sugaku2bcy-kaisetsu-02.html">共通テスト対策 数学Ⅱ・数学B・数学C 解説（増強31〜60）：x&amp;gt;0のときx+64/xの最小値とそのと…</a></li><li><a href="/wordbook/sugaku2bcy-kaisetsu-03.html">共通テスト対策 数学Ⅱ・数学B・数学C 解説（増強61〜90）：鋭角θでsinθ=20/29のときcos…</a></li><li><a href="/wordbook/sugaku2bcy-kaisetsu-04.html">共通テスト対策 数学Ⅱ・数学B・数学C 解説（増強91〜120）：3^4は何桁の数か（常用対数の着眼点で判…</a></li><li><a href="/wordbook/sugaku2bcy-kaisetsu-05.html">共通テスト対策 数学Ⅱ・数学B・数学C 解説（増強121〜150）：初項2、公差3の等差数列の第10項と初項…</a></li><li><a href="/wordbook/sugaku2bcy-kaisetsu-06.html">共通テスト対策 数学Ⅱ・数学B・数学C 解説（増強151〜180）：漸化式a_{n+1}=4a_n+1を等比…</a></li><li><a href="/wordbook/sugaku2bcy-kaisetsu-07.html">共通テスト対策 数学Ⅱ・数学B・数学C 解説（増強181〜210）：ベクトルa=(3, 3), b=(1, …</a></li><li><a href="/wordbook/sugaku2bcy-kaisetsu-08.html">共通テスト対策 数学Ⅱ・数学B・数学C 解説（増強211〜232）：放物線y²=12xの焦点と準線を求めよ</a></li><li><a href="/wordbook/sugaku2bcz-kaisetsu-01.html">共通テスト対策 数学Ⅱ・数学B・数学C 解説（照合追加1〜30）：【複合・文章題】0≦θ&amp;lt;2πでsinθ=…</a></li><li><a href="/wordbook/sugaku2bcz-kaisetsu-02.html">共通テスト対策 数学Ⅱ・数学B・数学C 解説（照合追加31〜60）：【複合・文章題】f(x)=x³-27xの…</a></li><li><a href="/wordbook/sugaku2bcz-kaisetsu-03.html">共通テスト対策 数学Ⅱ・数学B・数学C 解説（照合追加61〜90）：【複合・文章題】成功確率1/2の試行を1…</a></li><li><a href="/wordbook/sugaku2bcz-kaisetsu-04.html">共通テスト対策 数学Ⅱ・数学B・数学C 解説（照合追加91〜120）：【複合・文章題】|z-3|=|z+3|を…</a></li><li><a href="/wordbook/sugakuax-kaisetsu-01.html">共通テスト対策 数学A（追加） 解説（1〜30）：和の法則の使いどころの公式と使いどころ</a></li><li><a href="/wordbook/sugakuax-kaisetsu-02.html">共通テスト対策 数学A（追加） 解説（31〜60）：数珠順列の割り方の計算例と検算</a></li><li><a href="/wordbook/sugakuax-kaisetsu-03.html">共通テスト対策 数学A（追加） 解説（61〜90）：辞書式順序の数え方の公式と使いどころ</a></li><li><a href="/wordbook/sugakuax-kaisetsu-04.html">共通テスト対策 数学A（追加） 解説（91〜120）：加法定理と排反の計算例と検算</a></li><li><a href="/wordbook/sugakuax-kaisetsu-05.html">共通テスト対策 数学A（追加） 解説（121〜150）：サイコロの和の確率の公式と使いどころ</a></li><li><a href="/wordbook/sugakuax-kaisetsu-06.html">共通テスト対策 数学A（追加） 解説（151〜180）：方べきの定理（接線）の計算例と検算</a></li><li><a href="/wordbook/sugakuax-kaisetsu-07.html">共通テスト対策 数学A（追加） 解説（181〜210）：外心の位置と三角形の形の公式と使いどころ</a></li><li><a href="/wordbook/sugakuax-kaisetsu-08.html">共通テスト対策 数学A（追加） 解説（211〜240）：約数の個数の公式の計算例と検算</a></li><li><a href="/wordbook/sugakuax-kaisetsu-09.html">共通テスト対策 数学A（追加） 解説（241〜270）：n進法の位取りの公式と使いどころ</a></li><li><a href="/wordbook/sugakuax-kaisetsu-10.html">共通テスト対策 数学A（追加） 解説（271〜272）：ガウス記号[x]の計算例と検算</a></li><li><a href="/wordbook/sugakuay-kaisetsu-01.html">共通テスト対策 数学Ⅰ・数学A 解説（増強1〜30）：異なる5個から2個を選んで1列に並べる方…</a></li><li><a href="/wordbook/sugakuay-kaisetsu-02.html">共通テスト対策 数学Ⅰ・数学A 解説（増強31〜60）：同じものが2個・2個・2個ある計6個を1…</a></li><li><a href="/wordbook/sugakuay-kaisetsu-03.html">共通テスト対策 数学Ⅰ・数学A 解説（増強61〜90）：赤玉6個・白玉4個から3個を同時に取り出…</a></li><li><a href="/wordbook/sugakuay-kaisetsu-04.html">共通テスト対策 数学Ⅰ・数学A 解説（増強91〜120）：相似比1:4の2つの三角形の面積比と体積…</a></li><li><a href="/wordbook/sugakuay-kaisetsu-05.html">共通テスト対策 数学Ⅰ・数学A 解説（増強121〜150）：1から10までの整数のうち、2の倍数また…</a></li><li><a href="/wordbook/sugakuay-kaisetsu-06.html">共通テスト対策 数学Ⅰ・数学A 解説（増強151〜180）：くじ5本のうち50円が1本、10円が4本…</a></li><li><a href="/wordbook/sugakuay-kaisetsu-07.html">共通テスト対策 数学Ⅰ・数学A 解説（増強181〜208）：接線と弦のなす角が70°のとき、その弦に…</a></li><li><a href="/wordbook/sugakuaz-kaisetsu-01.html">共通テスト対策 数学Ⅰ・数学A 解説（照合追加1〜30）：【複合・文章題】参加料100円、確率1/…</a></li><li><a href="/wordbook/sugakuaz-kaisetsu-02.html">共通テスト対策 数学Ⅰ・数学A 解説（照合追加31〜60）：【複合・文章題】異なる7人を横一列に並べ…</a></li><li><a href="/wordbook/sugakuaz-kaisetsu-03.html">共通テスト対策 数学Ⅰ・数学A 解説（照合追加61〜90）：【複合・文章題】円外の点から引いた接線の…</a></li><li><a href="/wordbook/sugakuaz-kaisetsu-04.html">共通テスト対策 数学Ⅰ・数学A 解説（照合追加91〜116）：【複合・文章題】1辺4の立方体の対角線の…</a></li></ul></details>
-</section>
-<section class="top3-sec">
-  <div class="top3-sec-head"><span class="top3-sec-no">04</span><h2>よくある質問</h2><span class="en">FAQ</span></div>
+</section><section class="top3-sec">
+  <div class="top3-sec-head"><span class="top3-sec-no">05</span><h2>よくある質問</h2><span class="en">FAQ</span></div>
   <dl class="subj-faq"><dt>Q. 共通テスト数学の公式はどう覚えればいいですか？</dt><dd>単語カードで公式と使い方を一問一答で繰り返し、解説ページで導出や使いどころを確認すると定着します。</dd><dt>Q. 数学Ⅰ・AとⅡ・B・Cはどちらからやればいいですか？</dt><dd>受験する科目に合わせて選んでください。迷ったら数学Ⅰ・Aから始めるのが基本です。</dd></dl>
-</section>
-<section class="top3-sec">
-  <div class="top3-sec-head"><span class="top3-sec-no">05</span><h2>ほかの教科</h2><span class="en">Other Subjects</span></div>
+</section><section class="top3-sec">
+  <div class="top3-sec-head"><span class="top3-sec-no">06</span><h2>ほかの教科</h2><span class="en">Other Subjects</span></div>
   <nav class="subj-setlist"><a href="/subjects/kokugo/">国語</a><a href="/subjects/eigo/">英語</a><a href="/subjects/rika/">理科</a><a href="/subjects/shakai/">社会</a><a href="/subjects/joho/">情報</a><a href="/subjects/">科目別ハブ一覧</a></nav>
 </section>
 <!-- pug-adsense-slot -->
@@ -140,6 +145,102 @@
 <!-- /pug-adsense-slot -->
 </div>
 </main>
+
+<script src="/wordbook/books.js" defer></script>
+<script src="/wordbook/fields.js" defer></script>
+<script>
+(function(){
+"use strict";
+var KEY = "paguo-juken-wordbook-v1";
+function refsFor(spec){
+  var refs = [];
+  if (spec.fields) {
+    var F = window.JUKEN_WORDBOOK_FIELDS;
+    var ent = F && F.sets && F.sets[spec.set];
+    if (!ent) return refs;
+    var pos = 0;
+    (ent.runs || []).forEach(function(run){
+      var fname = ent.fields[run[0]];
+      for (var i = 0; i < run[1]; i++) {
+        pos++;
+        if (spec.fields.indexOf(fname) >= 0) refs.push(spec.set + ":" + pos);
+      }
+    });
+  } else {
+    (spec.sets || []).forEach(function(s){
+      for (var n = 1; n <= s.total; n++) refs.push(s.id + ":" + n);
+    });
+  }
+  return refs;
+}
+function loadWb(){
+  var raw = null;
+  try { raw = localStorage.getItem(KEY); } catch(e) { return {error: "保存データにアクセスできませんでした。ブラウザの設定を確認してください。"}; }
+  if (!raw) return {wb: {marks: []}};
+  try {
+    var wb = JSON.parse(raw);
+    if (!wb || typeof wb !== "object" || Array.isArray(wb)) return {error: "保存データの形式が読めないため、追加を中止しました（データは変更していません）。"};
+    return {wb: wb};
+  } catch(e) {
+    return {error: "保存データが読めないため、追加を中止しました（データは変更していません）。"};
+  }
+}
+function setup(btn){
+  var spec;
+  try { spec = JSON.parse(btn.getAttribute("data-add-spec")); } catch(e) { return; }
+  var msg = btn.parentNode.querySelector(".subj-add-msg");
+  var refs = refsFor(spec);
+  // 追加済み表示（読み取りのみ）
+  var loaded = loadWb();
+  if (!loaded.error && window.JukenBooks && refs.length) {
+    var wb0 = window.JukenBooks.migrate(JSON.parse(JSON.stringify(loaded.wb)));
+    var active0 = window.JukenBooks.activeBook(wb0);
+    var have = {};
+    (active0 ? active0.marks : []).forEach(function(r){ have[r] = true; });
+    var already = refs.filter(function(r){ return have[r]; }).length;
+    if (already === refs.length) {
+      btn.textContent = spec.label + "（追加済み）";
+    } else if (already > 0) {
+      msg.textContent = "使用中の単語帳「" + (active0 ? active0.name : "メイン") + "」に " + already + " / " + refs.length + " 枚入っています。";
+    }
+  }
+  btn.addEventListener("click", function(){
+    if (!window.JukenBooks) { msg.textContent = "単語帳の部品を読み込めませんでした。ページを再読み込みしてください。"; return; }
+    var refs2 = refsFor(spec);
+    if (!refs2.length) { msg.textContent = "追加できるカードが見つかりませんでした。"; return; }
+    var loaded2 = loadWb();
+    if (loaded2.error) { msg.textContent = loaded2.error; return; }
+    var wb = window.JukenBooks.migrate(loaded2.wb);
+    var active = window.JukenBooks.activeBook(wb);
+    var bookName = active ? active.name : "メイン";
+    if (!window.confirm(spec.confirmLabel + "のカード " + refs2.length + " 枚を、使用中の単語帳「" + bookName + "」に加えますか？（すでに入っているカードは重複しません）")) return;
+    var added = window.JukenBooks.addRefs(wb, wb.activeBookId, refs2);
+    try {
+      localStorage.setItem(KEY, JSON.stringify(wb));
+    } catch(e) {
+      msg.textContent = "保存に失敗しました（容量不足の可能性があります）。データは変更されていません。";
+      return;
+    }
+    btn.textContent = spec.label + "（追加済み）";
+    msg.innerHTML = "";
+    var span = document.createElement("span");
+    span.textContent = added > 0
+      ? "「" + bookName + "」に " + added + " 枚加えました（重複 " + (refs2.length - added) + " 枚はそのままです）。"
+      : "すでに全て「" + bookName + "」に入っていました。";
+    var a = document.createElement("a");
+    a.href = spec.wordbookUrl;
+    a.textContent = "単語帳で開く →";
+    msg.appendChild(span);
+    msg.appendChild(document.createTextNode(" "));
+    msg.appendChild(a);
+  });
+}
+document.addEventListener("DOMContentLoaded", function(){
+  document.querySelectorAll("[data-add-spec]").forEach(setup);
+});
+})();
+</script>
+
 <footer class="site-footer">
   <div class="footer-inner">
     <p>ぱぐおと大学受験｜大学入学への総合教材</p>
