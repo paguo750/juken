@@ -34,6 +34,11 @@
 .subj-fold ul{margin:10px 0 4px;padding-left:20px;line-height:1.9}
 .subj-faq dt{font-weight:900;color:#17313f;margin-top:18px}
 .subj-faq dd{margin:6px 0 0;color:#41586a;line-height:1.8}
+.subj-add{margin:16px 0 0}
+.subj-add-btn{display:inline-block;background:#ffffff;color:#155e86;border:2px solid #155e86;border-radius:999px;padding:13px 26px;font-weight:900;font-size:15px;cursor:pointer}
+.subj-add-btn:hover{background:#e3f1f8}
+.subj-add-msg{margin:10px 0 0;font-size:14px;color:#155e86;line-height:1.7}
+.subj-add-msg a{font-weight:900;color:#155e86}
 @media (max-width:560px){.subj-cards{grid-template-columns:1fr}.subj-bigcard{padding:24px 20px 22px}}
 @media (prefers-color-scheme:dark){
 .subj-hero h1{color:#eaf4fa}.subj-hero h1 .hl{color:#5db6e6}.subj-eyebrow{color:#5db6e6}
@@ -43,6 +48,9 @@
 .subj-card p{color:#a8c2d2}.subj-card .go{color:#8fd0f2}.subj-card .no{color:#5db6e6}
 .subj-fold{background:#1a242e;border-color:#33506a;color:#e8f1f7}.subj-fold summary{color:#8fd0f5}
 .subj-faq dt{color:#eaf4fa}.subj-faq dd{color:#a8c2d2}
+.subj-add-btn{background:transparent;color:#8fd0f2;border-color:#3d7ea6}
+.subj-add-btn:hover{background:#152b3a}
+.subj-add-msg{color:#bfe3f5}.subj-add-msg a{color:#8fd0f2}
 }
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://juken.pug-o.jp/"}, {"@type": "ListItem", "position": 2, "name": "科目別ハブ", "item": "https://juken.pug-o.jp/subjects/"}, {"@type": "ListItem", "position": 3, "name": "英語", "item": "https://juken.pug-o.jp/subjects/eigo/"}]}</script>
@@ -96,15 +104,14 @@
 
 <section class="top3-sec">
   <div class="top3-sec-head"><span class="top3-sec-no">01</span><h2>英語の単語カード</h2><span class="en">Word Cards</span></div>
-  <p class="top3-sec-lead">英語の勉強の中心は単語カードです。大きく置いたので、迷ったらここから。</p><a class="subj-bigcard" href="/wordbook/?set=kyotsu-eigo-s">
+  <p class="top3-sec-lead">英語の勉強の中心は単語カードです。大きく置いたので、迷ったらここから。科目のカードをまとめて自分の単語帳に加えることもできます。</p><a class="subj-bigcard" href="/wordbook/?set=kyotsu-eigo-s">
   <span class="bc-label">まずはここから｜単語カード</span>
   <span class="bc-title">英語の単語カードはこちら</span>
   <span class="bc-desc">英単語 Sランク（最優先）を一問一答で。必要なカードに★を付けて、自分の単語帳に集められます。無料・登録不要。</span>
   <span class="bc-go">単語カードを始める →</span>
 </a>
-<nav class="subj-setlist" aria-label="英語の単語カードセット"><a href="/wordbook/?set=kyotsu-eigo-s">英単語 Sランク（最優先）</a><a href="/wordbook/?set=kyotsu-eigo-a">英単語 Aランク</a><a href="/wordbook/?set=kyotsu-eigo-b">英単語 Bランク</a><a href="/wordbook/?set=kyotsu-eigo-c">英単語 Cランク</a><a href="/wordbook/?set=kyotsu-eigo-jukugo">熟語と文法</a><a href="/wordbook/?set=kyotsu-eigo-hojo">中学英語・基本動詞復習</a><a href="/wordbook/?set=kyotsu-eigo-theme">テーマカード</a></nav>
-</section>
-<!-- pug-adsense-slot-subject-hub -->
+<nav class="subj-setlist" aria-label="英語の単語カードセット"><a href="/wordbook/?set=kyotsu-eigo-s">英単語 Sランク（最優先）</a><a href="/wordbook/?set=kyotsu-eigo-a">英単語 Aランク</a><a href="/wordbook/?set=kyotsu-eigo-b">英単語 Bランク</a><a href="/wordbook/?set=kyotsu-eigo-c">英単語 Cランク</a><a href="/wordbook/?set=kyotsu-eigo-jukugo">熟語と文法</a><a href="/wordbook/?set=kyotsu-eigo-hojo">中学英語・基本動詞復習</a><a href="/wordbook/?set=kyotsu-eigo-theme">テーマカード</a></nav><div class="subj-add"><button type="button" class="subj-add-btn" data-add-spec="{&quot;label&quot;: &quot;この科目のカードを単語帳に加える&quot;, &quot;confirmLabel&quot;: &quot;英語&quot;, &quot;wordbookUrl&quot;: &quot;/wordbook/?set=kyotsu-eigo-s&quot;, &quot;sets&quot;: [{&quot;id&quot;: &quot;kyotsu-eigo-s&quot;, &quot;total&quot;: 398}, {&quot;id&quot;: &quot;kyotsu-eigo-a&quot;, &quot;total&quot;: 711}, {&quot;id&quot;: &quot;kyotsu-eigo-b&quot;, &quot;total&quot;: 594}, {&quot;id&quot;: &quot;kyotsu-eigo-c&quot;, &quot;total&quot;: 537}, {&quot;id&quot;: &quot;kyotsu-eigo-hojo&quot;, &quot;total&quot;: 106}, {&quot;id&quot;: &quot;kyotsu-eigo-theme&quot;, &quot;total&quot;: 38}, {&quot;id&quot;: &quot;kyotsu-eigo-jukugo&quot;, &quot;total&quot;: 987}]}">この科目のカードを単語帳に加える</button><p class="subj-add-msg" role="status"></p></div>
+</section><!-- pug-adsense-slot-subject-hub -->
 <div class="pug-ad-slot" style="margin:18px auto 4px;max-width:100%;padding:0 16px;box-sizing:border-box;text-align:center;clear:both">
 <div style="font-size:10px;letter-spacing:.12em;opacity:.55;margin-bottom:4px">広告</div>
 <style>.pug-ad-pc{display:none!important}@media(min-width:728px){.pug-ad-mob{display:none!important}.pug-ad-pc{display:block!important}}</style>
@@ -113,22 +120,20 @@
 <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </div>
-<!-- /pug-adsense-slot-subject-hub -->
-
-<section class="top3-sec">
-  <div class="top3-sec-head"><span class="top3-sec-no">02</span><h2>英語のコンテンツ</h2><span class="en">Contents</span></div>
+<!-- /pug-adsense-slot-subject-hub --><section class="top3-sec">
+  <div class="top3-sec-head"><span class="top3-sec-no">02</span><h2>英語の単元別ハブ</h2><span class="en">Units</span></div>
+  <p class="top3-sec-lead">英語を単元ごとに切り分けました。苦手な単元だけを絞って回せます。各単元ハブから、その単元のカードだけを単語帳に加えることもできます。</p><ul class="subj-list"><li><a href="/subjects/eigo/jukugo-bunpo/">熟語・文法（単元ハブ）</a></li></ul>
+</section><section class="top3-sec">
+  <div class="top3-sec-head"><span class="top3-sec-no">03</span><h2>英語のコンテンツ</h2><span class="en">Contents</span></div>
   <p class="top3-sec-lead">ドリルや読み物など、英語に紐づくコンテンツをここに集めました。</p><nav class="subj-cards"><a class="subj-card" href="/english/listening/"><span class="no">CONTENTS</span><h3>英語リスニング練習</h3><p>聞いて4択で答える全40問</p><span class="go">開く →</span></a><a class="subj-card" href="/english/words/"><span class="no">CONTENTS</span><h3>4コマ英単語カード</h3><p>レベル別・4コマで覚える英単語</p><span class="go">開く →</span></a><a class="subj-card" href="/guide/kyotsu-listening-icplayer.html"><span class="no">CONTENTS</span><h3>リスニング用ICプレーヤーの使い方</h3><p>本番の機器操作と注意点</p><span class="go">開く →</span></a></nav><h3>実践ドリル（一問一答）</h3><ul class="subj-list"><li><a href="/drill/eigo.html">共通テスト英語 実践ドリル</a></li></ul>
-</section>
-<section class="top3-sec">
-  <div class="top3-sec-head"><span class="top3-sec-no">03</span><h2>英語の解説ページ</h2><span class="en">Explanations</span></div>
+</section><section class="top3-sec">
+  <div class="top3-sec-head"><span class="top3-sec-no">04</span><h2>英語の解説ページ</h2><span class="en">Explanations</span></div>
   <p class="top3-sec-lead">単語カードの用語を深掘りする解説ページです（全65ページ）。</p><ul class="subj-list"><li><a href="/wordbook/eigo-hojo-kaisetsu.html">中学英語・基本動詞・多義語復習編 解説：have・give</a></li><li><a href="/wordbook/eigo-jukugo-kaisetsu-01.html">共通テスト対策 英語・熟語と文法（本編） 解説（1〜30）：be able to・be about to</a></li><li><a href="/wordbook/eigo-jukugo-kaisetsu-02.html">共通テスト対策 英語・熟語と文法（本編） 解説（31〜60）：現在完了（have + 過去分詞）</a></li></ul><details class="subj-fold"><summary>もっと見る（残り62件）</summary><ul><li><a href="/wordbook/eigo-jukugox-kaisetsu-01.html">共通テスト対策 英語・熟語と文法（追加） 解説（1〜30）：bring about・bring up</a></li><li><a href="/wordbook/eigo-jukugox-kaisetsu-02.html">共通テスト対策 英語・熟語と文法（追加） 解説（31〜60）：turn up・turn into</a></li><li><a href="/wordbook/eigo-jukugox-kaisetsu-03.html">共通テスト対策 英語・熟語と文法（追加） 解説（61〜90）：call on・call for</a></li><li><a href="/wordbook/eigo-jukugox-kaisetsu-04.html">共通テスト対策 英語・熟語と文法（追加） 解説（91〜120）：have trouble -ing</a></li><li><a href="/wordbook/eigo-jukugox-kaisetsu-05.html">共通テスト対策 英語・熟語と文法（追加） 解説（121〜150）：in fact・in other words</a></li><li><a href="/wordbook/eigo-jukugox-kaisetsu-06.html">共通テスト対策 英語・熟語と文法（追加） 解説（151〜180）：in charge of</a></li><li><a href="/wordbook/eigo-jukugox-kaisetsu-07.html">共通テスト対策 英語・熟語と文法（追加） 解説（181〜210）：in exchange for</a></li><li><a href="/wordbook/eigo-jukugox-kaisetsu-08.html">共通テスト対策 英語・熟語と文法（追加） 解説（211〜240）：thanks to・in order to</a></li><li><a href="/wordbook/eigo-jukugox-kaisetsu-09.html">共通テスト対策 英語・熟語と文法（追加） 解説（241〜270）：be afraid to・be ready to</a></li><li><a href="/wordbook/eigo-jukugox-kaisetsu-10.html">共通テスト対策 英語・熟語と文法（追加） 解説（271〜300）：rather than</a></li><li><a href="/wordbook/eigo-jukugox-kaisetsu-11.html">共通テスト対策 英語・熟語と文法（追加） 解説（301〜320）：wherever</a></li><li><a href="/wordbook/eigo-kaisetsu-01.html">共通テスト英単語 解説（優先度順 1〜100語目）：take・make</a></li><li><a href="/wordbook/eigo-kaisetsu-02.html">共通テスト英単語 解説（優先度順 101〜200語目）：dry・email</a></li><li><a href="/wordbook/eigo-kaisetsu-03.html">共通テスト英単語 解説（優先度順 201〜300語目）：aspect・assess</a></li><li><a href="/wordbook/eigo-kaisetsu-04.html">共通テスト英単語 解説（優先度順 301〜400語目）：reject・relative</a></li><li><a href="/wordbook/eigo-kaisetsu-05.html">共通テスト英単語 解説（優先度順 401〜500語目）：premise・radical</a></li><li><a href="/wordbook/eigo-kaisetsu-06.html">共通テスト英単語 解説（優先度順 501〜600語目）：billion・birth</a></li><li><a href="/wordbook/eigo-kaisetsu-07.html">共通テスト英単語 解説（優先度順 601〜700語目）：finally・firm</a></li><li><a href="/wordbook/eigo-kaisetsu-08.html">共通テスト英単語 解説（優先度順 701〜800語目）：luggage・magazine</a></li><li><a href="/wordbook/eigo-kaisetsu-09.html">共通テスト英単語 解説（優先度順 801〜900語目）：right・rise</a></li><li><a href="/wordbook/eigo-kaisetsu-10.html">共通テスト英単語 解説（優先度順 901〜1000語目）：wound・wrap</a></li><li><a href="/wordbook/eigo-kaisetsu-11.html">共通テスト英単語 解説（優先度順 1001〜1100語目）：absurd・abundant</a></li><li><a href="/wordbook/eigo-kaisetsu-12.html">共通テスト英単語 解説（優先度順 1101〜1200語目）：discount・reservation</a></li><li><a href="/wordbook/eigo-kaisetsu-13.html">共通テスト英単語 解説（優先度順 1201〜1300語目）：electricity・emergency</a></li><li><a href="/wordbook/eigo-kaisetsu-14.html">共通テスト英単語 解説（優先度順 1301〜1400語目）：diabetes・diagnose</a></li><li><a href="/wordbook/eigo-kaisetsu-15.html">共通テスト英単語 解説（優先度順 1401〜1500語目）：gorgeous・gossip</a></li><li><a href="/wordbook/eigo-kaisetsu-16.html">共通テスト英単語 解説（優先度順 1501〜1600語目）：minority・miracle</a></li><li><a href="/wordbook/eigo-kaisetsu-17.html">共通テスト英単語 解説（優先度順 1601〜1700語目）：restore・revenue</a></li><li><a href="/wordbook/eigo-kaisetsu-18.html">共通テスト英単語 解説（優先度順 1701〜1800語目）：workshop・approximately</a></li><li><a href="/wordbook/eigo-kaisetsu-19.html">共通テスト英単語 解説（優先度順 1801〜1900語目）：deduce・deficiency</a></li><li><a href="/wordbook/eigo-kaisetsu-20.html">共通テスト英単語 解説（優先度順 1901〜2000語目）：magnitude・manifest</a></li><li><a href="/wordbook/eigo-kaisetsu-add20261212-01.html">共通テスト 英語 解説（追加1〜25）：be concerned about・consist in</a></li><li><a href="/wordbook/eigo-kaisetsu-add20261212-02.html">共通テスト 英語 解説（追加26〜50）：cope with・compare A with B</a></li><li><a href="/wordbook/eigo-kaisetsu-add20261212-03.html">共通テスト 英語 解説（追加51〜75）：prepare・wait</a></li><li><a href="/wordbook/eigo-kaisetsu-add20261212-04.html">共通テスト 英語 解説（追加76〜97）：related to・Which of the followi…</a></li><li><a href="/wordbook/eigo-theme-kaisetsu.html">テーマカード 解説（言い換え・論理展開・グラフ統計・設問指示文）：increase・decrease</a></li><li><a href="/wordbook/eigo-vocabx-kaisetsu-01.html">共通テスト英単語（追加） 解説（1〜30）：ability・addition</a></li><li><a href="/wordbook/eigo-vocabx-kaisetsu-02.html">共通テスト英単語（追加） 解説（31〜60）：bet・bite</a></li><li><a href="/wordbook/eigo-vocabx-kaisetsu-03.html">共通テスト英単語（追加） 解説（61〜90）：cage・cake</a></li><li><a href="/wordbook/eigo-vocabx-kaisetsu-04.html">共通テスト英単語（追加） 解説（91〜120）：chicken・chief</a></li><li><a href="/wordbook/eigo-vocabx-kaisetsu-05.html">共通テスト英単語（追加） 解説（121〜150）：committee・company</a></li><li><a href="/wordbook/eigo-vocabx-kaisetsu-06.html">共通テスト英単語（追加） 解説（151〜180）：cross・crowd</a></li><li><a href="/wordbook/eigo-vocabx-kaisetsu-07.html">共通テスト英単語（追加） 解説（181〜210）：dig・dinner</a></li><li><a href="/wordbook/eigo-vocabx-kaisetsu-08.html">共通テスト英単語（追加） 解説（211〜240）：east・easy</a></li><li><a href="/wordbook/eigoy-kaisetsu-01.html">共通テスト対策 英語 解説（増強1〜30）：acclaim・accolade</a></li><li><a href="/wordbook/eigoy-kaisetsu-02.html">共通テスト対策 英語 解説（増強31〜60）：antagonist・anthem</a></li><li><a href="/wordbook/eigoy-kaisetsu-03.html">共通テスト対策 英語 解説（増強61〜90）：astound・astute</a></li><li><a href="/wordbook/eigoy-kaisetsu-04.html">共通テスト対策 英語 解説（増強91〜120）：benevolent・bereaved</a></li><li><a href="/wordbook/eigoy-kaisetsu-05.html">共通テスト対策 英語 解説（増強121〜150）：broker・brood</a></li><li><a href="/wordbook/eigoy-kaisetsu-06.html">共通テスト対策 英語 解説（増強151〜180）：carcass・cardinal</a></li><li><a href="/wordbook/eigoy-kaisetsu-07.html">共通テスト対策 英語 解説（増強181〜210）：at length・at odds with</a></li><li><a href="/wordbook/eigoy-kaisetsu-08.html">共通テスト対策 英語 解説（増強211〜240）：by heart・by means of</a></li><li><a href="/wordbook/eigoy-kaisetsu-09.html">共通テスト対策 英語 解説（増強241〜270）：draw the line・drop a line</a></li><li><a href="/wordbook/eigoy-kaisetsu-10.html">共通テスト対策 英語 解説（増強271〜300）：come forward・come off</a></li><li><a href="/wordbook/eigoy-kaisetsu-11.html">共通テスト対策 英語 解説（増強301〜326）：feed on・fill in</a></li><li><a href="/wordbook/eigoz-kaisetsu-01.html">共通テスト対策 英語 解説（照合追加1〜30）：a significant increa…</a></li><li><a href="/wordbook/eigoz-kaisetsu-02.html">共通テスト対策 英語 解説（照合追加31〜60）：show a downward tren…</a></li><li><a href="/wordbook/eigoz-kaisetsu-03.html">共通テスト対策 英語 解説（照合追加61〜90）：opening hours・admission fee</a></li><li><a href="/wordbook/eigoz-kaisetsu-04.html">共通テスト対策 英語 解説（照合追加91〜120）：make a suggestion</a></li><li><a href="/wordbook/eigoz-kaisetsu-05.html">共通テスト対策 英語 解説（照合追加121〜150）：result in・result from</a></li><li><a href="/wordbook/eigoz-kaisetsu-06.html">共通テスト対策 英語 解説（照合追加151〜180）：work out a plan</a></li><li><a href="/wordbook/eigoz-kaisetsu-07.html">共通テスト対策 英語 解説（照合追加181〜184）：be confident that</a></li></ul></details>
-</section>
-<section class="top3-sec">
-  <div class="top3-sec-head"><span class="top3-sec-no">04</span><h2>よくある質問</h2><span class="en">FAQ</span></div>
+</section><section class="top3-sec">
+  <div class="top3-sec-head"><span class="top3-sec-no">05</span><h2>よくある質問</h2><span class="en">FAQ</span></div>
   <dl class="subj-faq"><dt>Q. 共通テスト英単語はどこから覚えればいいですか？</dt><dd>Sランク（最優先）から順に進めるのがおすすめです。覚えたらリスニング練習で音でも確認してください。</dd><dt>Q. リスニング対策はできますか？</dt><dd>英語リスニング練習（全40問）で、聞いて4択で答える形式の練習ができます。</dd></dl>
-</section>
-<section class="top3-sec">
-  <div class="top3-sec-head"><span class="top3-sec-no">05</span><h2>ほかの教科</h2><span class="en">Other Subjects</span></div>
+</section><section class="top3-sec">
+  <div class="top3-sec-head"><span class="top3-sec-no">06</span><h2>ほかの教科</h2><span class="en">Other Subjects</span></div>
   <nav class="subj-setlist"><a href="/subjects/kokugo/">国語</a><a href="/subjects/sugaku/">数学</a><a href="/subjects/rika/">理科</a><a href="/subjects/shakai/">社会</a><a href="/subjects/joho/">情報</a><a href="/subjects/">科目別ハブ一覧</a></nav>
 </section>
 <!-- pug-adsense-slot -->
@@ -140,6 +145,102 @@
 <!-- /pug-adsense-slot -->
 </div>
 </main>
+
+<script src="/wordbook/books.js" defer></script>
+<script src="/wordbook/fields.js" defer></script>
+<script>
+(function(){
+"use strict";
+var KEY = "paguo-juken-wordbook-v1";
+function refsFor(spec){
+  var refs = [];
+  if (spec.fields) {
+    var F = window.JUKEN_WORDBOOK_FIELDS;
+    var ent = F && F.sets && F.sets[spec.set];
+    if (!ent) return refs;
+    var pos = 0;
+    (ent.runs || []).forEach(function(run){
+      var fname = ent.fields[run[0]];
+      for (var i = 0; i < run[1]; i++) {
+        pos++;
+        if (spec.fields.indexOf(fname) >= 0) refs.push(spec.set + ":" + pos);
+      }
+    });
+  } else {
+    (spec.sets || []).forEach(function(s){
+      for (var n = 1; n <= s.total; n++) refs.push(s.id + ":" + n);
+    });
+  }
+  return refs;
+}
+function loadWb(){
+  var raw = null;
+  try { raw = localStorage.getItem(KEY); } catch(e) { return {error: "保存データにアクセスできませんでした。ブラウザの設定を確認してください。"}; }
+  if (!raw) return {wb: {marks: []}};
+  try {
+    var wb = JSON.parse(raw);
+    if (!wb || typeof wb !== "object" || Array.isArray(wb)) return {error: "保存データの形式が読めないため、追加を中止しました（データは変更していません）。"};
+    return {wb: wb};
+  } catch(e) {
+    return {error: "保存データが読めないため、追加を中止しました（データは変更していません）。"};
+  }
+}
+function setup(btn){
+  var spec;
+  try { spec = JSON.parse(btn.getAttribute("data-add-spec")); } catch(e) { return; }
+  var msg = btn.parentNode.querySelector(".subj-add-msg");
+  var refs = refsFor(spec);
+  // 追加済み表示（読み取りのみ）
+  var loaded = loadWb();
+  if (!loaded.error && window.JukenBooks && refs.length) {
+    var wb0 = window.JukenBooks.migrate(JSON.parse(JSON.stringify(loaded.wb)));
+    var active0 = window.JukenBooks.activeBook(wb0);
+    var have = {};
+    (active0 ? active0.marks : []).forEach(function(r){ have[r] = true; });
+    var already = refs.filter(function(r){ return have[r]; }).length;
+    if (already === refs.length) {
+      btn.textContent = spec.label + "（追加済み）";
+    } else if (already > 0) {
+      msg.textContent = "使用中の単語帳「" + (active0 ? active0.name : "メイン") + "」に " + already + " / " + refs.length + " 枚入っています。";
+    }
+  }
+  btn.addEventListener("click", function(){
+    if (!window.JukenBooks) { msg.textContent = "単語帳の部品を読み込めませんでした。ページを再読み込みしてください。"; return; }
+    var refs2 = refsFor(spec);
+    if (!refs2.length) { msg.textContent = "追加できるカードが見つかりませんでした。"; return; }
+    var loaded2 = loadWb();
+    if (loaded2.error) { msg.textContent = loaded2.error; return; }
+    var wb = window.JukenBooks.migrate(loaded2.wb);
+    var active = window.JukenBooks.activeBook(wb);
+    var bookName = active ? active.name : "メイン";
+    if (!window.confirm(spec.confirmLabel + "のカード " + refs2.length + " 枚を、使用中の単語帳「" + bookName + "」に加えますか？（すでに入っているカードは重複しません）")) return;
+    var added = window.JukenBooks.addRefs(wb, wb.activeBookId, refs2);
+    try {
+      localStorage.setItem(KEY, JSON.stringify(wb));
+    } catch(e) {
+      msg.textContent = "保存に失敗しました（容量不足の可能性があります）。データは変更されていません。";
+      return;
+    }
+    btn.textContent = spec.label + "（追加済み）";
+    msg.innerHTML = "";
+    var span = document.createElement("span");
+    span.textContent = added > 0
+      ? "「" + bookName + "」に " + added + " 枚加えました（重複 " + (refs2.length - added) + " 枚はそのままです）。"
+      : "すでに全て「" + bookName + "」に入っていました。";
+    var a = document.createElement("a");
+    a.href = spec.wordbookUrl;
+    a.textContent = "単語帳で開く →";
+    msg.appendChild(span);
+    msg.appendChild(document.createTextNode(" "));
+    msg.appendChild(a);
+  });
+}
+document.addEventListener("DOMContentLoaded", function(){
+  document.querySelectorAll("[data-add-spec]").forEach(setup);
+});
+})();
+</script>
+
 <footer class="site-footer">
   <div class="footer-inner">
     <p>ぱぐおと大学受験｜大学入学への総合教材</p>
