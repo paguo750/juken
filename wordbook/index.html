@@ -1486,6 +1486,14 @@ var queue = [];              // 表示順の参照リスト
 var pos = 0;
 var flipped = false;
 var fieldFilter = "";        // 分野フィルタ（""=すべて）
+/* 単元ハブ導線: ?field= 初期フィルタ（2026-12-19） */
+try {
+  var _fieldQ = new URLSearchParams(location.search).get("field");
+  if (_fieldQ && typeof fieldsBySet !== "undefined" && fieldsBySet[currentSet]
+      && fieldsBySet[currentSet].indexOf(_fieldQ) >= 0) {
+    fieldFilter = _fieldQ;
+  }
+} catch(e) {}
 var fieldFilterKey = null;
 function fieldOptions(){
   var counts = {}, order = [];
