@@ -582,3 +582,31 @@ details.more[open]>summary::after,
 details.hub-more[open]>summary::after,
 details.news-day-fold[open]>summary::after,
 details.plans-area[open]>summary::after{content:"閉じる";font-size:.9rem}
+
+/* ===== トップ CTA直下 科目リンク 2026-12-22 ===== */
+.top3-cta-subjects{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:12px 0 0}
+.top3-cta-subjects .lbl{font-size:12px;font-weight:800;color:#5b7280;margin-right:2px}
+.top3-cta-subjects a{border:1.5px solid #1d7fb8;color:#155e86;background:#ffffff;border-radius:999px;padding:6px 14px;font-weight:900;font-size:13px;text-decoration:none}
+@media (prefers-color-scheme:dark){
+  .top3-cta-subjects .lbl{color:#a8c2d2}
+  .top3-cta-subjects a{background:transparent;color:#8fd0f2;border-color:#3d7ea6}
+}
+
+/* ===== トップ 柱1大カード化 2026-12-22 ===== */
+.top3-pillar.big{grid-column:1/-1;min-height:0;padding:32px 30px 28px;box-shadow:0 16px 34px rgba(21,94,134,.30)}
+.top3-pillar.big .no{font-size:13px}
+.top3-pillar.big .role{font-size:12.5px}
+.top3-pillar.big h3{margin:16px 0 10px;font-size:34px}
+.top3-pillar.big p{font-size:15.5px;max-width:38em}
+.top3-pillar.big .go{font-size:16.5px;padding-top:22px}
+@media (min-width:641px){
+  .top3-pillars{grid-template-columns:repeat(3,1fr)}
+  .top3-pillar{min-height:200px}
+}
+@media (max-width:640px){
+  .top3-pillar.big{padding:24px 20px 20px;border-radius:20px}
+  .top3-pillar.big h3{margin:12px 0 8px;font-size:27px}
+  .top3-pillar.big p{font-size:14px}
+  .top3-pillar.big .go{font-size:15.5px;padding-top:16px}
+  .top3-pillars .top3-pillar:nth-child(4){grid-column:1/-1;min-height:0}
+}
