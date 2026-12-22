@@ -524,7 +524,7 @@ body.fs-lock{overflow:hidden;position:fixed;width:100%}
 <p><a href="practice/">実戦演習（四択・穴埋め・制限時間）で試す →</a></p>
 <p><a href="material/">資料・文章読解などの独立教材で試す →</a></p>
 <p><a href="../drill/">実践ドリル（一問一答・全科目）で試す →</a></p></div><!-- subject-hub-backlink -->
-<nav aria-label="科目ハブ" style="margin:28px auto 8px;max-width:760px;background:#eaf4fa;color:#17313f;border:1px solid #bcd9ea;border-radius:16px;padding:16px 20px;box-sizing:border-box"><p style="margin:0;font-size:14px;line-height:1.8"><a href="/subjects/" style="color:#155e86;font-weight:900">科目別ハブ一覧へ戻る</a>――国語・数学・英語・理科・社会・情報の入口です。単語カードはこちらからどうぞ。</p></nav>
+<nav aria-label="科目ページ" style="margin:28px auto 8px;max-width:760px;background:#eaf4fa;color:#17313f;border:1px solid #bcd9ea;border-radius:16px;padding:16px 20px;box-sizing:border-box"><p style="margin:0;font-size:14px;line-height:1.8"><a href="/subjects/" style="color:#155e86;font-weight:900">科目別ページ一覧へ戻る</a>――国語・数学・英語・理科・社会・情報の入口です。単語カードはこちらからどうぞ。</p></nav>
 <!-- /subject-hub-backlink -->
 <!-- hub-links-residual-20261219:start -->
 <section class="hub-links-residual" style="margin:2em 0;padding-top:1em;border-top:1px solid currentColor">
@@ -969,7 +969,7 @@ if (!WB.status || typeof WB.status !== "object") WB.status = {};
    習得済み = 7日間隔以上（step>=2）の復習で再度正解（srs.masteredDay）。
    旧セーブで step>=3 まで進んでいるものも習得済みとして扱う。
    手動ボタン（WB.status）と既存の known は尊重し、遡って降格しない。
-   known は「習得済み」の鏡として同期する（追加ハブ等の読み取り互換）。 */
+   known は「習得済み」の鏡として同期する（追加ページ等の読み取り互換）。 */
 function srsEntry(ref){ return (WB.srs && WB.srs[ref]) || null; }
 function derivedStatus(ref){
   var e = srsEntry(ref);
@@ -1486,7 +1486,7 @@ var queue = [];              // 表示順の参照リスト
 var pos = 0;
 var flipped = false;
 var fieldFilter = "";        // 分野フィルタ（""=すべて）
-/* 単元ハブ導線: ?field= 初期フィルタ（2026-12-19） */
+/* 単元ページ導線: ?field= 初期フィルタ（2026-12-19） */
 try {
   var _fieldQ = new URLSearchParams(location.search).get("field");
   if (_fieldQ && typeof fieldsBySet !== "undefined" && fieldsBySet[currentSet]
