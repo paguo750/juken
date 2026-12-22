@@ -113,10 +113,10 @@
   <div class="top3-count">
     <span class="label" id="kyotsu-label">共通テスト（2027年1月16日・17日）まであと</span>
     <span class="days" id="kyotsu-days">--</span><span class="unit">日</span>
-    <p class="next"><span id="kyotsu-label-next">来年の共通テスト（2028年1月15日・16日）まであと</span> <span id="kyotsu-days-next">--</span>日。科目別ハブから単語カードへ直接入れます。焦らず、今日の分だけ。<a href="/guide/kyotsu-test.html">共通テストの仕組み →</a></p>
+    <p class="next"><span id="kyotsu-label-next">来年の共通テスト（2028年1月15日・16日）まであと</span> <span id="kyotsu-days-next">--</span>日。科目別ページから単語カードへ直接入れます。焦らず、今日の分だけ。<a href="/guide/kyotsu-test.html">共通テストの仕組み →</a></p>
   </div>
   <script>(function(){var exams=[{y:2027,s:new Date(2027,0,16),e:new Date(2027,0,17),label:"2027年1月16日・17日"},{y:2028,s:new Date(2028,0,15),e:new Date(2028,0,16),label:"2028年1月15日・16日"},{y:2029,s:new Date(2029,0,13),e:new Date(2029,0,14),label:"2029年1月13日・14日（予定）"}];var now=new Date();var today=new Date(now.getFullYear(),now.getMonth(),now.getDate());var i=0;while(i<exams.length-1&&today>exams[i].e)i++;function days(d){return Math.round((d-today)/86400000);}var main=document.getElementById("kyotsu-days");var ml=document.getElementById("kyotsu-label");var next=document.getElementById("kyotsu-days-next");var nl=document.getElementById("kyotsu-label-next");if(!main||!ml)return;var cur=exams[i];if(today>=cur.s&&today<=cur.e){ml.textContent="共通テスト（"+cur.label+"）当日です。落ち着いて、いってらっしゃい！あと";main.textContent="0";}else{ml.textContent="共通テスト（"+cur.label+"）まであと";main.textContent=days(cur.s);}if(next&&nl&&exams[i+1]){var nx=exams[i+1];nl.textContent="来年の共通テスト（"+nx.label+"）まであと";next.textContent=days(nx.s);}})();</script>
-  <nav class="top3-subjects" aria-label="科目別ハブ">
+  <nav class="top3-subjects" aria-label="科目別ページ">
     <a href="/subjects/kokugo/">国語</a>
     <a href="/subjects/sugaku/">数学</a>
     <a href="/subjects/eigo/">英語</a>
@@ -146,7 +146,7 @@
     <li><a href="/wordbook/">📚 単語カード（自作単語帳）</a>：全21科目30,000枚以上、無料・登録不要</li>
     <li><a href="/game/">🌱 相棒育成「共テ満点への道」</a>：勉強の息抜きに相棒を育てる</li>
     <li><a href="/drill/">✏️ 実践ドリル</a>：一問一答で答えて試す</li>
-    <li><a href="/subjects/">🧭 科目別ハブ</a>：国数英理社情の教科ごとに単語カード・ドリル・解説を集約（理科・社会は科目別サブハブ付き）</li>
+    <li><a href="/subjects/">🧭 科目別ページ</a>：国数英理社情の教科ごとに単語カード・ドリル・解説を集約（理科・社会は科目別サブページ付き）</li>
     <li><a href="/nihonshi/">📖 日本史読み物</a>：日本の誕生から現在まで、物語で読む通史</li>
     <li><a href="/guide/">🧭 大学入学手引き</a>：一般選抜・推薦・総合型・編入などの入り方</li>
     <li><a href="/university/daigaku/">🏫 大学紹介</a>：148大学の学部・特色・学生生活</li>
