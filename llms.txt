@@ -22,7 +22,7 @@
 - [共テ満点への道](https://juken.pug-o.jp/game/): 勉強の息抜きの相棒育成。勉強を進めるほど相棒の学生も一緒に成長し、共通テスト本番に挑む
 - [大学編入ガイド](https://juken.pug-o.jp/hennyu/): 編入の条件・単位認定の仕組み
 - [総合型選抜ガイド](https://juken.pug-o.jp/sogogata/): 総合型選抜と他の選抜方式の違い
-- [運営者情報](https://juken.pug-o.jp/about/): サイト概要
+- [サイト情報](https://juken.pug-o.jp/about/): サイト概要
 - [共通テスト科目別の直前対策](https://juken.pug-o.jp/guide/kyotsu-kamoku-chokuzen.html): 科目群ごとの確認ポイントと時間配分
 - [浪人生の1年の過ごし方](https://juken.pug-o.jp/guide/roninsei-seikatsu.html): 宅浪・予備校と年間計画
 - [合格後の入学手続き・入学金納入](https://juken.pug-o.jp/guide/nyugaku-tetsuzuki.html): 納付期限と書類
